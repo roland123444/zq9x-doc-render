@@ -1,0 +1,46 @@
+name: Join and burn captions
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run ID of the Render documentary part run holding the part artifacts"
+        required: true
+        default: "46058702991"
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          sudo mkdir -p /usr/share/fonts/truetype/noto
+          sudo cp fonts/NotoSans-Bold.ttf /usr/share/fonts/truetype/noto/
+          sudo fc-cache -f
+          ffmpeg -version | head -1
+          fc-list | grep -i "Noto Sans" | head -3
+      - name: Download part artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          path: parts
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Join parts and burn captions
+        run: |
+          ls -la parts/
+          for i in 1 2 3 4 5 6 7 8; do echo "file '$PWD/parts/part-$i/part${i}_v01.mp4'"; done > join-list.txt
+          cat join-list.txt
+          ffmpeg -y -f concat -safe 0 -i join-list.txt -c copy joined-master.mp4
+          ffprobe -v error -show_entries stream=nb_frames -show_entries format=duration -of default=nw=1 joined-master.mp4
+          ffmpeg -y -i joined-master.mp4 -vf "ass=alexandria-captions.ass" -map 0:v:0 -map 0:a:0 -c:v libx264 -crf 30 -pix_fmt yuv420p -c:a copy -movflags +faststart alexandria-final-crf30.mp4
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -show_entries format=duration,size -of default=nw=1 alexandria-final-crf30.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 alexandria-final-crf30.mp4)
+          echo "final frames: $FRAMES"
+          test "$FRAMES" = "20987"
+      - name: Upload final
+        uses: actions/upload-artifact@v4
+        with:
+          name: alexandria-final-crf30
+          path: alexandria-final-crf30.mp4
