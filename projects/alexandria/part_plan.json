@@ -1,0 +1,82 @@
+[
+ {
+  "part": 1,
+  "lines": [
+   1,
+   14
+  ],
+  "start": 0.0,
+  "cut_end": 84.38,
+  "voice_dur": 84.38
+ },
+ {
+  "part": 2,
+  "lines": [
+   15,
+   26
+  ],
+  "start": 84.38,
+  "cut_end": 167.364,
+  "voice_dur": 82.979
+ },
+ {
+  "part": 3,
+  "lines": [
+   27,
+   38
+  ],
+  "start": 167.364,
+  "cut_end": 254.514,
+  "voice_dur": 87.15
+ },
+ {
+  "part": 4,
+  "lines": [
+   39,
+   51
+  ],
+  "start": 254.514,
+  "cut_end": 342.004,
+  "voice_dur": 87.49
+ },
+ {
+  "part": 5,
+  "lines": [
+   52,
+   64
+  ],
+  "start": 342.004,
+  "cut_end": 423.854,
+  "voice_dur": 81.85
+ },
+ {
+  "part": 6,
+  "lines": [
+   65,
+   76
+  ],
+  "start": 423.854,
+  "cut_end": 510.164,
+  "voice_dur": 86.31
+ },
+ {
+  "part": 7,
+  "lines": [
+   77,
+   88
+  ],
+  "start": 510.164,
+  "cut_end": 592.164,
+  "voice_dur": 82.0
+ },
+ {
+  "part": 8,
+  "lines": [
+   89,
+   99
+  ],
+  "start": 592.164,
+  "cut_end": 673.98,
+  "voice_dur": 81.816
+ }
+]
