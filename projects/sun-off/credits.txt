@@ -1,0 +1,170 @@
+# Photo credits — "What If the Sun Turned Off for One Day?" documentary long
+# Source: assets/credits.json, checked 2026-11-27 against the Wikimedia Commons file pages.
+# All 22 images are real photographs — none are AI-generated.
+# Per user decision 2026-11-27: credits live in the DESCRIPTION, not on screen.
+#
+# Link status: all 22 have a direct verified Commons file-page link below,
+# taken from the engine's fetch_commons.py credits output. No URL was invented.
+#
+# Visual-match notes (see SCENES-LOG.md for detail):
+# - i_bedroom_dark: no clock at 12 or glowing phone visible; the dark room + window light carry the beat.
+# - i_phone_map: the phone screen shows a camera view, not a map; the glowing phone carries "your phone still works".
+# - i_frost_car: the car dashboard clock reads 10:05 — small in frame, frost is the subject.
+# - i_sunny_sky: back of the woman's head, pale grey sky (not bright blue); face not visible.
+# - i_empty_shop: bright supermarket interior, not a dark broken-open shop; the emptied shelves are the visual.
+# - i_blackout: very dark frame; stills QA must check legibility under the band.
+# - i_radio_studio: black-and-white, one presenter at a desk (no warm lamp, not dark).
+
+1. Dark bedroom, street light through the window (i_bedroom_dark.jpg)
+   Artist: Almanta
+   Licence: CC BY-SA 4.0
+   Date: 2022-12-29 18:01:47
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Dark_room_with_street_light_shining_through_window_(night_mode_on).jpg
+
+2. Sunset at Times Square, New York City (i_sunset_street.jpg)
+   Artist: Luca Bravo
+   Licence: CC0
+   Date: Taken on 2 June 2017
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Sunset_at_Times_Square,_New_York_City_(2017).jpg
+
+3. Milky Way and starry night sky (i_starry_sky.jpg)
+   Artist: NPS/Jacob W. Frank
+   Licence: Public domain
+   Date: Taken on 11 August 2015, 23:59
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Milky_Way_and_starry_night_sky_(26972689115).jpg
+
+4. Cold desert under stars at night (i_desert_night.jpg)
+   Artist: Moiz Ismaili
+   Licence: CC BY-SA 4.0
+   Date: 2016-07-20 20:22:50
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Cold_Desert_with_Stars.jpg
+
+5. Quiet residential alley at night, homes with lit windows (i_dark_house.jpg)
+   Artist: PattayaPatrol
+   Licence: CC BY-SA 4.0
+   Date: 2025-08-19 20:53:58
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:DSCF1210_Quiet_alley_at_night_outside_a_row_of_small_shops_and_apartments_dimly_lit_with_puddles_reflecting_the_streetlights.jpg
+
+6. Night traffic jam, Abbas El Akkad Street, Cairo (i_traffic_jam.jpg)
+   Artist: Original uploader was Mo7amedsalim at ar.wikipedia
+   Licence: Public domain
+   Date: 26 July 2008 (original upload date)
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:AbasElAkaad_Night.jpg
+
+7. JetBlue A321 on final approach at night in fog, Boston (i_plane_landing.jpg)
+   Artist: 4300streetcar
+   Licence: CC BY 4.0
+   Date: 2024-12-28 21:59:55
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:JetBlue_A321_N970JB_on_approach_to_Boston_in_fog_at_night_Dec_2024.jpg
+
+8. SFO control tower at night (i_control_tower.jpg)
+   Artist: mliu92 from San Mateo
+   Licence: CC BY-SA 2.0
+   Date: 2018-05-06 03:18
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:SFO_Control_tower,_night._(28125162268).jpg
+
+9. Person holding up a glowing phone at night (i_phone_map.jpg)
+   Artist: PattayaPatrol
+   Licence: CC BY-SA 4.0
+   Date: 2024-11-29 20:00:28
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:DSC_6211_Crowd_member_holding_up_a_phone_to_capture_a_nighttime_waterfront_light_display_with_colorful_bokeh_lights_reflecting_on_the_water.jpg
+
+10. Street lights in Rome at night (St Peter's dome) (i_dark_city.jpg)
+   Artist: John Samuel
+   Licence: CC BY-SA 4.0
+   Date: 2016-10-09 21:08:54
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Street_lights_in_Rome_at_night.jpg
+
+11. Tokyo towers at night, Tokyo Tower lit (i_tower_blocks.jpg)
+   Artist: David Kernan
+   Licence: CC BY 4.0
+   Date: 2025-12-03 08:04:36
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg
+
+12. Rostock power station at night (i_power_station.jpg)
+   Artist: Radomianin
+   Licence: CC BY-SA 4.0
+   Date: Taken on 15 January 2021, 22:39:11
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Rostock_Power_Station,_SW_view.jpg
+
+13. Dark skyscraper during the 2012 New York blackout (i_blackout.jpg)
+   Artist: Eden, Janine and Jim from New York City
+   Licence: CC BY 2.0
+   Date: Taken on 31 October 2012, 06:53
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Dark_Skyscraper_(8144967331).jpg
+
+14. Frost on a car windshield (i_frost_car.jpg)
+   Artist: Kotivalo
+   Licence: CC BY-SA 3.0
+   Date: 2012
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Frost_on_car_windshield.jpg
+
+15. Road bend in a dark forest (i_dark_forest.jpg)
+   Artist: Lauren Coleman laurencoleman
+   Licence: CC0
+   Date: 2015-08-13
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Road_bend_in_a_dark_forest_(Unsplash).jpg
+
+16. Pep&Co and Poundland with closed shutters at dawn (i_closed_shops.jpg)
+   Artist: OathOn
+   Licence: CC BY-SA 4.0
+   Date: 2025-10-05 06:41:30
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Pep&Co_clothing_store_and_Poundland_with_closed_shutters_at_dawn,_High_Street,_Gillingham,_Kent,_England_-_5_October_2025.jpg
+
+17. Ice and frost inside a window (i_frost_window.jpg)
+   Artist: Tony Webster from Minneapolis, Minnesota, United States
+   Licence: CC BY-SA 2.0
+   Date: 2019-01-31 17:06
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Ice_and_Frost_Inside_Window_(40144495493).jpg
+
+18. Empty Bol'shaya Sadovaya Street at night, Rostov-on-Don (i_empty_street.jpg)
+   Artist: Vyacheslav Argenberg
+   Licence: CC BY 4.0
+   Date: 2014-05-03 21:27:46
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Empty_Bol'shaya_Sadovaya_Street_at_night,_Rostov-on-Don,_Russia.jpg
+
+19. Nearly empty meat shelves, Colorado (i_empty_shop.jpg)
+   Artist: Seraphimblade
+   Licence: CC BY-SA 4.0
+   Date: 2020-03-14 12:51:06
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Empty_meat_shelves_Colorado.jpg
+
+20. Radio presenter Mal Reynolds at the U105 studio desk (i_radio_studio.jpg)
+   Artist: Radiomal65
+   Licence: CC BY 4.0
+   Date: 2025-04-13 09:42:06
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Mal_Reynolds_(Radio_Presenter).jpg
+
+21. Sunrise over rooftops, Jerusalem Old City (i_sun_return.jpg)
+   Artist: רונית איתן
+   Licence: CC BY 2.5
+   Date: 2021
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_77344_sunrise_from_rooftops_in_the_jewish_quarter.jpg
+
+22. Woman with red hair looking up at the sky (i_sunny_sky.jpg)
+   Artist: Tyler McRobert tylermcrobert
+   Licence: CC0
+   Date: 2016-04-20
+   Source: Wikimedia Commons
+   Link: https://commons.wikimedia.org/wiki/File:Woman_red_hair_looking_at_sky_(Unsplash).jpg

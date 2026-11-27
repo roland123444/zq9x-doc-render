@@ -1,0 +1,537 @@
+{
+  "slug": "sun-off",
+  "title": "What If the Sun Turned Off for One Day?",
+  "composition": "SunOffLong",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "total_frames": 19494,
+  "total_seconds": 649.8,
+  "voice_seconds": 649.18,
+  "part_count": 8,
+  "parts": [
+    {
+      "part": 1,
+      "start": 0,
+      "end": 2386,
+      "frames": "0-2386"
+    },
+    {
+      "part": 2,
+      "start": 2387,
+      "end": 4990,
+      "frames": "2387-4990"
+    },
+    {
+      "part": 3,
+      "start": 4991,
+      "end": 7475,
+      "frames": "4991-7475"
+    },
+    {
+      "part": 4,
+      "start": 7476,
+      "end": 10040,
+      "frames": "7476-10040"
+    },
+    {
+      "part": 5,
+      "start": 10041,
+      "end": 12280,
+      "frames": "10041-12280"
+    },
+    {
+      "part": 6,
+      "start": 12281,
+      "end": 14944,
+      "frames": "12281-14944"
+    },
+    {
+      "part": 7,
+      "start": 14945,
+      "end": 17195,
+      "frames": "14945-17195"
+    },
+    {
+      "part": 8,
+      "start": 17196,
+      "end": 19493,
+      "frames": "17196-19493"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 1681,
+      "kind": "image",
+      "lines": [
+        1,
+        10
+      ],
+      "img": "i_bedroom_dark.jpg",
+      "band": "HOUR 0 \u2014 NOON, BUT MIDNIGHT"
+    },
+    {
+      "id": 2,
+      "start": 1681,
+      "end": 2078,
+      "kind": "paper-clock150",
+      "lines": [
+        11,
+        12
+      ],
+      "band": "THE LAST LIGHT"
+    },
+    {
+      "id": 3,
+      "start": 2078,
+      "end": 2387,
+      "kind": "map",
+      "lines": [
+        13,
+        14
+      ],
+      "map": "sun-earth-light-path",
+      "band": "THE LAST LIGHT"
+    },
+    {
+      "id": 4,
+      "start": 2387,
+      "end": 2726,
+      "kind": "map",
+      "lines": [
+        15,
+        16
+      ],
+      "map": "globe-open",
+      "band": "THE LAST LIGHT"
+    },
+    {
+      "id": 5,
+      "start": 2726,
+      "end": 3045,
+      "kind": "image",
+      "lines": [
+        17,
+        18
+      ],
+      "img": "i_sunset_street.jpg",
+      "band": "THE LAST LIGHT"
+    },
+    {
+      "id": 6,
+      "start": 3045,
+      "end": 3423,
+      "kind": "paper-moon1s",
+      "lines": [
+        19,
+        20
+      ],
+      "band": "THE LAST LIGHT"
+    },
+    {
+      "id": 7,
+      "start": 3423,
+      "end": 3941,
+      "kind": "image",
+      "lines": [
+        21,
+        23
+      ],
+      "img": "i_starry_sky.jpg",
+      "band": "THE LAST LIGHT"
+    },
+    {
+      "id": 8,
+      "start": 3941,
+      "end": 4589,
+      "kind": "image",
+      "lines": [
+        24,
+        27
+      ],
+      "img": "i_desert_night.jpg",
+      "band": "HOUR 1"
+    },
+    {
+      "id": 9,
+      "start": 4589,
+      "end": 4991,
+      "kind": "paper-thermo",
+      "lines": [
+        28,
+        29
+      ],
+      "band": "HOUR 1"
+    },
+    {
+      "id": 10,
+      "start": 4991,
+      "end": 5278,
+      "kind": "image",
+      "lines": [
+        30,
+        31
+      ],
+      "img": "i_dark_house.jpg",
+      "band": "HOUR 1"
+    },
+    {
+      "id": 11,
+      "start": 5278,
+      "end": 5787,
+      "kind": "image",
+      "lines": [
+        32,
+        34
+      ],
+      "img": "i_traffic_jam.jpg",
+      "band": "HOUR 1"
+    },
+    {
+      "id": 12,
+      "start": 5787,
+      "end": 5962,
+      "kind": "paper-x",
+      "lines": [
+        35,
+        35
+      ],
+      "cut": 7,
+      "band": "HOUR 1"
+    },
+    {
+      "id": 13,
+      "start": 5962,
+      "end": 6166,
+      "kind": "image",
+      "lines": [
+        36,
+        36
+      ],
+      "img": "i_plane_landing.jpg",
+      "band": "HOUR 1"
+    },
+    {
+      "id": 14,
+      "start": 6166,
+      "end": 6872,
+      "kind": "image",
+      "lines": [
+        37,
+        40
+      ],
+      "img": "i_control_tower.jpg",
+      "band": "HOUR 1"
+    },
+    {
+      "id": 15,
+      "start": 6872,
+      "end": 7230,
+      "kind": "image",
+      "lines": [
+        41,
+        42
+      ],
+      "img": "i_phone_map.jpg",
+      "band": "HOUR 1"
+    },
+    {
+      "id": 16,
+      "start": 7230,
+      "end": 7476,
+      "kind": "map",
+      "lines": [
+        43,
+        44
+      ],
+      "map": "moon-tides",
+      "band": "HOUR 1"
+    },
+    {
+      "id": 17,
+      "start": 7476,
+      "end": 7774,
+      "kind": "image",
+      "lines": [
+        45,
+        46
+      ],
+      "img": "i_dark_city.jpg",
+      "band": "HOUR 1"
+    },
+    {
+      "id": 18,
+      "start": 7774,
+      "end": 8286,
+      "kind": "image",
+      "lines": [
+        47,
+        49
+      ],
+      "img": "i_tower_blocks.jpg",
+      "band": "HOUR 6"
+    },
+    {
+      "id": 19,
+      "start": 8286,
+      "end": 8690,
+      "kind": "paper-powerbars",
+      "lines": [
+        50,
+        51
+      ],
+      "band": "HOUR 6"
+    },
+    {
+      "id": 20,
+      "start": 8690,
+      "end": 9072,
+      "kind": "image",
+      "lines": [
+        52,
+        53
+      ],
+      "img": "i_power_station.jpg",
+      "band": "HOUR 6"
+    },
+    {
+      "id": 21,
+      "start": 9072,
+      "end": 10041,
+      "kind": "image",
+      "lines": [
+        54,
+        58
+      ],
+      "img": "i_blackout.jpg",
+      "band": "HOUR 6"
+    },
+    {
+      "id": 22,
+      "start": 10041,
+      "end": 10498,
+      "kind": "image",
+      "lines": [
+        59,
+        61
+      ],
+      "img": "i_frost_car.jpg",
+      "band": "HOUR 6"
+    },
+    {
+      "id": 23,
+      "start": 10498,
+      "end": 11056,
+      "kind": "paper-x",
+      "lines": [
+        62,
+        64
+      ],
+      "cut": 8,
+      "band": "HOUR 6"
+    },
+    {
+      "id": 24,
+      "start": 11056,
+      "end": 11645,
+      "kind": "image",
+      "lines": [
+        65,
+        67
+      ],
+      "img": "i_dark_forest.jpg",
+      "band": "HOUR 6"
+    },
+    {
+      "id": 25,
+      "start": 11645,
+      "end": 11965,
+      "kind": "image",
+      "lines": [
+        68,
+        69
+      ],
+      "img": "i_closed_shops.jpg",
+      "band": "HOUR 6"
+    },
+    {
+      "id": 26,
+      "start": 11965,
+      "end": 12281,
+      "kind": "chapter",
+      "lines": [
+        70,
+        71
+      ],
+      "band": "HOUR 18"
+    },
+    {
+      "id": 27,
+      "start": 12281,
+      "end": 12649,
+      "kind": "image",
+      "lines": [
+        72,
+        73
+      ],
+      "img": "i_bedroom_dark.jpg",
+      "band": "HOUR 18"
+    },
+    {
+      "id": 28,
+      "start": 12649,
+      "end": 13219,
+      "kind": "image",
+      "lines": [
+        74,
+        76
+      ],
+      "img": "i_frost_window.jpg",
+      "band": "HOUR 18"
+    },
+    {
+      "id": 29,
+      "start": 13219,
+      "end": 13617,
+      "kind": "paper-x",
+      "lines": [
+        77,
+        78
+      ],
+      "cut": 9,
+      "band": "HOUR 18"
+    },
+    {
+      "id": 30,
+      "start": 13617,
+      "end": 14011,
+      "kind": "image",
+      "lines": [
+        79,
+        80
+      ],
+      "img": "i_empty_street.jpg",
+      "band": "HOUR 18"
+    },
+    {
+      "id": 31,
+      "start": 14011,
+      "end": 14374,
+      "kind": "image",
+      "lines": [
+        81,
+        82
+      ],
+      "img": "i_empty_shop.jpg",
+      "band": "HOUR 18"
+    },
+    {
+      "id": 32,
+      "start": 14374,
+      "end": 14945,
+      "kind": "paper-x",
+      "lines": [
+        83,
+        85
+      ],
+      "cut": 6,
+      "band": "HOUR 18"
+    },
+    {
+      "id": 33,
+      "start": 14945,
+      "end": 16163,
+      "kind": "image",
+      "lines": [
+        86,
+        92
+      ],
+      "img": "i_radio_studio.jpg",
+      "band": "HOUR 18"
+    },
+    {
+      "id": 34,
+      "start": 16163,
+      "end": 16695,
+      "kind": "paper-clock24",
+      "lines": [
+        93,
+        95
+      ],
+      "band": "HOUR 24"
+    },
+    {
+      "id": 35,
+      "start": 16695,
+      "end": 17196,
+      "kind": "image",
+      "lines": [
+        96,
+        98
+      ],
+      "img": "i_sun_return.jpg",
+      "band": "HOUR 24 \u2014 THE RETURN"
+    },
+    {
+      "id": 36,
+      "start": 17196,
+      "end": 17541,
+      "kind": "paper-darkshape",
+      "lines": [
+        99,
+        100
+      ],
+      "band": "HOUR 24 \u2014 THE TWIST"
+    },
+    {
+      "id": 37,
+      "start": 17541,
+      "end": 18002,
+      "kind": "paper-x",
+      "lines": [
+        101,
+        103
+      ],
+      "cut": 10,
+      "band": "HOUR 24 \u2014 THE TWIST"
+    },
+    {
+      "id": 38,
+      "start": 18002,
+      "end": 18669,
+      "kind": "map",
+      "lines": [
+        104,
+        107
+      ],
+      "map": "earth-shadow",
+      "band": "HOUR 24 \u2014 THE TWIST"
+    },
+    {
+      "id": 39,
+      "start": 18669,
+      "end": 19174,
+      "kind": "image",
+      "lines": [
+        108,
+        110
+      ],
+      "img": "i_sunny_sky.jpg",
+      "band": "HOUR 24 \u2014 THE TWIST"
+    },
+    {
+      "id": 40,
+      "start": 19174,
+      "end": 19494,
+      "kind": "end",
+      "lines": [
+        111,
+        112
+      ],
+      "img": "i_sunny_sky.jpg",
+      "band": "WHAT IF THE SUN TURNED OFF FOR ONE DAY?"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "sun-off",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "render": "remotion render src/index.jsx SunOffLong out.mp4 --codec=h264 --crf=18 --audio-codec=aac",
+    "still": "remotion still src/index.jsx SunOffLong"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.484"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.484"
+  }
+}

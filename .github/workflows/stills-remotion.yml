@@ -1,0 +1,73 @@
+# Render still frames of the hybrid Remotion long for parallel QA checking.
+# See HYBRID-PIPELINE.md §8. Check rounds are half-res (scale 0.5); full-res
+# (scale 1.0) only for the final verification pass. One job per frame so 4+
+# checker agents can each take different stills in parallel.
+name: Render Remotion stills
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: Project folder under projects/
+        required: true
+        default: sun-off
+        type: string
+      frames:
+        description: JSON array of frame numbers, e.g. [90, 590, 1130]
+        required: true
+        default: '[90]'
+        type: string
+      scale:
+        description: 'Render scale: 0.5 for check rounds, 1.0 for the final pass'
+        required: true
+        default: '0.5'
+        type: string
+
+jobs:
+  render:
+    name: still ${{ matrix.frame }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        frame: ${{ fromJSON(inputs.frames) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          sudo mkdir -p /usr/share/fonts/truetype/noto
+          sudo cp fonts/NotoSans-Bold.ttf /usr/share/fonts/truetype/noto/
+          sudo fc-cache -f
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: projects/${{ inputs.project }}/remotion/package-lock.json
+
+      - name: Install dependencies
+        working-directory: projects/${{ inputs.project }}/remotion
+        run: npm ci
+
+      - name: Ensure headless browser for Remotion
+        working-directory: projects/${{ inputs.project }}/remotion
+        run: npx remotion browser ensure
+
+      - name: Render still frame ${{ matrix.frame }}
+        working-directory: projects/${{ inputs.project }}/remotion
+        run: |
+          mkdir -p stills
+          npx remotion still src/index.jsx SunOffLong "stills/still-${{ matrix.frame }}.png" \
+            --frame=${{ matrix.frame }} --scale=${{ inputs.scale }} --log=verbose
+
+      - name: Upload still artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: still-${{ matrix.frame }}
+          path: projects/${{ inputs.project }}/remotion/stills/still-${{ matrix.frame }}.png
+          if-no-files-found: error
+          retention-days: 30

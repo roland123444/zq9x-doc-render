@@ -1,0 +1,20 @@
+{
+  "title": "The Man Who Jumped Out of a Plane With $200,000 \u2014 and Vanished Forever",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "bbox": [
+    -125.0,
+    19.0,
+    -99.0,
+    49.0
+  ],
+  "relief_px_per_deg": 60,
+  "voice": "am_liam",
+  "speed": 1.0,
+  "tail": 0.6,
+  "crossfade": 0.25,
+  "loudness": -15,
+  "sfx": true,
+  "music": null
+}

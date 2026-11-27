@@ -1,0 +1,111 @@
+# Render the hybrid Remotion long in parts on GitHub.
+# See HYBRID-PIPELINE.md §5. One job per part, all in parallel.
+# Parts render MUTED (no audio stream at all) — the voice is muxed once at the join.
+# Part ranges come from projects/<project>/remotion/manifest.json (scene-aligned,
+# computed by the coordinator, never computed here).
+name: Render Remotion parts
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: Project folder under projects/
+        required: true
+        default: sun-off
+        type: string
+      parts:
+        description: JSON array of part numbers, e.g. [1] or [1,2,3,4,5,6,7,8]
+        required: true
+        default: '[1,2,3,4,5,6,7,8]'
+        type: string
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.build.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: build
+        run: |
+          python3 - <<'PY'
+          import json, os
+          project = os.environ["PROJECT"]
+          wanted = json.loads(os.environ["PARTS"])
+          man = json.load(open(f"projects/{project}/remotion/manifest.json"))
+          parts = [p for p in man["parts"] if p["part"] in wanted]
+          missing = set(wanted) - {p["part"] for p in parts}
+          assert not missing, f"parts not in manifest.json: {sorted(missing)}"
+          assert parts, "no parts selected"
+          matrix = {"include": [
+              {"part": p["part"], "frames": p["frames"],
+               "expected": p["end"] - p["start"] + 1} for p in parts]}
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps(matrix) + "\n")
+          print(f"{len(parts)} part(s): {[(p['part'], p['frames']) for p in parts]}")
+          PY
+        env:
+          PROJECT: ${{ inputs.project }}
+          PARTS: ${{ inputs.parts }}
+
+  render:
+    name: remotion part ${{ matrix.part }}
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          sudo mkdir -p /usr/share/fonts/truetype/noto
+          sudo cp fonts/NotoSans-Bold.ttf /usr/share/fonts/truetype/noto/
+          sudo fc-cache -f
+          ffmpeg -version | head -1
+          fc-list | grep -i "Noto Sans" | head -3
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: projects/${{ inputs.project }}/remotion/package-lock.json
+
+      - name: Install dependencies
+        working-directory: projects/${{ inputs.project }}/remotion
+        run: npm ci
+
+      - name: Ensure headless browser for Remotion
+        working-directory: projects/${{ inputs.project }}/remotion
+        run: npx remotion browser ensure
+
+      - name: Render part ${{ matrix.part }} (muted)
+        working-directory: projects/${{ inputs.project }}/remotion
+        run: |
+          npx remotion render src/index.jsx SunOffLong out/remotion-part-${{ matrix.part }}.mp4 \
+            --codec=h264 --crf=18 --frames=${{ matrix.frames }} \
+            --concurrency=1 --muted --log=verbose
+
+      - name: Verify part file
+        working-directory: projects/${{ inputs.project }}/remotion
+        run: |
+          ls -la out/
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 "out/remotion-part-${{ matrix.part }}.mp4")
+          echo "part frames: $FRAMES (expected ${{ matrix.expected }})"
+          test "$FRAMES" = "${{ matrix.expected }}"
+          # Parts must carry NO audio stream: the voice is muxed once at the join.
+          # Any audio here (incl. a silent track) fails the job by design.
+          AUDIO=$(ffprobe -v error -select_streams a -show_entries stream=codec_type -of csv=p=0 "out/remotion-part-${{ matrix.part }}.mp4" || true)
+          test -z "$AUDIO"
+
+      - name: Upload part artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: remotion-part-${{ matrix.part }}
+          path: projects/${{ inputs.project }}/remotion/out/remotion-part-${{ matrix.part }}.mp4
+          if-no-files-found: error
+          retention-days: 30

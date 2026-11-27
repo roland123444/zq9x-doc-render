@@ -1,0 +1,108 @@
+# Render engine map clips as silent video assets for the hybrid Remotion comp.
+# See HYBRID-PIPELINE.md §4. One job per clip, all in parallel.
+# The clips land in the Remotion project's public/maps/ via artifact download + commit
+# (they are NOT committed by this workflow).
+name: Render map clips
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: Project folder under projects/
+        required: true
+        default: sun-off
+        type: string
+      clips:
+        description: 'JSON array of clip names from maps.json, or "all"'
+        required: true
+        default: all
+        type: string
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.build.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: build
+        run: |
+          python3 - <<'PY'
+          import json, os
+          project = os.environ["PROJECT"]
+          wanted = os.environ["CLIPS"]
+          clips = json.load(open(f"projects/{project}/maps.json"))
+          if wanted != "all":
+              want = set(json.loads(wanted))
+              clips = [c for c in clips if c["name"] in want]
+              missing = want - {c["name"] for c in clips}
+              assert not missing, f"unknown clips in maps.json: {sorted(missing)}"
+          assert clips, "no clips selected"
+          matrix = {"include": [
+              {"name": c["name"], "part": c["part"], "scene": c["scene"],
+               "frames": c["frames"]} for c in clips]}
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps(matrix) + "\n")
+          print(f"{len(clips)} clip(s): {[c['name'] for c in clips]}")
+          PY
+        env:
+          PROJECT: ${{ inputs.project }}
+          CLIPS: ${{ inputs.clips }}
+
+  render:
+    name: map ${{ matrix.name }}
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/${{ inputs.project }}
+      DOC_CACHE: ${{ github.workspace }}/.doc-cache
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          command -v ffmpeg && ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow soundfile
+
+      - name: Place fonts in engine cache dir
+        run: |
+          mkdir -p "$DOC_CACHE/fonts"
+          cp fonts/*.ttf "$DOC_CACHE/fonts/"
+          ls -la "$DOC_CACHE/fonts"
+
+      - name: Render map clip ${{ matrix.name }}
+        run: python engine/mapclip.py --part ${{ matrix.part }} --scene ${{ matrix.scene }} --name ${{ matrix.name }}
+
+      - name: Verify clip file
+        run: |
+          OUT="projects/${{ inputs.project }}/remotion/public/maps/${{ matrix.name }}.mp4"
+          ls -la "$OUT"
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 "$OUT")
+          echo "clip frames: $FRAMES (expected ${{ matrix.frames }})"
+          test "$FRAMES" = "${{ matrix.frames }}"
+          # No audio stream: map clips are silent video assets by design.
+          AUDIO=$(ffprobe -v error -select_streams a -show_entries stream=codec_type -of csv=p=0 "$OUT" || true)
+          test -z "$AUDIO"
+          SIZE=$(stat -c%s "$OUT")
+          echo "clip size: $SIZE bytes"
+          test "$SIZE" -lt 94371840
+
+      - name: Upload map clip artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: map-${{ matrix.name }}
+          path: projects/${{ inputs.project }}/remotion/public/maps/${{ matrix.name }}.mp4
+          if-no-files-found: error
+          retention-days: 30

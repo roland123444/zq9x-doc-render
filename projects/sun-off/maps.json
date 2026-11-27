@@ -1,0 +1,30 @@
+[
+  {
+    "name": "sun-earth-light-path",
+    "part": 1,
+    "scene": 0,
+    "frames": 309,
+    "shot": "S3 light in transit 8:20 (L13-14)"
+  },
+  {
+    "name": "globe-open",
+    "part": 2,
+    "scene": 0,
+    "frames": 339,
+    "shot": "S4 one sunset, whole Earth (L15-16)"
+  },
+  {
+    "name": "moon-tides",
+    "part": 3,
+    "scene": 0,
+    "frames": 246,
+    "shot": "S16 Moon pulls the tides (L43-44)"
+  },
+  {
+    "name": "earth-shadow",
+    "part": 8,
+    "scene": 0,
+    "frames": 667,
+    "shot": "S38 whole-planet shadow vs narrow eclipse path (L104-107)"
+  }
+]
