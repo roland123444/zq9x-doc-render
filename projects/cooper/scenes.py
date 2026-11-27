@@ -211,6 +211,7 @@ def draw_file_card(fr, x, y, w, h, t, t0, name, lines, stamp=None, stamp_t=None)
 
 def draw_tie(fr, cx, cy, t, t0, scale=1.0, col=INK):
     """Cooper's black clip-on tie + pearl tie pin, drawn large on paper."""
+    cx, cy = int(cx), int(cy)  # cv2.circle rejects float centers (W / 2 == 960.0)
     a = ramp(t, t0, 0.4)
     if a <= 0.01: return
     w = int(70 * scale); h = int(300 * scale)
