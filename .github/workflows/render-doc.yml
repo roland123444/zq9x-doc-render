@@ -1,0 +1,62 @@
+name: Render documentary part
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: Project folder under projects/
+        required: true
+        default: alexandria
+        type: string
+      parts:
+        description: JSON array of part numbers, e.g. [3] or [1,2,3,4,5,6,7,8]
+        required: true
+        default: '[1,2,3,4,5,6,7,8]'
+        type: string
+
+jobs:
+  render:
+    name: part ${{ matrix.part }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(inputs.parts) }}
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/${{ inputs.project }}
+      DOC_CACHE: ${{ github.workspace }}/.doc-cache
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check ffmpeg
+        run: ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow soundfile
+
+      - name: Place fonts in engine cache dir
+        run: |
+          mkdir -p "$DOC_CACHE/fonts"
+          cp fonts/*.ttf "$DOC_CACHE/fonts/"
+          ls -la "$DOC_CACHE/fonts"
+
+      - name: Render part ${{ matrix.part }}
+        run: python engine/render.py part ${{ matrix.part }} --workers 3
+
+      - name: Verify part file
+        run: |
+          ls -la "$DOC_PROJECT/out/"
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 "$DOC_PROJECT/out/part${{ matrix.part }}_v01.mp4"
+
+      - name: Upload part artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.part }}
+          path: projects/${{ inputs.project }}/out/part${{ matrix.part }}_v*.mp4
+          if-no-files-found: error
+          retention-days: 30
