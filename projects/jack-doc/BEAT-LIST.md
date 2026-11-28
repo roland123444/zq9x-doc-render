@@ -62,9 +62,9 @@ THROUGH both ranges (camera keys glide underneath).
 |---|---|---|---|
 | WARNING | 0.0-5.0 | 0-150 | dim board + centred typewriter warning (exact text below); camera sits on the title area; no narration in this window |
 | DISCLAIMER | 5.0-10.0 | 150-300 | dim board + centred typewriter disclaimer (exact text below); camera sits on the title area; no narration in this window |
-| CHAPTER "WHITECHAPEL" | 10.0-13.0 | 300-390 | serif "WHITECHAPEL" + mono "FIVE WOMEN IN TEN WEEKS" (L01 start) |
+| CHAPTER "WHITECHAPEL" | 10.0-13.0 | 300-390 | serif "WHITECHAPEL" + mono "LONDON · 1888" (L01 start) |
 | CHAPTER "THE HUNT" | 145.75-148.75 | 4373-4463 | "THE HUNT" / "TWO THOUSAND PEOPLE QUESTIONED" (L09 start) |
-| CHAPTER "THE DOUBLE EVENT" | 226.35-229.35 | 6791-6881 | "THE DOUBLE EVENT" / "THIRTY SEPTEMBER 1888" (L14 start) |
+| CHAPTER "THE DOUBLE EVENT" | 226.35-229.35 | 6791-6881 | "THE DOUBLE EVENT" / "TWO WOMEN · ONE NIGHT" (L14 start) |
 | CHAPTER "THE LAST VICTIM" | 372.79-375.79 | 11184-11274 | "THE LAST VICTIM" / "THIRTEEN MILLER'S COURT" (L23 start) |
 | CHAPTER "NO NAME" | 499.57-502.57 | 14987-15077 | "NO NAME" / "FIVE NAMES, FIVE DATES" (L31 start) |
 | THESIS | 489.5-497.5 | 14685-14925 | mono "THE MURDERS STOPPED." struck in red, serif "NOBODY KNOWS WHY." + red full stop |
@@ -84,7 +84,7 @@ including contested theories. Viewer discretion is advised."
 | Line | Film time (s) | Frames | Board (chapter / card centre) | Card / tag / string / circle / stamp | Trigger word + exact time |
 |---|---|---|---|---|---|
 | L01 | 10.00-26.25 | 300-787 | Ch 1 / paper (2350,600) | paper "FIVE WOMEN / IN TEN WEEKS / NEVER CAUGHT" 10.00; CHAPTER "WHITECHAPEL" card 10.0-13.0 | "autumn" 10.25 (f307) |
-| L02 | 26.62-42.69 | 798-1280 | Ch 1 / paper (2350,1150), george_yard (325,1650) | paper "A BED FOR THE NIGHT / FOUR PENCE" 26.62; red underline "FOUR PENCE" 34.33; photo george_yard 31.99; tag "WHITECHAPEL" 27.18; tag "THE LODGING HOUSES" 31.99 | "Whitechapel" 27.18 (f815); "four pence" 34.33 (f1029) |
+| L02 | 26.62-42.69 | 798-1280 | Ch 1 / paper (2350,1150), george_yard (325,1650) | paper "A BED FOR THE NIGHT / FOUR PENCE" 26.62; red underline "FOUR PENCE" 34.33 (camera HELD on the paper by manual key 34.83 — the pan to george_yard starts after the underline); photo george_yard 39.23; tag "WHITECHAPEL" 27.18 (anchor (1900,850), on the map's visible right edge); tag "THE LODGING HOUSES" 39.23 | "Whitechapel" 27.18 (f815); "four pence" 34.33 (f1029) |
 | L03 | 43.04-60.56 | 1291-1816 | Ch 1 / portraits row y1650 | paper "MARY ANN NICHOLS / 43 / 31 AUGUST 1888" 43.77; photo chapman_1869 46.05 (1869 LIFE portrait); photo stride_portrait 48.23 (IPN engraving); photo eddowes_portrait 50.44 (PIP engraving); photo kelly_sketch 53.02 (PIP artist's impression); tag with each name + age at the same five times | "Nichols" 43.77 (f1313); "Chapman" 46.05 (f1381); "Stride" 48.23 (f1446); "Eddowes" 50.44 (f1513); "Kelly" 53.02 (f1590) |
 | L04 | 60.93-77.20 | 1827-2316 | Ch 1 / Polly papers (325,650), (325,1150) | paper "POLLY NICHOLS / BORN LONDON 1845 / FIVE CHILDREN / WORKHOUSE" 60.93; paper "WILLIAM NICHOLS / PRINTER'S MACHINIST" 64.62; tag "WILLIAM NICHOLS" 64.62 | "William Nichols" 64.62 (f1938) |
 | L05 | 77.57-96.43 | 2327-2892 | Ch 1 / Thrawl (2400,1650), Buck's Row (950,1050) | photo thrawl_street 80.62; photo bucks_row 87.69; tag "BUCK'S ROW" 87.69 | "Thrawl Street" 80.62 (f2418); "Charles Cross" 85.95 (f2578); "Buck's Row" 87.69 (f2630) |
@@ -97,9 +97,9 @@ including contested theories. Viewer discretion is advised."
 | L12 | 196.07-210.78 | 5882-6323 | Ch 2 / dear_boss_2 (3800,1720), next job (4500,1720) | photo dear_boss_2 194.88 (L11 end, carried into L12); paper "THE NEXT JOB / WILL SEE THE LADY'S / EARS CLIPPED OFF" 203.93; tag "JACK THE RIPPER" 194.88; tag "EARS CLIPPED OFF" 203.93 | "Jack the Ripper" 194.88 (f5846) |
 | L13 | 211.13-226.00 | 6333-6780 | Ch 2 / name stuck (4500,1250), hoax (3800,650) | paper "THE NAME STUCK" 211.13; paper "PROBABLY A HOAX / A JOURNALIST" 222.17; tag "PROBABLY A HOAX" 222.17 | "ears clipped" 203.93 (f6117); "hoax" 222.17 (f6665) |
 | L14 | 226.35-241.82 | 6790-7254 | Ch 3 / double event (450,3750), Stride (450,3300), Berner (950,3300), Dutfield's (1400,3300), discovery (1400,3750) | CHAPTER "THE DOUBLE EVENT" card 226.35-229.35; paper "THE DOUBLE EVENT / 30 SEPTEMBER 1888" 226.35; photo stride_doom 230.85; photo stride_portrait 232.21 (REUSE); photo berner_street 235.24; photo dutfields_yard 235.24; photo berner_discovery_crop 241.19 (top 72% only — body at bottom-right excluded); tag "DUTFIELD'S YARD" 235.24; **vintage insert "THE DOUBLE EVENT" replaces board 226.37-241.83 (f6791-7255)** | "double event" 230.85 (f6925); "Stride" 232.21 (f6966); "Berner Street" 235.24 (f7057); "interrupted" 241.19 (f7235) |
-| L15 | 242.17-257.60 | 7265-7728 | Ch 3 / Eddowes (450,3300), Mitre (950,3300), plan (1400,3300), Bishopsgate (450,3750) | photo eddowes_portrait 243.11 (REUSE, PIP engraving); photo mitre_square 245.06; photo mitre_plan 245.06 (City Police plan 1:45 A.M. — mortuary panel cropped out); photo mitre_street_sketch 245.06; photo bishopsgate 253.78 (modern — Gherkin visible pre-grayscale); red wobble circle on Mitre Sq pin 245.06; tag "MITRE SQUARE" 245.06; tag "CITY OF LONDON POLICE" 245.06 | "Eddowes" 243.11 (f7293); "Mitre Square" 245.06 (f7351); "Bishopsgate" 253.78 (f7613) |
+| L15 | 242.17-257.60 | 7265-7728 | Ch 3 / Eddowes (450,3300), Mitre (950,3300), plan (1400,3300), Bishopsgate (450,3750) | photo eddowes_portrait 243.11 (REUSE, PIP engraving); photo mitre_square 245.06; photo mitre_plan 245.06 (City Police plan 1:45 A.M. — mortuary panel cropped out); photo mitre_street_sketch 245.06; photo bishopsgate 253.78 (modern — Gherkin visible pre-grayscale); tag "MITRE SQUARE" 245.06; tag "CITY OF LONDON POLICE" 245.06 | "Eddowes" 243.11 (f7293); "Mitre Square" 245.06 (f7351); "Bishopsgate" 253.78 (f7613) |
 | L16 | 257.94-272.94 | 7738-8188 | Ch 3 / places (1400,3750) | paper "WOLVERHAMPTON / KENT / BERMONDSEY" 260.50; tag "WOLVERHAMPTON · KENT · BERMONDSEY" 260.50 | "Wolverhampton" 260.50 (f7815); "Kent" 265.29 (f7958); "Bermondsey" 267.79 (f8033) |
-| L17 | 273.30-286.54 | 8199-8596 | Ch 1 map / graffito (1350,1000), third of a mile (950,3300) | photo graffito 275.47 (Warren's copy of the Goulston writing, ON the Ch1 map); paper "A THIRD OF A MILE / FROM MITRE SQUARE" 279.89; red dashed ROUTE Mitre Sq → Goulston triangle 279.89; red wobble circle on Goulston triangle 279.89; tag "GOULSTON STREET" 279.89 | "Alfred Long" 275.47 (f8264); "Goulston Street" 279.89 (f8396) |
+| L17 | 273.30-286.54 | 8199-8596 | Ch 1 map / graffito (1200,1000), third of a mile (950,3300) | photo graffito 275.47 (Warren's copy of the Goulston writing, ON the Ch1 map); paper "A THIRD OF A MILE / FROM MITRE SQUARE" 279.89; red dashed ROUTE Mitre Sq → Goulston triangle 275.47; red wobble circle on Mitre Sq pin 275.47; red wobble circle on Goulston triangle 275.47 (all three draw while the camera is on the map for the graffito); tag "GOULSTON STREET" 275.47 | "Alfred Long" 275.47 (f8264); "Goulston Street" 275.47 (f8264) |
 | L18 | 286.91-304.61 | 8607-9138 | Ch 1 / Juwes (2350,1150), wording (2350,1650) | paper "THE JUWES ARE THE MEN / THAT WILL NOT BE / BLAMED FOR NOTHING" 290.70; paper "THE WORDING / VARIES" 290.70; tag "PC LONG'S VERSION" 290.70 | "Juwes" 290.70 (f8721) |
 | L19 | 304.97-320.45 | 9149-9613 | Ch 1 / Warren (2350,1650), washed (2350,600) | photo warren 305.49 (REUSE); paper "WASHED OFF / BEFORE DAWN" 306.70; **stamp "ERASED" 307.0** on the washed paper; tag "WASHED OFF BEFORE DAWN" 306.70 | "Warren" 305.49 (f9164); "washed" 306.70 (f9201) |
 | L20 | 320.82-337.37 | 9624-10121 | Ch 3 / Saucy Jacky (950,3300), codding (1400,3300) | photo saucy_jacky 321.43 (postcard front, postmarked 1 Oct 1888); paper "I WAS NOT CODDING / DEAR OLD BOSS" 335.94; tag "SAUCY JACKY" 335.94 | "postcard" 321.43 (f9642); "Saucy Jacky" 335.94 (f10078) |
@@ -108,15 +108,15 @@ including contested theories. Viewer discretion is advised."
 | L23 | 372.79-387.81 | 11183-11634 | Ch 4 / Vigilance (2900,2400), Lusk (2150,2400), detectives (2150,2950) | CHAPTER "THE LAST VICTIM" card 372.79-375.79; paper "WHITECHAPEL / VIGILANCE COMMITTEE" 372.79; photo lusk 377.96 (c.1885 portrait); paper "TWO PRIVATE / DETECTIVES" 379.81; tag "GEORGE LUSK" 379.81 | "Vigilance Committee" 377.96 (f11338); "George Lusk" 379.81 (f11394) |
 | L24 | 388.18-401.79 | 11645-12053 | Ch 4 / From Hell (2900,2950), 16 Oct (2900,3400), visitor (2150,3400) | photo from_hell 390.26 (16 Oct 1888); paper "16 OCTOBER 1888" 390.26; photo lusk_visitor 396.04 (sketch of the man who visited Mr Lusk); tag "FROM HELL" 390.26; tag "THE MAN WHO VISITED MR LUSK" 396.04 | "George Lusk" 390.26 (f11707); "kidney" 396.04 (f11881) |
 | L25 | 402.14-420.48 | 12064-12614 | Ch 4 / hoax (2150,3800), hundreds (2900,3800) | paper "PROBABLY A HOAX" 403.11; paper "HUNDREDS OF LETTERS" 411.67; tag "HUNDREDS OF LETTERS" 411.67 | "hell" 403.11 (f12093); "hundreds" 411.67 (f12350) |
-| L26 | 421.00-444.63 | 12630-13038 | Ch 4 / constables (2150,2400), plain-clothes (2900,2400), bloodhounds (2150,2950) | paper "50 EXTRA CONSTABLES" 425.16; paper "6 TO 20 / PLAIN-CLOTHES" 425.16; paper "BLOODHOUNDS / NEVER USED" 433.07 | "fifty" 425.16 (f12754); "plain clothes" 428.27 (f12848); "bloodhounds" 433.07 (f12992); "resigned" 441.75 (f13252) |
-| L27 | 445.10-461.23 | 13353-13836 | Ch 4 / Kelly (2150,3400), Dorset (2900,3400), Barnett (2150,3800), 13 Miller's (2900,3800) | photo kelly_sketch 446.06 (REUSE, PIP artist's impression); photo dorset_street 454.97 (1902); paper "13 MILLER'S COURT" 454.97; photo barnett 459.71 (pin-size, 150x200); red wobble circle on Dorset St pin 454.97; tag "JOSEPH BARNETT" 459.71 | "Mary Jane Kelly" 446.06 (f13381); "Miller's Court" 454.97 (f13649); "Joseph Barnett" 459.71 (f13791) |
+| L26 | 421.00-444.63 | 12630-13038 | Ch 4 / constables (2150,2400), plain-clothes (2900,2400), bloodhounds (2150,2950) | paper "50 EXTRA CONSTABLES" 425.16; paper "6 TO 20 / PLAIN-CLOTHES" 425.16; paper "BLOODHOUNDS / NEVER USED" 433.07; paper "WARREN RESIGNED / NOVEMBER 1888" 441.75; **stamp "RESIGNED" 442.0** on the Warren Resigned paper; tag "WARREN RESIGNED — NOV 1888" 441.75 | "fifty" 425.16 (f12754); "plain clothes" 428.27 (f12848); "bloodhounds" 433.07 (f12992); "resigned" 441.75 (f13252) |
+| L27 | 445.10-461.23 | 13353-13836 | Ch 4 / Kelly (2150,3400), Dorset (2900,3400), Barnett (2150,3800), 13 Miller's (2900,3800) | photo kelly_sketch 446.06 (REUSE, PIP artist's impression); photo dorset_street 454.97 (1902); paper "13 MILLER'S COURT" 454.97; photo barnett 459.71 (pin-size, 150x200); tag "JOSEPH BARNETT" 459.71 | "Mary Jane Kelly" 446.06 (f13381); "Miller's Court" 454.97 (f13649); "Joseph Barnett" 459.71 (f13791) |
 | L28 | 461.60-477.45 | 13848-14323 | Ch 4 / 29 shillings (2150,2400), 10:45 (2900,2400) | paper "29 SHILLINGS / SIX WEEKS BEHIND" 463.91; red underline "29 SHILLINGS" 463.91; paper "10:45 A.M. / 9 NOVEMBER 1888" 470.02; tag "29 SHILLINGS" 463.91; tag "THOMAS BOWYER" 470.02; **vintage insert "THIRTEEN MILLER'S COURT" replaces board 461.60-477.45 (f13848-14324)** | "twenty nine" 463.91 (f13917); "Thomas Bowyer" 470.02 (f14100); "looked through" 474.34 (f14230) |
 | L29 | 477.80-487.44 | 14334-14623 | Ch 4 / Kelly (2150,2950), inside (2900,2950) | photo kelly_sketch 477.80 (REUSE); paper "INSIDE HER OWN ROOM" 477.80 | L29 start 477.80 (f14334) |
 | L30 | 487.89-499.19 | 14636-14975 | Ch 4 / stopped (2150,3400), died? (2900,3400), screen | paper "THE MURDERS STOPPED" 487.89; paper "DIED? / LOCKED AWAY? / LEFT LONDON? / STOPPED?" 488.24; THESIS overlay 489.5-497.5; tag "NOBODY KNOWS WHY" 488.24 | "stopped" 488.24 (f14647) |
 | L31 | 499.57-518.65 | 14987-15559 | Ch 5 / 11 deaths (3750,2950), only five (4350,2950), Tabram (3750,2400), George Yard (4350,2400) | CHAPTER "NO NAME" card 499.57-502.57; paper "11 DEATHS / IN THE FILE" 501.79; paper "ONLY FIVE / LINKED" 501.79; photo tabram_alive 511.75 (IPN, seen drinking with soldiers); photo george_yard 511.75 (REUSE, lodgings); tag "EMMA SMITH — APRIL 1888" 510.49 (document card + map — no portrait); tag "MARTHA TABRAM — AUGUST 1888" 511.75 | "eleven" 501.79 (f15053); "Emma Smith" 510.49 (f15314); "Martha Tabram" 511.75 (f15352) |
 | L32 | 519.00-533.08 | 15570-15992 | Ch 5 / suspects (3750,3400), not one (4350,3400) | paper "100+ SUSPECTS" 519.38; paper "NOT ONE / EVER CHARGED" 524.89; tag "100+ SUSPECTS" 519.38 | "hundred suspects" 519.38 (f15581); "charged" 524.89 (f15746) |
 | L33 | 533.66-557.71 | 16009-16731 | Ch 5 / Macnaghten (3750,3800), memo (4350,3800), Druitt (3750,2400), Kosminski (3750,2950), Ostrog (4350,2400) | photo macnaghten 538.61 (Vanity Fair caricature, Leslie Ward, 1908); photo macnaghten_memo 538.61 (23 Feb 1894 memorandum); photo druitt 543.56 (c.1875-76); paper "AARON KOSMINSKI / POLISH HAIRDRESSER / COMMITTED 1891 / NO PHOTOGRAPH" 549.24 (no photograph known); photo ostrog 554.15 (1870s); tag "MACNAGHTEN — 23 FEB 1894" 538.61; tag "DRUITT — TIMING ONLY" 543.56 | "Macnaghten" 538.61 (f16158); "Druitt" 543.56 (f16306); "Thames" 546.82 (f16404); "Kosminski" 549.24 (f16477); "Ostrog" 554.15 (f16624) |
-| L34 | 558.20-574.77 | 16746-17243 | Ch 5 / Druitt paper (4350,2950), Ostrog paper (3750,3400), closest (4350,3400) | paper "DRUITT — TIMING ONLY" 558.20; paper "OSTROG — IN FRANCE" 558.20; red X over "OSTROG" 566.50; paper "THE CLOSEST THING / TO AN OFFICIAL SHORTLIST" 558.20; tag "OSTROG — IN FRANCE" 556.83 | "Ostrog" 565.09 (f16952); "ruled out" 566.50 (f16995) |
+| L34 | 558.20-574.77 | 16746-17243 | Ch 5 / Druitt paper (4350,2950), Ostrog paper (3750,3400), closest (4350,3400) | paper "DRUITT — TIMING ONLY" 558.20; paper "OSTROG — IN FRANCE" 558.20; red X over "OSTROG" 566.50 (camera visits the Ostrog paper on manual key 566.50 so the X draws in frame); paper "THE CLOSEST THING / TO AN OFFICIAL SHORTLIST" 558.20; tag "OSTROG — IN FRANCE" 556.83 | "Ostrog" 565.09 (f16952); "ruled out" 566.50 (f16995) |
 | L35 | 575.12-592.25 | 17253-17767 | Ch 5 / journal (4350,2400), DNA (3750,2400) | paper "JOURNAL OF / FORENSIC SCIENCES / MARCH 2019" 579.90; paper "DNA / FROM A SHAWL" 585.98; tag "JARI LOUHELAINEN" 579.90; tag "DAVID MILLER" 581.54 | "Louhelainen" 579.90 (f17397); "Miller" 581.54 (f17446); "shawl" 585.98 (f17579) |
 | L36 | 592.63-612.63 | 17778-18378 | Ch 5 / not in the (3750,2950), shared by (4350,2950) | paper "NOT IN THE / POLICE INVENTORY" 593.16; paper "SHARED BY / THOUSANDS" 593.16; tag "NOT IN THE INVENTORY" 593.16; tag "EXPRESSION OF CONCERN" 611.41 | "disputed" 593.16 (f17794); "mitochondrial" 599.50 (f17985); "concern" 611.41 (f18342) |
 | L37 | 613.00-633.51 | 18390-19005 | Ch 5 / solved (3750,3400), two forces (3750,3800), no weapon (4350,3400) | paper "CASE SOLVED?" 613.07; red X over "SOLVED" 613.92; paper "TWO POLICE FORCES / DIVIDED THE GROUND" 617.95; paper "NO WEAPON / EVER FOUND" 622.96; tag "NO WEAPON EVER FOUND" 622.96 | "case" 613.07 (f18392); "solved" 613.92 (f18417); "forensic" 617.95 (f18538); "weapon" 622.96 (f18688); "divided" 629.73 (f18891) |
@@ -131,11 +131,46 @@ including contested theories. Viewer discretion is advised."
 | THE DOUBLE EVENT | 226.37-241.83 | 6791-7255 | L14 — schematic Whitechapel map, two red dots (Berner St 1:00 A.M., Mitre Sq 1:45 A.M.), night street with PC Watkins signalling, intertitle "THE DOUBLE EVENT." (board renders through; camera glides underneath) |
 | THIRTEEN MILLER'S COURT | 461.60-477.45 | 13848-14324 | L28 — schematic Miller's Court off Dorset Street with the broken window circled, the court at night with Bowyer looking through the window at 474.34, intertitle "THIRTEEN MILLER'S COURT." (board renders through; camera glides underneath) |
 
+## Proof fix round (proof v01, run 46127684720 — 60 s, 1,800 f)
+
+Pixel-check of proof v01 found 7 defects, all fixed in the build (audit
+now 100%, incl. new mark-visibility / tag-text / tag-anchor checks):
+
+1. Chapter-card subs duplicated their chapter's first paper ("FIVE WOMEN IN
+   TEN WEEKS" over the identical L01 paper; "THIRTY SEPTEMBER 1888" over the
+   L14 paper) — subs changed to "LONDON · 1888" and "TWO WOMEN · ONE NIGHT".
+2. Tag red anchor dots landed on faces and on paper text (Stride's cheek
+   read as a blemish/blood spot) — anchors now step outward to a spot clear
+   of every paper/portrait rect (see Verification); map pins, street photos
+   and letters keep their anchor.
+3. FOUR PENCE underline fired at 34.33 while the camera was mid-pan to
+   george_yard — george_yard moved 31.99 → 39.23 ("and", dock workers) and a
+   manual camera key at 34.83 holds the L02 paper through the underline.
+4. Route (Mitre → Goulston) + both ellipses drew while the camera was off
+   the Ch1 map and were never visible — all three now draw at 275.47 with
+   the camera on the map for the graffito (graffito moved to (1200,1000));
+   the Dorset St ellipse was dropped (camera never returns to the map).
+5. ERASED stamp sat on the JUWES paper's position (2350,1150), off-frame at
+   307.0 — moved to the WASHED OFF paper (2350,600).
+6. RESIGNED stamp sat on the from_hell photo (2900,2950), off-frame at
+   442.0 — new paper "WARREN RESIGNED / NOVEMBER 1888" at (2150,3400)
+   t0 441.75; stamp and tag moved onto it.
+7. OSTROG X drew off-frame at 566.50 — manual camera key 566.50 visits the
+   Ostrog paper. Also fixed in the same round: the WHITECHAPEL tag anchored
+   off-frame at (1250,850) → (1900,850); the GOULSTON STREET tag fired at
+   279.89 after the camera left the map → 275.47; the MARTHA TABRAM tag
+   anchored at the TABRAM paper while the camera was on the tabram_alive
+   photo → re-anchored to the photo; the NOBODY KNOWS WHY tag anchored at
+   the kelly_sketch while the camera was on the DIED? paper → re-anchored
+   to that paper. Several other tags (CITY OF LONDON POLICE, £100 REWARD,
+   EMMA SMITH) were also never visible in the original and are now in
+   frame at t0+0.4.
+
 ## Counts
 
-- Cards on the board: 101 (41 photo placements — 34 unique photos + 7 reuses — + 60 paper cards).
-- Tags: 54. Red strings: 0. Red dashed routes: 1 (Mitre Square → Goulston Street, on the Ch1 map). Red wobble circles: 3 (Mitre Sq 245.06, Goulston triangle 279.89, Dorset St 454.97). Red X marks: 2 ("OSTROG" 566.50, "SOLVED" 613.92). Red underlines: 3 (FOUR PENCE 34.33, 80,000 354.47, 29 SHILLINGS 463.91). Stamps: 2 ("ERASED" 307.0, "RESIGNED" 442.0).
-- Camera keys: 144 (pairs: move + slow drift per beat, eased, zoom in log space).
+- Cards on the board: 102 (41 photo placements — 34 unique photos + 7 reuses — + 61 paper cards).
+- Tags: 54. Red strings: 0. Red dashed routes: 1 (Mitre Square → Goulston Street, on the Ch1 map, drawn 275.47 while the camera is on the map for the graffito). Red wobble circles: 2 (Mitre Sq 275.47, Goulston triangle 275.47 — the Dorset St circle was dropped: the camera never returns to the Ch1 map after L17). Red X marks: 2 ("OSTROG" 566.50, "SOLVED" 613.92). Red underlines: 3 (FOUR PENCE 34.33, 80,000 354.47, 29 SHILLINGS 463.91). Stamps: 2 ("ERASED" 307.0 on the WASHED OFF paper (2350,600), "RESIGNED" 442.0 on the WARREN RESIGNED paper (2150,3400)).
+- Camera keys: 146 (pairs: move + slow drift per beat, eased, zoom in log space; plus 2 manual keys — 34.83 holding the L02 paper for the FOUR PENCE underline, 566.50 visiting the Ostrog paper for its X).
 - Chapter cards: 5. Warning: 1. Disclaimer: 1. Thesis: 1. End title: 1.
 - Dense coverage: every one of the 40 lines gets a visual change (new card, tag, mark or camera move); the longest card/tag/mark gap is 18.25 s (L36, 593.16 → 611.41, bridged by the camera drift key at 597.16) — the L07→L08 gap was closed by adding the "TWO WOMEN DEAD / IN EIGHT DAYS" paper at 127.80.
 
@@ -203,12 +238,20 @@ UNDERLINES — "FOUR PENCE" (2111.0, 1128.1)-(2374.8, 1128.1), "80,000"
 
 - `python -m py_compile board_engine.py` — passes. Same for
   `vintage_engine.py`.
-- Static AST check — 144 camera keys (strictly increasing, all in
-  [0, 689.28]); 54 tags; 0 strings; 1 route; 3 circles; 2 X; 3 underlines;
+- Static AST check — 146 camera keys (strictly increasing, all in
+  [0, 689.28]); 54 tags; 0 strings; 1 route; 2 circles; 2 X; 3 underlines;
   5 chapter cards; warning 0.0-5.0 + disclaimer 5.0-10.0; stamps ERASED
-  307.0 / RESIGNED 442.0; 41 photo placements + 60 paper cards = 101 cards;
+  307.0 / RESIGNED 442.0; 41 photo placements + 61 paper cards = 102 cards;
   all 42 copied asset files exist, no missing files; every line L01-L40 has
-  a visual event; `sources/` files are absent from the IMG dict.
+  a visual event; `sources/` files are absent from the IMG dict. The audit
+  also checks every mark (underline / X / route / ellipse / stamp) draws
+  in-frame, every tag's text box is in frame at t0+0.4, and no tag anchor
+  sits inside a portrait/paper card (red dot on a face or on paper text).
+  Tag anchors are placed by a step-outward rule in the build script: from
+  the card centre, step out in the four directions until >=10 world units
+  clear of every paper/portrait rect, keeping the spot with the shortest
+  leader line to the text (text stays where the original design put it,
+  clamped in-frame).
 - B&W audit grep: `convert("L")` in `make_card` (unconditional) and in
   `_gray_map` (both maps); no `sepia` code path, no `gray=`/`sepia=` param.
 - NOT verified locally (nothing renders on this machine): runtime import of

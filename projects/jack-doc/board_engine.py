@@ -251,8 +251,8 @@ K = [
      (14.0, 2360, 590, 1.55, -2),
      (26.62, 2350, 1150, 1.50, 2),
      (30.62, 2360, 1140, 1.55, 2),
-     (31.99, 325, 1650, 1.50, -2),
-     (35.99, 335, 1640, 1.55, -2),
+     (34.83, 2350, 1150, 1.50, 2),
+     (39.23, 325, 1650, 1.50, -2),
      (43.77, 700, 1650, 1.50, -2),
      (46.05, 1050, 1650, 1.50, 2),
      (48.23, 1400, 1650, 1.50, -2),
@@ -305,7 +305,7 @@ K = [
      (257.78, 460, 3740, 1.55, -2),
      (260.50, 1400, 3750, 1.50, -2),
      (264.50, 1410, 3740, 1.55, -2),
-     (275.47, 1350, 1000, 1.50, -2),
+     (275.47, 1200, 1000, 1.50, -2),
      (279.89, 950, 3300, 1.50, 2),
      (283.89, 960, 3290, 1.55, 2),
      (290.70, 2350, 1150, 1.50, -2),
@@ -339,6 +339,7 @@ K = [
      (429.16, 2910, 2390, 1.55, 2),
      (433.07, 2150, 2950, 1.50, -2),
      (437.07, 2160, 2940, 1.55, -2),
+     (441.75, 2150, 3400, 1.50, -2),
      (446.06, 2150, 3400, 1.50, -2),
      (450.06, 2160, 3390, 1.55, -2),
      (454.97, 2900, 3400, 1.50, 2),
@@ -367,6 +368,7 @@ K = [
      (554.15, 4350, 2400, 1.50, 2),
      (558.20, 4350, 2950, 1.50, 2),
      (562.20, 4360, 3390, 1.55, 2),
+     (566.50, 3750, 3400, 1.50, -2),
      (579.90, 4350, 2400, 1.50, 2),
      (583.90, 4360, 2390, 1.55, 2),
      (585.98, 3750, 2400, 1.50, -2),
@@ -404,70 +406,75 @@ def cam(t):
 # t0+7, all return at REVEAL_T. Every t0 is an exact word start in words.json
 # (line starts, trigger words, or the nearest word start after an X completes).
 TAGS = [
-        ((1250, 850), "WHITECHAPEL", 27.18, (40, 40)),
-        ((325, 1650), "THE LODGING HOUSES", 31.99, (-350, 250)),
-        ((700, 1650), "MARY ANN NICHOLS — 43", 43.77, (-350, 250)),
-        ((1050, 1650), "ANNIE CHAPMAN — 47", 46.05, (-350, 250)),
-        ((1400, 1650), "ELIZABETH STRIDE — 44", 48.23, (-350, 250)),
-        ((1750, 1650), "CATHERINE EDDOWES — 46", 50.44, (-350, 250)),
-        ((2080, 1650), "MARY JANE KELLY — 25", 53.02, (-350, 250)),
-        ((325, 1150), "WILLIAM NICHOLS", 64.62, (-350, 250)),
+        ((1900, 810), "WHITECHAPEL", 27.18, (40, 100)),
+        ((325, 1650), "THE LODGING HOUSES", 39.23, (-350, 250)),
+        ((420, 1650), "MARY ANN NICHOLS — 43", 43.77, (70, 250)),
+        ((1050, 1850), "ANNIE CHAPMAN — 47", 46.05, (-350, -50)),
+        ((1240, 1650), "ELIZABETH STRIDE — 44", 48.23, (-110, 250)),
+        ((1590, 1650), "CATHERINE EDDOWES — 46", 50.44, (-110, 250)),
+        ((1920, 1650), "MARY JANE KELLY — 25", 53.02, (-110, 250)),
+        ((85, 1150), "WILLIAM NICHOLS", 64.62, (10, 250)),
         ((950, 1050), "BUCK'S ROW", 87.69, (40, 40)),
         ((1500, 1050), "29 HANBURY STREET", 102.96, (40, 40)),
-        ((1950, 1050), "FLOWERS · MATCHES · CROCHET", 112.02, (-350, 250)),
-        ((2350, 600), "WHITECHAPEL MURDERER", 138.51, (-350, 250)),
-        ((2350, 1150), "LEATHER APRON", 144.56, (-350, 250)),
-        ((3800, 650), "DONALD SWANSON", 152.23, (-350, 250)),
-        ((3050, 650), "SIR CHARLES WARREN", 157.83, (-350, 250)),
-        ((4500, 650), "2,000 QUESTIONED", 161.87, (-350, 250)),
+        ((1710, 1050), "FLOWERS · MATCHES · CROCHET", 112.02, (10, 250)),
+        ((1950, 600), "WHITECHAPEL MURDERER", 138.51, (-295, -71)),
+        ((2750, 1150), "LEATHER APRON", 144.56, (-928, 243)),
+        ((3440, 650), "DONALD SWANSON", 152.23, (203, 250)),
+        ((2810, 650), "SIR CHARLES WARREN", 157.83, (10, 250)),
+        ((4140, 650), "2,000 QUESTIONED", 161.87, (190, 250)),
         ((3050, 1720), "DEAR BOSS", 184.28, (-350, 250)),
         ((3800, 1720), "JACK THE RIPPER", 194.88, (-350, 250)),
-        ((4500, 1720), "EARS CLIPPED OFF", 203.93, (-350, 250)),
-        ((3800, 650), "PROBABLY A HOAX", 222.17, (-350, 250)),
-        ((950, 3300), "DUTFIELD'S YARD", 235.24, (-350, 250)),
-        ((950, 3300), "MITRE SQUARE", 245.06, (-350, 250)),
-        ((450, 3300), "CITY OF LONDON POLICE", 245.06, (-350, 250)),
-        ((1400, 3750), "WOLVERHAMPTON · KENT · BERMONDSEY", 260.50, (-350, 250)),
-        ((1350, 1000), "GOULSTON STREET", 279.89, (40, 40)),
-        ((2350, 1150), "PC LONG'S VERSION", 290.70, (-350, 250)),
-        ((2350, 600), "WASHED OFF BEFORE DAWN", 306.70, (-350, 250)),
-        ((950, 3300), "SAUCY JACKY", 335.94, (-350, 250)),
-        ((450, 3750), "POSTMARKED 1 OCTOBER 1888", 344.22, (-350, 250)),
-        ((1400, 3750), "80,000 LEAFLETS", 354.47, (-350, 250)),
-        ((450, 3300), "£100 REWARD", 370.90, (-350, 250)),
-        ((2150, 2400), "GEORGE LUSK", 379.81, (-350, 250)),
-        ((2900, 2950), "FROM HELL", 390.26, (-350, 250)),
-        ((2150, 3400), "THE MAN WHO VISITED MR LUSK", 396.04, (-350, 250)),
-        ((2900, 3800), "HUNDREDS OF LETTERS", 411.67, (-350, 250)),
-        ((2900, 2400), "WARREN RESIGNED — NOV 1888", 441.75, (-350, 250)),
-        ((2900, 3400), "JOSEPH BARNETT", 459.71, (-350, 250)),
-        ((2150, 2400), "29 SHILLINGS", 463.91, (-350, 250)),
-        ((2900, 2400), "THOMAS BOWYER", 470.02, (-350, 250)),
-        ((2150, 3400), "NOBODY KNOWS WHY", 488.24, (-350, 250)),
-        ((3750, 2950), "EMMA SMITH — APRIL 1888", 510.49, (-350, 250)),
-        ((4350, 2950), "MARTHA TABRAM — AUGUST 1888", 511.75, (-350, 250)),
-        ((3750, 3400), "100+ SUSPECTS", 519.38, (-350, 250)),
-        ((3750, 3800), "MACNAGHTEN — 23 FEB 1894", 538.61, (-350, 250)),
-        ((3750, 2400), "DRUITT — TIMING ONLY", 543.56, (-350, 250)),
-        ((4350, 2400), "OSTROG — IN FRANCE", 556.83, (-350, 250)),
-        ((4350, 2400), "JARI LOUHELAINEN", 579.90, (-350, 250)),
-        ((4350, 2400), "DAVID MILLER", 581.54, (-350, 250)),
-        ((3750, 2950), "NOT IN THE INVENTORY", 593.16, (-350, 250)),
-        ((3750, 3400), "EXPRESSION OF CONCERN", 611.41, (-350, 250)),
-        ((4350, 3400), "NO WEAPON EVER FOUND", 622.96, (-350, 250)),
-        ((4350, 3800), "THE FIVE — HALLIE RUBENHOLD", 639.34, (-350, 250)),
-        ((3750, 2950), "THE NATIONAL ARCHIVES — KEW", 655.49, (-350, 250)),
-        ((4350, 3400), "FIVE NAMES, FIVE DATES", 673.64, (-350, 250)),
+        ((4100, 1720), "EARS CLIPPED OFF", 203.93, (251, 250)),
+        ((3440, 650), "PROBABLY A HOAX", 222.17, (190, 250)),
+        ((950, 3060), "DUTFIELD'S YARD", 235.24, (-350, 610)),
+        ((950, 3060), "MITRE SQUARE", 245.06, (-350, 610)),
+        ((130, 3300), "CITY OF LONDON POLICE", 245.06, (332, 250)),
+        ((1400, 4030), "WOLVERHAMPTON · KENT · BERMONDSEY", 260.50, (-350, -170)),
+        ((1200, 1000), "GOULSTON STREET", 275.47, (40, 40)),
+        ((2750, 1150), "PC LONG'S VERSION", 290.70, (-951, 250)),
+        ((1950, 600), "WASHED OFF BEFORE DAWN", 306.70, (251, 250)),
+        ((950, 3060), "SAUCY JACKY", 335.94, (-224, 610)),
+        ((90, 3750), "POSTMARKED 1 OCTOBER 1888", 344.22, (190, 250)),
+        ((1400, 4030), "80,000 LEAFLETS", 354.47, (-350, -170)),
+        ((130, 3300), "£100 REWARD", 370.90, (130, 250)),
+        ((1790, 2400), "GEORGE LUSK", 379.81, (190, 365)),
+        ((2540, 2950), "FROM HELL", 390.26, (190, 250)),
+        ((1790, 3400), "THE MAN WHO VISITED MR LUSK", 396.04, (190, 250)),
+        ((2540, 3800), "HUNDREDS OF LETTERS", 411.67, (190, 250)),
+        ((1790, 3400), "WARREN RESIGNED — NOV 1888", 441.75, (190, 250)),
+        ((2500, 3400), "JOSEPH BARNETT", 459.71, (-35, 250)),
+        ((1790, 2400), "29 SHILLINGS", 463.91, (190, 250)),
+        ((2540, 2400), "THOMAS BOWYER", 470.02, (190, 250)),
+        ((2500, 3400), "NOBODY KNOWS WHY", 488.24, (251, 250)),
+        ((3350, 2950), "EMMA SMITH — APRIL 1888", 510.49, (251, -341)),
+        ((3350, 2400), "MARTHA TABRAM — AUGUST 1888", 511.75, (251, 250)),
+        ((3350, 3400), "100+ SUSPECTS", 519.38, (251, 250)),
+        ((3350, 3800), "MACNAGHTEN — 23 FEB 1894", 538.61, (250, 250)),
+        ((3350, 2400), "DRUITT — TIMING ONLY", 543.56, (251, 250)),
+        ((4350, 2680), "OSTROG — IN FRANCE", 556.83, (-350, -170)),
+        ((4350, 2680), "JARI LOUHELAINEN", 579.90, (-350, -170)),
+        ((4350, 2680), "DAVID MILLER", 581.54, (-350, -177)),
+        ((3350, 2950), "NOT IN THE INVENTORY", 593.16, (251, 250)),
+        ((3350, 3400), "EXPRESSION OF CONCERN", 611.41, (250, 250)),
+        ((4750, 3400), "NO WEAPON EVER FOUND", 622.96, (-951, 250)),
+        ((4350, 4080), "THE FIVE — HALLIE RUBENHOLD", 639.34, (-350, -170)),
+        ((3350, 2950), "THE NATIONAL ARCHIVES — KEW", 655.49, (251, 250)),
+        ((4750, 3400), "FIVE NAMES, FIVE DATES", 673.64, (-938, 250)),
        ]
 # lines: A, B, t0, dur, kind (red strings, draw A->B) — none in this film;
 # the one drawn connection is the Mitre -> Goulston ROUTE below.
 LINES = []
-# routes: (points, t0) — red dashed paths, drawn progressively after t0
-ROUTES = [([MITRE_SQ, (800, 1000), GOULSTON], 279.89)]  # apron route, Mitre -> Goulston
-# ells: hand-drawn red wobble circles (centre, rx, ry, t0, dur)
-ELLS = [(MITRE_SQ, 45, 30, 245.06, .5),          # circle on Mitre Square
-        (GOULSTON, 40, 40, 279.89, .5),          # circle on Goulston St triangle
-        (DORSET, 45, 30, 454.97, .5)]            # circle on Dorset St / Miller's Court
+# routes: (points, t0) — red dashed paths, drawn progressively after t0.
+# Drawn at 275.47, when the camera is ON the Ch1 map for the graffito
+# (proof fix: at 279.89 the camera had already left the map, so the
+# route was never visible).
+ROUTES = [([MITRE_SQ, (800, 1000), GOULSTON], 275.47)]  # apron route, Mitre -> Goulston
+# ells: hand-drawn red wobble circles (centre, rx, ry, t0, dur). Both draw
+# at 275.47 with the route, while the camera is on the map (proof fix).
+# The Dorset St circle was dropped: the camera never returns to the Ch1
+# map after L17, so it could never be seen.
+ELLS = [(MITRE_SQ, 45, 30, 275.47, .5),          # circle on Mitre Square
+        (GOULSTON, 40, 40, 275.47, .5)]          # circle on Goulston St triangle
 # xmarks: endpoint-growing red X (centre, hw, hh, t0, dur). Centres/sizes are
 # measured off the paper cards' Courier Prime Bold text metrics with PIL.
 # Word-level X, never dashes. Exactly 2 in the whole film.
@@ -588,9 +595,9 @@ DISCLAIMER_TEXT = ("DISCLAIMER — This documentary presents the events of 1888 
                    "record, including contested theories. Viewer discretion is advised.")
 # chapter cards: (t0, t1, serif title, mono sub). Same dim/flash/roll mechanics
 # as Lincoln's hour cards; the serif title reveals letter by letter.
-CHAPTER_CARDS = [(10.0, 13.0, "WHITECHAPEL", "FIVE WOMEN IN TEN WEEKS"),
+CHAPTER_CARDS = [(10.0, 13.0, "WHITECHAPEL", "LONDON · 1888"),
                  (145.75, 148.75, "THE HUNT", "TWO THOUSAND PEOPLE QUESTIONED"),
-                 (226.35, 229.35, "THE DOUBLE EVENT", "THIRTY SEPTEMBER 1888"),
+                 (226.35, 229.35, "THE DOUBLE EVENT", "TWO WOMEN · ONE NIGHT"),
                  (372.79, 375.79, "THE LAST VICTIM", "THIRTEEN MILLER'S COURT"),
                  (499.57, 502.57, "NO NAME", "FIVE NAMES, FIVE DATES")]
 THESIS_T0, THESIS_T1 = 489.5, 497.5
@@ -680,7 +687,7 @@ def build():
     # ---- CH 1 WHITECHAPEL: Map Board (Whitechapel OS map at 500,350 size 1500x1022) ----
     add(make_paper([('FIVE WOMEN', 36), ('IN TEN WEEKS', 36), ('NEVER CAUGHT', 36)], 600, 420), 2350, 600, -2, 10.00)
     add(make_paper([('A BED FOR THE NIGHT', 36), ('FOUR PENCE', 44)], 550, 350), 2350, 1150, 2, 26.62)
-    add(make_card(IMG["george_yard"], 380), 325, 1650, -2, 31.99)
+    add(make_card(IMG["george_yard"], 380), 325, 1650, -2, 39.23)
     add(make_paper([('MARY ANN NICHOLS', 28), ('43', 28), ('31 AUGUST 1888', 28)], 420, 300), 700, 1650, -2, 43.77)
     add(make_card(IMG["chapman_1869"], 240), 1050, 1650, 2, 46.05)
     add(make_card(IMG["stride_portrait"], 240), 1400, 1650, -2, 48.23)
@@ -719,7 +726,7 @@ def build():
     add(make_card(IMG["bishopsgate"], 380), 450, 3750, -2, 253.78)
     add(make_card(IMG["mitre_street_sketch"], 380), 950, 3750, 3, 245.06)
     add(make_paper([('WOLVERHAMPTON', 32), ('KENT', 32), ('BERMONDSEY', 32)], 600, 400), 1400, 3750, -2, 260.50)
-    add(make_card(IMG["graffito"], 420), 1350, 1000, -2, 275.47)
+    add(make_card(IMG["graffito"], 420), 1200, 1000, -2, 275.47)
     add(make_paper([('A THIRD OF A MILE', 36), ('FROM MITRE SQUARE', 36)], 550, 350), 950, 3300, 2, 279.89)
     add(make_paper([('THE JUWES ARE THE MEN', 32), ('THAT WILL NOT BE', 32), ('BLAMED FOR NOTHING', 32)], 600, 420), 2350, 1150, -2, 290.70)
     add(make_paper([('THE WORDING', 36), ('VARIES', 36)], 500, 300), 2350, 1650, 2, 290.70)
@@ -742,6 +749,7 @@ def build():
     add(make_paper([('50 EXTRA CONSTABLES', 36)], 550, 300), 2150, 2400, -2, 425.16)
     add(make_paper([('6 TO 20', 40), ('PLAIN-CLOTHES', 32)], 550, 300), 2900, 2400, 2, 425.16)
     add(make_paper([('BLOODHOUNDS', 36), ('NEVER USED', 36)], 550, 300), 2150, 2950, -2, 433.07)
+    add(make_paper([('WARREN RESIGNED', 36), ('NOVEMBER 1888', 36)], 550, 350), 2150, 3400, -2, 441.75)
     add(make_card(IMG["kelly_sketch"], 450), 2150, 3400, -2, 446.06)
     add(make_card(IMG["dorset_street"], 420), 2900, 3400, 2, 454.97)
     add(make_card(IMG["barnett"], 300), 2150, 3800, 3, 459.71)
@@ -779,9 +787,11 @@ def build():
     add(make_paper([('THOUSANDS OF PAGES', 36)], 550, 300), 4350, 2950, 2, 655.49)
     add(make_paper([('NEVER FORMALLY CLOSED', 32), ('SIMPLY ARCHIVED', 32)], 600, 350), 3750, 3400, -2, 660.59)
     add(make_paper([('FIVE NAMES', 40), ('FIVE DATES', 40)], 600, 350), 4350, 3400, 2, 673.64)
-    # two stamps only, in the whole film
-    return [(make_stamp("ERASED"), (2350, 1150), -12, 307.0),
-            (make_stamp("RESIGNED"), (2900, 2950), -12, 442.0)]
+    # two stamps only, in the whole film (proof fix: each stamp lands on
+    # the paper the narration is about — ERASED on WASHED OFF (2350,600),
+    # RESIGNED on the WARREN RESIGNED paper (2150,3400))
+    return [(make_stamp("ERASED"), (2350, 600), -12, 307.0),
+            (make_stamp("RESIGNED"), (2150, 3400), -12, 442.0)]
 
 SHAKE_TIMES = (307.0, 442.0)  # stamp slams (shake 0.35 s, RGB split 0.2 s)
 
