@@ -1,5 +1,7 @@
 # POMPEII — BEAT LIST (film plan for the board + vintage engines)
 
+> v02 LAYOUT (2026-11-28, no-stacking fix — user rule: no card sits on top of another card): the v01 layout reused 39 slots for 113 cards (173 overlapping pairs); the board is now 10700x6000 and every card has its OWN spot (packed in narration order into 11 columns, x = 2600 + 750*k, 150px vertical gaps), 0 overlaps. The slot letters (A–AM) in the card table below are the v01 positions and are SUPERSEDED — the live positions are the explicit (x, y) centres in `card_specs.py`. Herculaneum KILLED stamp slams with its photo at 377.34 (not 380.20). Audit §24 (board-layout, whole timeline) passes.
+
 Film: voice 662.65s → DUR 672.67s = **20,180 frames** (8 chunks: 2523×4 + 2522×4).
 Warning 0.0–5.0, disclaimer 5.0–10.0 (79 AD text). Chapters (5):
 (10.0, "THE CITY", "POMPEII · BEFORE THE MOUNTAIN WOKE"),

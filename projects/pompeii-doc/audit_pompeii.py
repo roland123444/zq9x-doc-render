@@ -33,6 +33,9 @@ Checks:
     herculaneum)
 21. (no insert stamp in this film — checked in 14)
 22. SHAKE_TIMES == stamp times (3)
+23. Stamp fade-outs: a stamp whose position is later reused must fade by then;
+    a stamp whose position is never reused persists (t1=None)
+24. Board layout: no two cards overlap anywhere in the film (USER RULE 2026-11-28)
 """
 import ast, json, math, os, sys
 from PIL import Image, ImageFont
@@ -510,6 +513,27 @@ for st in stamps:
             fail(f"stamp {st['text']} at {st['c']} has fade-out {st['t1']} but its position is never reused")
         else:
             print(f"ok:   stamp {st['text']} at {st['c']} persists (position never reused)")
+
+# ================= 24. board layout: no two cards overlap =================
+# USER RULE (2026-11-28): no card sits on top of another card. Every card
+# fully visible on its own spot, no overlap. Cards persist once placed, so
+# ANY rect intersection means the later card covers part of the earlier
+# one. Checked over the WHOLE timeline (the proof only covers the first
+# 60s; the failures were late-film).
+_n_overlap = 0
+for _i in range(len(cards)):
+    for _j in range(_i + 1, len(cards)):
+        _a = cards[_i]["rect"]; _b = cards[_j]["rect"]
+        _ox = min(_a[2], _b[2]) - max(_a[0], _b[0])
+        _oy = min(_a[3], _b[3]) - max(_a[1], _b[1])
+        if _ox > 0 and _oy > 0:
+            _n_overlap += 1
+            if _n_overlap <= 10:
+                fail(f"cards overlap: card#{_i} {cards[_i]['img'] or 'paper'} t0={cards[_i]['t0']} at {cards[_i]['c']} and card#{_j} {cards[_j]['img'] or 'paper'} t0={cards[_j]['t0']} at {cards[_j]['c']} (overlap {_ox:.0f}x{_oy:.0f})")
+if _n_overlap == 0:
+    ok("board layout: no two cards overlap (whole timeline)")
+else:
+    fail(f"board layout: {_n_overlap} overlapping card pairs (cards must never stack)")
 
 print()
 print(f"RESULT: {len(FAILS)} failures, {len(WARNS)} warnings")
