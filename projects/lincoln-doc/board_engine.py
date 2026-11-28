@@ -393,7 +393,7 @@ def draw_overlays(img, t, C):
         quad = [to_screen((x0, y0), C), to_screen((x1, y0), C), to_screen((x1, y1), C), to_screen((x0, y1), C)]
         d.polygon(quad, fill=(0, 0, 0, a))
     # red X marks (endpoint-growing lines, never dashes)
-    for (cx, cy, hw, hh, t0, du) in XMARKS:
+    for ((cx, cy), hw, hh, t0, du) in XMARKS:
         if t < t0: continue
         p1 = clamp((t - t0) / du); p2 = clamp((t - t0 - 0.25) / du)
         a = to_screen((cx - hw, cy - hh), C); b = to_screen((cx + hw, cy + hh), C)
