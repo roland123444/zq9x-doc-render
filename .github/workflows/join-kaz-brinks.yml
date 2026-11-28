@@ -1,0 +1,138 @@
+name: Join Kaz film + captions (Brink's-Mat)
+
+# Join for the Brink's-Mat Kaz-engine build. Takes the 8 board chunk artifacts
+# from a render-kaz-brinks-full run, renders the 2 vintage inserts,
+# splices them into the board master at film frames [3208,3649) and
+# [6215,6743), muxes the voice (10 s warning+disclaimer delay + loudnorm -15)
+# and burns brinks-captions.ass, CRF-30.
+#
+# Frame budget: 20,319 frames = 677.30 s at 30 fps (5 s warning + 5 s disclaimer +
+# 667.30 s narration). Board chunks are silent; voice comes only from
+# voice/voice.wav here, with explicit -map 0:v:0 -map 1:a:0. Join drops
+# any stray audio from the parts (-an on the concat).
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run ID of the render-kaz-brinks-full run holding the brinks-part-* artifacts"
+        required: true
+        type: string
+
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          sudo mkdir -p /usr/share/fonts/truetype/noto
+          sudo cp fonts/NotoSans-Bold.ttf /usr/share/fonts/truetype/noto/
+          sudo fc-cache -f
+          ffmpeg -version | head -1
+          fc-list | grep -i "Noto Sans" | head -3
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p .doc-cache/fonts
+          cp fonts/*.ttf .doc-cache/fonts/
+
+      - name: Download part artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: brinks-part-*
+          path: parts
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+
+      - name: Verify parts + concat board master
+        run: |
+          ls -la parts/
+          for i in 0 1 2 3 4 5 6 7; do
+            F=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 parts/brinks-part-$i/part-$i.mp4)
+            if [ "$i" = "7" ]; then EXPECTED=2539; else EXPECTED=2540; fi
+            echo "part $i frames: $F (expected $EXPECTED)"
+            test "$F" = "$EXPECTED"
+          done
+          for i in 0 1 2 3 4 5 6 7; do echo "file '$PWD/parts/brinks-part-$i/part-$i.mp4'"; done > join-list.txt
+          cat join-list.txt
+          ffmpeg -y -f concat -safe 0 -i join-list.txt -an -c copy board-master.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 board-master.mp4)
+          echo "board master frames: $FRAMES (expected 20319)"
+          test "$FRAMES" = "20319"
+
+      - name: Render vintage inserts
+        run: |
+          cd projects/brinks-doc
+          python vintage_engine.py full gold insert1.mp4
+          python vintage_engine.py full melt insert2.mp4
+          for f in insert1.mp4 insert2.mp4; do
+            ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames,width,height -of default=nw=1 $f
+          done
+          F1=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 insert1.mp4)
+          F2=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 insert2.mp4)
+          echo "insert1 frames: $F1 (expected 441 = 3649-3208)"
+          echo "insert2 frames: $F2 (expected 528 = 6743-6215)"
+          test "$F1" = "441"
+          test "$F2" = "528"
+          cp insert1.mp4 insert2.mp4 $GITHUB_WORKSPACE/
+
+      - name: Splice inserts into board master (CRF-18 master)
+        run: |
+          # board segments around the two insert windows
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=0:end_frame=3208,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg0.mp4
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=3649:end_frame=6215,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg1.mp4
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=6743:end_frame=20319,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg2.mp4
+          printf "file '%s/seg0.mp4'\nfile '%s/insert1.mp4'\nfile '%s/seg1.mp4'\nfile '%s/insert2.mp4'\nfile '%s/seg2.mp4'\n" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" > splice-list.txt
+          cat splice-list.txt
+          ffmpeg -y -f concat -safe 0 -i splice-list.txt -an -c copy spliced-master.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 spliced-master.mp4)
+          echo "spliced master frames: $FRAMES (expected 20319)"
+          test "$FRAMES" = "20319"
+
+      - name: Burn captions + mux voice (CRF-30 final)
+        run: |
+          ffmpeg -y -i spliced-master.mp4 -i projects/brinks-doc/voice/voice.wav \
+            -vf "ass=projects/brinks-doc/brinks-captions.ass" \
+            -map 0:v:0 -map 1:a:0 -filter:a "adelay=10000|10000,loudnorm=I=-15:TP=-1.5:LRA=11" \
+            -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart brinks-documentary-long.mp4
+          ls -la brinks-documentary-long.mp4
+
+      - name: Verify final
+        run: |
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -show_entries format=duration,size -of default=nw=1 brinks-documentary-long.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 brinks-documentary-long.mp4)
+          echo "final frames: $FRAMES (expected 20319)"
+          test "$FRAMES" = "20319"
+          SIZE=$(stat -c%s brinks-documentary-long.mp4)
+          echo "final size: $SIZE bytes (must be < 100000000)"
+          test "$SIZE" -lt 100000000
+          ffmpeg -i brinks-documentary-long.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload final
+        uses: actions/upload-artifact@v4
+        with:
+          name: brinks-final
+          path: brinks-documentary-long.mp4
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload spliced master (CRF-18, for caption re-burns)
+        uses: actions/upload-artifact@v4
+        with:
+          name: brinks-spliced-master
+          path: spliced-master.mp4
+          if-no-files-found: error
+          retention-days: 30

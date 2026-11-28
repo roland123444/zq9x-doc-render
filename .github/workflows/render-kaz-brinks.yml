@@ -1,0 +1,133 @@
+name: Render Kaz proof (Brink's-Mat)
+
+# Proof render for the Brink's-Mat Kaz-engine build: board frames for a frame
+# range + voice mux (loudnorm -15). Film: 1920x1080, 30 fps, 20,319 frames
+# (677.30 s = 5 s warning + 5 s disclaimer cards + 667.30 s narration). Full-film rendering
+# (chunk matrix + concat + vintage inserts + splice + captions join) is added
+# after the user confirms the proof stills. Nothing renders locally.
+#
+# Proof dispatch: frames 0-1800 (first ~60 s: warning + disclaimer +
+# first 50 s of narration), or a mid-film range for a targeted check —
+# e.g. 12600-13800 (Fordham + Wilson KILLED stamps), 14700-16200
+# (Urquhart + Nahome + Perry + Francis stamps), 16500-17700 (Palmer +
+# Cameron stamps). Voice is delayed 10 s (adelay) for a proof starting at
+# frame 0; for a mid-film proof the voice is sought to (start_frame/30 - 10)
+# so it stays in sync with the video. Every dispatch also renders four
+# vintage stills of the two inserts at 112.0 / 118.5 s (gold) and 213.0 /
+# 221.0 s (melt) — the board proof does not render vintage inserts, so the
+# stills are the only proof-time check of them.
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_frame:
+        description: First frame (inclusive)
+        required: true
+        default: '0'
+        type: string
+      end_frame:
+        description: End frame (exclusive)
+        required: true
+        default: '1800'
+        type: string
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/brinks-doc
+      SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p "$SUNOFF_FONTS"
+          cp fonts/*.ttf "$SUNOFF_FONTS/"
+          ls -la "$SUNOFF_FONTS"
+
+      - name: Check project assets
+        run: |
+          cd projects/brinks-doc
+          ls -la assets/
+          ls -la voice/
+          test -f assets/heathrow_terminal.jpg
+          test -f assets/uk_map.png
+          test -f voice/voice.wav
+          test -f voice/words.json
+
+      - name: Render board proof
+        run: |
+          cd projects/brinks-doc
+          python board_engine.py full ${{ inputs.start_frame }} ${{ inputs.end_frame }} proof_board.mp4
+          ls -la proof_board.mp4
+
+      - name: Render vintage stills (gold + melt inserts)
+        run: |
+          cd projects/brinks-doc
+          python vintage_engine.py stills gold 112.0,118.5
+          python vintage_engine.py stills melt 213.0,221.0
+          ls -la v_gold_*.jpg v_melt_*.jpg
+
+      - name: Mux voice + loudnorm -15
+        run: |
+          cd projects/brinks-doc
+          # The voice is delayed 10 s (adelay) for a proof starting at frame 0
+          # (warning + disclaimer cards). For a mid-film proof the voice must
+          # instead start at voice-time (start_frame/30 - 10) — seek it.
+          START_S=$(( ${{ inputs.start_frame }} / 30 ))
+          VOICE_SKIP=$(( START_S - 10 ))
+          if [ "$VOICE_SKIP" -gt 0 ]; then
+            VOICE_IN="-ss $VOICE_SKIP -i voice/voice.wav"
+            VOICE_FILTER="loudnorm=I=-15:TP=-1.5:LRA=11"
+          else
+            VOICE_IN="-i voice/voice.wav"
+            VOICE_FILTER="adelay=10000|10000,loudnorm=I=-15:TP=-1.5:LRA=11"
+          fi
+          ffmpeg -y -i proof_board.mp4 $VOICE_IN \
+            -map 0:v:0 -map 1:a:0 -filter:a "$VOICE_FILTER" -t 60 \
+            -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart proof_v01.mp4
+          ls -la proof_v01.mp4
+
+      - name: Verify proof
+        run: |
+          cd projects/brinks-doc
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 proof_v01.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 proof_v01.mp4)
+          EXPECTED=$(( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ))
+          echo "proof frames: $FRAMES (expected $EXPECTED)"
+          test "$FRAMES" = "$EXPECTED"
+          ffmpeg -i proof_v01.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload proof artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: brinks-proof
+          path: projects/brinks-doc/proof_v01.mp4
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload vintage stills artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: brinks-vintage-stills
+          path: |
+            projects/brinks-doc/v_gold_*.jpg
+            projects/brinks-doc/v_melt_*.jpg
+          if-no-files-found: error
+          retention-days: 30
