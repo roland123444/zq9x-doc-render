@@ -4,10 +4,22 @@ Source: Wikimedia Commons, fetched 2026-11-28. Every file is a real file (no sym
 
 ## BANNED — verified by viewing, never on screen
 
-- **All mortuary / crime-scene photos of the victims** (Nichols, Chapman, Stride, Eddowes, Tabram, Kelly) — DO NOT SHOW. The Commons file listed as 'Photograph taken in 1888 — Catherine Eddowes' (`Catherine Eddowes123.jpg`) was downloaded and VIEWED: it is a mortuary photo (body, throat wound visible). It stays out; it was never downloaded into this project.
-- **The Mitre Square plan's mortuary sketch panel** — the plan file as downloaded contained a full mortuary sketch of Eddowes's mutilated body (Foster, 3:45 A.M. 30 Sep 1888). The panel was CROPPED OUT of `mitre_plan.jpg` in place; only the plan + title remain.
-- **Full newspaper pages** (`nichols_engraving.jpg`, `stride_eddowes.jpg`, `eddowes_sketch.jpg`, `tabram_sketch.jpg`, `berner_discovery.jpg`) contain body depictions. They live in `sources/` for provenance ONLY — the engine never loads them. Only the verified-safe crops listed below are used, each viewed after cropping.
+- **The Mitre Square plan's mortuary sketch panel** — STAYS OUT (user, 2026-11-28 ~01:14 PST). The plan file as downloaded contained a full mortuary sketch of Eddowes's mutilated body (Foster, 3:45 A.M. 30 Sep 1888). The panel was CROPPED OUT of `mitre_plan.jpg` in place; only the plan + title remain. A graphic sketch of a mutilated body is a drawing, not a photo — it stays out.
+- **Full newspaper pages** (`nichols_engraving.jpg`, `stride_eddowes.jpg`, `eddowes_sketch.jpg`, `tabram_sketch.jpg`, `berner_discovery.jpg`) contain body depictions (drawings). They live in `sources/` for provenance ONLY — the engine never loads them. Only the verified-safe crops listed below are used, each viewed after cropping.
 - **FACT-NOTES corrections found at build:** (1) Annie Chapman DOES have a life portrait — `chapman_1869.jpg` (1869 studio portrait) + `chapman_husband.jpg` (with John Chapman). The 'only a mortuary photo survives' line was wrong for her. (2) George Lusk DOES have a portrait — `lusk.jpg` (c.1885). (3) Nichols, Stride, Eddowes have NO life portrait: their people-pictures are the 1888 newspaper engraved portraits (labelled as engravings). Kelly's only image is the Penny Illustrated Paper artist's impression (labelled as such).
+
+## MORTUARY PHOTOS — ON HOLD (2026-11-28 ~01:15 PST, pending confirmation)
+
+HOLD — do NOT add any mortuary photos. The user sent a follow-up 45 seconds
+after the rule above: "What we don't want in is gore dead bodies etc." — which
+conflicts with allowing the mortuary photos. The Eddowes mortuary photo (body,
+throat wound visible) is the exact case in question. The rule above (mortuary
+photos allowed with a red KILLED stamp) is SUSPENDED until the parent agent
+confirms whether that photo is in with the KILLED stamp or out entirely.
+Until then the earlier ban is back in force: no mortuary / crime-scene photos
+of the victims on screen. Do NOT re-run the proof for this reason; the current
+proof (GitHub run 46127684720, 00:50 PST, rendered WITHOUT the mortuary photos)
+stands as the proof to check. All other Phase 2 work continues.
 
 ## Files
 
