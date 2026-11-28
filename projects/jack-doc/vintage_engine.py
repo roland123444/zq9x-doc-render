@@ -10,7 +10,10 @@ INSERTS (film times = voice time + 10.0):
           Whitechapel street map with two red dots (Berner Street 1:00 A.M.,
           Mitre Square 1:45 A.M.), then a night street with PC Watkins
           signalling, then the intertitle. S2 = 232.0 (map -> street),
-          IT0 = 238.5 (street -> intertitle).
+          IT0 = 238.5 (street -> intertitle). Stride KILLED stamp in the
+          street scene at 235.24 (user rule 2026-11-28: the stamp marks the
+          place, never a body) — the board's own Stride stamp at 235.24 is
+          inside this window and is replaced by the insert at the join.
   miller: frames [13848, 14324) — 476f — "THIRTEEN MILLER'S COURT": a
           schematic of Miller's Court off Dorset Street with the broken
           window circled, then the court at night with Thomas Bowyer
@@ -185,6 +188,28 @@ def _rider(d, x, y, t, k, col=INK, s=1.0, facing=-1):
     wline(d, [(x+f*12*s, y-152*s), (x+f*52*s, y-118*s)], t, k+9, col, int(12*s))
     wline(d, [(x, y-102*s), (x+f*26*s, y-58*s)], t, k+12, col, int(12*s))
 
+def _paste_stamp(im, cx, cy, text, t, t0, rot=-12):
+    """Diagonal red rubber stamp, Kaz grammar (like the board engine's
+    make_stamp: SERIF capitals, red border + text, rotated). Slams in
+    (scale 1.6 -> 1.0 over 0.2 s) at t0, then persists. The red (208,49,45)
+    survives film()'s grayscale grade via the redmask. Used for the Stride
+    KILLED stamp in the double insert's street scene — the board's own
+    Stride stamp at 235.24 is inside this insert's window and is replaced
+    by the insert at the join, so the insert stamp is what the viewer sees.
+    Position (960,180) sits in the sky above the facades, clear of the
+    constable (head ~y470) and both lampposts (x=420, 1500)."""
+    if t <= t0: return
+    u = cl((t - t0) / 0.2)
+    sc = 1.6 - 0.6 * (1 - (1 - u) ** 3)  # ease-out cubic slam
+    f = F(SERIF, int(140 * sc))
+    tw = int(f.getlength(text) + 80 * sc); th = int(230 * sc)
+    layer = Image.new("RGBA", (tw + 80, th + 80), (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    ld.rectangle([10, 10, tw + 10, th + 10], outline=RED + (235,), width=10)
+    ld.text((40, 28), text, font=f, fill=RED + (235,))
+    layer = layer.rotate(rot, resample=Image.BICUBIC, expand=True)
+    im.paste(layer, (int(cx - layer.width / 2), int(cy - layer.height / 2)), layer)
+
 def street_double(t):
     """Night street: PC Watkins with his lantern, signalling — Berner Street
     to Mitre Square. Two lampposts, one constable walking between them."""
@@ -216,6 +241,11 @@ def street_double(t):
     f3 = F(SERIF, 56)
     st = "THE CONSTABLE SIGNALLED FOR HELP"
     d.text((960 - f3.getlength(st) / 2, 900), st, fill=INK, font=f3)
+    # Stride KILLED stamp: the narration reports her killing at 235.24
+    # ("Berner Street") — the board's stamp at the same moment is inside
+    # this insert's window and is replaced at the join, so the stamp the
+    # viewer sees is this one, on the place (Berner Street), never a body.
+    _paste_stamp(im, 960, 180, "KILLED", t, 235.24)
     return im
 
 def _seated(d, x, y, t, k, col=INK, s=1.0, slump=0.0):

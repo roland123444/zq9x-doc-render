@@ -8,18 +8,21 @@ Source: Wikimedia Commons, fetched 2026-11-28. Every file is a real file (no sym
 - **Full newspaper pages** (`nichols_engraving.jpg`, `stride_eddowes.jpg`, `eddowes_sketch.jpg`, `tabram_sketch.jpg`, `berner_discovery.jpg`) contain body depictions (drawings). They live in `sources/` for provenance ONLY — the engine never loads them. Only the verified-safe crops listed below are used, each viewed after cropping.
 - **FACT-NOTES corrections found at build:** (1) Annie Chapman DOES have a life portrait — `chapman_1869.jpg` (1869 studio portrait) + `chapman_husband.jpg` (with John Chapman). The 'only a mortuary photo survives' line was wrong for her. (2) George Lusk DOES have a portrait — `lusk.jpg` (c.1885). (3) Nichols, Stride, Eddowes have NO life portrait: their people-pictures are the 1888 newspaper engraved portraits (labelled as engravings). Kelly's only image is the Penny Illustrated Paper artist's impression (labelled as such).
 
-## MORTUARY PHOTOS — ON HOLD (2026-11-28 ~01:15 PST, pending confirmation)
+## MORTUARY PHOTOS — BANNED (ban stands) + KILLED STAMP GOES ON PLACE PICTURES (resolved, user 2026-11-28 ~01:17 PST)
 
-HOLD — do NOT add any mortuary photos. The user sent a follow-up 45 seconds
-after the rule above: "What we don't want in is gore dead bodies etc." — which
-conflicts with allowing the mortuary photos. The Eddowes mortuary photo (body,
-throat wound visible) is the exact case in question. The rule above (mortuary
-photos allowed with a red KILLED stamp) is SUSPENDED until the parent agent
-confirms whether that photo is in with the KILLED stamp or out entirely.
-Until then the earlier ban is back in force: no mortuary / crime-scene photos
-of the victims on screen. Do NOT re-run the proof for this reason; the current
-proof (GitHub run 46127684720, 00:50 PST, rendered WITHOUT the mortuary photos)
-stands as the proof to check. All other Phase 2 work continues.
+RESOLVED: mortuary photos stay OUT — the ASSETS.md ban stands (no dead bodies,
+no gore, ever). The user's follow-up "What we don't want in is gore dead bodies
+etc." is the line. The red **KILLED** stamp does NOT go on a body photo — it goes
+on a PLACE picture. His example: when the narration says "16 girls were killed",
+the scene shows a GRAVEYARD pic with the stamp on it. So: for every killing the
+narration reports, the scene shows the relevant place (graveyard/cemetery, or
+the location where the killing happened) with a red KILLED stamp pasted on it
+(Kaz stamp grammar: diagonal red stamp, like FAILED/HANGED). The stamp marks
+the place, never a body. No mortuary photos are added.
+
+- **PROOF NOTE:** the Ripper proof (GitHub run 46127684720, 00:50 PST) was
+  rendered with NO stamps — add the KILLED stamps to the place pictures where
+  the narration reports killings and RE-RUN the proof before the full render.
 
 ## Files
 

@@ -3,9 +3,10 @@ which was adapted from Sun Off's, which was adapted from Kaz's).
 
 "Jack the Ripper: 5 Murders in 10 Weeks… And He Was Never Caught" — one
 continuous camera over one 5000x4100 board world, five chapter regions,
-pinned photo/paper cards, typewriter tags, red strings/circles/routes, two
-stamps, warning/disclaimer/chapter/thesis/title screen cards, grain +
-vignette. BGR frames, CRF 18 master. Renders on GitHub only; never run locally.
+pinned photo/paper cards, typewriter tags, red strings/circles/routes, seven
+stamps (5× KILLED on place pictures + ERASED + RESIGNED), warning/disclaimer/
+chapter/thesis/title screen cards, grain + vignette. BGR frames, CRF 18
+master. Renders on GitHub only; never run locally.
 
 ADAPTATION NOTES (Lincoln's rendering machinery kept as-is except where
 forced; every change is listed here so the coordinator can audit it):
@@ -787,13 +788,26 @@ def build():
     add(make_paper([('THOUSANDS OF PAGES', 36)], 550, 300), 4350, 2950, 2, 655.49)
     add(make_paper([('NEVER FORMALLY CLOSED', 32), ('SIMPLY ARCHIVED', 32)], 600, 350), 3750, 3400, -2, 660.59)
     add(make_paper([('FIVE NAMES', 40), ('FIVE DATES', 40)], 600, 350), 4350, 3400, 2, 673.64)
-    # two stamps only, in the whole film (proof fix: each stamp lands on
-    # the paper the narration is about — ERASED on WASHED OFF (2350,600),
-    # RESIGNED on the WARREN RESIGNED paper (2150,3400))
-    return [(make_stamp("ERASED"), (2350, 600), -12, 307.0),
-            (make_stamp("RESIGNED"), (2150, 3400), -12, 442.0)]
+    # seven stamps in the whole film. ERASED / RESIGNED land on the paper
+    # the narration is about (proof fix). KILLED (user rule 2026-11-28
+    # ~01:17 PST) lands on the PLACE picture for each of the five canonical
+    # murders, at the moment the narration reports the killing (the
+    # place-name word, when the camera is on that picture). The stamp
+    # marks the place, never a body — no mortuary photo is used anywhere.
+    # No stamp for Smith / Tabram (L31): the narration names them only as
+    # disputed entries in the eleven-death file, never reports their
+    # killing and never names the place of their deaths. No stamp for
+    # Druitt (L33): he is a suspect whose body was pulled from the Thames,
+    # not a Ripper victim. L40 only recaps the five names/dates.
+    return [(make_stamp("KILLED"), (950, 1050), -12, 87.69),   # Nichols — Buck's Row
+            (make_stamp("KILLED"), (1500, 1050), -12, 102.96), # Chapman — Hanbury Street
+            (make_stamp("KILLED"), (1400, 3300), -12, 235.24), # Stride — Dutfield's Yard
+            (make_stamp("KILLED"), (950, 3300), -12, 245.06),  # Eddowes — Mitre Square
+            (make_stamp("ERASED"), (2350, 600), -12, 307.0),
+            (make_stamp("RESIGNED"), (2150, 3400), -12, 442.0),
+            (make_stamp("KILLED"), (2900, 3400), -12, 454.97)] # Kelly — Dorset St / Miller's Court
 
-SHAKE_TIMES = (307.0, 442.0)  # stamp slams (shake 0.35 s, RGB split 0.2 s)
+SHAKE_TIMES = (87.69, 102.96, 235.24, 245.06, 307.0, 442.0, 454.97)  # stamp slams (shake 0.35 s, RGB split 0.2 s)
 
 def render(frames, out):
     bg = build_bg(); stamps = build()

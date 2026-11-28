@@ -7,8 +7,15 @@ name: Render Kaz proof (Jack the Ripper)
 # after the user confirms the proof stills. Nothing renders locally.
 #
 # Proof dispatch: frames 0-1800 (first ~60 s: warning + disclaimer +
-# first 50 s of narration). Voice is delayed 10 s (adelay) so it starts
-# after the warning + disclaimer cards.
+# first 50 s of narration), or a mid-film range for a targeted check —
+# e.g. 2400-3600 (Nichols + Chapman KILLED stamps), 6900-7800 (Stride +
+# Eddowes stamps), 13200-14100 (Kelly stamp). Voice is delayed 10 s
+# (adelay) for a proof starting at frame 0; for a mid-film proof the voice
+# is sought to (start_frame/30 - 10) so it stays in sync with the video.
+# Every dispatch also renders two vintage stills of the double insert at
+# 235.5 / 236.5 s (the Stride KILLED stamp in the insert's street scene) —
+# the board proof does not render vintage inserts, so the stills are the
+# only proof-time check of that stamp.
 
 on:
   workflow_dispatch:
@@ -68,11 +75,29 @@ jobs:
           python board_engine.py full ${{ inputs.start_frame }} ${{ inputs.end_frame }} proof_board.mp4
           ls -la proof_board.mp4
 
+      - name: Render vintage stills (double insert Stride KILLED stamp)
+        run: |
+          cd projects/jack-doc
+          python vintage_engine.py stills double 235.5,236.5
+          ls -la v_double_*.jpg
+
       - name: Mux voice + loudnorm -15
         run: |
           cd projects/jack-doc
-          ffmpeg -y -i proof_board.mp4 -i voice/voice.wav \
-            -map 0:v:0 -map 1:a:0 -filter:a "adelay=10000|10000,loudnorm=I=-15:TP=-1.5:LRA=11" -t 60 \
+          # The voice is delayed 10 s (adelay) for a proof starting at frame 0
+          # (warning + disclaimer cards). For a mid-film proof the voice must
+          # instead start at voice-time (start_frame/30 - 10) — seek it.
+          START_S=$(( ${{ inputs.start_frame }} / 30 ))
+          VOICE_SKIP=$(( START_S - 10 ))
+          if [ "$VOICE_SKIP" -gt 0 ]; then
+            VOICE_IN="-ss $VOICE_SKIP -i voice/voice.wav"
+            VOICE_FILTER="loudnorm=I=-15:TP=-1.5:LRA=11"
+          else
+            VOICE_IN="-i voice/voice.wav"
+            VOICE_FILTER="adelay=10000|10000,loudnorm=I=-15:TP=-1.5:LRA=11"
+          fi
+          ffmpeg -y -i proof_board.mp4 $VOICE_IN \
+            -map 0:v:0 -map 1:a:0 -filter:a "$VOICE_FILTER" -t 60 \
             -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
             -movflags +faststart proof_v01.mp4
           ls -la proof_v01.mp4
@@ -92,5 +117,13 @@ jobs:
         with:
           name: jack-proof
           path: projects/jack-doc/proof_v01.mp4
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload vintage stills artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: jack-vintage-stills
+          path: projects/jack-doc/v_double_*.jpg
           if-no-files-found: error
           retention-days: 30
