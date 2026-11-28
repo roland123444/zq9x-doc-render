@@ -41,8 +41,9 @@ forced; every change is listed here so the coordinator can audit it):
     title area). THESIS reworded ("NOT WITH A GUNSHOT IN A THEATRE." struck
     in red, serif "WITH A KIDNAPPING." + red full stop) with compressed
     timings — the window is only 4.47 s (28.94-33.41). TITLE_GLITCH
-    reworded ("THE KIDNAPPING THAT / BECAME A MURDER",
-    "ABRAHAM LINCOLN · 1809–1865"), fade to black over the last 0.6 s.
+    ("THE KIDNAPPING PLOT / THAT TURNED INTO MURDER" — the picked title,
+    user 2026-11-27 ~19:03 PST; "ABRAHAM LINCOLN · 1809–1865"), fade to
+    black over the last 0.6 s.
  6. draw_overlays(): Sun Off's sun disc is REMOVED (no sun in this film).
     ROUTES are the Washington->Richmond kidnap route and the DC road
     (theatre -> Soldiers' Home -> Campbell Hospital). XMARKS: exactly 2
@@ -520,8 +521,8 @@ def screen_overlays(img, t):
         out *= (1 - .85*a)
         pil = Image.fromarray(cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(pil, "RGBA")
         al = int(255*a)
-        text_center(d, 380, "THE KIDNAPPING THAT", font(SERIF, 96), RED+(al,))
-        text_center(d, 500, "BECAME A MURDER", font(SERIF, 96), RED+(al,))
+        text_center(d, 380, "THE KIDNAPPING PLOT", font(SERIF, 96), RED+(al,))
+        text_center(d, 500, "THAT TURNED INTO MURDER", font(SERIF, 96), RED+(al,))
         text_center(d, 660, "ABRAHAM LINCOLN · 1809–1865", font(MONO, 40), (220, 220, 212, al))
         o = cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR)
         if TITLE_T < t < TITLE_T + 0.5:  # glitch slices

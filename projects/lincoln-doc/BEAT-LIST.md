@@ -65,7 +65,7 @@ ranges (camera keys glide underneath).
 | CHAPTER "THE PIVOT" | 361.97-364.97 | 10859-10949 | "THE PIVOT" / "FROM KIDNAPPING TO MURDER" (L23 start) |
 | CHAPTER "THE MANHUNT" | 554.94-557.94 | 16648-16738 | "THE MANHUNT" / "TWELVE DAYS" (L34 start) |
 | THESIS | 28.94-33.41 | 868-1002 | mono "NOT WITH A GUNSHOT IN A THEATRE." struck in red, serif "WITH A KIDNAPPING." + red full stop (timings compressed — window is only 4.47 s) |
-| TITLE_GLITCH | 674.47-679.47 | 20234-20384 | red serif "THE KIDNAPPING THAT / BECAME A MURDER", mono "ABRAHAM LINCOLN · 1809–1865", glitch slices, fade to black over the last 0.6 s |
+| TITLE_GLITCH | 674.47-679.47 | 20234-20384 | red serif "THE KIDNAPPING PLOT / THAT TURNED INTO MURDER" (the picked title, user 2026-11-27 ~19:03 PST), mono "ABRAHAM LINCOLN · 1809–1865", glitch slices, fade to black over the last 0.6 s |
 
 Disclaimer text (exact, as on screen):
 "DISCLAIMER — This documentary presents the events of 1864–1865 and the
