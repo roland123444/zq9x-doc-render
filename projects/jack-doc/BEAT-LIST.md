@@ -202,16 +202,37 @@ the board renders through that range but the join SPLICES the vintage
 insert in, replacing the board frames, so the board Stride stamp would be
 invisible in the final film. Fix: the vintage insert carries its own
 KILLED stamp — in `street_double`, a diagonal red "KILLED" stamp slams in
-at (960,180) at film 235.24 (the "Berner Street" word), in the sky above
+at (960,220) at film 235.24 (the "Berner Street" word), in the sky above
 the facades, clear of the constable (head ~y470) and both lampposts
-(x=420, 1500), and persists until the intertitle at 238.5. The board stamp
-is kept as well (it is in the full-render parts and the audit requires it).
-The insert stamp is verified by vintage stills rendered in the proof
-workflow (`vintage_engine.py stills double 235.5,236.5`), not by the board
-proof — the board proof does not render vintage inserts. The other four
-KILLED stamps are all outside both insert windows (Kelly 454.97 / f13649
-is ~200 frames before insert 2 starts at 13848; Eddowes 245.06 / f7351 is
-96 frames after insert 1 ends at 7255), so they are visible on the board.
+(x=420, 1500), and persists until the intertitle at 238.5. (First placed
+at (960,180) — proof v03 stills measured red pixels at y=0, i.e. the
+stamp's top border was clipped by the frame edge; moved to y=220.) The
+board stamp is kept as well (it is in the full-render parts and the audit
+requires it). The insert stamp is verified by vintage stills rendered in
+the proof workflow (`vintage_engine.py stills double 235.5,236.5`), not by
+the board proof — the board proof does not render vintage inserts. The
+other four KILLED stamps are all outside both insert windows (Kelly
+454.97 / f13649 is ~200 frames before insert 2 starts at 13848; Eddowes
+245.06 / f7351 is 96 frames after insert 1 ends at 7255), so they are
+visible on the board.
+
+**Stamp fade-outs (proof v03 defect):** stamps persist once slammed, but
+the board reuses positions — a later card arriving at a stamp's position
+covers the stamped card, and the stamp ends up on the WRONG card. Proof
+v03 caught two cases in pixels: the Stride stamp on the Mitre Square
+plan (f460 — two KILLED stamps side by side) and the RESIGNED stamp on
+the Kelly sketch (f440/f455 — "ED" on her portrait). Fix: each stamp
+carries an optional fade-out time t1 (0.5 s fade ending at t1); the stamp
+fades out as the covering card arrives. Stride KILLED fades at 245.06
+(mitre_plan covers Dutfield's Yard), Eddowes KILLED at 279.89 (the A
+THIRD OF A MILE paper covers Mitre Square — the saucy_jacky letter at
+321.43 is a later cover at the same position, so the earliest cover
+governs), Kelly KILLED at 488.24 (DIED? paper covers Dorset
+Street), RESIGNED at 446.06 (kelly_sketch covers the WARREN RESIGNED
+paper). Nichols, Chapman and ERASED sit on positions never reused, so
+they persist to the end of the film (t1=None). The audit checks this: a
+stamp whose position is reused by a later card MUST have t1 ≤ that
+card's t0.
 
 ## Counts
 

@@ -799,13 +799,18 @@ def build():
     # killing and never names the place of their deaths. No stamp for
     # Druitt (L33): he is a suspect whose body was pulled from the Thames,
     # not a Ripper victim. L40 only recaps the five names/dates.
-    return [(make_stamp("KILLED"), (950, 1050), -12, 87.69),   # Nichols — Buck's Row
-            (make_stamp("KILLED"), (1500, 1050), -12, 102.96), # Chapman — Hanbury Street
-            (make_stamp("KILLED"), (1400, 3300), -12, 235.24), # Stride — Dutfield's Yard
-            (make_stamp("KILLED"), (950, 3300), -12, 245.06),  # Eddowes — Mitre Square
-            (make_stamp("ERASED"), (2350, 600), -12, 307.0),
-            (make_stamp("RESIGNED"), (2150, 3400), -12, 442.0),
-            (make_stamp("KILLED"), (2900, 3400), -12, 454.97)] # Kelly — Dorset St / Miller's Court
+    # Stamps persist — EXCEPT where the board reuses their position: a
+    # stamp fades out (0.5 s, ending at t1) when the card covering its
+    # position arrives, so it never sits on the wrong card (proof v03
+    # found the Stride stamp on the Mitre Square plan and the RESIGNED
+    # stamp on the Kelly sketch). t1=None = persists to the end of the film.
+    return [(make_stamp("KILLED"), (950, 1050), -12, 87.69, None),    # Nichols — Buck's Row (position never reused)
+            (make_stamp("KILLED"), (1500, 1050), -12, 102.96, None),  # Chapman — Hanbury Street (never reused)
+            (make_stamp("KILLED"), (1400, 3300), -12, 235.24, 245.06),# Stride — Dutfield's Yard; mitre_plan covers it at 245.06
+            (make_stamp("KILLED"), (950, 3300), -12, 245.06, 279.89), # Eddowes — Mitre Square; A THIRD OF A MILE paper covers it at 279.89
+            (make_stamp("ERASED"), (2350, 600), -12, 307.0, None),
+            (make_stamp("RESIGNED"), (2150, 3400), -12, 442.0, 446.06),# kelly_sketch covers it at 446.06
+            (make_stamp("KILLED"), (2900, 3400), -12, 454.97, 488.24)]# Kelly — Dorset St; DIED? paper covers it at 488.24
 
 SHAKE_TIMES = (87.69, 102.96, 235.24, 245.06, 307.0, 442.0, 454.97)  # stamp slams (shake 0.35 s, RGB split 0.2 s)
 
@@ -832,11 +837,19 @@ def render(frames, out):
             if u < 1:
                 im = im.copy(); im[..., 3] = (im[..., 3] * ss(u*1.6)).astype(np.uint8)
             blend(frame, im, card_M(dict(cd, img=im), C, sc, dy))
-        for (stamp, c, rot, t0) in stamps:
+        for (stamp, c, rot, t0, t1) in stamps:
             if t > t0:
+                im = stamp
+                if t1 is not None and t > t1 - 0.5:
+                    # fade out over the last 0.5 s before t1 (the card that
+                    # covers this stamp's position arrives at t1) — same
+                    # alpha-scaling pattern as the card drop-in.
+                    fade = 1 - ss((t - (t1 - 0.5)) / 0.5)
+                    if fade <= 0: continue
+                    im = stamp.copy(); im[..., 3] = (im[..., 3] * fade).astype(np.uint8)
                 u = (t-t0)/.2; sc = 1.6 - .6*backout(u, 2.2)
-                sd = dict(img=stamp, c=c, rot=rot)
-                blend(frame, stamp, card_M(sd, C, sc))
+                sd = dict(img=im, c=c, rot=rot)
+                blend(frame, im, card_M(sd, C, sc))
         frame = np.clip(frame, 0, 255).astype(np.uint8)
         frame = draw_overlays(frame, t, C)
         frame = screen_overlays(frame, t)

@@ -194,9 +194,9 @@ def _paste_stamp(im, cx, cy, text, t, t0, rot=-12):
     (scale 1.6 -> 1.0 over 0.2 s) at t0, then persists. The red (208,49,45)
     survives film()'s grayscale grade via the redmask. Used for the Stride
     KILLED stamp in the double insert's street scene — the board's own
-    Stride stamp at 235.24 is inside this insert's window and is replaced
+    Stride stamp at 235.24 is inside this window and is replaced
     by the insert at the join, so the insert stamp is what the viewer sees.
-    Position (960,180) sits in the sky above the facades, clear of the
+    Position (960,220) sits in the sky above the facades, clear of the
     constable (head ~y470) and both lampposts (x=420, 1500)."""
     if t <= t0: return
     u = cl((t - t0) / 0.2)
@@ -245,7 +245,10 @@ def street_double(t):
     # ("Berner Street") — the board's stamp at the same moment is inside
     # this insert's window and is replaced at the join, so the stamp the
     # viewer sees is this one, on the place (Berner Street), never a body.
-    _paste_stamp(im, 960, 180, "KILLED", t, 235.24)
+    # Centre (960,220): the stamp's rotated bounding box is ~600x316, so
+    # at y=180 its top border was clipped by the frame edge (proof v03
+    # stills measured red pixels at y=0); at y=220 it sits fully in frame.
+    _paste_stamp(im, 960, 220, "KILLED", t, 235.24)
     return im
 
 def _seated(d, x, y, t, k, col=INK, s=1.0, slump=0.0):

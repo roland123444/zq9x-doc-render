@@ -139,8 +139,10 @@ for node in ast.walk(build_fn):
     if isinstance(node, ast.Return):
         for el in node.value.elts:
             txt = el.elts[0].args[0].value
+            t1 = ast.literal_eval(el.elts[4]) if len(el.elts) > 4 else None
             stamps.append(dict(text=txt, c=ast.literal_eval(el.elts[1]),
-                               rot=ast.literal_eval(el.elts[2]), t0=ast.literal_eval(el.elts[3])))
+                               rot=ast.literal_eval(el.elts[2]), t0=ast.literal_eval(el.elts[3]),
+                               t1=t1))
 
 # card world rects (photo height from image aspect; paper h given)
 for cd in cards:
@@ -468,9 +470,9 @@ if "_paste_stamp" in vsrc and '"KILLED"' in vsrc:
         c = calls[0]
         # args: (im, cx, cy, text, t, t0) — im and t are Names, skip them
         cx, cy, text, t0 = (ast.literal_eval(c.args[i]) for i in (1, 2, 3, 5))
-        if (cx, cy, text, t0) == (960, 180, "KILLED", 235.24):
-            ok("vintage insert: Stride KILLED stamp in street_double at (960,180), t0=235.24")
-        else: fail(f"vintage insert stamp cx={cx} cy={cy} text={text} t0={t0} (want 960/180/KILLED/235.24)")
+        if (cx, cy, text, t0) == (960, 220, "KILLED", 235.24):
+            ok("vintage insert: Stride KILLED stamp in street_double at (960,220), t0=235.24")
+        else: fail(f"vintage insert stamp cx={cx} cy={cy} text={text} t0={t0} (want 960/220/KILLED/235.24)")
 else:
     fail("vintage insert: no _paste_stamp / KILLED in vintage_engine.py")
 # stamp position sanity: sky above facades (y<300), clear of lampposts (x=420,1500) and constable head (~y470)
@@ -481,6 +483,31 @@ if tuple(sorted(SHAKE_TIMES)) == tuple(sorted(st["t0"] for st in stamps)) and le
     ok(f"SHAKE_TIMES == 7 stamp times {SHAKE_TIMES}")
 else:
     fail(f"SHAKE_TIMES {SHAKE_TIMES} != stamp times {[st['t0'] for st in stamps]}")
+
+# ================= 23. stamp fade-outs (position reuse) =================
+# A stamp persists once slammed. If a later card arrives at the stamp's
+# exact centre, it covers the stamped card and the stamp ends up on the
+# wrong card (proof v03: Stride stamp on the Mitre Square plan, RESIGNED
+# stamp on the Kelly sketch). Such a stamp MUST have a fade-out t1 <= the
+# earliest covering card's t0; a stamp whose position is never reused has
+# t1=None and persists.
+for st in stamps:
+    covering = [cd for cd in cards if cd["c"] == st["c"] and cd["t0"] > st["t0"]]
+    if covering:
+        first = min(cd["t0"] for cd in covering)
+        if st["t1"] is None:
+            fail(f"stamp {st['text']} at {st['c']} t0={st['t0']} has no fade-out but its position is covered at {first} by {covering[0]['img'] or 'paper'}")
+        elif st["t1"] > first:
+            fail(f"stamp {st['text']} at {st['c']} fades at {st['t1']} but its position is covered at {first}")
+        elif st["t1"] <= st["t0"]:
+            fail(f"stamp {st['text']} at {st['c']} fades at {st['t1']} <= its slam {st['t0']}")
+        else:
+            print(f"ok:   stamp {st['text']} at {st['c']} fades at {st['t1']} (position covered at {first})")
+    else:
+        if st["t1"] is not None:
+            fail(f"stamp {st['text']} at {st['c']} has fade-out {st['t1']} but its position is never reused")
+        else:
+            print(f"ok:   stamp {st['text']} at {st['c']} persists (position never reused)")
 
 print()
 print(f"RESULT: {len(FAILS)} failures, {len(WARNS)} warnings")
