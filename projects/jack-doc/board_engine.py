@@ -236,6 +236,9 @@ def make_stamp(text):
     return cv2.cvtColor(a, cv2.COLOR_RGBA2BGRA)
 
 # card: key -> (img, center world, rot deg, appear time)
+CARDS = []
+def add(img, cx, cy, rot, t0): CARDS.append(dict(img=img, c=(cx, cy), rot=rot, t0=t0))
+
 # ---------- timeline ----------
 # camera keys: t, cx, cy, zoom, rot. Pairs: short move key, then a long slow
 # drift key. Interpolation eased, zoom in log space. All times are film
