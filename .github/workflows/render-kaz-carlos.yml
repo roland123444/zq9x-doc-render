@@ -82,15 +82,18 @@ jobs:
           # proof starting at frame 0 the voice runs from 0; for a mid-film
           # proof the voice must instead start at voice-time start_frame/30
           # — seek it.
-          START_S=$(( ${{ inputs.start_frame }} / 30 ))
-          DUR_S=$(( ( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ) / 30 ))
-          if [ "$START_S" -gt 0 ]; then
+          # Fractional seconds: integer division truncated Ghosn's 73.33 s
+          # proof to 73 s (2190 vs 2200 frames, run 46288195587) — use awk
+          # floats, like the Jack Ma v3 fix (ec53145).
+          START_S=$(awk "BEGIN{print ${{ inputs.start_frame }}/30}")
+          DUR_S=$(awk "BEGIN{print (${{ inputs.end_frame }} - ${{ inputs.start_frame }})/30}")
+          if [ "${{ inputs.start_frame }}" -gt 0 ]; then
             VOICE_IN="-ss $START_S -i voice/voice.wav"
           else
             VOICE_IN="-i voice/voice.wav"
           fi
           ffmpeg -y -i proof_board.mp4 $VOICE_IN \
-            -map 0:v:0 -map 1:a:0 -filter:a "loudnorm=I=-15:TP=-1.5:LRA=11" -t $DUR_S \
+            -map 0:v:0 -map 1:a:0 -filter:a "loudnorm=I=-15:TP=-1.5:LRA=11" -t "$DUR_S" \
             -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
             -movflags +faststart proof_v01.mp4
           ls -la proof_v01.mp4

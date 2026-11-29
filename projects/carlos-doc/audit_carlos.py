@@ -12,7 +12,7 @@ Checks:
  4. Chapter cards at L01/L06/L12/L22/L30 film starts
  5. K strictly increasing in [0, DUR], count 197
  6. Counts: 114 cards (47 photos / 67 papers), 39 tags, 46 strings, 0 routes,
-    10 circles, 1 X, 5 underlines, 5 chapter cards, 0 stamps
+    13 circles, 1 X, 5 underlines, 5 chapter cards, 0 stamps
  7. Every tag/card/route/ellipse/underline/stamp t0 is a word start (±0.05 s)
  8. Every line L01-L40 has >=1 card
  9. Longest card/tag/mark gap < 20 s
@@ -259,7 +259,7 @@ counts = {"cards": len(cards), "photos": len(photos), "papers": len(papers),
           "circles": len(ELLS), "x": len(XMARKS), "underlines": len(UNDERLINES),
           "chapters": len(CHAPTER_CARDS), "stamps": len(stamps)}
 want = {"cards": 114, "photos": 47, "papers": 67, "tags": 39, "strings": 46,
-        "routes": 0, "circles": 10, "x": 1, "underlines": 5, "chapters": 5, "stamps": 0}
+        "routes": 0, "circles": 13, "x": 1, "underlines": 5, "chapters": 5, "stamps": 0}
 for k, v in want.items():
     if counts[k] == v: ok(f"{k} {v}")
     else: fail(f"{k} {counts[k]} (want {v})")
