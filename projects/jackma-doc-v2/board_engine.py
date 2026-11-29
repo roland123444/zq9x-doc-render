@@ -22,7 +22,7 @@ rebuilt, not patched):
     tight single-paper shots; no long bare-board pans. The map visit
     (337.10) and the reveal (611.19, L40 region wide) are special keys.
  3. Bold year cards (Kaz YEAR_CARD): 21 screen overlays — a big bold serif
-    year (200pt, 140pt under a chapter card) with dim + warm flash, rolling
+    year (170pt at the top of the frame, 140pt under a chapter card) with dim
     between rules, at the exact spoken moment, holding 2.8 s. Years never
     appear only as small paper text.
  4. Typewriter tags made visible: 46px Courier Prime Bold, typing 10
@@ -70,7 +70,40 @@ IMG = {k: os.path.join(BASE, "assets", v) for k, v in dict(
     shanghai_skyline="shanghai_skyline.jpg",
     shanghai_towers="shanghai_towers.jpg",
     taobao_city="taobao_city.jpg",
-    xi_jinping_2024="xi_jinping_2024.jpg"
+    xi_jinping_2024="xi_jinping_2024.jpg",
+    hangzhou_qiantang="hangzhou_qiantang.jpg",
+    hangzhou_lingyin="hangzhou_lingyin.jpg",
+    hangzhou_brokenbridge="hangzhou_brokenbridge.jpg",
+    hangzhou_qianjiang="hangzhou_qianjiang.jpg",
+    alibaba_binjiang2021="alibaba_binjiang2021.jpg",
+    alibaba_chaoyang="alibaba_chaoyang.jpg",
+    alibaba_taiwan="alibaba_taiwan.jpg",
+    alibaba_xiongan="alibaba_xiongan.jpg",
+    alibaba_shenzhen="alibaba_shenzhen.jpg",
+    alibaba_beijing_hq="alibaba_beijing_hq.jpg",
+    alibaba_chaoyang_street="alibaba_chaoyang_street.jpg",
+    alibaba_xixi4="alibaba_xixi4.jpg",
+    alibaba_chaoyang_b="alibaba_chaoyang_b.jpg",
+    sh_lujiazui_night="sh_lujiazui_night.jpg",
+    sh_pudong_pano="sh_pudong_pano.jpg",
+    sh_lujiazui_2017="sh_lujiazui_2017.jpg",
+    sh_bund_night25="sh_bund_night25.jpg",
+    sh_pearl_mottl="sh_pearl_mottl.jpg",
+    sh_swfc_2024="sh_swfc_2024.jpg",
+    sh_pearl_ermell="sh_pearl_ermell.jpg",
+    sh_bluehour_swfc="sh_bluehour_swfc.jpg",
+    sh_nanjing_rd="sh_nanjing_rd.jpg",
+    sh_yugarden="sh_yugarden.jpg",
+    sh_bund_night23="sh_bund_night23.jpg",
+    sh_bund_night26="sh_bund_night26.jpg",
+    ma_am2018_a="ma_am2018_a.jpg",
+    ma_am2018_b="ma_am2018_b.jpg",
+    ma_tianjin2008="ma_tianjin2008.jpg",
+    ma_tianjin2008b="ma_tianjin2008b.jpg",
+    ma_press2007="ma_press2007.jpg",
+    nyse_floor="nyse_floor.jpg",
+    beijing_tiananmen02="beijing_tiananmen02.jpg",
+    rural_guangxi="rural_guangxi.jpg",
     ).items()}
 IMG["us_map"] = os.path.join(BASE, "assets", "china_map.png")
 IMG["dc_map"] = os.path.join(BASE, "assets", "china_map.png")
@@ -223,110 +256,110 @@ def add(img, cx, cy, rot, t0): CARDS.append(dict(img=img, c=(cx, cy), rot=rot, t
 # seconds from words.json (line starts / trigger words). Keys spanning the
 # vintage inserts (226.35-241.82, 461.60-477.45) glide slowly underneath them.
 K = [
-     (0.00, 2600.0, 733.5, 0.75, -2),
-     (0.28, 2600.0, 733.5, 0.75, -2),
-     (8.81, 2600.0, 733.5, 0.75, -2),
-     (9.31, 2600.0, 1907.0, 0.69, 2),
-     (30.97, 2600.0, 1907.0, 0.69, 2),
-     (31.47, 2600.0, 3080.5, 0.75, -3),
-     (41.20, 2600.0, 3080.5, 0.75, -3),
-     (41.70, 2600.0, 4197.5, 0.75, 3),
-     (51.49, 2600.0, 4197.5, 0.75, 3),
-     (51.99, 2600.0, 5093.5, 0.95, -2),
-     (65.10, 2600.0, 5093.5, 0.95, -2),
-     (65.60, 3350.0, 724.0, 0.76, 2),
-     (80.30, 3350.0, 724.0, 0.76, 2),
-     (80.80, 3350.0, 1852.5, 0.72, -3),
-     (88.33, 3350.0, 1852.5, 0.77, -3),
-     (98.57, 3350.0, 1852.5, 0.77, -3),
-     (99.07, 3350.0, 2933.0, 0.81, 3),
-     (107.38, 3350.0, 2933.0, 0.86, 3),
-     (118.03, 3350.0, 2933.0, 0.86, 3),
-     (118.53, 3350.0, 3956.0, 0.79, -2),
-     (125.02, 3350.0, 3956.0, 0.79, -2),
-     (125.52, 3350.0, 4957.0, 0.84, 2),
-     (132.45, 3350.0, 4957.0, 0.84, 2),
-     (132.95, 4100.0, 447.0, 0.95, -3),
-     (138.07, 4100.0, 447.0, 0.95, -3),
-     (138.57, 4100.0, 1299.5, 0.72, -2),
-     (139.87, 4100.0, 1299.5, 0.72, 3),
-     (153.70, 4100.0, 1299.5, 0.72, 3),
-     (154.20, 4100.0, 2402.0, 0.79, -2),
-     (161.35, 4100.0, 2402.0, 0.79, -2),
-     (161.85, 4100.0, 3481.5, 0.75, 2),
-     (170.98, 4100.0, 3481.5, 0.75, 2),
-     (171.48, 4100.0, 4561.0, 0.79, -3),
-     (181.24, 4100.0, 4561.0, 0.79, -3),
-     (181.74, 4850.0, 820.0, 0.66, 3),
-     (189.84, 4850.0, 820.0, 0.66, 3),
-     (190.34, 4850.0, 2184.0, 0.60, -2),
-     (203.59, 4850.0, 2184.0, 0.60, -2),
-     (204.09, 4850.0, 3461.5, 0.75, 2),
-     (216.43, 4850.0, 3461.5, 0.75, 2),
-     (216.93, 4850.0, 4619.5, 0.70, -3),
-     (229.77, 4850.0, 4619.5, 0.70, -3),
-     (230.27, 4850.0, 5510.0, 0.95, 3),
-     (234.98, 4850.0, 5510.0, 0.95, 3),
-     (235.48, 5600.0, 779.5, 0.70, -2),
-     (248.64, 5600.0, 779.5, 0.70, -2),
-     (249.14, 5600.0, 1863.0, 0.84, 2),
-     (263.38, 5600.0, 1863.0, 0.84, 2),
-     (263.88, 5600.0, 3182.0, 0.55, -2),
-     (264.17, 5600.0, 3182.0, 0.55, -3),
-     (270.15, 5600.0, 3182.0, 0.55, -3),
-     (270.65, 5600.0, 4616.5, 0.71, 3),
-     (282.34, 5600.0, 4616.5, 0.71, 3),
-     (282.84, 5600.0, 5461.0, 0.95, -2),
-     (295.37, 5600.0, 5461.0, 0.95, -2),
-     (295.87, 6350.0, 738.0, 0.74, 2),
-     (316.92, 6350.0, 738.0, 0.74, 2),
-     (317.42, 6350.0, 1859.5, 0.75, -3),
-     (336.60, 6350.0, 1859.5, 0.75, -3),
-     (337.10, 1640, 932, 1.50, 2),
-     (341.58, 6350.0, 3063.0, 0.66, 3),
-     (354.73, 6350.0, 3063.0, 0.66, 3),
-     (355.23, 6350.0, 4239.5, 0.78, -2),
-     (365.73, 6350.0, 4239.5, 0.78, -2),
-     (366.23, 6350.0, 5021.0, 0.95, -2),
-     (374.75, 6350.0, 5021.0, 0.95, 2),
-     (381.44, 6350.0, 5021.0, 0.95, 2),
-     (381.94, 7100.0, 733.5, 0.75, -3),
-     (392.95, 7100.0, 733.5, 0.75, -3),
-     (393.45, 7100.0, 1937.0, 0.66, 3),
-     (405.08, 7100.0, 1937.0, 0.66, 3),
-     (405.58, 7100.0, 3265.0, 0.63, -2),
-     (424.43, 7100.0, 3265.0, 0.63, -2),
-     (424.93, 7100.0, 4535.5, 0.71, 2),
-     (437.75, 7100.0, 4535.5, 0.71, 2),
-     (438.25, 7100.0, 5373.0, 0.95, -3),
-     (450.98, 7100.0, 5373.0, 0.95, -3),
-     (451.48, 7850.0, 762.5, 0.71, 3),
-     (467.33, 7850.0, 762.5, 0.71, 3),
-     (467.83, 7850.0, 1891.0, 0.76, -2),
-     (484.23, 7850.0, 1891.0, 0.76, -2),
-     (484.73, 7850.0, 3358.5, 0.55, -2),
-     (484.81, 7850.0, 3358.5, 0.55, 2),
-     (495.14, 7850.0, 3358.5, 0.58, 2),
-     (518.45, 7850.0, 3358.5, 0.58, 2),
-     (518.95, 7850.0, 4865.5, 0.72, -3),
-     (538.50, 7850.0, 4865.5, 0.72, -3),
-     (539.00, 8600.0, 904.0, 0.60, 3),
-     (558.91, 8600.0, 904.0, 0.60, 3),
-     (559.41, 8600.0, 2191.5, 0.75, -2),
-     (575.96, 8600.0, 2191.5, 0.75, -2),
-     (576.46, 8600.0, 3307.5, 0.75, 2),
-     (584.73, 8600.0, 3307.5, 0.75, 2),
-     (585.23, 8600.0, 4478.0, 0.69, -3),
-     (601.69, 8600.0, 4478.0, 0.69, -3),
-     (602.19, 8600.0, 5341.0, 0.95, 3),
-     (607.58, 8600.0, 5341.0, 0.95, 3),
-     (608.08, 9350.0, 425.0, 0.95, -2),
-     (610.69, 9350.0, 425.0, 0.95, -2),
-     (611.19, 10100.0, 1282.5, 0.44, 2),
-     (634.55, 5350, 3000, 0.18, 0),
-     (643.12, 5350, 3000, 0.18, 0),
-     (648.12, 5350, 3000, 0.18, 0),
-    ]
+     (0.00, 2600.0, 733.5, 0.7500, -2),
+     (0.28, 2600.0, 733.5, 0.7500, -2),
+     (8.81, 2600.0, 733.5, 0.8268, -2),
+     (9.31, 2600.0, 1907.0, 0.6900, 2),
+     (30.97, 2600.0, 1907.0, 0.8625, 2),
+     (31.47, 2600.0, 3080.5, 0.7500, -3),
+     (41.20, 2600.0, 3080.5, 0.8376, -3),
+     (41.70, 2600.0, 4197.5, 0.7500, 3),
+     (51.49, 2600.0, 4197.5, 0.8381, 3),
+     (51.99, 2600.0, 5093.5, 0.9500, -2),
+     (65.10, 2600.0, 5093.5, 1.0995, -2),
+     (65.60, 3350.0, 724.0, 0.7600, 2),
+     (80.30, 3350.0, 724.0, 0.8941, 2),
+     (80.80, 3350.0, 1852.5, 0.7200, -3),
+     (88.33, 3350.0, 1852.5, 0.7700, -3),
+     (98.57, 3350.0, 1852.5, 0.8646, -3),
+     (99.07, 3350.0, 2933.0, 0.8100, 3),
+     (107.38, 3350.0, 2933.0, 0.8600, 3),
+     (118.03, 3350.0, 2933.0, 0.9699, 3),
+     (118.53, 3350.0, 3956.0, 0.7900, -2),
+     (125.02, 3350.0, 3956.0, 0.8515, -2),
+     (125.52, 3350.0, 4957.0, 0.8400, 2),
+     (132.45, 3350.0, 4957.0, 0.9099, 2),
+     (132.95, 4100.0, 447.0, 0.9500, -3),
+     (138.07, 4100.0, 447.0, 1.0084, -3),
+     (138.57, 4100.0, 1299.5, 0.7200, -2),
+     (139.87, 4100.0, 1299.5, 0.7200, 3),
+     (153.70, 4100.0, 1299.5, 0.8395, 3),
+     (154.20, 4100.0, 2402.0, 0.7900, -2),
+     (161.35, 4100.0, 2402.0, 0.8578, -2),
+     (161.85, 4100.0, 3481.5, 0.7500, 2),
+     (170.98, 4100.0, 3481.5, 0.8322, 2),
+     (171.48, 4100.0, 4561.0, 0.7900, -3),
+     (181.24, 4100.0, 4561.0, 0.8825, -3),
+     (181.74, 4850.0, 820.0, 0.6600, 3),
+     (189.84, 4850.0, 820.0, 0.7242, 3),
+     (190.34, 4850.0, 2184.0, 0.6000, -2),
+     (203.59, 4850.0, 2184.0, 0.6954, -2),
+     (204.09, 4850.0, 3461.5, 0.7500, 2),
+     (216.43, 4850.0, 3461.5, 0.8611, 2),
+     (216.93, 4850.0, 4619.5, 0.7000, -3),
+     (229.77, 4850.0, 4619.5, 0.8079, -3),
+     (230.27, 4850.0, 5510.0, 0.9500, 3),
+     (234.98, 4850.0, 5510.0, 0.9500, 3),
+     (235.48, 5600.0, 779.5, 0.7000, -2),
+     (248.64, 5600.0, 779.5, 0.8105, -2),
+     (249.14, 5600.0, 1863.0, 0.8400, 2),
+     (263.38, 5600.0, 1863.0, 0.9835, 2),
+     (263.88, 5600.0, 3182.0, 0.5500, -2),
+     (264.17, 5600.0, 3182.0, 0.5500, -3),
+     (270.15, 5600.0, 3182.0, 0.5895, -3),
+     (270.65, 5600.0, 4616.5, 0.7100, 3),
+     (282.34, 5600.0, 4616.5, 0.8096, 3),
+     (282.84, 5600.0, 5461.0, 0.9500, -2),
+     (295.37, 5600.0, 5461.0, 1.0928, -2),
+     (295.87, 6350.0, 738.0, 0.7400, 2),
+     (316.92, 6350.0, 738.0, 0.9250, 2),
+     (317.42, 6350.0, 1859.5, 0.7500, -3),
+     (336.60, 6350.0, 1859.5, 0.9226, -3),
+     (337.10, 1640.0, 932.0, 1.5000, 2),
+     (341.58, 6350.0, 3063.0, 0.6600, 3),
+     (354.73, 6350.0, 3063.0, 0.7641, 3),
+     (355.23, 6350.0, 4239.5, 0.7800, -2),
+     (365.73, 6350.0, 4239.5, 0.8783, -2),
+     (366.23, 6350.0, 5021.0, 0.9500, -2),
+     (374.75, 6350.0, 5021.0, 0.9500, 2),
+     (381.44, 6350.0, 5021.0, 1.0263, 2),
+     (381.94, 7100.0, 733.5, 0.7500, -3),
+     (392.95, 7100.0, 733.5, 0.8491, -3),
+     (393.45, 7100.0, 1937.0, 0.6600, 3),
+     (405.08, 7100.0, 1937.0, 0.7521, 3),
+     (405.58, 7100.0, 3265.0, 0.6300, -2),
+     (424.43, 7100.0, 3265.0, 0.7725, -2),
+     (424.93, 7100.0, 4535.5, 0.7100, 2),
+     (437.75, 7100.0, 4535.5, 0.8192, 2),
+     (438.25, 7100.0, 5373.0, 0.9500, -3),
+     (450.98, 7100.0, 5373.0, 1.0951, -3),
+     (451.48, 7850.0, 762.5, 0.7100, 3),
+     (467.33, 7850.0, 762.5, 0.8450, 3),
+     (467.83, 7850.0, 1891.0, 0.7600, -2),
+     (484.23, 7850.0, 1891.0, 0.9096, -2),
+     (484.73, 7850.0, 3358.5, 0.5500, -2),
+     (484.81, 7850.0, 3358.5, 0.5500, 2),
+     (495.14, 7850.0, 3358.5, 0.5800, 2),
+     (518.45, 7850.0, 3358.5, 0.7250, 2),
+     (518.95, 7850.0, 4865.5, 0.7200, -3),
+     (538.50, 7850.0, 4865.5, 0.8889, -3),
+     (539.00, 8600.0, 904.0, 0.6000, 3),
+     (558.91, 8600.0, 904.0, 0.7434, 3),
+     (559.41, 8600.0, 2191.5, 0.7500, -2),
+     (575.96, 8600.0, 2191.5, 0.8990, -2),
+     (576.46, 8600.0, 3307.5, 0.7500, 2),
+     (584.73, 8600.0, 3307.5, 0.8244, 2),
+     (585.23, 8600.0, 4478.0, 0.6900, -3),
+     (601.69, 8600.0, 4478.0, 0.8263, -3),
+     (602.19, 8600.0, 5341.0, 0.9500, 3),
+     (607.58, 8600.0, 5341.0, 1.0114, 3),
+     (608.08, 9350.0, 425.0, 0.9500, -2),
+     (610.69, 9350.0, 425.0, 0.9500, -2),
+     (611.19, 10100.0, 1282.5, 0.4400, 2),
+     (634.55, 5350.0, 3000.0, 0.1800, 0),
+     (643.12, 5350.0, 3000.0, 0.1985, 0),
+     (648.12, 5350.0, 3000.0, 0.1800, 0),
+]
 def cam(t):
     for i in range(len(K)-1):
         a, b = K[i], K[i+1]
@@ -343,7 +376,7 @@ def cam(t):
 TAGS = [
         ((2980, 483.5), 'JACK MA', 0.28, (190, 250)),
         ((2600, 1599.5), 'HANGZHOU', 9.31, (-350, 250)),
-        ((2600, 2214.5), 'MA YUN', 20.41, (190, 250)),
+        ((2600, 2214.5), 'MA YUN', 20.41, (190, 230)),
         ((2600, 3330.5), 'HARVARD', 32.84, (-350, 250)),
         ((2600, 3947.5), 'KFC', 41.70, (190, 250)),
         ((3730, 474.0), 'UNITED STATES', 65.60, (-350, 250)),
@@ -364,7 +397,7 @@ TAGS = [
         ((6350, 3989.5), 'DEAD IN A DAY', 355.23, (190, 250)),
         ((7100, 483.5), 'BEIJING', 381.94, (-350, 250)),
         ((7100, 2910.5), 'HAINAN', 405.58, (190, 250)),
-        ((7480, 3593.5), 'DECEMBER 2020', 417.60, (-350, 250)),
+        ((7480, 3593.5), 'DECEMBER 2020', 417.60, (-350, 220)),
         ((7100, 4785.5), 'RURAL CHINA', 434.50, (190, 250)),
         ((7850, 512.5), 'THE RETURN', 451.48, (-350, 250)),
         ((7850, 2827.0), 'THE CRACKDOWN', 484.81, (190, 250)),
@@ -378,7 +411,95 @@ TAGS = [
        ]
 # lines: A, B, t0, dur, kind (red strings, draw A->B) — none in this film;
 # the one drawn connection is the Mitre -> Goulston ROUTE below.
-LINES = []
+# ROPE GRAPH (v3, user rule 2026-11-29): the board is a police investigation
+# board — every photo is connected by red rope to the photos it relates to.
+# Nodes = 54 photo cards; edges = 81 ropes (44 vertical in-column + 37
+# near-level cross-column). Pins sit on photo EDGES, never through a face.
+# A rope draws when the LATER of its two photos lands (t0 = max t0).
+# Loops: every grid cell is a loop; the web is one connected component.
+# Generated by jackma-v2-fix/gen_ropes.py — do not hand-edit; re-run it.
+# (A, B, t0, dur, kind). Kinds: v = vertical, h = horizontal, h2 = extended.
+LINES = [
+    ((2600.0, 730.8), (2600.0, 1352.9), 9.31, 1.0, "v"),  # jack_ma_2018 -> hangzhou
+    ((2600.0, 1846.1), (2600.0, 1967.2), 20.41, 1.0, "v"),  # hangzhou -> hangzhou_qiantang
+    ((2600.0, 2461.8), (2600.0, 3083.2), 32.84, 1.0, "v"),  # hangzhou_qiantang -> harvard_yard
+    ((2600.0, 3577.8), (2600.0, 3700.2), 41.7, 1.0, "v"),  # harvard_yard -> kfc_hangzhou
+    ((2600.0, 4194.8), (2600.0, 4817.0), 51.99, 1.0, "v"),  # kfc_hangzhou -> jack_ma_2007
+    ((3350.0, 712.0), (3350.0, 1347.8), 80.8, 1.0, "v"),  # jack_ma_2008 -> hangzhou_lingyin
+    ((3350.0, 1813.2), (3350.0, 1948.9), 95.86, 1.0, "v"),  # hangzhou_lingyin -> alibaba_binjiang
+    ((3350.0, 2371.1), (3350.0, 2493.1), 99.07, 1.0, "v"),  # alibaba_binjiang -> alibaba_hq
+    ((3350.0, 2828.9), (3350.0, 2914.7), 115.7, 1.0, "v"),  # alibaba_hq -> alibaba_binjiang2021
+    ((3350.0, 3409.3), (3350.0, 3994.9), 120.4, 1.0, "v"),  # alibaba_binjiang2021 -> taobao_city
+    ((3350.0, 4417.1), (3350.0, 4430.5), 125.52, 1.0, "v"),  # taobao_city -> alibaba_shenzhen
+    ((4100.0, 723.5), (4100.0, 743.7), 139.87, 1.0, "v"),  # alibaba_chaoyang -> alibaba_xixi4
+    ((4100.0, 1238.3), (4100.0, 1324.2), 145.74, 1.0, "v"),  # alibaba_xixi4 -> shanghai_skyline
+    ((4100.0, 1818.8), (4100.0, 2375.5), 157.74, 1.0, "v"),  # shanghai_skyline -> alibaba_chaoyang_b
+    ((4100.0, 2928.5), (4100.0, 3484.2), 167.12, 1.0, "v"),  # alibaba_chaoyang_b -> hangzhou_brokenbridge
+    ((4100.0, 3978.8), (4100.0, 4100.1), 171.48, 1.0, "v"),  # hangzhou_brokenbridge -> alibaba_taiwan
+    ((4850.0, 904.1), (4850.0, 1525.9), 190.34, 1.0, "v"),  # shanghai_towers -> nyse
+    ((4850.0, 2123.1), (4850.0, 2291.1), 200.91, 1.0, "v"),  # nyse -> nyse_floor
+    ((4850.0, 2795.9), (4850.0, 3435.0), 211.89, 1.0, "v"),  # nyse_floor -> sh_lujiazui_night
+    ((4850.0, 3988.0), (4850.0, 4139.5), 216.93, 1.0, "v"),  # sh_lujiazui_night -> sh_pudong_pano
+    ((4850.0, 4517.5), (4850.0, 4698.0), 220.07, 1.0, "v"),  # sh_pudong_pano -> jack_ma_2017
+    ((4850.0, 5158.0), (4850.0, 5299.1), 230.27, 1.0, "v"),  # jack_ma_2017 -> ma_am2018_a
+    ((5600.0, 1323.2), (5600.0, 1365.7), 249.14, 1.0, "v"),  # jack_ma_davos2018 -> alibaba_beijing_hq
+    ((5600.0, 1860.3), (5600.0, 2402.8), 264.17, 1.0, "v"),  # alibaba_beijing_hq -> pudong_bund
+    ((5600.0, 2844.2), (5600.0, 2966.2), 266.02, 1.0, "v"),  # pudong_bund -> hong_kong_exchange
+    ((5600.0, 3460.8), (5600.0, 4058.2), 270.65, 1.0, "v"),  # hong_kong_exchange -> sh_bluehour_swfc
+    ((5600.0, 4548.9), (5600.0, 4621.5), 279.19, 1.0, "v"),  # sh_bluehour_swfc -> sh_bund_night23
+    ((6350.0, 1211.0), (6350.0, 1862.2), 324.96, 1.0, "v"),  # sh_bund_night26 -> great_hall
+    ((6350.0, 2356.8), (6350.0, 3029.0), 344.24, 1.0, "v"),  # great_hall -> sh_pearl_mottl
+    ((6350.0, 3597.0), (6350.0, 3713.0), 355.23, 1.0, "v"),  # sh_pearl_mottl -> sh_nanjing_rd
+    ((7100.0, 730.8), (7100.0, 1352.7), 393.45, 1.0, "v"),  # beijing_tiananmen02 -> sh_swfc_2024
+    ((7100.0, 2021.3), (7100.0, 2643.2), 405.58, 1.0, "v"),  # sh_swfc_2024 -> hainan
+    ((7100.0, 3177.8), (7100.0, 3422.0), 417.6, 1.0, "v"),  # hainan -> ma_press2007
+    ((7100.0, 3765.0), (7100.0, 4509.0), 434.5, 1.0, "v"),  # ma_press2007 -> rural_school
+    ((7850.0, 788.3), (7850.0, 1430.1), 467.83, 1.0, "v"),  # rural_guangxi -> ma_am2018_b
+    ((7850.0, 1851.9), (7850.0, 2573.0), 484.81, 1.0, "v"),  # ma_am2018_b -> sh_pearl_ermell
+    ((7850.0, 3081.0), (7850.0, 3255.9), 499.67, 1.0, "v"),  # sh_pearl_ermell -> sh_yugarden
+    ((7850.0, 3751.1), (7850.0, 4346.2), 518.95, 1.0, "v"),  # sh_yugarden -> sh_lujiazui_2017
+    ((7850.0, 4840.8), (7850.0, 4930.4), 523.09, 1.0, "v"),  # sh_lujiazui_2017 -> alibaba_xiongan
+    ((8600.0, 1180.5), (8600.0, 1694.2), 559.41, 1.0, "v"),  # alibaba_chaoyang_street -> sh_bund_night25
+    ((8600.0, 2188.8), (8600.0, 3310.2), 577.65, 1.3, "v"),  # sh_bund_night25 -> hangzhou_qianjiang
+    ((8600.0, 3804.8), (8600.0, 4426.0), 599.14, 1.0, "v"),  # hangzhou_qianjiang -> xi_jinping_2024
+    ((10100.0, 992.0), (10100.0, 1909.2), 625.95, 1.3, "v"),  # ma_tianjin2008 -> ma_tianjin2008b
+    ((10100.0, 2272.8), (10100.0, 2951.2), 647.59, 1.0, "v"),  # ma_tianjin2008b -> jack_ma_stgallen
+    ((2964.0, 483.5), (3126.0, 474.0), 65.6, 1.0, "h"),  # jack_ma_2018 -> jack_ma_2008
+    ((2964.0, 1599.5), (2986.0, 1580.5), 80.8, 1.0, "h"),  # hangzhou -> hangzhou_lingyin
+    ((2964.0, 2214.5), (2986.0, 2160.0), 95.86, 1.0, "h"),  # hangzhou_qiantang -> alibaba_binjiang
+    ((2964.0, 3330.5), (2986.0, 3162.0), 115.7, 1.0, "h"),  # harvard_yard -> alibaba_binjiang2021
+    ((2964.0, 3947.5), (2986.0, 4206.0), 120.4, 1.0, "h"),  # kfc_hangzhou -> taobao_city
+    ((3574.0, 474.0), (3736.0, 447.0), 132.95, 1.0, "h"),  # jack_ma_2008 -> alibaba_chaoyang
+    ((3714.0, 1580.5), (3736.0, 1571.5), 145.74, 1.0, "h"),  # hangzhou_lingyin -> shanghai_skyline
+    ((3714.0, 2661.0), (3736.0, 2652.0), 157.74, 1.0, "h"),  # alibaba_hq -> alibaba_chaoyang_b
+    ((3714.0, 4206.0), (3736.0, 4311.0), 171.48, 1.0, "h"),  # taobao_city -> alibaba_taiwan
+    ((4464.0, 447.0), (4656.0, 570.0), 181.74, 1.0, "h"),  # alibaba_chaoyang -> shanghai_towers
+    ((4464.0, 1571.5), (4646.0, 1824.5), 190.34, 1.0, "h"),  # shanghai_skyline -> nyse
+    ((4464.0, 2652.0), (4646.0, 2543.5), 200.91, 1.0, "h"),  # alibaba_chaoyang_b -> nyse_floor
+    ((4464.0, 3731.5), (4486.0, 3711.5), 211.89, 1.0, "h"),  # hangzhou_brokenbridge -> sh_lujiazui_night
+    ((4464.0, 4311.0), (4486.0, 4328.5), 216.93, 1.0, "h"),  # alibaba_taiwan -> sh_pudong_pano
+    ((5054.0, 1824.5), (5236.0, 1613.0), 249.14, 1.0, "h"),  # nyse -> alibaba_beijing_hq
+    ((5054.0, 2543.5), (5236.0, 2623.5), 264.17, 1.0, "h"),  # nyse_floor -> pudong_bund
+    ((5214.0, 4328.5), (5236.0, 4303.5), 270.65, 1.0, "h"),  # sh_pudong_pano -> sh_bluehour_swfc
+    ((5214.0, 4928.0), (5236.0, 4898.0), 279.19, 1.0, "h"),  # jack_ma_2017 -> sh_bund_night23
+    ((5824.0, 1029.5), (5986.0, 988.0), 309.16, 1.0, "h"),  # jack_ma_davos2018 -> sh_bund_night26
+    ((5964.0, 3213.5), (6156.0, 3313.0), 344.24, 1.0, "h"),  # hong_kong_exchange -> sh_pearl_mottl
+    ((6544.0, 3313.0), (6876.0, 3593.5), 417.6, 1.0, "h"),  # sh_pearl_mottl -> ma_press2007
+    ((7464.0, 483.5), (7486.0, 512.5), 451.48, 1.0, "h"),  # beijing_tiananmen02 -> rural_guangxi
+    ((7294.0, 1687.0), (7486.0, 1641.0), 467.83, 1.0, "h"),  # sh_swfc_2024 -> ma_am2018_b
+    ((7304.0, 2910.5), (7656.0, 2827.0), 484.81, 1.0, "h"),  # hainan -> sh_pearl_ermell
+    ((7324.0, 3593.5), (7486.0, 3503.5), 499.67, 1.0, "h"),  # ma_press2007 -> sh_yugarden
+    ((7464.0, 4785.5), (7486.0, 4593.5), 518.95, 1.0, "h"),  # rural_school -> sh_lujiazui_2017
+    ((8214.0, 3503.5), (8236.0, 3557.5), 577.65, 1.0, "h"),  # sh_yugarden -> hangzhou_qianjiang
+    ((8214.0, 4593.5), (8376.0, 4728.0), 599.14, 1.0, "h"),  # sh_lujiazui_2017 -> xi_jinping_2024
+    ((8964.0, 1941.5), (9876.0, 2091.0), 625.95, 1.3, "h"),  # sh_bund_night25 -> ma_tianjin2008b
+    ((2964.0, 5093.5), (2986.0, 4707.0), 125.52, 1.0, "h2"),  # jack_ma_2007 -> alibaba_shenzhen
+    ((4464.0, 991.0), (4656.0, 570.0), 181.74, 1.0, "h2"),  # alibaba_xixi4 -> shanghai_towers
+    ((6714.0, 2109.5), (6906.0, 1687.0), 393.45, 1.0, "h2"),  # great_hall -> sh_swfc_2024
+    ((6714.0, 3989.5), (6876.0, 3593.5), 417.6, 1.0, "h2"),  # sh_nanjing_rd -> ma_press2007
+    ((8214.0, 5174.0), (8376.0, 4728.0), 599.14, 1.0, "h2"),  # alibaba_xiongan -> xi_jinping_2024
+    ((8964.0, 904.0), (9736.0, 483.5), 612.75, 1.3, "h2"),  # alibaba_chaoyang_street -> ma_tianjin2008
+]
 # routes: (points, t0) — red dashed paths, drawn progressively after t0.
 # Drawn at 275.47, when the camera is ON the Ch1 map for the graffito
 # (proof fix: at 279.89 the camera had already left the map, so the
@@ -388,7 +509,46 @@ ROUTES = [([(1715, 1134), (1760, 1036), (1565, 730)], 337.10)]  # the Beijing ro
 # at 275.47 with the route, while the camera is on the map (proof fix).
 # The Dorset St circle was dropped: the camera never returns to the Ch1
 # map after L17, so it could never be seen.
-ELLS = [(BEIJING, 45, 30, 337.10, .5)]          # circle on the Beijing pin
+# red ovals (v3, gate l): one hand-drawn red oval per typewriter tag, centred
+# on the tag's photo (62% of the photo half-extents), drawn at the tag t0.
+# Together with the 81-rope web, every composition has visible red.
+# (centre, rx, ry, t0, dur). Generated by jackma-v2-fix/gen_ropes.py.
+ELLS = [(BEIJING, 45, 30, 337.10, .5),  # circle on the Beijing pin (kept from v2)
+    ((2600, 484), 226, 153, 0.28, 0.8),  # oval: JACK MA
+    ((2600, 1600), 226, 153, 9.31, 0.8),  # oval: HANGZHOU
+    ((2600, 2214), 226, 153, 20.41, 0.8),  # oval: MA YUN
+    ((2600, 3330), 226, 153, 32.84, 0.8),  # oval: HARVARD
+    ((2600, 3948), 226, 153, 41.7, 0.8),  # oval: KFC
+    ((3350, 474), 139, 148, 65.6, 0.8),  # oval: UNITED STATES
+    ((3350, 2661), 226, 104, 99.07, 0.8),  # oval: ALIBABA
+    ((3350, 4206), 226, 131, 120.4, 0.8),  # oval: OPEN SESAME
+    ((3350, 4707), 226, 171, 125.52, 0.8),  # oval: $25 MILLION
+    ((4100, 991), 226, 153, 139.87, 0.8),  # oval: TAOBAO
+    ((4100, 3732), 226, 153, 167.12, 0.8),  # oval: BEAT EBAY
+    ((4100, 4311), 226, 131, 171.48, 0.8),  # oval: ALIPAY
+    ((4850, 1824), 126, 185, 190.34, 0.8),  # oval: NEW YORK
+    ((5600, 1030), 139, 182, 236.3, 0.8),  # oval: STEP DOWN
+    ((5600, 2624), 226, 137, 264.17, 0.8),  # oval: SHANGHAI
+    ((5600, 3214), 226, 153, 266.02, 0.8),  # oval: HONG KONG
+    ((5600, 4898), 226, 171, 279.19, 0.8),  # oval: THE BUND
+    ((6350, 988), 226, 138, 309.16, 0.8),  # oval: PAWNSHOP
+    ((6350, 2110), 226, 153, 324.96, 0.8),  # oval: BEIJING
+    ((6350, 3313), 120, 176, 344.24, 0.8),  # oval: SUSPENDED
+    ((6350, 3990), 226, 171, 355.23, 0.8),  # oval: DEAD IN A DAY
+    ((7100, 484), 226, 153, 381.94, 0.8),  # oval: BEIJING
+    ((7100, 2910), 126, 166, 405.58, 0.8),  # oval: HAINAN
+    ((7100, 3594), 139, 106, 417.6, 0.8),  # oval: DECEMBER 2020
+    ((7100, 4786), 226, 171, 434.5, 0.8),  # oval: RURAL CHINA
+    ((7850, 512), 226, 171, 451.48, 0.8),  # oval: THE RETURN
+    ((7850, 2827), 120, 157, 484.81, 0.8),  # oval: THE CRACKDOWN
+    ((7850, 4594), 226, 153, 518.95, 0.8),  # oval: $2.8 BILLION FINE
+    ((8600, 904), 226, 171, 541.06, 0.8),  # oval: GAVE UP CONTROL
+    ((8600, 1942), 226, 153, 559.41, 0.8),  # oval: $984 MILLION
+    ((8600, 3558), 226, 153, 577.65, 0.8),  # oval: BACK IN HANGZHOU
+    ((8600, 4728), 139, 187, 599.14, 0.8),  # oval: XI JINPING
+    ((10100, 484), 226, 315, 612.75, 0.8),  # oval: THE SIGNAL
+    ((10100, 2091), 139, 113, 639.51, 0.8),  # oval: THE THESIS
+]
 # xmarks: endpoint-growing red X (centre, hw, hh, t0, dur). Centres/sizes are
 # measured off the paper cards' Courier Prime Bold text metrics with PIL.
 # Word-level X, never dashes. Exactly 2 in the whole film.
@@ -397,7 +557,8 @@ XMARKS = [((6933.1, 925.0), 107.1, 22.3, 389.28, .9),   # "DETAINED?" ("detained
 # underlines: red brush swipes under key numbers (p1, p2, t0, dur)
 UNDERLINES = [((4586.0, 1174.2), (4770.7, 1174.2), 187.21, .5),   # $25 BILLION (drawn at landing; word "twenty-five" 192.92)
               ((5336.0, 3679.5), (5573.4, 3679.5), 267.43, .5),   # $37 BILLION ("thirty-seven" 267.43)
-              ((7586.0, 3999.0), (7912.2, 3999.0), 511.61, .5)]   # $2.8 BILLION FINE ("two point eight" 511.61)
+              ((7586.0, 3999.0), (7912.2, 3999.0), 511.61, .5),   # $2.8 BILLION FINE ("two point eight" 511.61)
+              ((6836.0, 5279.0), (7160.0, 5279.0), 438.25, .5)]   # 20 JANUARY 2021 (v3, gate l: red in the 438.25 paper-led composition)
 # shadows: (world rect x0,y0,x1,y1, t0) — none in this film
 SHADOWS = []
 
@@ -546,8 +707,8 @@ def screen_overlays(img, t):
             out += (g*fl*120)[..., None] * np.array([40, 120, 230]) / 230
             pil = Image.fromarray(cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(pil, "RGBA")
             al = int(255*a)
-            y0 = 700 if low else 430
-            f2 = font(SERIF, 140 if low else 200)
+            y0 = 700 if low else 150
+            f2 = font(SERIF, 140 if low else 170)
             w2 = f2.getbbox(ys)[2]
             dy = int((1 - ss((t-yt0)/.6)) * 60)
             d.line([(W/2 - w2/2 - 120, y0 - 20), (W/2 - w2/2 - 40, y0 - 20)], fill=(200, 200, 190, al), width=3)
@@ -613,7 +774,7 @@ def build():
     add(make_paper([('RICHEST MAN IN CHINA', 36), ('TWENTY-ONE MINUTES', 36), ('THEN HE VANISHED', 32)], 600, 350), 2600, 1042.0, 2, 7.35)
     add(make_card(IMG["hangzhou"], 700), 2600, 1599.5, -2, 9.31)
     # ---- CH 4 ----
-    add(make_card(IMG["hangzhou"], 700), 2600, 2214.5, 2, 20.41)
+    add(make_card(IMG["hangzhou_qiantang"], 700), 2600, 2214.5, 2, 20.41)
     add(make_paper([('BORN MA YUN', 36), ('10 SEPTEMBER 1964', 32)], 600, 350), 2600, 2772.0, -2, 31.47)
     add(make_card(IMG["harvard_yard"], 700), 2600, 3330.5, -2, 32.84)
     add(make_card(IMG["kfc_hangzhou"], 700), 2600, 3947.5, 2, 41.70)
@@ -622,101 +783,101 @@ def build():
     # ---- CH 2 ----
     add(make_card(IMG["jack_ma_2008"], 420), 3350, 474.0, -2, 65.60)
     add(make_paper([('1995 · UNITED STATES', 36), ('THE INVESTOR WAS A CON MAN', 28)], 600, 350), 3350, 1023.0, 2, 76.98)
-    add(make_card(IMG["hangzhou"], 700), 3350, 1580.5, -2, 80.80)
+    add(make_card(IMG["hangzhou_lingyin"], 700), 3350, 1580.5, -2, 80.80)
     # ---- CH 4 ----
     add(make_card(IMG["alibaba_binjiang"], 700), 3350, 2160.0, 2, 95.86)
     add(make_card(IMG["alibaba_hq"], 700), 3350, 2661.0, -2, 99.07)
-    add(make_card(IMG["alibaba_binjiang"], 700), 3350, 3162.0, 2, 115.70)
+    add(make_card(IMG["alibaba_binjiang2021"], 700), 3350, 3162.0, 2, 115.70)
     add(make_paper([('ALIBABA', 40), ('OPEN SESAME', 32)], 550, 350), 3350, 3684.0, -2, 118.53)
     add(make_card(IMG["taobao_city"], 700), 3350, 4206.0, 2, 120.40)
-    add(make_card(IMG["alibaba_hq"], 700), 3350, 4707.0, -2, 125.52)
+    add(make_card(IMG["alibaba_shenzhen"], 700), 3350, 4707.0, -2, 125.52)
     add(make_paper([('$25 MILLION', 36), ('GOLDMAN · SOFTBANK', 32)], 600, 350), 3350, 5186.0, 2, 129.18)
     # ---- CH 2 ----
-    add(make_card(IMG["alibaba_binjiang"], 700), 4100, 447.0, 2, 132.95)
-    add(make_card(IMG["taobao_city"], 700), 4100, 991.0, -2, 139.87)
+    add(make_card(IMG["alibaba_chaoyang"], 700), 4100, 447.0, 2, 132.95)
+    add(make_card(IMG["alibaba_xixi4"], 700), 4100, 991.0, -2, 139.87)
     add(make_card(IMG["shanghai_skyline"], 700), 4100, 1571.5, 2, 145.74)
     # ---- CH 5 ----
     add(make_paper([('SHARK IN THE OCEAN', 36), ('CROCODILE IN THE YANGTZE', 28)], 600, 350), 4100, 2130.0, -2, 154.20)
-    add(make_card(IMG["taobao_city"], 700), 4100, 2652.0, 2, 157.74)
+    add(make_card(IMG["alibaba_chaoyang_b"], 700), 4100, 2652.0, 2, 157.74)
     add(make_paper([('TAOBAO PASSED EBAY', 36), ('EBAY SHUT ITS CHINA SITE · 2006', 28)], 600, 350), 4100, 3174.0, -2, 161.85)
-    add(make_card(IMG["hangzhou"], 700), 4100, 3731.5, 2, 167.12)
-    add(make_card(IMG["alibaba_binjiang"], 700), 4100, 4311.0, -2, 171.48)
+    add(make_card(IMG["hangzhou_brokenbridge"], 700), 4100, 3731.5, 2, 167.12)
+    add(make_card(IMG["alibaba_taiwan"], 700), 4100, 4311.0, -2, 171.48)
     add(make_paper([('ALIPAY', 40), ('MONEY IN THE MIDDLE', 32)], 550, 350), 4100, 4833.0, 2, 176.12)
     # ---- CH 2 ----
     add(make_card(IMG["shanghai_towers"], 360), 4850, 570.0, -2, 181.74)
     add(make_paper([('19 SEPTEMBER 2014', 36), ('$25 BILLION · LARGEST IPO', 28)], 600, 350), 4850, 1215.0, 2, 187.21)
     add(make_card(IMG["nyse"], 380), 4850, 1824.5, -2, 190.34)
     # ---- CH 5 ----
-    add(make_card(IMG["nyse"], 380), 4850, 2543.5, 2, 200.91)
+    add(make_card(IMG["nyse_floor"], 380), 4850, 2543.5, 2, 200.91)
     add(make_paper([('$867 MILLION', 36), ('SOLD THAT DAY', 32)], 600, 350), 4850, 3153.0, -2, 204.09)
-    add(make_card(IMG["shanghai_skyline"], 700), 4850, 3711.5, 2, 211.89)
-    add(make_card(IMG["shanghai_skyline"], 700), 4850, 4328.5, -2, 216.93)
+    add(make_card(IMG["sh_lujiazui_night"], 700), 4850, 3711.5, 2, 211.89)
+    add(make_card(IMG["sh_pudong_pano"], 700), 4850, 4328.5, -2, 216.93)
     add(make_card(IMG["jack_ma_2017"], 700), 4850, 4928.0, 2, 220.07)
-    add(make_card(IMG["jack_ma_2017"], 700), 4850, 5510.0, -2, 230.27)
+    add(make_card(IMG["ma_am2018_a"], 700), 4850, 5510.0, -2, 230.27)
     # ---- CH 2 ----
     add(make_paper([('STEP DOWN WITHIN A YEAR', 36), ('PHILANTHROPY', 36)], 600, 350), 5600, 425.0, 2, 235.48)
     add(make_card(IMG["jack_ma_davos2018"], 420), 5600, 1029.5, -2, 236.30)
-    add(make_card(IMG["alibaba_hq"], 700), 5600, 1613.0, 2, 249.14)
+    add(make_card(IMG["alibaba_beijing_hq"], 700), 5600, 1613.0, 2, 249.14)
     # ---- CH 5 ----
     add(make_paper([('ANT GROUP', 40), ('$315 BILLION', 32)], 550, 350), 5600, 2092.0, -2, 261.42)
     add(make_card(IMG["pudong_bund"], 700), 5600, 2623.5, 2, 264.17)
     add(make_card(IMG["hong_kong_exchange"], 700), 5600, 3213.5, -2, 266.02)
     add(make_paper([('$37 BILLION', 36), ('LARGEST IPO IN HISTORY', 28)], 600, 350), 5600, 3772.0, 2, 267.43)
-    add(make_card(IMG["pudong_bund"], 700), 5600, 4303.5, -2, 270.65)
-    add(make_card(IMG["shanghai_bund"], 700), 5600, 4898.0, 2, 279.19)
+    add(make_card(IMG["sh_bluehour_swfc"], 700), 5600, 4303.5, -2, 270.65)
+    add(make_card(IMG["sh_bund_night23"], 700), 5600, 4898.0, 2, 279.19)
     add(make_paper([('THE LISTING WAS DAYS AWAY', 32)], 600, 350), 5600, 5461.0, -2, 282.84)
     # ---- CH 2 ----
     add(make_paper([('GOVERNOR YI GANG', 36), ('IN THE AUDIENCE', 32)], 600, 350), 6350, 425.0, -2, 295.87)
-    add(make_card(IMG["shanghai_bund"], 700), 6350, 988.0, 2, 309.16)
+    add(make_card(IMG["sh_bund_night26"], 700), 6350, 988.0, 2, 309.16)
     add(make_paper([('PAWNSHOP MENTALITY', 36), ('ONLY LEND TO THE RICH', 28)], 600, 350), 6350, 1551.0, -2, 317.42)
     # ---- CH 5 ----
     add(make_card(IMG["great_hall"], 700), 6350, 2109.5, -2, 324.96)
     add(make_paper([('3 NOVEMBER', 36), ('IPO SUSPENDED', 32)], 600, 350), 6350, 2668.0, 2, 341.58)
-    add(make_card(IMG["shanghai_towers"], 360), 6350, 3313.0, -2, 344.24)
-    add(make_card(IMG["pudong_bund"], 700), 6350, 3989.5, 2, 355.23)
+    add(make_card(IMG["sh_pearl_mottl"], 360), 6350, 3313.0, -2, 344.24)
+    add(make_card(IMG["sh_nanjing_rd"], 700), 6350, 3989.5, 2, 355.23)
     add(make_paper([('LARGEST IPO IN HISTORY', 36), ('DEAD IN A DAY', 32)], 600, 350), 6350, 4521.0, -2, 359.43)
     add(make_paper([('ONCE EVERY THREE DAYS', 36), ('ONCE A WEEK', 36)], 600, 350), 6350, 5021.0, -2, 374.75)
     # ---- CH 2 ----
-    add(make_card(IMG["great_hall"], 700), 7100, 483.5, 2, 381.94)
+    add(make_card(IMG["beijing_tiananmen02"], 700), 7100, 483.5, 2, 381.94)
     add(make_paper([('DETAINED? HOUSE ARREST?', 36), ('RUMOURS FILLED THE GAP', 28)], 600, 350), 7100, 1042.0, -2, 387.65)
-    add(make_card(IMG["shanghai_towers"], 360), 7100, 1687.0, 2, 393.45)
+    add(make_card(IMG["sh_swfc_2024"], 360), 7100, 1687.0, 2, 393.45)
     # ---- CH 5 ----
     add(make_paper([('NO RELIABLE SOURCE', 36), ('CONFIRMED DETENTION', 32)], 600, 350), 7100, 2332.0, 2, 398.62)
     add(make_card(IMG["hainan"], 380), 7100, 2910.5, -2, 405.58)
-    add(make_card(IMG["jack_ma_davos2018"], 420), 7100, 3593.5, 2, 417.60)
+    add(make_card(IMG["ma_press2007"], 420), 7100, 3593.5, 2, 417.60)
     add(make_paper([('$859 BILLION TO $586 BILLION', 32)], 600, 350), 7100, 4198.0, -2, 424.93)
     add(make_card(IMG["rural_school"], 700), 7100, 4785.5, 2, 434.50)
     add(make_paper([('20 JANUARY 2021', 36), ('FIFTY-SECOND VIDEO', 32)], 600, 350), 7100, 5373.0, -2, 438.25)
     # ---- CH 2 ----
-    add(make_card(IMG["rural_school"], 700), 7850, 512.5, -2, 451.48)
+    add(make_card(IMG["rural_guangxi"], 700), 7850, 512.5, -2, 451.48)
     add(make_paper([('SHARES +7% THAT DAY', 36)], 550, 350), 7850, 1100.0, 2, 464.91)
-    add(make_card(IMG["jack_ma_2017"], 700), 7850, 1641.0, 2, 467.83)
+    add(make_card(IMG["ma_am2018_b"], 700), 7850, 1641.0, 2, 467.83)
     # ---- CH 5 ----
     add(make_paper([('NO INTERVIEWS', 36), ('NO CONFERENCES', 32)], 600, 350), 7850, 2182.0, -2, 475.31)
-    add(make_card(IMG["shanghai_towers"], 360), 7850, 2827.0, 2, 484.81)
-    add(make_card(IMG["pudong_bund"], 700), 7850, 3503.5, -2, 499.67)
+    add(make_card(IMG["sh_pearl_ermell"], 360), 7850, 2827.0, 2, 484.81)
+    add(make_card(IMG["sh_yugarden"], 700), 7850, 3503.5, -2, 499.67)
     add(make_paper([('10 APRIL 2021', 36), ('$2.8 BILLION FINE', 32)], 600, 350), 7850, 4035.0, -2, 505.48)
-    add(make_card(IMG["shanghai_skyline"], 700), 7850, 4593.5, 2, 518.95)
-    add(make_card(IMG["alibaba_binjiang"], 700), 7850, 5174.0, -2, 523.09)
+    add(make_card(IMG["sh_lujiazui_2017"], 700), 7850, 4593.5, 2, 518.95)
+    add(make_card(IMG["alibaba_xiongan"], 700), 7850, 5174.0, -2, 523.09)
     # ---- CH 2 ----
     add(make_paper([('FINANCIAL HOLDING COMPANY', 32), ('STRICTER RULES', 32)], 600, 350), 8600, 425.0, 2, 539.00)
-    add(make_card(IMG["alibaba_hq"], 700), 8600, 904.0, 2, 541.06)
+    add(make_card(IMG["alibaba_chaoyang_street"], 700), 8600, 904.0, 2, 541.06)
     add(make_paper([('53% TO 6%', 36), ('VOTING POWER', 32)], 550, 350), 8600, 1383.0, -2, 548.06)
-    add(make_card(IMG["shanghai_skyline"], 700), 8600, 1941.5, -2, 559.41)
+    add(make_card(IMG["sh_bund_night25"], 700), 8600, 1941.5, -2, 559.41)
     # ---- CH 5 ----
     add(make_paper([('7 JULY 2023', 36), ('$984 MILLION FINE', 32)], 600, 350), 8600, 2500.0, 2, 564.03)
     add(make_paper([('NEVER LISTED AT ALL', 36)], 550, 350), 8600, 3000.0, -2, 576.46)
-    add(make_card(IMG["hangzhou"], 700), 8600, 3557.5, 2, 577.65)
+    add(make_card(IMG["hangzhou_qianjiang"], 700), 8600, 3557.5, 2, 577.65)
     add(make_paper([('MARCH 2023', 36), ('BACK IN HANGZHOU', 32)], 600, 350), 8600, 4115.0, -2, 585.23)
     add(make_card(IMG["xi_jinping_2024"], 420), 8600, 4728.0, 2, 599.14)
     add(make_paper([('17 FEBRUARY 2025', 36), ('XI JINPING', 36)], 600, 350), 8600, 5341.0, -2, 602.19)
     # ---- CH 2 ----
     add(make_paper([("HE SHOOK THE PRESIDENT'S HAND", 32)], 600, 350), 9350, 425.0, 2, 608.08)
-    add(make_card(IMG["jack_ma_2018"], 700), 10100, 483.5, -2, 612.75)
-    add(make_paper([('SHARES +6% · +50% IN A MONTH', 32)], 600, 350), 10100, 1042.0, 2, 614.26)
+    add(make_card(IMG["ma_tianjin2008"], 700), 10100, 483.5, -2, 612.75)
+    add(make_paper([('SHARES +6% · +50% IN A MONTH', 32)], 600, 350), 10100, 1175.0, 2, 614.26)
     add(make_paper([('NOTHING WAS GIVEN BACK', 36)], 550, 350), 10100, 1542.0, -2, 625.21)
     # ---- CH 5 ----
-    add(make_card(IMG["jack_ma_2008"], 420), 10100, 2091.0, 2, 625.95)
+    add(make_card(IMG["ma_tianjin2008b"], 420), 10100, 2091.0, 2, 625.95)
     add(make_paper([('YOU ARE ALLOWED TO GET RICH', 32), ('BUT NOT TO FORGET', 32)], 600, 350), 10100, 2640.0, -2, 639.51)
     add(make_card(IMG["jack_ma_stgallen"], 700), 10100, 3198.5, 2, 647.59)
     # no KILLED stamps in this film (no one was killed — the story is a

@@ -10,8 +10,10 @@ name: Join Kaz film + captions (Jack Ma v2)
 #
 # Frame budget: 19,444 frames = 648.12 s at 30 fps (narration only).
 # Board chunks are silent; voice comes only from voice/voice.wav here,
-# with explicit -map 0:v:0 -map 1:a:0. Join drops any stray audio from
-# the parts (-an on the concat).
+# mixed with the synthesized SFX bed (typewriter clicks under every typing
+# tag, soft draw sound per rope, soft whoosh per year card — SFX only, no
+# music bed; voice stays the lead), with explicit -map 0:v:0 -map 1:a:0.
+# Join drops any stray audio from the parts (-an on the concat).
 
 on:
   workflow_dispatch:
@@ -103,9 +105,29 @@ jobs:
           echo "spliced master frames: $FRAMES (expected 19444)"
           test "$FRAMES" = "19444"
 
+      - name: Generate SFX bed (gate k)
+        run: |
+          python3 projects/jackma-doc-v2/gen_cues.py projects/jackma-doc-v2
+          python3 projects/jackma-doc-v2/sfx_bed.py projects/jackma-doc-v2/cues.json sfx.wav
+          ffprobe -v error -show_entries format=duration -of csv=p=0 sfx.wav
+          # SFX must be detectable at action times and silent elsewhere
+          # (-ss BEFORE -i: input seeking is the reliable form here)
+          TV=$(ffmpeg -ss 9.31 -i sfx.wav -t 3 -af volumedetect -f null - 2>&1 | grep mean_volume | awk '{print $2}')
+          SV=$(ffmpeg -ss 40.0 -i sfx.wav -t 1.5 -af volumedetect -f null - 2>&1 | grep mean_volume | awk '{print $2}')
+          echo "sfx typing-window (9.31-12.31) mean: $TV dB; silent-window (40.0-41.5) mean: $SV dB"
+          echo "$TV" | awk '{if ($1 > -50) exit 0; else exit 1}' || (echo "SFX MISSING in typing window" && exit 1)
+          echo "$SV" | awk '{if ($1 < -70) exit 0; else exit 1}' || (echo "SFX NOT SILENT in silent window" && exit 1)
+
+      - name: Mix voice + SFX bed
+        run: |
+          ffmpeg -y -i projects/jackma-doc-v2/voice/voice.wav -i sfx.wav \
+            -filter_complex "[0:a][1:a]amix=inputs=2:duration=first:dropout_transition=0:normalize=0" \
+            -c:a pcm_s16le mixed-voice.wav
+          ffprobe -v error -show_entries format=duration -of csv=p=0 mixed-voice.wav
+
       - name: Burn captions + mux voice (CRF-30 final)
         run: |
-          ffmpeg -y -i spliced-master.mp4 -i projects/jackma-doc-v2/voice/voice.wav \
+          ffmpeg -y -i spliced-master.mp4 -i mixed-voice.wav \
             -vf "ass=projects/jackma-doc-v2/jack-ma-captions.ass" \
             -map 0:v:0 -map 1:a:0 -filter:a "loudnorm=I=-15:TP=-1.5:LRA=11" \
             -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \

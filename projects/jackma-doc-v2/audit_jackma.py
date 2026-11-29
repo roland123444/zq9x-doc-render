@@ -11,8 +11,8 @@ Checks:
  3. Constants DUR/REVEAL_T/TITLE_T; warning/disclaimer times + exact texts
  4. Chapter cards at L01/L09/L14/L23/L31 film starts
  5. K strictly increasing in [0, DUR], count 103
- 6. Counts: 91 cards (54 photos / 37 papers), 34 tags, 0 strings, 1 route,
-    1 circle, 2 X, 3 underlines, 5 chapter cards, 0 stamps
+ 6. Counts: 91 cards (54 photos / 37 papers), 34 tags, 79 ropes, 1 route,
+    35 ovals (34 tag ovals + Beijing pin), 2 X, 4 underlines, 5 chapter cards, 0 stamps
  7. Every tag/card/route/ellipse/underline/stamp t0 is a word start (±0.05 s)
  8. Every line L01-L40 has >=1 card
  9. Longest card/tag/mark gap < 20 s
@@ -40,13 +40,20 @@ Checks:
 27. Photo-led time >= 70% by the camera-time measure (photo vs paper area)
 28. Every place/person pictured (code part; pixels verified in proof frames)
 29. Typewriter tags 46px/10 chars/s + wide holds (code part; pixels in proof)
+30. No reused pictures (gate j): 54 photo cards = 54 unique images
+31. Rope graph (gate i): every photo has >=1 rope; one connected component;
+    every rope partly in frame while it draws; 79 ropes (44v + 35h)
+32. Red in every composition (gate l): each hold shows a rope, oval,
+    underline, X, route or live year card at its midpoint (code part)
+33. Felt motion (gate m): every hold >=5s moves (end key zoom/centre differs)
 """
+import ast, json, math, os, sys
 import ast, json, math, os, sys
 from PIL import Image, ImageFont
 
-PROJ = os.path.expanduser("~/workspace/long-form-videos/alexandria/gh-repo/projects/jackma-doc-v2")
+PROJ = os.path.dirname(os.path.abspath(__file__))
 JACKMA = os.path.expanduser("~/workspace/long-form-videos/jack-ma")
-FONT_DIR = os.path.expanduser("~/workspace/long-form-videos/alexandria/gh-repo/fonts")
+FONT_DIR = os.path.expanduser("~/workspace/github-render/doc-render/fonts")
 W, H, DUR = 1920, 1080, 648.12
 FAILS, WARNS = [], []
 
@@ -211,7 +218,9 @@ for k, v in img_map.items():
 if any("sources" in v for v in img_map.values()): fail("an IMG entry points into sources/")
 else: ok("sources/ never loaded by the engine (IMG paths are all assets/)")
 if any(cd["img"] == "gulfstream" for cd in cards if cd["kind"] == "make_card"): fail("gulfstream lives only in the VANISHED insert, never on the board")
-else: ok("gulfstream not on the board (insert-only); shanghai_bund is a board photo and the SPEECH insert image")
+else: ok("gulfstream not on the board (insert-only)")
+if any(cd["img"] == "shanghai_bund" for cd in cards if cd["kind"] == "make_card"): fail("shanghai_bund is SPEECH-insert-only in v3 (slot 31 was replaced), never on the board")
+else: ok("shanghai_bund not on the board (SPEECH-insert-only in v3)")
 
 # ================= 3. constants =================
 if DUR_V == 648.12: ok("DUR 648.12")
@@ -250,8 +259,8 @@ counts = {"cards": len(cards), "photos": len(photos), "papers": len(papers),
           "tags": len(TAGS), "strings": len(LINES), "routes": len(ROUTES),
           "circles": len(ELLS), "x": len(XMARKS), "underlines": len(UNDERLINES),
           "chapters": len(CHAPTER_CARDS), "stamps": len(stamps)}
-want = {"cards": 91, "photos": 54, "papers": 37, "tags": 34, "strings": 0,
-        "routes": 1, "circles": 1, "x": 2, "underlines": 3, "chapters": 5, "stamps": 0}
+want = {"cards": 91, "photos": 54, "papers": 37, "tags": 34, "strings": 79,
+        "routes": 1, "circles": 35, "x": 2, "underlines": 4, "chapters": 5, "stamps": 0}
 for k, v in want.items():
     if counts[k] == v: ok(f"{k} {v}")
     else: fail(f"{k} {counts[k]} (want {v})")
@@ -651,14 +660,14 @@ else:
 # (named in L21) — those moments show Ma / the Bund insert instead, with
 # the name on a paper card; that fallback is recorded here, not hidden.
 PLACES = [
-    ("Hangzhou", "hangzhou", 3), ("Harvard", "harvard_yard", 4),
+    ("Hangzhou", "hangzhou_qiantang", 3), ("Harvard", "harvard_yard", 4),
     ("KFC", "kfc_hangzhou", 4), ("United States", "jack_ma_2008", 6),
-    ("Alibaba HQ", "alibaba_hq", 8), ("Taobao", "taobao_city", 11),
+    ("Alibaba HQ", "alibaba_hq", 8), ("Taobao", "alibaba_xixi4", 11),
     ("NYSE", "nyse", 14), ("Shanghai", "pudong_bund", 19),
-    ("Hong Kong", "hong_kong_exchange", 19), ("The Bund", "shanghai_bund", 20),
+    ("Hong Kong", "hong_kong_exchange", 19), ("The Bund", "sh_bund_night23", 20),
     ("Beijing", "great_hall", 23), ("Hainan", "hainan", 28),
     ("rural school", "rural_school", 30), ("Xi Jinping", "xi_jinping_2024", 39),
-    ("Hangzhou school", "hangzhou", 38),
+    ("Hangzhou school", "hangzhou_qianjiang", 38),
 ]
 for _name, _img, _ln in PLACES:
     _s, _e = line_times[f"L{_ln:02d}"]
@@ -670,7 +679,7 @@ for _name, _img, _ln in PLACES:
         fail(f"not pictured: {_name} (want {_img} in L{_ln:02d})")
 # fallbacks (no verified portrait exists on Commons for these two people)
 _fallbacks = [
-    ("Daniel Zhang", 17, "jack_ma_2017"),   # L17: Ma's photo at the handover beat
+    ("Daniel Zhang", 17, "ma_am2018_a"),   # L17: Ma (Davos 2018) at the handover beat
     ("Governor Yi Gang", 21, None),         # L21: the SPEECH insert (Bund photo)
 ]
 for _name, _ln, _img in _fallbacks:
@@ -710,6 +719,148 @@ if _allk and len(_wide) / len(_allk) >= 0.8:
     ok(f"dressed board: {len(_wide)}/{len(_allk)} pre-reveal keys are wide holds (z<=1.05)")
 else:
     fail(f"only {len(_wide)}/{len(_allk)} pre-reveal keys are wide holds")
+
+
+# ================= 30. no reused pictures (gate j) =================
+# USER RULE (2026-11-29): the same photo must not repeat across the film.
+# 54 photo cards must use 54 unique images (insert-only images excluded).
+_photo_imgs = [cd["img"] for cd in photos]
+if len(set(_photo_imgs)) == len(_photo_imgs) == 54:
+    ok("no reused pictures: 54 photo cards = 54 unique images")
+else:
+    from collections import Counter as _C
+    _dup = {k: v for k, v in _C(_photo_imgs).items() if v > 1}
+    fail(f"reused pictures: {len(set(_photo_imgs))} unique over {len(_photo_imgs)} photo cards; repeats {_dup}")
+
+# ================= 31. rope graph (gate i) =================
+# USER RULE (2026-11-29): every photo connected by red rope to the photos it
+# relates to — a connected web, no picture alone. LINES entries are
+# (A, B, t0, du, kind); t0 = max(t0 of the two photos) so the rope draws
+# when the later photo lands. Pins sit on photo edges (gen_ropes.py).
+_photo_by_img = {cd["img"]: cd for cd in photos}
+def _rope_end_photo(p):
+    # the photo whose edge pin p sits on. Pins are computed with the card's
+    # 14-unit cream border included (gen_ropes.py), while the audit rects
+    # are the image rects, so the tolerance is 14 (border) + 2.
+    for cd in photos:
+        x0, y0, x1, y1 = cd["rect"]
+        if (abs(p[0] - x0) <= 16 or abs(p[0] - x1) <= 16) and y0 - 16 <= p[1] <= y1 + 16:
+            return cd["img"]
+        if (abs(p[1] - y0) <= 16 or abs(p[1] - y1) <= 16) and x0 - 16 <= p[0] <= x1 + 16:
+            return cd["img"]
+    return None
+_adj = {img: set() for img in _photo_by_img}
+_rope_mid_ok = True
+for _A, _B, _t0, _du, _kind in LINES:
+    _ia, _ib = _rope_end_photo(_A), _rope_end_photo(_B)
+    if _ia is None or _ib is None:
+        fail(f"rope {(_A, _B)} t0={_t0} pin not on a photo edge (A={_ia}, B={_ib})")
+        continue
+    _adj[_ia].add(_ib); _adj[_ib].add(_ia)
+    # visibility: ANY point of the rope segment in frame while it draws
+    # (the midpoint alone is too strict — the camera is usually centred on
+    # the later photo, so only the near end of an upward rope is in frame).
+    _vis = False
+    _t = _t0
+    while _t <= _t0 + _du + 1e-9:
+        _C = cam(_t)
+        for _f in (0.0, 0.25, 0.5, 0.75, 1.0):
+            _p = (_A[0] + (_B[0] - _A[0]) * _f, _A[1] + (_B[1] - _A[1]) * _f)
+            if in_frame(_p, _C):
+                _vis = True
+                break
+        if _vis:
+            break
+        _t += 0.1
+    if not _vis:
+        _rope_mid_ok = False
+        fail(f"rope {_ia} -> {_ib} t0={_t0} never in frame while drawing")
+_lonely = [img for img, nb in _adj.items() if not nb]
+if _lonely:
+    fail(f"photos with no rope: {_lonely}")
+else:
+    ok(f"rope coverage: every photo has >=1 rope ({len(LINES)} ropes)")
+_seen = set()
+_stack = [next(iter(_adj))]
+while _stack:
+    _n = _stack.pop()
+    if _n in _seen:
+        continue
+    _seen.add(_n)
+    _stack.extend(_adj[_n] - _seen)
+if len(_seen) == len(_adj):
+    ok(f"rope graph: one connected component ({len(_seen)} photos)")
+else:
+    fail(f"rope graph: {len(_seen)}/{len(_adj)} photos in the main component")
+if _rope_mid_ok:
+    ok("rope visibility: every rope partly in frame while it draws")
+
+# ================= 32. red in every composition (gate l) =================
+# USER RULE (2026-11-29): at least one red annotation per composition — a
+# rope, a red oval, an underline, an X, the route, or a live year card.
+# Checked at each hold midpoint (holds >= 2s, pre-reveal, no inserts).
+YEAR_CARDS_L = get("YEAR_CARDS")
+def _red_at(t):
+    C = cam(t)
+    for _A, _B, _t0, _du, _kind in LINES:
+        if _t0 <= t:
+            for _f in (0.0, 0.25, 0.5, 0.75, 1.0):
+                if in_frame((_A[0] + (_B[0] - _A[0]) * _f,
+                             _A[1] + (_B[1] - _A[1]) * _f), C):
+                    return True
+    for _c, _rx, _ry, _t0, _du in ELLS:
+        if _t0 <= t and in_frame(_c, C):
+            return True
+    for _p1, _p2, _t0, _du in UNDERLINES:
+        if _t0 <= t and (in_frame(_p1, C) or in_frame(_p2, C)):
+            return True
+    for (_cx, _cy), _hw, _hh, _t0, _du in XMARKS:
+        if _t0 <= t and in_frame((_cx, _cy), C):
+            return True
+    for _pts, _t0 in ROUTES:
+        if _t0 <= t and any(in_frame(p, C) for p in _pts):
+            return True
+    for _ys, _yt0 in YEAR_CARDS_L:
+        if _yt0 <= t < _yt0 + YEAR_DUR:
+            return True
+    return False
+_n32 = 0
+for _i in range(len(K) - 1):
+    _t0, _t1 = K[_i][0], K[_i + 1][0]
+    if _t0 >= REVEAL_T or _t1 - _t0 < 2.0:
+        continue
+    _mid = (_t0 + _t1) / 2
+    if (8874 / 30 <= _mid < 9226 / 30) or (10987 / 30 <= _mid < 11437 / 30):
+        continue
+    _n32 += 1
+    if not _red_at(_mid):
+        fail(f"composition {_t0:.2f}-{_t1:.2f} (mid {_mid:.2f}) shows no red annotation")
+if not [f for f in FAILS if "shows no red annotation" in f]:
+    ok(f"red in every composition: {_n32} holds checked")
+
+# ================= 33. felt motion (gate m) =================
+# USER RULE (2026-11-29): every hold must have motion the eye can feel.
+# A hold >= 5s whose end key is identical to its start key is frozen.
+# The push-in fix scales the end zoom by ~1.2%/s (cap 25%); the reveal
+# pull-out already moves. A hold passes if its end zoom differs by >= 5%
+# or its centre moved by >= 50 world units.
+_n33 = 0
+for _i in range(len(K) - 1):
+    _a, _b = K[_i], K[_i + 1]
+    _dur = _b[0] - _a[0]
+    if _dur < 5:
+        continue
+    _mid33 = (_a[0] + _b[0]) / 2
+    if (8874 / 30 <= _mid33 < 9226 / 30) or (10987 / 30 <= _mid33 < 11437 / 30):
+        continue  # vintage insert window: the board is covered, the camera
+        # glides underneath (e.g. the 366.23-374.75 hold); its motion is moot
+    _n33 += 1
+    _dz = abs(_b[3] / _a[3] - 1) if _a[3] else 0
+    _dc = math.dist((_a[1], _a[2]), (_b[1], _b[2]))
+    if _dz < 0.05 and _dc < 50:
+        fail(f"frozen hold {_a[0]:.2f}-{_b[0]:.2f} ({_dur:.1f}s): zoom {_a[3]:.2f}->{_b[3]:.2f}, centre moved {_dc:.0f}u")
+if not [f for f in FAILS if "frozen hold" in f]:
+    ok(f"felt motion: {_n33} holds >=5s all move (push >=5% or centre >=50u)")
 
 
 print()
