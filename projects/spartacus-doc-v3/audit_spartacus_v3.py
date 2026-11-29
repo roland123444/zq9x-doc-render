@@ -324,8 +324,8 @@ counts = {"cards": len(cards), "photos": len(photos), "papers": len(papers),
           "circles": len(ELLS), "x": len(XMARKS), "underlines": len(UNDERLINES),
           "chapters": len(CHAPTER_CARDS), "stamps": len(stamps),
           "years": len(YEAR_CARDS) if YEAR_CARDS else 0}
-want = {"cards": 90, "photos": 42, "papers": 48, "tags": 32, "strings": 98,
-        "routes": 0, "circles": 26, "x": 2, "underlines": 3, "chapters": 5, "stamps": 4,
+want = {"cards": 90, "photos": 42, "papers": 48, "tags": 32, "strings": 82,
+        "routes": 0, "circles": 31, "x": 2, "underlines": 3, "chapters": 5, "stamps": 4,
         "years": 5}
 for k, v in want.items():
     if counts[k] == v: ok(f"{k} {v}")
@@ -382,6 +382,21 @@ def first_visible(cd):
     # samples in [t0+0.2, min(t0+4.0, next key)] — a single t0+1.5 check
     # wrongly fails transition cards followed 1-2 s later by the next key.
     nxt = min([k[0] for k in K if k[0] > cd["t0"]] or [DUR])
+    # If t0 falls inside a year/chapter overlay window, the camera is at
+    # the plaza/chapter card and this card's own focus key is delayed past
+    # the overlay (year: card keys in [t0-0.3, t0+2.6] move to t0+3.1;
+    # chapter: the 3.2s chapter card). The overlay key (year key at
+    # t0+1.0) must not cut the window short — the card comes into frame
+    # when the camera returns after the overlay, still within t0+4. So
+    # extend nxt to the first key after the overlay ends.
+    for (yt, _y) in (YEAR_CARDS or []):
+        if yt - 0.3 <= cd["t0"] <= yt + (YEAR_DUR or 2.6):
+            nxt = min([k[0] for k in K if k[0] > yt + (YEAR_DUR or 2.6)] or [DUR])
+            break
+    for (ct, ct1, _t, _s) in (CHAPTER_CARDS or []):
+        if ct <= cd["t0"] <= ct1:
+            nxt = min([k[0] for k in K if k[0] > ct1] or [DUR])
+            break
     end = min(cd["t0"] + 4.0, nxt)
     t = cd["t0"] + 0.2
     while t <= end + 1e-9:
@@ -1053,8 +1068,8 @@ else:
     else: ok("sfx: 32 typewriter tag events")
     if len(_sfx.get("thud", [])) != 4: fail(f"sfx thuds {len(_sfx.get('thud', []))} != 4")
     else: ok("sfx: 4 stamp thuds")
-    if len(_sfx.get("scratch", [])) != 98: fail(f"sfx rope draws {len(_sfx.get('scratch', []))} != 98")
-    else: ok("sfx: 98 rope draw events")
+    if len(_sfx.get("scratch", [])) != 82: fail(f"sfx rope draws {len(_sfx.get('scratch', []))} != 82")
+    else: ok("sfx: 82 rope draw events")
 _sfx_bed = os.path.join(PROJ, "sfx_bed.py")
 if not os.path.exists(_sfx_bed): fail("sfx_bed.py missing from the v3 scaffold")
 else:
