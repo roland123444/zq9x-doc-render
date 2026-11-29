@@ -22,8 +22,10 @@ messing and works."*
   Vertical: bottom edge of the upper photo → top edge of the lower.
   Horizontal: right edge of the left photo → left edge of the right.
 - **Timing:** a rope draws when the LATER of its two photos lands
-  (t0 = max(t0a, t0b)), over 1.0 s (short) / 1.3 s (long), using the engine's
-  sagging-line renderer (red #d0312d, pins at both ends). Ropes persist.
+  (t0 = max(t0a, t0b)), over 1.0 s (short) / 1.3 s (long), using the
+  STRAIGHT progressive draw (red #d0312d, pins at both endpoints from the
+  start — Ghosn v4 pattern; coordinator correction 2026-11-29, user
+  reference ropes are straight, no sag). Ropes persist.
 - **Papers:** papers sit between photos in a column, so vertical ropes cross
   papers — the investigation-board look (thin red string over paper). The rope
   never crosses a photo centre/face.

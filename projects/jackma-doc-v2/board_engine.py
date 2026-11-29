@@ -625,10 +625,15 @@ def draw_overlays(img, t, C):
         d.line([tuple(p) for p in pts], fill=RED+(240,), width=max(3, int(5*z)), joint="curve")
     for A_, B_, t0, du, kind in LINES:
         if t < t0: continue
+        # STRAIGHT ropes (coordinator correction 2026-11-29, user reference):
+        # progressive straight draw A->B, red pins at BOTH endpoints from the
+        # start — same as Ghosn v4 (50885d7). Supersedes the documentary
+        # skill's "sagging catenary, never a straight line" for this board
+        # style; the user's own reference is straight. NO sag term.
         u = ease((t-t0)/du); a = to_screen(A_, C); b0 = to_screen(B_, C)
-        b = (a[0]+(b0[0]-a[0])*u, a[1]+(b0[1]-a[1])*u + math.sin(u*math.pi)*25*z)
+        b = (a[0]+(b0[0]-a[0])*u, a[1]+(b0[1]-a[1])*u)
         d.line([a, b], fill=RED+(230,), width=max(2, int(4*z)))
-        for p in (a, b): d.ellipse([p[0]-7, p[1]-7, p[0]+7, p[1]+7], fill=RED+(255,))
+        for p in (a, b0): d.ellipse([p[0]-7, p[1]-7, p[0]+7, p[1]+7], fill=RED+(255,))
     for pts_w, t0 in ROUTES:
         if t < t0: continue
         u = clamp((t-t0)/1.2); pts = [to_screen(p, C) for p in pts_w]
