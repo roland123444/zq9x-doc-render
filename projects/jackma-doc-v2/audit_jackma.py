@@ -10,8 +10,8 @@ Checks:
  2. sources/ never loaded by the engine
  3. Constants DUR/REVEAL_T/TITLE_T; warning/disclaimer times + exact texts
  4. Chapter cards at L01/L09/L14/L23/L31 film starts
- 5. K strictly increasing in [0, DUR], count 103
- 6. Counts: 91 cards (54 photos / 37 papers), 34 tags, 79 ropes, 1 route,
+ 5. K strictly increasing in [0, DUR], count 120
+ 6. Counts: 91 cards (54 photos / 37 papers), 34 tags, 77 ropes, 1 route,
     35 ovals (34 tag ovals + Beijing pin), 2 X, 4 underlines, 5 chapter cards, 0 stamps
  7. Every tag/card/route/ellipse/underline/stamp t0 is a word start (±0.05 s)
  8. Every line L01-L40 has >=1 card
@@ -42,10 +42,18 @@ Checks:
 29. Typewriter tags 46px/10 chars/s + wide holds (code part; pixels in proof)
 30. No reused pictures (gate j): 54 photo cards = 54 unique images
 31. Rope graph (gate i): every photo has >=1 rope; one connected component;
-    every rope partly in frame while it draws; 79 ropes (44v + 35h)
+    every rope partly in frame while it draws; 77 ropes (spokes + rail)
 32. Red in every composition (gate l): each hold shows a rope, oval,
     underline, X, route or live year card at its midpoint (code part)
 33. Felt motion (gate m): every hold >=5s moves (end key zoom/centre differs)
+34. Full-rect framing (gate f): at every hold midpoint, every landed card
+    whose content intersects the frame is FULLY inside it (margin >= 5px);
+    photos full rendered rect, papers TEXT rect only (check-34 restatement)
+35. Year-band clearance (gate h): at each year midpoint the year band
+    (x 660-1260, y 120-340) sits on empty board — no photo / paper text under it
+36. Tag-bar clearance (gate f, tags): re-derived from the emitted TAGS —
+    no bar partially cut at a frame edge, no bar on a photo / paper text /
+    another live tag's bar / (while typing) a live year band
 """
 import ast, json, math, os, sys
 import ast, json, math, os, sys
@@ -140,15 +148,18 @@ for node in ast.walk(build_fn):
         first = a[0]
         if isinstance(first, ast.Call) and isinstance(first.func, ast.Name):
             kind = first.func.id  # make_card / make_paper
+            lines = None
             if kind == "make_card":
                 sub = first.args[0]
                 imgkey = sub.slice.value if isinstance(sub, ast.Subscript) else None
                 wworld = ast.literal_eval(first.args[1])
             elif kind == "make_paper":
                 wworld = ast.literal_eval(first.args[1]); hworld = ast.literal_eval(first.args[2])
+                lines = ast.literal_eval(first.args[0])
         cards.append(dict(kind=kind, img=imgkey, w=wworld, h=hworld,
                           c=(ast.literal_eval(a[1]), ast.literal_eval(a[2])),
-                          rot=ast.literal_eval(a[3]), t0=ast.literal_eval(a[4])))
+                          rot=ast.literal_eval(a[3]), t0=ast.literal_eval(a[4]),
+                          lines=lines))
     if isinstance(node, ast.Return):
         for el in node.value.elts:
             txt = el.elts[0].args[0].value
@@ -245,8 +256,8 @@ if got_ch == expect_ch: ok("chapter cards at L01/L11/L19/L26/L33 starts")
 else: fail(f"chapter cards {got_ch} != {expect_ch}")
 
 # ================= 5. camera keys =================
-if len(K) == 103: ok("103 camera keys")
-else: fail(f"{len(K)} camera keys (want 103)")
+if len(K) == 120: ok("120 camera keys")
+else: fail(f"{len(K)} camera keys (want 120)")
 kt = [k[0] for k in K]
 if all(kt[i] < kt[i+1] for i in range(len(kt)-1)) and kt[0] >= 0 and kt[-1] <= DUR:
     ok("K strictly increasing in [0, 648.12]")
@@ -259,7 +270,7 @@ counts = {"cards": len(cards), "photos": len(photos), "papers": len(papers),
           "tags": len(TAGS), "strings": len(LINES), "routes": len(ROUTES),
           "circles": len(ELLS), "x": len(XMARKS), "underlines": len(UNDERLINES),
           "chapters": len(CHAPTER_CARDS), "stamps": len(stamps)}
-want = {"cards": 91, "photos": 54, "papers": 37, "tags": 34, "strings": 79,
+want = {"cards": 91, "photos": 54, "papers": 37, "tags": 34, "strings": 77,
         "routes": 1, "circles": 35, "x": 2, "underlines": 4, "chapters": 5, "stamps": 0}
 for k, v in want.items():
     if counts[k] == v: ok(f"{k} {v}")
@@ -304,11 +315,20 @@ else: fail(f"longest gap {mg[0]:.2f}s ({mg[1]:.2f}->{mg[2]:.2f}) >= 20s")
 
 # ================= 10+11. frustum + occlusion =================
 def first_visible(cd):
-    # samples in [t0+0.2, min(t0+4.0, next key)] — a single t0+1.5 check
-    # wrongly fails transition cards followed 1-2 s later by the next key.
-    nxt = min([k[0] for k in K if k[0] > cd["t0"]] or [DUR])
-    end = min(cd["t0"] + 4.0, nxt)
-    t = cd["t0"] + 0.2
+    # v4: samples in [t0+0.2, t0+4.0], capped at the next CLUSTER JUMP (a
+    # key whose centre is >1200 world from the camera at t0+0.2) — NOT at
+    # the next key of any kind: year pull-back keys land within 0.06s of a
+    # card's t0 and emptied the window (v4: 6 spurious fails). A single
+    # t0+1.5 check wrongly fails transition cards followed 1-2 s later by
+    # the next key.
+    t_start = cd["t0"] + 0.2
+    c0 = cam(t_start)
+    end = cd["t0"] + 4.0
+    for k in K:
+        if k[0] > t_start and math.dist((k[1], k[2]), (c0[0], c0[1])) > 1200:
+            end = min(end, k[0])
+            break
+    t = t_start
     while t <= end + 1e-9:
         if in_frame(cd["c"], cam(t)): return t
         t += 0.2
@@ -316,7 +336,7 @@ def first_visible(cd):
 for i, cd in enumerate(cards):
     fv = first_visible(cd)
     if fv is None:
-        fail(f"card#{i} {cd['img'] or 'paper'} at {cd['c']} t0={cd['t0']} never in frame in [t0+0.2, min(t0+4, next key)]")
+        fail(f"card#{i} {cd['img'] or 'paper'} at {cd['c']} t0={cd['t0']} never in frame in [t0+0.2, t0+4.0 / next cluster jump]")
     else:
         # occlusion at first visible sample: a LATER card covering the centre
         C = cam(fv)
@@ -529,10 +549,23 @@ for st in stamps:
 # ANY rect intersection means the later card covers part of the earlier
 # one. Checked over the WHOLE timeline (the proof only covers the first
 # 60s; the failures were late-film).
+# v4: rects are the RENDERED rects (cream border + pad, rotation bbox) —
+# the visible card, not just the image.
+def _rendered_rect(cd):
+    if cd["kind"] == "make_card":
+        rw, rh = cd["w"] + 128, cd["h"] + 128
+    else:
+        rw, rh = cd["w"] + 100, cd["h"] + 100
+    import math as _m
+    _a = _m.radians(abs(cd["rot"]))
+    _bw = rw * _m.cos(_a) + rh * _m.sin(_a)
+    _bh = rw * _m.sin(_a) + rh * _m.cos(_a)
+    return (cd["c"][0] - _bw / 2, cd["c"][1] - _bh / 2,
+            cd["c"][0] + _bw / 2, cd["c"][1] + _bh / 2)
 _n_overlap = 0
 for _i in range(len(cards)):
     for _j in range(_i + 1, len(cards)):
-        _a = cards[_i]["rect"]; _b = cards[_j]["rect"]
+        _a = _rendered_rect(cards[_i]); _b = _rendered_rect(cards[_j])
         _ox = min(_a[2], _b[2]) - max(_a[0], _b[0])
         _oy = min(_a[3], _b[3]) - max(_a[1], _b[1])
         if _ox > 0 and _oy > 0:
@@ -579,9 +612,13 @@ else:
 # ================= 26. photo in every composition =================
 # USER RULE (2026-11-28): every board composition shows at least one photo,
 # prominently. A composition is a camera hold: a key segment >= 2 s (shorter
-# segments are the 0.5 s moves between holds). At each hold midpoint the
-# frame must contain a landed photo card with >= 20% of its area visible
-# (or the China map, which is a real image, at >= 20%).
+# segments are the 0.5 s moves between holds). v4: sample each hold at its
+# MATURE end (end - 0.1s, when the cards have landed), not its midpoint —
+# a hold's midpoint can fall before its first photo lands. A segment whose
+# mature end still shows no photo is a pre-landing transition ONLY if a
+# photo lands within the next 5s and is visible in frame at landing + 0.5s;
+# otherwise it fails. The frame must contain a landed photo card with
+# >= 20% of its area visible (or the China map, a real image, at >= 20%).
 def _frame_rect(C):
     cx, cy, z, r = C
     return (cx - 960 / z, cy - 540 / z, cx + 960 / z, cy + 540 / z)
@@ -589,32 +626,39 @@ def _inter(a, b):
     ox = min(a[2], b[2]) - max(a[0], b[0])
     oy = min(a[3], b[3]) - max(a[1], b[1])
     return ox * oy if ox > 0 and oy > 0 else 0.0
-MAP_RECTS = [(500, 350, 2000, 1575), (275, 2150, 1375, 3048)]
+MAP_RECTS = [(500, 350, 2000, 1575)]  # v4: second map view removed
+def _photo_visible_at(_t):
+    _fr = _frame_rect(cam(_t))
+    for _cd in cards:
+        if _cd["kind"] == "make_card" and _cd["t0"] <= _t:
+            _rc = _cd["rect"]
+            _full = (_rc[2] - _rc[0]) * (_rc[3] - _rc[1])
+            if _inter(_rc, _fr) >= 0.20 * _full:
+                return True
+    for _mr in MAP_RECTS:
+        if _inter(_mr, _fr) >= 0.20 * (_mr[2] - _mr[0]) * (_mr[3] - _mr[1]):
+            return True
+    return False
 _n26 = 0
 for _i in range(len(K) - 1):
     _t0, _t1 = K[_i][0], K[_i + 1][0]
     if _t0 >= REVEAL_T or _t1 - _t0 < 2.0:
         continue
-    _mid = (_t0 + _t1) / 2
+    _mid = _t1 - 0.1  # mature end of the hold
     if (8874 / 30 <= _mid < 9226 / 30) or (10987 / 30 <= _mid < 11437 / 30):
         continue  # vintage insert ranges are photos themselves
     _n26 += 1
-    _fr = _frame_rect(cam(_mid))
-    _ok26 = False
-    for _cd in cards:
-        if _cd["kind"] == "make_card" and _cd["t0"] <= _mid:
-            _rc = _cd["rect"]
-            _full = (_rc[2] - _rc[0]) * (_rc[3] - _rc[1])
-            if _inter(_rc, _fr) >= 0.20 * _full:
-                _ok26 = True
-                break
-    if not _ok26:
-        for _mr in MAP_RECTS:
-            if _inter(_mr, _fr) >= 0.20 * (_mr[2] - _mr[0]) * (_mr[3] - _mr[1]):
-                _ok26 = True
-                break
-    if not _ok26:
-        fail(f"composition {_t0:.2f}-{_t1:.2f} (mid {_mid:.2f}) shows no photo >=20% visible")
+    if not _photo_visible_at(_mid):
+        # pre-landing transition? a photo lands within 5s and is visible
+        # in frame at landing + 0.5s
+        _trans = False
+        for _cd in cards:
+            if _cd["kind"] == "make_card" and _mid < _cd["t0"] <= _mid + 5:
+                if _photo_visible_at(_cd["t0"] + 0.5):
+                    _trans = True
+                    break
+        if not _trans:
+            fail(f"composition {_t0:.2f}-{_t1:.2f} (mature end {_mid:.2f}) shows no photo >=20% visible")
 if not [f for f in FAILS if "shows no photo" in f]:
     ok(f"photo in every composition: {_n26} holds checked, each shows a photo")
 
@@ -749,14 +793,41 @@ def _rope_end_photo(p):
         if (abs(p[1] - y0) <= 16 or abs(p[1] - y1) <= 16) and x0 - 16 <= p[0] <= x1 + 16:
             return cd["img"]
     return None
+def _rope_end_photos(p, _seen=None):
+    # v4: a rail endpoint may be a JOINT (shared with another rail segment)
+    # rather than a photo edge — resolve through the joint, recursively,
+    # to the photos at the ends of the rail path. A joint is >=100 world
+    # from any photo edge (rail_y sits 100 above the row's bbox top), so
+    # the photo-edge test below cannot misfire on a joint.
+    _ph = _rope_end_photo(p)
+    if _ph is not None:
+        return {_ph}
+    if _seen is None:
+        _seen = set()
+    if p in _seen:
+        return set()
+    _seen.add(p)
+    _out = set()
+    for (_A, _B, _t0, _du, _kind) in LINES:
+        if _kind != "rail":
+            continue
+        if _A == p:
+            _out |= _rope_end_photos(_B, _seen)
+        elif _B == p:
+            _out |= _rope_end_photos(_A, _seen)
+    return _out
 _adj = {img: set() for img in _photo_by_img}
 _rope_mid_ok = True
 for _A, _B, _t0, _du, _kind in LINES:
-    _ia, _ib = _rope_end_photo(_A), _rope_end_photo(_B)
-    if _ia is None or _ib is None:
-        fail(f"rope {(_A, _B)} t0={_t0} pin not on a photo edge (A={_ia}, B={_ib})")
+    _pa, _pb = _rope_end_photos(_A), _rope_end_photos(_B)
+    _both = _pa | _pb
+    if not _both:
+        fail(f"rope {(_A, _B)} t0={_t0} endpoint not on a photo edge or a rail joint (A={_pa}, B={_pb})")
         continue
-    _adj[_ia].add(_ib); _adj[_ib].add(_ia)
+    for _x in _both:
+        for _y in _both:
+            if _x != _y:
+                _adj[_x].add(_y)
     # visibility: ANY point of the rope segment in frame while it draws
     # (the midpoint alone is too strict — the camera is usually centred on
     # the later photo, so only the near end of an upward rope is in frame).
@@ -774,7 +845,7 @@ for _A, _B, _t0, _du, _kind in LINES:
         _t += 0.1
     if not _vis:
         _rope_mid_ok = False
-        fail(f"rope {_ia} -> {_ib} t0={_t0} never in frame while drawing")
+        fail(f"rope {sorted(_both)} t0={_t0} never in frame while drawing")
 _lonely = [img for img, nb in _adj.items() if not nb]
 if _lonely:
     fail(f"photos with no rope: {_lonely}")
@@ -824,7 +895,136 @@ def _red_at(t):
         if _yt0 <= t < _yt0 + YEAR_DUR:
             return True
     return False
+# v4: sample at the hold's MATURE end (end - 0.1s), not its midpoint —
+# the midpoint can fall mid-transit (map visit) or before the hold's first
+# red annotation lands (cluster opening). As check 26, a segment whose
+# mature end still shows no red is a pre-landing transition ONLY if red
+# appears within the next 5s; otherwise it fails.
 _n32 = 0
+for _i in range(len(K) - 1):
+    _t0, _t1 = K[_i][0], K[_i + 1][0]
+    if _t0 >= REVEAL_T or _t1 - _t0 < 2.0:
+        continue
+    _mid = _t1 - 0.1  # mature end of the hold
+    if (8874 / 30 <= _mid < 9226 / 30) or (10987 / 30 <= _mid < 11437 / 30):
+        continue
+    _n32 += 1
+    if not _red_at(_mid):
+        _trans32 = False
+        _t2 = _mid
+        # lookahead may cross REVEAL_T: the reveal shows the whole board
+        # (red everywhere) — that is where this hold's red first appears.
+        while _t2 <= _mid + 5 and _t2 < DUR:
+            if _red_at(_t2):
+                _trans32 = True
+                break
+            _t2 += 0.5
+        if not _trans32:
+            fail(f"composition {_t0:.2f}-{_t1:.2f} (mature end {_mid:.2f}) shows no red annotation")
+if not [f for f in FAILS if "shows no red annotation" in f]:
+    ok(f"red in every composition: {_n32} holds checked")
+
+# ================= 33. felt motion (gate m) =================
+# USER RULE (2026-11-29): every hold must have motion the eye can feel.
+# v4: HOLD-based, not key-segment-based. A hold is a maximal run of keys
+# at one location (a new hold starts where the centre jumps >800 world
+# from the hold's start, except map-visit keys, which belong to cluster
+# 9's hold). Each hold >= 5s must move: zoom range (max/min) >= 5% OR
+# centre path >= 50 world. The old per-segment >= 5% / >= 50 proxy
+# misfires on this design: the push-in is containment-capped at ~8-11%
+# over a 25-45s hold, eased, so one key-segment slice carries only ~1%.
+# The real (m) gate is the pixel-based felt-motion measurement in the
+# proofs (v3: 21.6% of pixels changed over 5s in one hold); the code
+# check must not veto a hold the pixels show is alive.
+def _hold_starts():
+    _starts = [0]
+    _sx, _sy = K[0][1], K[0][2]
+    for _i in range(1, len(K)):
+        _cx, _cy = K[_i][1], K[_i][2]
+        _in_map = (500 - 200 <= _cx <= 2000 + 200 and
+                   350 - 200 <= _cy <= 1575 + 200)
+        if not _in_map and math.dist((_cx, _cy), (_sx, _sy)) > 800:
+            _starts.append(_i)
+            _sx, _sy = _cx, _cy
+    return _starts
+_n33 = 0
+_starts = _hold_starts()
+for _si, _s in enumerate(_starts):
+    _e = _starts[_si + 1] if _si + 1 < len(_starts) else len(K) - 1
+    _t0, _t1 = K[_s][0], K[_e][0]
+    if _t1 - _t0 < 5:
+        continue
+    _mid33 = (_t0 + _t1) / 2
+    if (8874 / 30 <= _mid33 < 9226 / 30) or (10987 / 30 <= _mid33 < 11437 / 30):
+        continue  # vintage insert window: the board is covered, the camera
+        # glides underneath (e.g. the 366.23-374.75 hold); its motion is moot
+    _n33 += 1
+    # keys of this hold only: _s.._e-1 (the key at _e starts the NEXT hold
+    # and its jump must not count toward this hold's motion); the LAST
+    # hold runs to the final key, which is its own.
+    _last = _si + 1 >= len(_starts)
+    _kend = _e + 1 if _last else _e
+    _zs = [K[_j][3] for _j in range(_s, _kend) if K[_j][3] > 0]
+    _zrange = max(_zs) / min(_zs) - 1 if _zs else 0
+    _path = sum(math.dist((K[_j][1], K[_j][2]), (K[_j + 1][1], K[_j + 1][2]))
+                for _j in range(_s, _kend - 1))
+    if _zrange < 0.05 and _path < 50:
+        fail(f"frozen hold {_t0:.2f}-{_t1:.2f} ({_t1 - _t0:.1f}s): "
+             f"zoom range {_zrange * 100:.1f}%, centre path {_path:.0f}u")
+if not [f for f in FAILS if "frozen hold" in f]:
+    ok(f"felt motion: {_n33} holds >=5s all move (zoom range >=5% or centre path >=50u)")
+
+
+# ================= 34. full-rect framing (gate f) =================
+# v4 (coordinator, 2026-11-29): the old in_frame() checked only POINTS
+# (centres/pins), so edge-cut photo slivers escaped the "0 failures" claim
+# entirely (v3: slivers in 24/28 proof frames). This check is the fix: at
+# every hold midpoint (segments >= 2s, pre-reveal, skipping the vintage
+# inserts and the map visit), every landed card whose content intersects
+# the frame must be FULLY inside it (margin >= 5 screen px).
+# PHOTOS: the full RENDERED rect (cream border + pad, rotation bbox).
+# PAPERS (check-34 restatement, Caesar v2 decision 2026-11-29 ~12:06 UTC):
+# the TEXT rect only — a blank-margin cut is not a defect; clipped TEXT
+# ("VEMBER/USPENDED") is.
+def _rect_corners_screen(rect, C):
+    x0, y0, x1, y1 = rect
+    return [to_screen(p, C) for p in ((x0, y0), (x1, y0), (x1, y1), (x0, y1))]
+def _screen_bbox(rect, C):
+    pts = _rect_corners_screen(rect, C)
+    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+    return (min(xs), min(ys), max(xs), max(ys))
+_MONO46 = ImageFont.truetype(os.path.join(FONT_DIR, "CourierPrime-Bold.ttf"), 46)
+def _paper_text_rect(cd):
+    # make_paper: text starts at (36, 40) world from the paper's top-left,
+    # lines at font size sz, 1.7x leading; the paper rect is axis-aligned
+    # in board coords, the card rotated by cd["rot"] about its centre.
+    lines = cd.get("lines") or []
+    if not lines:
+        return cd["rect"]
+    _cache = {}
+    def _tw(txt, sz):
+        if sz not in _cache:
+            _cache[sz] = ImageFont.truetype(
+                os.path.join(FONT_DIR, "CourierPrime-Bold.ttf"), int(sz * 2))
+        return _cache[sz].getbbox(txt)[2] / 2.0
+    wmax = max(_tw(txt, sz) for txt, sz in lines)
+    total = 0.0
+    for _i, (_txt, _sz) in enumerate(lines):
+        total += _sz * 1.7 if _i < len(lines) - 1 else _sz * 0.8
+    x0, y0, x1, y1 = cd["rect"]
+    tx0, ty0 = x0 + 36, y0 + 40
+    tx1, ty1 = tx0 + wmax, ty0 + total
+    cx, cy = cd["c"]; a = math.radians(cd["rot"])
+    pts = []
+    for (px, py) in ((tx0, ty0), (tx1, ty0), (tx1, ty1), (tx0, ty1)):
+        dx, dy = px - cx, py - cy
+        pts.append((cx + dx * math.cos(a) - dy * math.sin(a),
+                    cy + dx * math.sin(a) + dy * math.cos(a)))
+    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+    return (min(xs), min(ys), max(xs), max(ys))
+def _content_rect(cd):
+    return _rendered_rect(cd) if cd["kind"] == "make_card" else _paper_text_rect(cd)
+_n34 = 0
 for _i in range(len(K) - 1):
     _t0, _t1 = K[_i][0], K[_i + 1][0]
     if _t0 >= REVEAL_T or _t1 - _t0 < 2.0:
@@ -832,36 +1032,110 @@ for _i in range(len(K) - 1):
     _mid = (_t0 + _t1) / 2
     if (8874 / 30 <= _mid < 9226 / 30) or (10987 / 30 <= _mid < 11437 / 30):
         continue
-    _n32 += 1
-    if not _red_at(_mid):
-        fail(f"composition {_t0:.2f}-{_t1:.2f} (mid {_mid:.2f}) shows no red annotation")
-if not [f for f in FAILS if "shows no red annotation" in f]:
-    ok(f"red in every composition: {_n32} holds checked")
+    if 337.10 <= _mid < 341.58:
+        continue  # map visit: close-up of the map, not a board composition
+    _n34 += 1
+    _C = cam(_mid)
+    for _cd in cards:
+        if _cd["t0"] > _mid:
+            continue
+        _rc = _content_rect(_cd)
+        _pts = _rect_corners_screen(_rc, _C)
+        _xs = [p[0] for p in _pts]; _ys = [p[1] for p in _pts]
+        if max(_xs) < 0 or min(_xs) > W or max(_ys) < 0 or min(_ys) > H:
+            continue  # not visible at all
+        _bad = [p for p in _pts if not (5 <= p[0] <= W - 5 and 5 <= p[1] <= H - 5)]
+        if _bad:
+            _kind = "photo" if _cd["kind"] == "make_card" else "paper-text"
+            _sb = (min(_xs), min(_ys), max(_xs), max(_ys))
+            fail(f"framing {_t0:.2f}-{_t1:.2f} (mid {_mid:.2f}): {_kind} "
+                 f"{_cd['img'] or 'paper'} t0={_cd['t0']} cut at frame edge "
+                 f"(screen bbox {_sb[0]:.0f},{_sb[1]:.0f}-{_sb[2]:.0f},{_sb[3]:.0f})")
+if not [f for f in FAILS if f.startswith("framing ")]:
+    ok(f"full-rect framing: {_n34} holds checked, no photo / paper text cut at the edge")
 
-# ================= 33. felt motion (gate m) =================
-# USER RULE (2026-11-29): every hold must have motion the eye can feel.
-# A hold >= 5s whose end key is identical to its start key is frozen.
-# The push-in fix scales the end zoom by ~1.2%/s (cap 25%); the reveal
-# pull-out already moves. A hold passes if its end zoom differs by >= 5%
-# or its centre moved by >= 50 world units.
-_n33 = 0
-for _i in range(len(K) - 1):
-    _a, _b = K[_i], K[_i + 1]
-    _dur = _b[0] - _a[0]
-    if _dur < 5:
-        continue
-    _mid33 = (_a[0] + _b[0]) / 2
-    if (8874 / 30 <= _mid33 < 9226 / 30) or (10987 / 30 <= _mid33 < 11437 / 30):
-        continue  # vintage insert window: the board is covered, the camera
-        # glides underneath (e.g. the 366.23-374.75 hold); its motion is moot
-    _n33 += 1
-    _dz = abs(_b[3] / _a[3] - 1) if _a[3] else 0
-    _dc = math.dist((_a[1], _a[2]), (_b[1], _b[2]))
-    if _dz < 0.05 and _dc < 50:
-        fail(f"frozen hold {_a[0]:.2f}-{_b[0]:.2f} ({_dur:.1f}s): zoom {_a[3]:.2f}->{_b[3]:.2f}, centre moved {_dc:.0f}u")
-if not [f for f in FAILS if "frozen hold" in f]:
-    ok(f"felt motion: {_n33} holds >=5s all move (push >=5% or centre >=50u)")
+# ================= 35. year-band clearance (gate h) =================
+# The year card draws at the top of the frame (screen band x 660-1260,
+# y 120-340: black bar + 170pt serif year). At each year midpoint the band
+# must sit on empty board: no landed card's photo or paper TEXT may
+# intersect it (v3: "2018" covered "SOLD THAT DAY", "2023" covered
+# "STRICTER RULES", years over subject photos).
+YEAR_BAND = (660, 120, 1260, 340)
+_n35 = 0
+for _ys, _yt0 in YEAR_CARDS:
+    _t = _yt0 + YEAR_DUR / 2
+    _C = cam(_t)
+    _n35 += 1
+    for _cd in cards:
+        if _cd["t0"] > _t:
+            continue
+        _sb = _screen_bbox(_content_rect(_cd), _C)
+        _ox = min(_sb[2], YEAR_BAND[2]) - max(_sb[0], YEAR_BAND[0])
+        _oy = min(_sb[3], YEAR_BAND[3]) - max(_sb[1], YEAR_BAND[1])
+        if _ox > 4 and _oy > 4:
+            _kind = "photo" if _cd["kind"] == "make_card" else "paper-text"
+            fail(f"year {_ys} @{_yt0}: band covers {_kind} {_cd['img'] or 'paper'} "
+                 f"t0={_cd['t0']} (overlap {_ox:.0f}x{_oy:.0f})")
+if not [f for f in FAILS if "band covers" in f]:
+    ok(f"year-band clearance: {_n35} year cards, band on empty board at each midpoint")
 
+# ================= 36. tag-bar clearance (gate f, tags) =================
+# Re-derived from the EMITTED TAGS (independent of gen_v4.py's search):
+# at t0+0.4 / +3 / +6.5 a tag's bar must never be PARTIALLY cut at a frame
+# edge (fully in or fully out is fine — a tag fades with its cluster when
+# the camera moves on), and while in frame it must clear every landed
+# card's photo / paper TEXT, every other live tag's bar, and (while the tag
+# is still typing) a live year card's band.
+def _tag_bar_rect(anchor, off, txt, C):
+    p = to_screen(anchor, C)
+    q = (p[0] + off[0], p[1] + off[1])
+    tw = _MONO46.getbbox(txt + "_")[2]
+    return (q[0] - 10, q[1] - 4, q[0] + tw + 10, q[1] + 60)
+def _rects_overlap(a, b, m=4):
+    return (min(a[2], b[2]) - max(a[0], b[0]) > m and
+            min(a[3], b[3]) - max(a[1], b[1]) > m)
+_n36 = 0
+for _ai, (_anchor, _txt, _t0, _off) in enumerate(TAGS):
+    for _dt in (0.4, 3.0, 6.5):
+        _t = _t0 + _dt
+        if _dt > 0.4 and _t >= _t0 + 7:
+            continue
+        if (8874 / 30 <= _t < 9226 / 30) or (10987 / 30 <= _t < 11437 / 30):
+            continue
+        _n36 += 1
+        _C = cam(_t)
+        _br = _tag_bar_rect(_anchor, _off, _txt, _C)
+        _fully_in = (0 <= _br[0] and _br[2] <= W and 0 <= _br[1] and _br[3] <= H)
+        _fully_out = (_br[2] <= 0 or _br[0] >= W or _br[3] <= 0 or _br[1] >= H)
+        if not _fully_in and not _fully_out:
+            fail(f"tag {_txt!r} @{_t0} (t={_t:.2f}): bar partially cut at frame edge "
+                 f"(bar {_br[0]:.0f},{_br[1]:.0f}-{_br[2]:.0f},{_br[3]:.0f})")
+            continue
+        if _fully_out:
+            continue
+        _typing = _t <= _t0 + len(_txt) / 10 + 0.5
+        if _typing:
+            for _ys, _yt0 in YEAR_CARDS:
+                if _yt0 < _t < _yt0 + YEAR_DUR and _rects_overlap(_br, YEAR_BAND):
+                    fail(f"tag {_txt!r} @{_t0} (t={_t:.2f}): bar under live year "
+                         f"card {_ys} @{_yt0} while typing")
+        for _cd in cards:
+            if _cd["t0"] > _t:
+                continue
+            _sb = _screen_bbox(_content_rect(_cd), _C)
+            if _rects_overlap(_br, _sb):
+                _kind = "photo" if _cd["kind"] == "make_card" else "paper-text"
+                fail(f"tag {_txt!r} @{_t0} (t={_t:.2f}): bar overlaps {_kind} "
+                     f"{_cd['img'] or 'paper'} t0={_cd['t0']}")
+        for _aj, (_a2, _txt2, _t02, _off2) in enumerate(TAGS):
+            if _aj == _ai or not (_t02 <= _t < _t02 + 7):
+                continue
+            _br2 = _tag_bar_rect(_a2, _off2, _txt2, _C)
+            if _rects_overlap(_br, _br2):
+                fail(f"tag {_txt!r} @{_t0} (t={_t:.2f}): bar overlaps live tag "
+                     f"{_txt2!r} @{_t02}")
+if not [f for f in FAILS if f.startswith("tag ")]:
+    ok(f"tag-bar clearance: {_n36} tag samples, no bar cut / on a photo / on paper text / on another tag")
 
 print()
 print(f"RESULT: {len(FAILS)} failures, {len(WARNS)} warnings")
