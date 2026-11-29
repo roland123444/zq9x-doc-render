@@ -1,0 +1,86 @@
+name: Render Kaz full film (Julius Caesar)
+
+# Full board render for the Julius Caesar Kaz-engine build: 19,523 frames
+# (650.77 s) split into 8 chunks — 3 x 2,441 frames (chunks 0-2) then
+# 5 x 2,440 frames (chunks 3-7). Chunk starts: 0, 2441, 4882, 7323, 9763,
+# 12203, 14643, 17083. One job per chunk.
+# Each job renders board_engine.py full START END part-N.mp4 (CRF-18,
+# silent — voice is muxed only at the join step). No vintage inserts in
+# this film, so nothing else renders here.
+#
+# Dispatch: default chunks [0,1,2,3,4,5,6,7]. To re-render failed chunks
+# only, dispatch with e.g. '[3,5]'. A re-dispatch is a FRESH run (gh run
+# rerun would re-run the original commit — never use it after a fix push).
+
+on:
+  workflow_dispatch:
+    inputs:
+      chunks:
+        description: JSON array of chunk numbers, e.g. [0,1,2,3,4,5,6,7]
+        required: true
+        default: '[0,1,2,3,4,5,6,7]'
+        type: string
+
+jobs:
+  render:
+    name: chunk ${{ matrix.chunk }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(inputs.chunks) }}
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/julius-doc
+      SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p "$SUNOFF_FONTS"
+          cp fonts/*.ttf "$SUNOFF_FONTS/"
+          ls -la "$SUNOFF_FONTS"
+
+      - name: Render board chunk ${{ matrix.chunk }}
+        run: |
+          cd projects/julius-doc
+          C=${{ matrix.chunk }}
+          if [ "$C" -le 2 ]; then START=$(( C * 2441 )); LEN=2441; else START=$(( 7323 + (C - 3) * 2440 )); LEN=2440; fi
+          END=$(( START + LEN ))
+          echo "chunk $C: frames $START-$END ($LEN frames)"
+          python board_engine.py full $START $END part-${{ matrix.chunk }}.mp4
+          ls -la part-${{ matrix.chunk }}.mp4
+
+      - name: Verify chunk ${{ matrix.chunk }}
+        run: |
+          cd projects/julius-doc
+          C=${{ matrix.chunk }}
+          if [ "$C" -le 2 ]; then START=$(( C * 2441 )); LEN=2441; else START=$(( 7323 + (C - 3) * 2440 )); LEN=2440; fi
+          END=$(( START + LEN ))
+          EXPECTED=$LEN
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 part-${{ matrix.chunk }}.mp4)
+          echo "chunk ${{ matrix.chunk }} frames: $FRAMES (expected $EXPECTED)"
+          test "$FRAMES" = "$EXPECTED"
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -of default=nw=1 part-${{ matrix.chunk }}.mp4
+
+      - name: Upload chunk artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: julius-part-${{ matrix.chunk }}
+          path: projects/julius-doc/part-${{ matrix.chunk }}.mp4
+          if-no-files-found: error
+          retention-days: 30
