@@ -1,0 +1,118 @@
+name: Render Kaz proof (Julius Caesar v3)
+
+# Proof render for the Julius Caesar v3 Kaz-engine build (132 cards,
+# 75 photos, board frames for a frame range + voice mux (loudnorm -15).
+# Film: 1920x1080, 30 fps, 19,523 frames (650.77 s = narration only — NO
+# warning/disclaimer cards; the video starts straight into the story, per
+# the user rule 2026-11-28). No vintage inserts in this film (every
+# narration line has board cards), so there is no vintage stills step and
+# no vintage stills artifact. Nothing renders locally.
+#
+# Proof dispatch: frames 0-1800 (first ~60 s of narration, the story
+# opening), or a mid-film range for a targeted check — e.g. 13800-14400
+# (the KILLED stamp slams at 462.04 = frame 13861; the X-mark draws at
+# 458.13 = frame 13744) or 17700-18000 (the 31/27 BC year cards at
+# 591.25/592.94 = frames 17737/17788). Voice is NOT delayed (film time =
+# voice time); for a mid-film proof the voice is sought to
+# (start_frame/30) so it stays in sync.
+# The mux duration is computed from the frame range (DUR_S) — never a
+# hard-coded 60-second value (a fixed mux length once truncated mid-film
+# proofs to 1800 frames).
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_frame:
+        description: First frame (inclusive)
+        required: true
+        default: '0'
+        type: string
+      end_frame:
+        description: End frame (exclusive)
+        required: true
+        default: '1800'
+        type: string
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/julius-doc-v3
+      SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p "$SUNOFF_FONTS"
+          cp fonts/*.ttf "$SUNOFF_FONTS/"
+          ls -la "$SUNOFF_FONTS"
+
+      - name: Check project assets
+        run: |
+          cd projects/julius-doc-v3
+          ls -la assets/
+          ls -la voice/
+          test -f assets/roman_empire_44bc.png
+          test -f assets/crassus.jpg
+          test -f assets/curia_julia.jpg
+          test -f voice/voice.wav
+          test -f voice/words.json
+
+      - name: Render board proof
+        run: |
+          cd projects/julius-doc-v3
+          python board_engine.py full ${{ inputs.start_frame }} ${{ inputs.end_frame }} proof_board.mp4
+          ls -la proof_board.mp4
+
+      - name: Mux voice + loudnorm -15
+        run: |
+          cd projects/julius-doc-v3
+          # Film time = voice time (no warning/disclaimer prepend). For a
+          # proof starting at frame 0 the voice runs from 0; for a mid-film
+          # proof the voice must instead start at voice-time start_frame/30
+          # — seek it.
+          START_S=$(( ${{ inputs.start_frame }} / 30 ))
+          DUR_S=$(( ( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ) / 30 ))
+          if [ "$START_S" -gt 0 ]; then
+            VOICE_IN="-ss $START_S -i voice/voice.wav"
+          else
+            VOICE_IN="-i voice/voice.wav"
+          fi
+          ffmpeg -y -i proof_board.mp4 $VOICE_IN \
+            -map 0:v:0 -map 1:a:0 -filter:a "loudnorm=I=-15:TP=-1.5:LRA=11" -t $DUR_S \
+            -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart proof_v01.mp4
+          ls -la proof_v01.mp4
+
+      - name: Verify proof
+        run: |
+          cd projects/julius-doc-v3
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 proof_v01.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 proof_v01.mp4)
+          EXPECTED=$(( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ))
+          echo "proof frames: $FRAMES (expected $EXPECTED)"
+          test "$FRAMES" = "$EXPECTED"
+          ffmpeg -i proof_v01.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload proof artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: julius-v3-proof
+          path: projects/julius-doc-v3/proof_v01.mp4
+          if-no-files-found: error
+          retention-days: 30
