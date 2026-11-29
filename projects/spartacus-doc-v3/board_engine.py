@@ -231,11 +231,9 @@ def build_bg():
     for g in range(0, WH, 250): bg[g:g+2, :] += 6
     bg = np.clip(bg, 0, 255).astype(np.uint8)
     # ---- chapter region panels (BGR) ----
-    # CH 2 Paper Press: cream grid paper
-    cv2.rectangle(bg, (2750, 200), (4850, 1800), (207, 230, 239), -1)
-    for gy in range(252, 1800, 52):
-        cv2.line(bg, (2750, gy), (4850, gy), (176, 196, 205), 2)
-    cv2.rectangle(bg, (2750, 200), (4850, 1800), (140, 160, 170), 4)
+    # CH 2 panel REMOVED in v3 (cluster layout): the solid cream fill sat
+    # behind the CH1/CH2 clusters and read as a giant blank paper whenever
+    # the camera framed that region (proof A 40/47s). The board is black.
     # CH 4 Scrapbook Dossier: charcoal board
     cv2.rectangle(bg, (1750, 2100), (3350, 4000), (36, 32, 30), -1)
     cv2.rectangle(bg, (1750, 2100), (3350, 4000), (70, 66, 62), 3)
