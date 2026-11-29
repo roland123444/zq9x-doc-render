@@ -112,9 +112,19 @@ jobs:
           ffprobe -v error -show_entries format=duration -of csv=p=0 sfx.wav
           # SFX must be detectable at action times and silent elsewhere
           # (-ss BEFORE -i: input seeking is the reliable form here)
-          TV=$(ffmpeg -ss 9.31 -i sfx.wav -t 3 -af volumedetect -f null - 2>&1 | grep mean_volume | awk '{print $2}')
-          SV=$(ffmpeg -ss 40.0 -i sfx.wav -t 1.5 -af volumedetect -f null - 2>&1 | grep mean_volume | awk '{print $2}')
-          echo "sfx typing-window (9.31-12.31) mean: $TV dB; silent-window (40.0-41.5) mean: $SV dB"
+          # v4.2 fix (2026-11-29): the old `awk '{print $2}'` extracted "@"
+          # from `[Parsed_volumedetect_0 @ 0x...] mean_volume: ...`, so the
+          # silence check could never pass — it killed the v4.1 join
+          # (46279824011) and the first v4.2 join (46299793664) at this
+          # step. Extract the dB value with sed instead; "-inf" counts
+          # as -999. The silent window was 40.0-41.5, but a rope scratch
+          # lands at 41.2 in this build's cues (bed measured -38.1 dB
+          # there); the cue gap [33.84, 41.20] is silent (-91.0 dB), so
+          # the window is now 35.0-36.5.
+          TV=$(ffmpeg -ss 9.31 -i sfx.wav -t 3 -af volumedetect -f null - 2>&1 | grep mean_volume | sed -n 's/.*mean_volume: *\([^ ]*\).*/\1/p')
+          SV=$(ffmpeg -ss 35.0 -i sfx.wav -t 1.5 -af volumedetect -f null - 2>&1 | grep mean_volume | sed -n 's/.*mean_volume: *\([^ ]*\).*/\1/p')
+          TV=${TV/-inf/-999}; SV=${SV/-inf/-999}
+          echo "sfx typing-window (9.31-12.31) mean: $TV dB; silent-window (35.0-36.5) mean: $SV dB"
           echo "$TV" | awk '{if ($1 > -50) exit 0; else exit 1}' || (echo "SFX MISSING in typing window" && exit 1)
           echo "$SV" | awk '{if ($1 < -70) exit 0; else exit 1}' || (echo "SFX NOT SILENT in silent window" && exit 1)
 
