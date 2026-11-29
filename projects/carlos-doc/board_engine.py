@@ -121,20 +121,6 @@ def build_bg():
     for g in range(0, WW, 250): bg[:, g:g+2] += 6
     for g in range(0, WH, 250): bg[g:g+2, :] += 6
     bg = np.clip(bg, 0, 255).astype(np.uint8)
-    # ---- chapter region panels (BGR) ----
-    # CH 2 Paper Press: cream grid paper
-    cv2.rectangle(bg, (2750, 200), (4850, 1800), (207, 230, 239), -1)
-    for gy in range(252, 1800, 52):
-        cv2.line(bg, (2750, gy), (4850, gy), (176, 196, 205), 2)
-    cv2.rectangle(bg, (2750, 200), (4850, 1800), (140, 160, 170), 4)
-    # CH 4 Scrapbook Dossier: charcoal board
-    cv2.rectangle(bg, (1750, 2100), (3350, 4000), (36, 32, 30), -1)
-    cv2.rectangle(bg, (1750, 2100), (3350, 4000), (70, 66, 62), 3)
-    # CH 5 Digital Coda: black board + thin cream rules
-    cv2.rectangle(bg, (3450, 2100), (4850, 4000), (10, 10, 8), -1)
-    cv2.rectangle(bg, (3450, 2100), (4850, 4000), (50, 50, 48), 3)
-    for ry in (2300, 3050, 3800):
-        cv2.line(bg, (3500, ry), (4800, ry), (214, 234, 240), 2)
     return bg
 
 # ---------- cards ----------
@@ -556,9 +542,9 @@ TITLE_T = 707.26
 def screen_overlays(img, t):
     # Chapter cards: 3 s each, serif title + mono sub, 45% dim, fade .6 s.
     # Year cards: big bold serif year at the spoken moment (YEAR_CARDS),
-    # fixed position for its whole duration (centred y=400, 230 pt; y=130,
-    # 150 pt when a chapter card is also showing), white on a black bar,
-    # red rule underneath, alpha ramp in/out .4 s. Title at 707.26.
+    # fixed position for its whole duration (top, y=120, 170 pt), white
+    # on a black bar, red rule underneath, alpha ramp in/out .4 s.
+    # Title at 707.26.
     out = img
     for (c0, c1, title, sub) in CHAPTER_CARDS:
         if c0 <= t < c1:
@@ -572,9 +558,14 @@ def screen_overlays(img, t):
     for (ys, yt0, ydur) in YEAR_CARDS:
         if yt0 <= t < yt0 + ydur:
             a = ss((t-yt0)/.4) * (1-ss((t-(yt0+ydur-0.4))/.4))
-            ch_at_t0 = any(c[0] < yt0 < c[1]+0.2 for c in CHAPTER_CARDS)
-            ysize = 150 if ch_at_t0 else 230
-            yy = 130 if ch_at_t0 else 400
+            # Year always at the TOP (y=120, 170 pt): the 230 pt centred
+            # year overlapped the typewriter tag below the photo when the
+            # camera was wide (proof f1099: "1954" hid "BORN IN BRAZIL"
+            # mid-typing). Tags live below the photos (screen y >= ~350);
+            # the top band is always clear of them and of the chapter
+            # card (title at y=420).
+            ysize = 170
+            yy = 120
             pil = Image.fromarray(cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(pil, "RGBA")
             al = int(255*a)
             f = font(SERIF, ysize)
