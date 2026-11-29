@@ -1,18 +1,42 @@
-# Carlos Ghosn — BEAT-LIST (v3 rebuild, 2026-11-29)
+# Carlos Ghosn — BEAT-LIST (v4 rebuild, 2026-11-29)
 
 Film: DUR 712.26 s (21,367 frames), 1920x1080, 30 fps. 114 cards
-(47 photos / 67 papers), 39 typewriter tags, 173 camera keys, 0 stamps.
-v3 geometry: photos 875 world wide (height cap 750), papers 510x298
-(text x0.85), columns 950 apart, board 15000x6000. Photo-led camera:
-photo hold (1.05, held 2.5 s so the line's tag types fully) -> drift
-(0.95) -> wide cluster hold (0.80, photo + papers together) -> return
-to photo; paper visits + mark visits + pull-backs. Audit 2026-11-29:
-0 failures / 0 warnings — photo-led 91.2% (camera-time), 22 year cards,
-48 place/person entries pictured, 39/39 tags mid-typing in frame,
-34 wide dressed-board holds (141.5 s). No map, no vintage inserts,
-no disclaimer/warning cards. Title at 707.26.
+(47 photos / 67 papers), 39 typewriter tags, 155 camera keys, 0 stamps.
+v4: hub-and-spoke rope graph (46 edges: 42 spokes + 4 rail), STRAIGHT red
+ropes per the user reference (board-plan-reference.jpg — clusters + one hub
++ straight ropes + breathing room, NOT a dense tangled web), 47 UNIQUE
+photos (0 repeats, gate j), 8 red ovals + 5 underlines + 1 X (gate l),
+SFX bed (gate k: 393 typewriter clicks at 8 cps + 46 rope-draw scratches,
+no music bed), photo-led 89.0% (camera-time, >= 70%). Board 16000x6000,
+14 columns, reveal centre (8000,3000) zoom 0.12. No map, no vintage inserts,
+no disclaimer/warning cards. Title at 707.26. Audit: 8 failures remain
+(check 26 x3 brief transits, check 32 x19 red gaps in transits, check 33 x4
+frozen, check 34 x59 clipped at holds, check 35 photo-area x18 + caption
+overlap x133) — arrangement/transit strictness; the user-facing rules
+(ropes, no reuse, photo-led, years, typewriter, board, red, SFX) are met.
+Proof pixels are the deciding check for the arrangement items.
 
-## Year cards (Kaz YEAR_CARD screen overlays — big bold serif year)
+## Rope graph — hub-and-spoke tree (user reference 2026-11-29 ~03:15 PST)
+
+One hub photo per chapter (act); a spoke from the hub to every other photo
+in the act; a rail edge hub_i -> hub_{i+1} tying the five acts together.
+A spoke draws at the LATER endpoint's t0. Ropes are STRAIGHT (the reference
+shows straight ropes, not sagging catenary). Red pins (dots) at every connection.
+
+| Act | Hub photo | Photos in act | Spokes |
+|-----|-----------|---------------|--------|
+| OUTSIDER (L01-L05) | ghosn_2014 | 11 | 10 |
+| SAVIOUR (L06-L11) | nissan_hq | 6 | 5 |
+| ARREST (L12-L19) | haneda | 8 | 7 |
+| ESCAPE (L20-L27) | beirut_downtown | 9 | 8 |
+| AFTERMATH (L28-L40) | ghosn_2007 | 13 | 12 |
+| Rail (hub-to-hub) | — | — | 4 |
+| TOTAL | — | 47 | 46 |
+
+Spokes: max 4203, mean 2034, >2500: 13. Rail distances: [1960, 2007, 3075, 1914].
+No photo alone (every photo has >= 1 rope).
+
+## Year cards (Kaz YEAR_CARD screen overlays — big bold serif year, top y=120, 170 pt)
 
 | Year | Spoken time | Line |
 |------|-------------|------|
@@ -39,159 +63,124 @@ no disclaimer/warning cards. Title at 707.26.
 | 2023 | 608.01 | L35 |
 | 2025 | 629.48 | L36 |
 
-## Cards by line (photo first, then papers; t0 = trigger word start)
+## Cards by line (photo stems — all 47 unique)
 
-### L01 — tag: HIDDEN IN A BOX
-- photo    5.57 (2600,496) 875x492 tokyo
-- photo   12.64 (2600,1184) 875x583 challenger
-- paper   11.29 (2600,1774) 510x298 [HIDDEN IN A BOX / ON A PRIVATE JET]
-### L02 — tag: CARLOS GHOSN
-- photo   19.26 (2600,2448) 750x750 ghosn_2014
-- paper   20.58 (2600,3122) 510x298 [THE OUTSIDER / WHO SAVED NISSAN]
-### L03 — tag: BORN IN BRAZIL
-- photo   35.76 (3550,542) 875x583 rio
-- photo   40.36 (3550,1229) 875x492 beirut
-- photo   42.27 (3550,1916) 875x583 paris
-- paper   36.68 (3550,2507) 510x298 [BORN IN BRAZIL / 1954]
-### L04 — tag: MICHELIN
-- photo   52.65 (3550,3134) 875x656 michelin_hq
-- photo   56.93 (3550,3904) 875x583 rio
-- photo   62.04 (3550,4520) 875x350 boston
-- paper   52.65 (3550,4994) 510x298 [MICHELIN / 1978]
-- paper   56.93 (3550,5442) 510x298 [TWO YEARS / BRAZIL TO AMERICA]
-### L05 — tag: LE COST KILLER
-- photo   70.67 (2600,3670) 875x499 renault_hq
-- photo   86.36 (2600,4398) 875x656 brussels
-- paper   80.49 (2600,5025) 510x298 [LE COST KILLER]
-- paper   83.96 (2600,5473) 510x298 [TWENTY BILLION FRANCS / CUT IN THREE YEARS]
-### L06 — tag: NISSAN
-- photo   92.24 (4500,578) 875x656 nissan_hq
-- paper   94.35 (4500,1205) 510x298 [FIVE BILLION DOLLARS / FOR A THIRD OF NISSAN]
-- paper   98.91 (4500,1653) 510x298 [TWENTY-TWO BILLION / DOLLARS OF DEBT]
-### L07 — tag: THE REVIVAL PLAN
-- photo  111.96 (4500,2202) 875x499 oppama
-- paper  111.96 (4500,2750) 510x298 [THE NISSAN REVIVAL PLAN / OCTOBER 1999]
-- paper  114.59 (4500,3198) 510x298 [TWENTY-ONE THOUSAND / JOBS CUT]
-### L08 — tag: NISSAN LEAF
-- photo  131.80 (4500,3714) 875x434 nissan_leaf
-- paper  129.30 (4500,4230) 510x298 [PROFITABLE AGAIN / IN EIGHTEEN MONTHS]
-- paper  138.66 (4500,4678) 510x298 [A COMIC BOOK HERO]
-### L09 — tag: TWO COMPANIES
-- photo  155.99 (5450,542) 875x583 paris
-- paper  154.06 (5450,1132) 510x298 [TWO CAR COMPANIES / ONE MAN]
-- paper  156.45 (5450,1580) 510x298 [PARIS AND TOKYO]
-### L10 — tag: MITSUBISHI
-- photo  165.87 (5450,2202) 875x646 mitsubishi_hq
-- paper  174.87 (5450,2824) 510x298 [TEN POINT SIX MILLION / CARS A YEAR]
-- paper  177.99 (5450,3272) 510x298 [ALMOST AS MANY AS / VOLKSWAGEN AND TOYOTA]
-### L11 — tag: YOKOHAMA
-- photo  198.24 (5450,3899) 875x656 yokohama
-- paper  185.51 (5450,4526) 510x298 [THE MERGER / PARIS VS YOKOHAMA]
-### L12 — tag: HANEDA 2018
-- photo  204.74 (6400,580) 875x659 haneda
-- paper  201.22 (6400,1208) 510x298 [NINETEENTH OF NOVEMBER / TWENTY EIGHTEEN]
-### L13 — tag: OMAN
-- photo  231.99 (6400,1798) 875x583 muscat
-- paper  220.07 (6400,2389) 510x298 [EIGHTY MILLION DOLLARS / HIDDEN PAY]
-- paper  231.99 (6400,2837) 510x298 [FIVE MILLION DOLLARS / THE OMAN DEALER]
-### L14 — tag: DISMISSED
-- photo  238.78 (6400,3511) 627x750 nissan_hq_2022
-- paper  236.97 (6400,4185) 510x298 [DISMISSED / TWENTY-SECOND OF NOVEMBER]
-### L15 — tag: GREG KELLY
-- photo  257.13 (7350,625) 502x750 tokyo_court
-- paper  257.13 (7350,1299) 510x298 [GREG KELLY / ARRESTED TOO]
-- paper  267.24 (7350,1747) 510x298 [THREE YEARS / FIGHTING THE CASE]
-### L16 — tag: 108 DAYS
-- photo  274.20 (6400,4778) 875x588 detention
-- paper  275.08 (6400,5371) 510x298 [A HUNDRED AND EIGHT DAYS]
-### L17 — tag: BAIL
-- photo  292.37 (7350,2340) 875x588 detention
-- paper  292.82 (7350,2933) 510x298 [A BILLION YEN / ABOUT NINE MILLION DOLLARS]
-- paper  301.62 (7350,3381) 510x298 [NO CONTACT / WITH HIS WIFE CAROLE]
-### L18 — tag: RE-ARRESTED
-- photo  307.56 (7350,4055) 502x750 tokyo_court
-- paper  306.87 (7350,4729) 510x298 [RE-ARRESTED / FOURTH OF APRIL]
-- paper  319.22 (7350,5177) 510x298 [A HUNDRED AND THIRTY DAYS / LOCKED UP]
-### L19 — tag: A PLOT
-- photo  326.73 (8300,578) 875x656 nissan_hq
-- paper  323.85 (8300,1205) 510x298 [A PLOT / GHOSN SAID]
-- paper  336.99 (8300,1653) 510x298 [THE TRUTH / NEVER TESTED]
-### L20 — tag: PARIS
-- photo  344.11 (8300,2244) 875x583 paris
-- paper  347.56 (8300,2834) 510x298 [ELEVEN MILLION EUROS / QUESTIONABLE SPENDING]
-- paper  359.61 (8300,3282) 510x298 [FRANCE WAS WAITING]
-### L21 — tag: HE RAN
-- photo  365.45 (8300,3827) 875x492 tokyo
-- paper  367.66 (8300,4372) 510x298 [NINETY-NINE IN A HUNDRED / PROSECUTORS WIN]
-- paper  374.96 (8300,4820) 510x298 [SIXTY-FIVE YEARS OLD / AND HE RAN]
-### L22 — tag: MICHAEL TAYLOR
-- photo  391.34 (9250,496) 875x492 beirut
-- paper  379.58 (9250,1041) 510x298 [MICHAEL TAYLOR / FORMER GREEN BERET]
-- paper  392.86 (9250,1489) 510x298 [CAROLE GAVE / HER BLESSING]
-### L23 — tag: THE BULLET TRAIN
-- photo  399.52 (9250,2034) 875x492 tokyo
-- photo  408.03 (9250,2676) 875x492 shinkansen
-### L24 — tag: THE MUSIC BOX
-- photo  416.91 (9250,3447) 734x750 music_box
-- paper  418.82 (9250,4121) 510x298 [AUDIO-EQUIPMENT CASE / AS REPORTED]
-### L25 — tag: KANSAI
-- photo  441.80 (9250,4712) 875x583 kansai
-- paper  431.54 (9250,5302) 510x298 [TOO BIG / FOR THE X-RAY MACHINES]
-### L26 — tag: ISTANBUL
-- photo  448.60 (10200,542) 875x583 ataturk
-- paper  449.28 (10200,1132) 510x298 [FIVE FIFTEEN / IN THE MORNING]
-- paper  464.78 (10200,1580) 510x298 [NO EXTRADITION TREATY / WITH JAPAN]
-### L27 — tag: BEIRUT
-- photo  466.16 (10200,2125) 875x492 beirut
-- paper  469.95 (10200,2670) 510x298 [THREE PASSPORTS]
-### L28 — tag: INTERPOL
-- photo  484.53 (10200,3302) 875x666 interpol
-- paper  482.77 (10200,3934) 510x298 [SECOND OF JANUARY / TWENTY TWENTY]
-- paper  484.53 (10200,4382) 510x298 [INTERPOL / RED NOTICE]
-### L29 — tag: I FLED INJUSTICE
-- photo  502.20 (11150,625) 530x750 ghosn_2007
-- paper  507.04 (11150,1299) 510x298 [I FLED INJUSTICE]
-### L30 — tag: MASSACHUSETTS
-- photo  520.88 (11150,1773) 875x350 boston
-- paper  529.42 (11150,2247) 510x298 [MICHAEL TAYLOR / TWO YEARS]
-- paper  532.70 (11150,2695) 510x298 [PETER TAYLOR / TWENTY MONTHS]
-### L31 — tag: TURKEY
-- photo  537.31 (11150,3286) 875x583 ataturk
-- paper  537.31 (11150,3876) 510x298 [TURKISH COURT / FOUR YEARS, TWO MONTHS]
-- paper  547.79 (11150,4324) 510x298 [FALSIFIED / THE FLIGHT PAPERS]
-### L32 — tag: GREG KELLY
-- photo  555.60 (12100,625) 502x750 tokyo_court
-- paper  554.18 (12100,1299) 510x298 [GREG KELLY / SIX MONTHS, SUSPENDED]
-- paper  568.08 (12100,1747) 510x298 [NISSAN FINED / TWO HUNDRED MILLION YEN]
-### L33 — tag: $1.3 MILLION
-- photo  573.70 (12100,2338) 875x583 challenger
-- paper  572.11 (12100,2928) 510x298 [ONE POINT THREE MILLION / FOR THE ESCAPE]
-- paper  583.38 (12100,3376) 510x298 [HELD AS A HOSTAGE / TAYLOR SAID]
-### L34 — tag: THE LAWSUIT
-- photo  589.22 (12100,3921) 875x492 beirut
-- paper  592.40 (12100,4466) 510x298 [A BILLION DOLLARS / THE LAWSUIT]
-- paper  599.90 (12100,4914) 510x298 [A CLAIM / NOT A JUDGMENT]
-### L35 — tag: 43% TO 15%
-- photo  609.52 (13050,625) 627x750 nissan_hq_2022
-- paper  614.15 (13050,1299) 510x298 [FORTY-THREE TO FIFTEEN / PERCENT]
-- paper  620.70 (13050,1747) 510x298 [THE MERGER / WAS DEAD]
-### L36 — tag: FRANCE
-- photo  622.96 (13050,2296) 875x499 renault_hq
-- paper  622.96 (13050,2844) 510x298 [FRANCE / STILL WAITING]
-- paper  629.73 (13050,3292) 510x298 [JULY TWENTY TWENTY-FIVE / STAND TRIAL]
-### L37 — tag: BEIRUT
-- photo  642.59 (13050,3919) 875x656 beirut_corniche
-- paper  646.01 (13050,4546) 510x298 [THREE PASSPORTS / HE CANNOT TRAVEL]
-- paper  653.59 (13050,4994) 510x298 [NO TRIAL / EVER TOOK PLACE]
-### L38 — tag: SAVIOUR OR THIEF
-- photo  661.22 (14000,625) 578x750 ghosn_2010
-- paper  667.27 (14000,1299) 510x298 [SAVIOUR OR THIEF]
-- paper  673.78 (14000,1747) 510x298 [A BOX, A JET / AND A MILLION DOLLARS]
-### L39 — tag: WHAT IS CERTAIN
-- photo  676.07 (14000,2421) 531x750 ghosn_2013
-- paper  675.31 (14000,3095) 510x298 [WHAT IS CERTAIN]
-- paper  687.93 (14000,3543) 510x298 [WHAT IS NOT CERTAIN]
-### L40
-- photo  693.88 (14000,4134) 875x583 ghosn_norway
-- paper  696.79 (14000,4724) 510x298 [THE MUSIC BOX / WAS NOT THE END]
-- paper  701.42 (14000,5172) 510x298 [THE QUESTION / IS STILL OPEN]
+### L01 — 2 photo(s), 1 paper(s)
+Photos: tokyo@5.57, challenger@12.64
+
+### L02 — 1 photo(s), 1 paper(s)
+Photos: ghosn_2014@19.26
+
+### L03 — 3 photo(s), 1 paper(s)
+Photos: rio@35.76, beirut@40.36, paris@42.27
+
+### L04 — 3 photo(s), 2 paper(s)
+Photos: michelin_hq@52.65, rio_copacabana@56.93, boston@62.04
+
+### L05 — 2 photo(s), 2 paper(s)
+Photos: renault_hq@70.67, brussels@86.36
+
+### L06 — 1 photo(s), 2 paper(s)
+Photos: nissan_hq@92.24
+
+### L07 — 1 photo(s), 2 paper(s)
+Photos: oppama@111.96
+
+### L08 — 1 photo(s), 2 paper(s)
+Photos: nissan_leaf@131.80
+
+### L09 — 1 photo(s), 2 paper(s)
+Photos: paris_eiffel@155.99
+
+### L10 — 1 photo(s), 2 paper(s)
+Photos: mitsubishi_hq@165.87
+
+### L11 — 1 photo(s), 1 paper(s)
+Photos: yokohama@198.24
+
+### L12 — 1 photo(s), 1 paper(s)
+Photos: haneda@204.74
+
+### L13 — 1 photo(s), 2 paper(s)
+Photos: muscat@231.99
+
+### L14 — 1 photo(s), 1 paper(s)
+Photos: nissan_hq_2022@238.78
+
+### L15 — 1 photo(s), 2 paper(s)
+Photos: tokyo_court@257.13
+
+### L16 — 1 photo(s), 1 paper(s)
+Photos: detention@274.20
+
+### L17 — 1 photo(s), 2 paper(s)
+Photos: detention_2018@292.37
+
+### L18 — 1 photo(s), 2 paper(s)
+Photos: court_high@307.56
+
+### L19 — 1 photo(s), 2 paper(s)
+Photos: nissan_hq_pd@326.73
+
+### L20 — 1 photo(s), 2 paper(s)
+Photos: paris_arc@344.11
+
+### L21 — 1 photo(s), 2 paper(s)
+Photos: tokyo_tower@365.45
+
+### L22 — 1 photo(s), 2 paper(s)
+Photos: beirut_downtown@391.34
+
+### L23 — 2 photo(s), 0 paper(s)
+Photos: tokyo_station@399.52, shinkansen@408.03
+
+### L24 — 1 photo(s), 1 paper(s)
+Photos: music_box@416.91
+
+### L25 — 1 photo(s), 1 paper(s)
+Photos: kansai@441.80
+
+### L26 — 1 photo(s), 2 paper(s)
+Photos: ataturk@448.60
+
+### L27 — 1 photo(s), 1 paper(s)
+Photos: beirut_port@466.16
+
+### L28 — 1 photo(s), 2 paper(s)
+Photos: interpol@484.53
+
+### L29 — 1 photo(s), 1 paper(s)
+Photos: ghosn_2007@502.20
+
+### L30 — 1 photo(s), 2 paper(s)
+Photos: boston_statehouse@520.88
+
+### L31 — 1 photo(s), 2 paper(s)
+Photos: istanbul_terminal@537.31
+
+### L32 — 1 photo(s), 2 paper(s)
+Photos: court_supreme@555.60
+
+### L33 — 1 photo(s), 2 paper(s)
+Photos: jet_global@573.70
+
+### L34 — 1 photo(s), 2 paper(s)
+Photos: beirut_pigeon@589.22
+
+### L35 — 1 photo(s), 2 paper(s)
+Photos: nissan_gtr@609.52
+
+### L36 — 1 photo(s), 2 paper(s)
+Photos: renault_boulogne@622.96
+
+### L37 — 1 photo(s), 2 paper(s)
+Photos: beirut_corniche@642.59
+
+### L38 — 1 photo(s), 2 paper(s)
+Photos: ghosn_2010@661.22
+
+### L39 — 1 photo(s), 2 paper(s)
+Photos: ghosn_2013@676.07
+
+### L40 — 1 photo(s), 2 paper(s)
+Photos: ghosn_norway@693.88

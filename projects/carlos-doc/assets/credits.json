@@ -155,7 +155,7 @@
  {
   "file": "yokohama.jpg",
   "subject": "Minato Mirai 21 skyline, Yokohama, from the bay",
-  "author": "掬茶",
+  "author": "\u63ac\u8336",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File%3ASkyline_of_Minato_Mirai_21%2C_Yokohama%2C_20150201.jpg",
   "width": 3264,
@@ -268,5 +268,158 @@
   "source": "https://commons.wikimedia.org/wiki/File%3AGrand_Place%2C_Brussels.jpg",
   "width": 3984,
   "height": 2988
+ },
+ {
+  "file": "beirut_downtown.jpg",
+  "subject": "Downtown Beirut, Lebanon",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Downtown_Beirut%2C_Lebanon.jpg",
+  "width": 2000,
+  "height": 1500
+ },
+ {
+  "file": "beirut_port.jpg",
+  "subject": "Port of Beirut harbour",
+  "author": "Ismail K\u00fcpeli",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hafen_von_Beirut.jpg",
+  "width": 1024,
+  "height": 686
+ },
+ {
+  "file": "beirut_pigeon.jpg",
+  "subject": "Pigeon Rocks (Raouche), Beirut",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pigeon_Rocks_of_Beirut%2C_Rock_of_Raouche%2C_Beirut%2C_Lebanon.jpg",
+  "width": 2000,
+  "height": 1500
+ },
+ {
+  "file": "tokyo_tower.jpg",
+  "subject": "Tokyo Tower, Minato, Tokyo",
+  "author": "David Kernan",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower%2C_Minato_City.jpg",
+  "width": 2000,
+  "height": 1125
+ },
+ {
+  "file": "tokyo_station.jpg",
+  "subject": "Tokyo Station, Marunouchi",
+  "author": "Zairon",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Marunouchi_%26_Tokyo_Station_1.jpg",
+  "width": 2000,
+  "height": 1502
+ },
+ {
+  "file": "paris_eiffel.jpg",
+  "subject": "Eiffel Tower, Paris",
+  "author": "Jorge Royan",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg",
+  "width": 2000,
+  "height": 1333
+ },
+ {
+  "file": "paris_arc.jpg",
+  "subject": "Arc de Triomphe, Paris",
+  "author": "Benh LIEU SONG",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Arc_Triomphe.jpg",
+  "width": 2000,
+  "height": 2168
+ },
+ {
+  "file": "court_high.jpg",
+  "subject": "Tokyo High Court, Kasumigaseki",
+  "author": "663highland",
+  "license": "CC BY 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Tokyo_High_Court_Building02bs3200.jpg",
+  "width": 3200,
+  "height": 2142
+ },
+ {
+  "file": "court_supreme.jpg",
+  "subject": "Supreme Court of Japan, Tokyo",
+  "author": "Evelyn-rose",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:The-Supreme-Court-of-Japan-1.jpg",
+  "width": 3585,
+  "height": 2415
+ },
+ {
+  "file": "jet_global.jpg",
+  "subject": "Bombardier Global Express private jet",
+  "author": "simon butler from halesowen, uk",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:VISITING_BIZ_JETS_WEF_2007_BD700_GLOBAL_EXPRESS_N933EY_%282854364794%29.jpg",
+  "width": 2000,
+  "height": 1331
+ },
+ {
+  "file": "rio_copacabana.jpg",
+  "subject": "Copacabana beach, Rio de Janeiro",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Copacabana%2C_Rio_de_Janeiro.jpg",
+  "width": 2000,
+  "height": 1333
+ },
+ {
+  "file": "boston_statehouse.jpg",
+  "subject": "Massachusetts State House from Boston Common",
+  "author": "Christian David",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Massachusetts_State_House_from_Boston_Common%2C_Boston%2C_Massachusetts.jpg",
+  "width": 2000,
+  "height": 1333
+ },
+ {
+  "file": "renault_boulogne.jpg",
+  "subject": "Remains of the Renault factory, Boulogne-Billancourt",
+  "author": "Fred Romero from Paris, France",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boulogne-Billancourt_-_Remains_of_the_Renault_factory_%2827736315191%29.jpg",
+  "width": 2000,
+  "height": 1333
+ },
+ {
+  "file": "nissan_hq_pd.jpg",
+  "subject": "Nissan Global Headquarters, Yokohama",
+  "author": "TTTNIS",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:NISSAN_GLOBAL_HEADQUARTERS.jpg",
+  "width": 2406,
+  "height": 2037
+ },
+ {
+  "file": "detention_2018.jpg",
+  "subject": "Tokyo Detention House, 2018",
+  "author": "Kakidai",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_Tokyo_Detention_House.jpg",
+  "width": 2500,
+  "height": 1681
+ },
+ {
+  "file": "istanbul_terminal.jpg",
+  "subject": "Ataturk Airport International Terminal, Istanbul",
+  "author": "Plenumchamber",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Ataturk_Airport_International_Terminal.jpg",
+  "width": 1597,
+  "height": 637
+ },
+ {
+  "file": "nissan_gtr.jpg",
+  "subject": "Nissan GT-R (R35) front view",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nissan_GT-R_%284BA-R35%29_front.jpg",
+  "width": 2000,
+  "height": 1500
  }
 ]

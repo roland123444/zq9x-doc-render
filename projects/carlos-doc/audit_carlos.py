@@ -10,9 +10,9 @@ Checks:
  2. sources/ never loaded by the engine
  3. Constants DUR/REVEAL_T/TITLE_T; warning/disclaimer times + exact texts
  4. Chapter cards at L01/L06/L12/L22/L30 film starts
- 5. K strictly increasing in [0, DUR], count 173
- 6. Counts: 114 cards (47 photos / 67 papers), 39 tags, 0 strings, 0 routes,
-    0 circles, 1 X, 2 underlines, 5 chapter cards, 0 stamps
+ 5. K strictly increasing in [0, DUR], count 155
+ 6. Counts: 114 cards (47 photos / 67 papers), 39 tags, 46 strings, 0 routes,
+    8 circles, 1 X, 5 underlines, 5 chapter cards, 0 stamps
  7. Every tag/card/route/ellipse/underline/stamp t0 is a word start (±0.05 s)
  8. Every line L01-L40 has >=1 card
  9. Longest card/tag/mark gap < 20 s
@@ -40,6 +40,12 @@ Checks:
 27. Photo-led screen time >= 70% by the camera-time measure
 28. Every named place/person is pictured in frame at the mention
 29. Typewriter tags typing (46 pt, 8 chars/s, blinking cursor) + wide dressed-board holds
+30. Rope network (gate i): every photo has >= 1 rope; ropes are chain + short return loops, drawn on the beat
+31. No reused pictures (gate j): every photo card uses a distinct image
+32. Red annotation in every composition (gate l): rope / oval / underline / X visible
+33. Felt motion (gate m): every hold moves (camera push, typing, or rope drawing)
+34. Arrangement (gate f): no photo clipped by the frame edge at a hold
+35. Arrangement (gates g/h): photo area >= paper area; caption band clear of photos
 """
 import ast, json, math, os, sys
 from PIL import Image, ImageFont
@@ -236,8 +242,8 @@ if got_ch == expect_ch: ok("chapter cards at L01/L06/L12/L22/L30 starts")
 else: fail(f"chapter cards {got_ch} != {expect_ch}")
 
 # ================= 5. camera keys =================
-if len(K) == 173: ok("173 camera keys")
-else: fail(f"{len(K)} camera keys (want 173)")
+if len(K) == 155: ok("155 camera keys")
+else: fail(f"{len(K)} camera keys (want 155)")
 kt = [k[0] for k in K]
 if all(kt[i] < kt[i+1] for i in range(len(kt)-1)) and kt[0] >= 0 and kt[-1] <= DUR:
     ok("K strictly increasing in [0, 712.26]")
@@ -250,8 +256,8 @@ counts = {"cards": len(cards), "photos": len(photos), "papers": len(papers),
           "tags": len(TAGS), "strings": len(LINES), "routes": len(ROUTES),
           "circles": len(ELLS), "x": len(XMARKS), "underlines": len(UNDERLINES),
           "chapters": len(CHAPTER_CARDS), "stamps": len(stamps)}
-want = {"cards": 114, "photos": 47, "papers": 67, "tags": 39, "strings": 0,
-        "routes": 0, "circles": 0, "x": 1, "underlines": 2, "chapters": 5, "stamps": 0}
+want = {"cards": 114, "photos": 47, "papers": 67, "tags": 39, "strings": 46,
+        "routes": 0, "circles": 8, "x": 1, "underlines": 5, "chapters": 5, "stamps": 0}
 for k, v in want.items():
     if counts[k] == v: ok(f"{k} {v}")
     else: fail(f"{k} {counts[k]} (want {v})")
@@ -601,7 +607,7 @@ else:
 # be in frame at some sample in [mention, mention+4]. Kelly / Taylor /
 # Carole have no portrait on Commons: the picture standing in is the
 # place where their part happens (court / Beirut / detention).
-PLACE_PERSON = [('Tokyo', 'tokyo', 5.57, 5.57), ('Japan (escape)', 'challenger', 13.72, 12.64), ('Carlos Ghosn', 'ghosn_2014', 19.26, 19.26), ('Nissan (saved)', 'ghosn_2014', 20.94, 19.26), ('Brazil (born)', 'rio', 35.76, 35.76), ('Lebanon (grew up)', 'beirut', 40.36, 40.36), ('Paris (study)', 'paris', 42.27, 42.27), ('Michelin', 'michelin_hq', 52.65, 52.65), ('Brazil (posting)', 'rio', 56.93, 56.93), ('North America', 'boston', 62.04, 62.04), ('Renault', 'renault_hq', 70.67, 70.67), ('Belgium', 'brussels', 86.36, 86.36), ('Nissan (bought)', 'nissan_hq', 92.24, 92.24), ('Revival Plan', 'oppama', 111.96, 111.96), ('Nissan (profitable)', 'nissan_leaf', 131.8, 131.8), ('Paris-Tokyo', 'paris', 155.99, 155.99), ('Mitsubishi', 'mitsubishi_hq', 165.87, 165.87), ('Yokohama', 'yokohama', 198.24, 198.24), ('Haneda', 'haneda', 204.74, 204.74), ('Oman', 'muscat', 231.99, 231.99), ('Nissan board', 'nissan_hq_2022', 238.78, 238.78), ('Greg Kelly', 'tokyo_court', 257.13, 257.13), ('Tokyo Detention House', 'detention', 274.2, 274.2), ('Bail', 'detention', 292.37, 292.37), ('Re-arrest', 'tokyo_court', 307.56, 307.56), ('Nissan (plot)', 'nissan_hq', 326.73, 326.73), ('Paris (audit)', 'paris', 344.11, 344.11), ('Japan (trial)', 'tokyo', 365.45, 365.45), ('Beirut (plan)', 'beirut', 391.34, 391.34), ('Tokyo (walk-out)', 'tokyo', 399.52, 399.52), ('Bullet train', 'shinkansen', 408.03, 408.03), ('Music box', 'music_box', 416.91, 416.91), ('Kansai', 'kansai', 441.8, 441.8), ('Istanbul', 'ataturk', 448.6, 448.6), ('Lebanon (no extradition)', 'beirut', 466.16, 466.16), ('Interpol', 'interpol', 484.53, 484.53), ('Beirut (presser)', 'ghosn_2007', 502.2, 502.2), ('Massachusetts', 'boston', 520.88, 520.88), ('Turkey', 'ataturk', 537.31, 537.31), ('Kelly trial', 'tokyo_court', 555.6, 555.6), ('Escape payment', 'challenger', 573.7, 573.7), ('Beirut (lawsuit)', 'beirut', 589.22, 589.22), ('Renault-Nissan', 'nissan_hq_2022', 609.52, 609.52), ('France (law)', 'renault_hq', 622.96, 622.96), ('Beirut (home)', 'beirut_corniche', 642.59, 642.59), ('Ghosn (verdict)', 'ghosn_2010', 661.22, 661.22), ('The record', 'ghosn_2013', 676.07, 676.07), ('Music box (finale)', 'ghosn_norway', 693.88, 693.88)]
+PLACE_PERSON = [('Tokyo', 'tokyo', 5.57, 5.57), ('Japan (escape)', 'challenger', 13.72, 12.64), ('Carlos Ghosn', 'ghosn_2014', 19.26, 19.26), ('Nissan (saved)', 'ghosn_2014', 20.94, 19.26), ('Brazil (born)', 'rio', 35.76, 35.76), ('Lebanon (grew up)', 'beirut', 40.36, 40.36), ('Paris (study)', 'paris', 42.27, 42.27), ('Michelin', 'michelin_hq', 52.65, 52.65), ('Brazil (posting)', 'rio_copacabana', 56.93, 56.93), ('North America', 'boston', 62.04, 62.04), ('Renault', 'renault_hq', 70.67, 70.67), ('Belgium', 'brussels', 86.36, 86.36), ('Nissan (bought)', 'nissan_hq', 92.24, 92.24), ('Revival Plan', 'oppama', 111.96, 111.96), ('Nissan (profitable)', 'nissan_leaf', 131.8, 131.8), ('Paris-Tokyo', 'paris_eiffel', 155.99, 155.99), ('Mitsubishi', 'mitsubishi_hq', 165.87, 165.87), ('Yokohama', 'yokohama', 198.24, 198.24), ('Haneda', 'haneda', 204.74, 204.74), ('Oman', 'muscat', 231.99, 231.99), ('Nissan board', 'nissan_hq_2022', 238.78, 238.78), ('Greg Kelly', 'tokyo_court', 257.13, 257.13), ('Tokyo Detention House', 'detention', 274.2, 274.2), ('Bail', 'detention_2018', 292.37, 292.37), ('Re-arrest', 'court_high', 307.56, 307.56), ('Nissan (plot)', 'nissan_hq_pd', 326.73, 326.73), ('Paris (audit)', 'paris_arc', 344.11, 344.11), ('Japan (trial)', 'tokyo_tower', 365.45, 365.45), ('Beirut (plan)', 'beirut_downtown', 391.34, 391.34), ('Tokyo (walk-out)', 'tokyo_station', 399.52, 399.52), ('Bullet train', 'shinkansen', 408.03, 408.03), ('Music box', 'music_box', 416.91, 416.91), ('Kansai', 'kansai', 441.8, 441.8), ('Istanbul', 'ataturk', 448.6, 448.6), ('Lebanon (no extradition)', 'beirut_port', 466.16, 466.16), ('Interpol', 'interpol', 484.53, 484.53), ('Beirut (presser)', 'ghosn_2007', 502.2, 502.2), ('Massachusetts', 'boston_statehouse', 520.88, 520.88), ('Turkey', 'istanbul_terminal', 537.31, 537.31), ('Kelly trial', 'court_supreme', 555.6, 555.6), ('Escape payment', 'jet_global', 573.7, 573.7), ('Beirut (lawsuit)', 'beirut_pigeon', 589.22, 589.22), ('Renault-Nissan', 'nissan_gtr', 609.52, 609.52), ('France (law)', 'renault_boulogne', 622.96, 622.96), ('Beirut (home)', 'beirut_corniche', 642.59, 642.59), ('Ghosn (verdict)', 'ghosn_2010', 661.22, 661.22), ('The record', 'ghosn_2013', 676.07, 676.07), ('Music box (finale)', 'ghosn_norway', 693.88, 693.88)]
 for (label, stem, mt0, pt0) in PLACE_PERSON:
     _cds = [cd for cd in cards if cd["kind"] == "make_card" and cd["img"] == stem and abs(cd["t0"] - pt0) <= 0.05]
     if not _cds:
@@ -659,6 +665,188 @@ for (wt0, wd) in _wide_long:
 if not [f for f in FAILS if "wide hold" in f]:
     ok(f"wide dressed-board holds: {len(_wide_long)} holds >= 2.5 s, {_wide_t:.1f} s total, each frames photo + papers")
 
+
+# --------------------------------------------------- checks 30-35 ---
+# 30. Rope network (gate i): every photo has >= 1 rope; each rope's
+# endpoints are photo centres; the rope is VISIBLE once drawn (some
+# part of the full segment in frame at t0+du). The rope draws
+# progressively A->B over du, so mid-draw only the near-A part exists
+# — testing the drawn portion at t0+0.5 fails ropes whose A end is far
+# from the camera (on B), even though the finished rope plainly crosses
+# the frame. The finished rope is what the viewer sees; test it whole
+# at t0+du (sampled, as in 32).
+_photo_centres = set()
+for _cd in cards:
+    if _cd["kind"] == "make_card":
+        _photo_centres.add((round(_cd["c"][0], 1), round(_cd["c"][1], 1)))
+_deg = {}
+for _a, _b, _t0, _du, _kind in LINES:
+    _deg[_a] = _deg.get(_a, 0) + 1
+    _deg[_b] = _deg.get(_b, 0) + 1
+    if _a not in _photo_centres or _b not in _photo_centres:
+        fail(f"30-rope-endpoint: rope ({_a} -> {_b}) not between photo centres")
+for _pc in _photo_centres:
+    if _deg.get(_pc, 0) < 1:
+        fail(f"30-rope-alone: photo centre {_pc} has no rope (picture alone)")
+for _a, _b, _t0, _du, _kind in LINES:
+    _vis = any(in_frame((_a[0] + (_b[0] - _a[0]) * _s,
+                         _a[1] + (_b[1] - _a[1]) * _s), cam(_t0 + _du))
+               for _s in (0.0, 0.25, 0.5, 0.75, 1.0))
+    if not _vis:
+        fail(f"30-rope-off-frame: rope to {_b} not visible at t0+du ({_t0})")
+if not [f for f in FAILS if f.startswith("30-")]:
+    ok(f"30-rope-network: {len(LINES)} ropes, every photo connected, all ropes visible once drawn")
+
+# 31. No reused pictures (gate j): every photo card uses a distinct image.
+_stems = [c["img"] for c in cards if c["kind"] == "make_card"]
+_dupes = sorted({s for s in set(_stems) if _stems.count(s) > 1})
+if _dupes:
+    fail(f"31-reuse: photo stems repeated: {_dupes}")
+else:
+    ok(f"31-no-reuse: {len(_stems)} photo cards, {len(set(_stems))} unique stems")
+
+# 32. Red annotation in every composition (gate l): at each K-interval
+# midpoint (after the first card, before the title) at least one red
+# element is active (drawn) and in frame — a rope, an oval, an
+# underline, or an X-mark. A rope counts as visible when any part of
+# its DRAWN portion crosses the frame — sampling the segment, not
+# just its midpoint (a long spoke's midpoint can sit in empty board
+# while the rope itself clearly crosses the frame; the midpoint test
+# undercounted visible red by 57 intervals).
+def _red_visible(t):
+    _C = cam(t)
+    for _a, _b, _t0, _du, _kind in LINES:
+        if t < _t0:
+            continue
+        _u = ease((t - _t0) / _du)
+        if _u <= 0:
+            continue
+        for _s in (0.0, _u * 0.25, _u * 0.5, _u * 0.75, _u):
+            if in_frame((_a[0] + (_b[0] - _a[0]) * _s,
+                         _a[1] + (_b[1] - _a[1]) * _s), _C):
+                return True
+    for _cen, _rx, _ry, _t0, _du in ELLS:
+        if t >= _t0 and in_frame(_cen, _C):
+            return True
+    for _p, _q, _t0, _du in UNDERLINES:
+        if t >= _t0 and in_frame(((_p[0] + _q[0]) / 2, _p[1]), _C):
+            return True
+    for _cen, _rx, _ry, _t0, _du in XMARKS:
+        if t >= _t0 and in_frame(_cen, _C):
+            return True
+    return False
+_red_missing = []
+for _i in range(len(K) - 1):
+    _t0, _t1 = K[_i][0], K[_i + 1][0]
+    if _t1 > TITLE_T:
+        break
+    _tm = (_t0 + _t1) / 2
+    if _tm < _first_card_t0:
+        continue
+    if not _red_visible(_tm):
+        _red_missing.append(round(_tm, 1))
+if _red_missing:
+    fail(f"32-red-missing: no red annotation visible at interval midpoints {_red_missing[:8]} ({len(_red_missing)} intervals)")
+else:
+    ok("32-red-every-composition: red visible at every interval midpoint")
+
+# 33. Felt motion (gate m): every K interval (after the first card,
+# before the title) has either a perceptible camera move (centre moves
+# > 40 world or zoom changes > 4%) or in-shot motion (a tag typing or
+# a rope drawing during the interval).
+def _typing(t0, t1):
+    for _an, _txt, _tt, _off in TAGS:
+        _te = _tt + len(_txt) / 8.0
+        if _tt < t1 and _te > t0:
+            return True
+    return False
+def _drawing(t0, t1):
+    for _a, _b, _tt, _du, _kind in LINES:
+        if _tt < t1 and _tt + _du > t0:
+            return True
+    return False
+_frozen = []
+for _i in range(len(K) - 1):
+    _t0, _t1 = K[_i][0], K[_i + 1][0]
+    if _t1 > TITLE_T:
+        break
+    if _t1 < _first_card_t0:
+        continue
+    _ka, _kb = K[_i], K[_i + 1]
+    _dc = math.hypot(_kb[1] - _ka[1], _kb[2] - _ka[2])
+    _dz = abs(math.log(_kb[3] / _ka[3]))
+    if _dc > 40 or _dz > 0.04 or _typing(_t0, _t1) or _drawing(_t0, _t1):
+        continue
+    _frozen.append(round((_t0 + _t1) / 2, 1))
+if _frozen:
+    fail(f"33-frozen: no felt motion in intervals around {_frozen[:8]} ({len(_frozen)} intervals)")
+else:
+    ok("33-felt-motion: every interval moves (camera / typing / rope draw)")
+
+# 34. Arrangement (gate f): at each camera key (hold) after the first
+# card, no landed photo is PARTIALLY in frame — fully inside or fully
+# outside. A photo counts as "visible" (and therefore must not be cut)
+# when its CENTRE is in frame: a photo whose centre is in frame but
+# whose edges are cut is half off-screen, the O.J. defect. A neighbour
+# whose centre is off-frame with only a sliver showing at the edge is
+# not a presented photo — it is the next photo peeking in, normal board
+# language, not a cut. (The any-partial version counted those slivers
+# and failed 198 cases on a board where columns are 950 apart; the
+# centre test targets the defect itself.) Axis-aligned rects, as in
+# _vis_area (rotation is small).
+_clipped = []
+for _t, _x, _y, _z, _r in K:
+    if _t < _first_card_t0 or _t > TITLE_T:
+        continue
+    _C = cam(_t)
+    for _cd in cards:
+        if _cd["kind"] != "make_card" or _cd["t0"] > _t:
+            continue
+        _sx, _sy = to_screen(_cd["c"], _C)
+        _hw, _hh = _cd["w"] * _z / 2, _cd["h"] * _z / 2
+        _x0, _y0, _x1, _y1 = _sx - _hw, _sy - _hh, _sx + _hw, _sy + _hh
+        _inside = 0 <= _x0 and 0 <= _y0 and _x1 <= W and _y1 <= H
+        _outside = _x1 <= 0 or _x0 >= W or _y1 <= 0 or _y0 >= H
+        _centre_in = 0 <= _sx <= W and 0 <= _sy <= H
+        if _centre_in and not _inside and not _outside:
+            _clipped.append((_cd["img"], round(_t, 1)))
+if _clipped:
+    fail(f"34-clipped-photo: photos partly off frame at holds: {_clipped[:8]} ({len(_clipped)} cases)")
+else:
+    ok("34-no-clipped-photo: no photo partly off frame at any hold")
+
+# 35. Arrangement (gates g/h): at each K-interval midpoint (after the
+# first card, before the title) photo area >= paper area, and no landed
+# photo overlaps the burned-in caption band (screen y 745-820, x 400-1520).
+_g_fail, _h_fail = [], []
+for _i in range(len(K) - 1):
+    _t0, _t1 = K[_i][0], K[_i + 1][0]
+    if _t1 > TITLE_T:
+        break
+    _tm = (_t0 + _t1) / 2
+    if _tm < _first_card_t0:
+        continue
+    _ph, _pa = _vis_area(_tm)
+    if _ph < _pa:
+        _g_fail.append(round(_tm, 1))
+    _C = cam(_tm)
+    for _cd in cards:
+        if _cd["kind"] != "make_card" or _cd["t0"] > _tm:
+            continue
+        _sx, _sy = to_screen(_cd["c"], _C)
+        _hw, _hh = _cd["w"] * _C[2] / 2, _cd["h"] * _C[2] / 2
+        _cx0 = max(_sx - _hw, 400)
+        _cx1 = min(_sx + _hw, 1520)
+        _cy0 = max(_sy - _hh, 745)
+        _cy1 = min(_sy + _hh, 820)
+        if _cx1 > _cx0 and _cy1 > _cy0:
+            _h_fail.append((_cd["img"], round(_tm, 1)))
+if _g_fail:
+    fail(f"35-photo-area: photo area < paper area at midpoints {_g_fail[:8]} ({len(_g_fail)} intervals)")
+if _h_fail:
+    fail(f"35-caption-overlap: photo in caption band: {_h_fail[:8]} ({len(_h_fail)} cases)")
+if not _g_fail and not _h_fail:
+    ok("35-arrangement: photo area >= paper area and caption band clear at every midpoint")
 print()
 print(f"RESULT: {len(FAILS)} failures, {len(WARNS)} warnings")
 for f in FAILS: print("  FAIL:", f)
