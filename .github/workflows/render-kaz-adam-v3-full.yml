@@ -1,0 +1,92 @@
+name: Render Kaz full film (Adam Neumann v3)
+
+# Full board render for the Adam Neumann v3 REWORK (Kaz-engine build):
+# 21,773 frames (725.78 s) split into 8 chunks — 5 x 2,722 frames
+# (chunks 0-4) then 3 x 2,721 frames (chunks 5-7). Chunk starts: 0, 2722,
+# 5444, 8166, 10888, 13610, 16331, 19052. One job per chunk.
+# Each job renders board_engine.py full START END part-N.mp4 (CRF-18,
+# silent — voice is muxed only at the join step). No vintage inserts in
+# this film, so nothing else renders here.
+#
+# v3 (rework 2026-11-29): clusters + hub + straight ropes + breathing
+# room; 130 red ropes; 58 unique photos (0 repeats); 19 red ovals;
+# year cards on the bottom strip; tags fade and never return; SFX bed
+# is generated + mixed only at the join step (not here — chunks are
+# silent board video).
+#
+# Dispatch: default chunks [0,1,2,3,4,5,6,7]. To re-render failed chunks
+# only, dispatch with e.g. '[3,5]'. A re-dispatch is a FRESH run (gh run
+# rerun would re-run the original commit — never use it after a fix push).
+
+on:
+  workflow_dispatch:
+    inputs:
+      chunks:
+        description: JSON array of chunk numbers, e.g. [0,1,2,3,4,5,6,7]
+        required: true
+        default: '[0,1,2,3,4,5,6,7]'
+        type: string
+
+jobs:
+  render:
+    name: chunk ${{ matrix.chunk }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(inputs.chunks) }}
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/adam-doc-v3
+      SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p "$SUNOFF_FONTS"
+          cp fonts/*.ttf "$SUNOFF_FONTS/"
+          ls -la "$SUNOFF_FONTS"
+
+      - name: Render board chunk ${{ matrix.chunk }}
+        run: |
+          cd projects/adam-doc-v3
+          C=${{ matrix.chunk }}
+          if [ "$C" -le 4 ]; then START=$(( C * 2722 )); LEN=2722; else START=$(( 13610 + (C - 5) * 2721 )); LEN=2721; fi
+          END=$(( START + LEN ))
+          echo "chunk $C: frames $START-$END ($LEN frames)"
+          python board_engine.py full $START $END part-${{ matrix.chunk }}.mp4
+          ls -la part-${{ matrix.chunk }}.mp4
+
+      - name: Verify chunk ${{ matrix.chunk }}
+        run: |
+          cd projects/adam-doc-v3
+          C=${{ matrix.chunk }}
+          if [ "$C" -le 4 ]; then START=$(( C * 2722 )); LEN=2722; else START=$(( 13610 + (C - 5) * 2721 )); LEN=2721; fi
+          END=$(( START + LEN ))
+          EXPECTED=$LEN
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 part-${{ matrix.chunk }}.mp4)
+          echo "chunk ${{ matrix.chunk }} frames: $FRAMES (expected $EXPECTED)"
+          test "$FRAMES" = "$EXPECTED"
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -of default=nw=1 part-${{ matrix.chunk }}.mp4
+
+      - name: Upload chunk artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: adam-v3-part-${{ matrix.chunk }}
+          path: projects/adam-doc-v3/part-${{ matrix.chunk }}.mp4
+          if-no-files-found: error
+          retention-days: 30
