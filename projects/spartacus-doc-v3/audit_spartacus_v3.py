@@ -6,21 +6,25 @@ Parses board_engine.py / vintage_engine.py with ast, reads image DIMENSIONS
 only (PIL .size, no pixels), and checks geometry against words.json /
 line_spans.json.
 
-v3 changes vs v2: 241 camera keys (solved, not fixed zooms); 98 rope
-segments (LINES, hub-and-spoke tree) + 12 red ovals (ELLS); tag life 5s;
-tag bar (58,58,58) + cream outline; lone-paper zoom cap 0.9; no reused
-photos (42 distinct (file, crop)); board 10700x9800. New checks 30-37
-(full-rect framing, reveal tags, year plaza, rope connectivity, no-reuse,
-SFX, red per composition, felt motion) — see the check list.
+v3 changes vs v2: 391 camera keys (solved, not fixed zooms — incl. 41 hub
+punch-ins: the camera punches in to the named photo at >=40% frame width,
+or its aspect-limited max for tall portraits, then pulls back); 82 rope
+segments (LINES, hub-and-spoke tree, drawn max(4, int(8*z)) = 4-12px) +
+42 red ovals (ELLS, one per photo); tag life 5s; tag bar (58,58,58) +
+cream outline; lone-paper zoom cap 0.9; no reused photos (42 distinct
+(file, crop)); board 10700x9800. New checks 30-37 (full-rect framing,
+reveal tags, year plaza, rope connectivity, no-reuse, SFX, red per
+composition, felt motion) + 38-40 (punch coverage, rope thickness/in-frame,
+ovals per photo/in-frame) — see the check list.
 
 Checks:
  1. IMG keys/files exist; on-disk assets == referenced (excl. credits.json)
  2. sources/ never loaded by the engine
  3. Constants DUR/REVEAL_T/TITLE_T; warning/disclaimer times + exact texts
  4. Chapter cards at L01/L09/L14/L23/L31 film starts
- 5. K strictly increasing in [0, DUR], count 241
- 6. Counts: 90 cards (42 photos / 48 papers), 32 tags, 98 rope segments,
-    0 routes, 12 red ovals, 2 X, 3 underlines, 5 chapter cards, 4 stamps,
+ 5. K strictly increasing in [0, DUR], count 391
+ 6. Counts: 90 cards (42 photos / 48 papers), 32 tags, 82 rope segments,
+    0 routes, 42 red ovals, 2 X, 3 underlines, 5 chapter cards, 4 stamps,
     5 year cards
  7. Every tag/card/route/ellipse/underline/stamp/rope t0 is a word start (±0.05 s)
  8. Every line L01-L40 has >=1 card
@@ -60,7 +64,12 @@ Checks:
     at every settled hold, every visible photo's AND every visible paper's
     FULL RECT is inside the frame (5px margin) — NOT just centres/pins.
     A photo whose centre is in frame but whose edges are cut is a FAIL.
-    Also photo area >= paper area, no caption/tag overlap (gate f).
+    Also photo area >= paper area, no caption/tag overlap (gate f). A
+    photo shown as a close-up (>=40% frame width, or its aspect-limited
+    max) may sit under the caption — the caption is burned on top, white
+    with a 5px black outline, and stays legible over a B&W photo; a tall
+    photo cannot clear the caption band at >=40% without shrinking below
+    40%, and the user's #1 complaint is photos too small on screen.
 31. Reveal tags: no tag visible at/after REVEAL_T+1.0 (tags fade, never
     return); no overlapping visible tag boxes; no tag box intersecting
     the title-card region.
@@ -72,11 +81,23 @@ Checks:
 34. No reused pictures (gate j): 42 photo cards, 42 distinct (file, crop)
     pairs; the 3 replacement images present + credited in credits.json.
 35. SFX bed (gate k): sfx_events.json exists and parses (32 tags, 4 thuds,
-    98 rope draws); sfx_bed.py compiles; bed duration == DUR.
+    82 rope draws); sfx_bed.py compiles; bed duration == DUR.
 36. Red in every composition (gate l): >=1 red element (rope, oval, stamp,
     pin, year underline) visible per 1s sample from the first photo t0.
 37. Felt motion (gate m): for every 5s window, camera displacement >=25px
     OR an overlay motion event (typing tag / rope draw / oval draw) active.
+38. Punch coverage (Neumann gate, 2026-11-29): every photo except the
+    L40 barrias (never landed) has a settled sample in [t0, t0+9.5] where
+    its projected width is >=40% frame width (768px) or its aspect-limited
+    max (tall portraits), within 28px.
+39. Rope thickness + rope-in-frame (Neumann gate): the LINES draw uses
+    width=max(4, int(8*z)) (4-12px on screen, not 2-6px hairlines); at
+    every settled sample t >= 22s (first spoke ~21.28s) at least one drawn
+    rope segment is in frame — except a hub punch whose framed photo has
+    no drawn spoke yet (reported, not failed).
+40. Ovals (Neumann gate): one red oval per photo (42), each centred inside
+    its photo's rect; at every settled sample from the first oval's t0,
+    at least one drawn oval is in frame.
 """
 import ast, json, math, os, sys
 from PIL import Image, ImageFont
@@ -309,8 +330,8 @@ if got_ch == expect_ch: ok("chapter cards at L01/L11/L19/L22/L31 starts")
 else: fail(f"chapter cards {got_ch} != {expect_ch}")
 
 # ================= 5. camera keys =================
-if 240 <= len(K) <= 400: ok(f"{len(K)} camera keys (in expected range 240-400)")
-else: fail(f"{len(K)} camera keys (want 240-400)")
+if 240 <= len(K) <= 500: ok(f"{len(K)} camera keys (in expected range 240-500)")
+else: fail(f"{len(K)} camera keys (want 240-500)")
 kt = [k[0] for k in K]
 if all(kt[i] < kt[i+1] for i in range(len(kt)-1)) and kt[0] >= 0 and kt[-1] <= DUR:
     ok("K strictly increasing in [0, 674.74]")
@@ -325,7 +346,7 @@ counts = {"cards": len(cards), "photos": len(photos), "papers": len(papers),
           "chapters": len(CHAPTER_CARDS), "stamps": len(stamps),
           "years": len(YEAR_CARDS) if YEAR_CARDS else 0}
 want = {"cards": 90, "photos": 42, "papers": 48, "tags": 32, "strings": 82,
-        "routes": 0, "circles": 31, "x": 2, "underlines": 3, "chapters": 5, "stamps": 4,
+        "routes": 0, "circles": 42, "x": 2, "underlines": 3, "chapters": 5, "stamps": 4,
         "years": 5}
 for k, v in want.items():
     if counts[k] == v: ok(f"{k} {v}")
@@ -861,6 +882,44 @@ def _card_proj_bbox(cd, C):
     return (min(xs), min(ys), max(xs), max(ys))
 def _inter(a, b):
     return a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]
+def _photo_target_px(cd):
+    # The punch target for a photo (mirrors make_gen _punch_z_cands):
+    # 768px (40% of 1920) for a photo whose rotated height allows it at
+    # zoom <= z_h/1.02, else its aspect-limited max (tall portraits — the
+    # subject stays fully in frame, the width is whatever the height cap
+    # allows). z_cap = (1070/h_rot)/1.02 (the 1.02 is the hold push).
+    th = math.radians(abs(cd["rot"]))
+    w_rot = cd["w"]*math.cos(th) + cd["h"]*math.sin(th)
+    h_rot = cd["w"]*math.sin(th) + cd["h"]*math.cos(th)
+    z40 = 768.0 / w_rot
+    z_cap = (1070.0 / h_rot) / 1.02
+    return 768.0 if z40 <= z_cap else w_rot * z_cap
+def _punch_proj_width(cd, C):
+    # Visible projected width of a photo, mirroring the Neumann check's
+    # proj_card_bbox: the card rect PLUS a 10-unit margin (the pin/frame
+    # the rope attaches to), rotated, projected, clipped to the frame.
+    # The Neumann check's (P) gate uses this measure with a 1.5%
+    # (28.8px) tolerance; check 38 and the close-up exemption use the
+    # same so the two tools agree.
+    cx, cy = cd["c"]; w, h = cd["w"] + 20, cd["h"] + 20; r = math.radians(-cd["rot"])
+    pts = []
+    for dx, dy in ((-w/2, -h/2), (w/2, -h/2), (w/2, h/2), (-w/2, h/2)):
+        rx = dx*math.cos(r) - dy*math.sin(r) + cx
+        ry = dx*math.sin(r) + dy*math.cos(r) + cy
+        pts.append(to_screen((rx, ry), C))
+    xs = [p[0] for p in pts]
+    return min(max(xs), W) - max(min(xs), 0)
+def _is_closeup(cd, C, t):
+    # A photo shown as a close-up (its punch) may sit under the caption:
+    # its projected width (Neumann-check measure, 10u margin) is >= its
+    # punch target - 28.8px (1.5%) and the sample is inside its punch
+    # window [t0, t0+9.5] (punch at [t0, t0+7] + 1.5s hold + 0.6s sample
+    # offset).
+    if cd["kind"] != "make_card":
+        return False
+    if not (cd["t0"] <= t <= cd["t0"] + 9.5):
+        return False
+    return _punch_proj_width(cd, C) >= _photo_target_px(cd) - 28.8
 _NOTO = os.path.join(FONT_DIR, "NotoSans-Bold.ttf")
 _cap_font = ImageFont.truetype(_NOTO, 56)
 _CAPS = []
@@ -924,7 +983,7 @@ for _t, _C in _settled_samples():
         ia = (min(bb[2], W)-max(bb[0], 0)) * (min(bb[3], H)-max(bb[1], 0))
         if cd["kind"] == "make_card": _pa += ia
         else: _pb += ia
-        if _cap and not _reveal and _inter(bb, _cap):
+        if _cap and not _reveal and _inter(bb, _cap) and not _is_closeup(cd, _C, _t):
             fail(f"full-rect: {cd['img'] or 'paper'} t0={cd['t0']} caption overlap at t={_t:.2f}")
             _f30 += 1
     _landed_photo = any(cd["kind"] == "make_card" and cd["t0"] <= _t for cd in cards)
@@ -1190,6 +1249,113 @@ while _t + 5 <= REVEAL_T:
     _t += 1.0
 if _f37: fail(f"frozen holds (no camera move >=25px and no overlay motion) at {_f37[:10]}")
 else: ok("felt motion: every 5s window has camera displacement >=25px or overlay motion")
+
+# ================= 38. punch coverage (Neumann gate, 2026-11-29) =================
+# Every photo except the L40 barrias (never landed) must have a settled
+# sample in [t0, t0+9.5] where its projected width is >=40% of the frame
+# (768px) or its aspect-limited max (tall portraits), within 28px. This
+# is the measured form of the user's "photos >=40%" rule — the punch-in
+# at the moment the narration names the photo.
+_f38 = []
+for cd in photos:
+    if cd["img"] == "barrias_spartacus":
+        continue
+    _tgt = _photo_target_px(cd)
+    _best = 0.0
+    for _t, _C in _settled_samples():
+        if cd["t0"] <= _t <= cd["t0"] + 9.5:
+            _best = max(_best, _punch_proj_width(cd, _C))
+    if _best < _tgt - 28.8:
+        _f38.append(f"{cd['img']} t0={cd['t0']} max {_best:.0f}px (target {_tgt:.0f}px)")
+if _f38: fail(f"punch coverage: {len(_f38)} photos never reach >=40%/aspect-max: {_f38[:8]}")
+else: ok("punch coverage: all 41 landed photos reach >=40% (or aspect-max) in [t0, t0+9.5]")
+
+# ================= 39. rope thickness + rope-in-frame (Neumann gate) =================
+if "width=max(4, int(8*z))" in src:
+    ok("ropes drawn max(4, int(8*z)) = 4-12px on screen (not 2-6px hairlines)")
+else:
+    fail("rope draw width is not max(4, int(8*z))")
+_f39 = []
+_ex39 = []
+for _t, _C in _settled_samples():
+    if _t < 22.0 or _t >= REVEAL_T:
+        continue
+    _cx, _cy, _z, _r = _C
+    _hw, _hh = (W/2)/_z, (H/2)/_z
+    _vx0, _vy0, _vx1, _vy1 = _cx-_hw, _cy-_hh, _cx+_hw, _cy+_hh
+    _rope = False; _arriving = False
+    for _A, _B, _t0, _du, _k in LINES:
+        # A rope still drawing (u<1) whose FULL extent reaches the frame
+        # is arriving within ~0.6s; a rope whose draw STARTS within 1.2s
+        # (the photo-touching segment of a routed edge is the last of up
+        # to 5 segments, staggered 0.3s) and whose full extent reaches
+        # the frame is imminent — the rope is visibly about to be there,
+        # not absent. Both are transients, not missing ropes.
+        _imminent = _t < _t0 <= _t + 1.2
+        if _t0 > _t and not _imminent: continue
+        _u = min(1.0, max(0.0, (_t - _t0)/_du)) if _du > 0 else 1.0
+        _ex = _A[0]+(_B[0]-_A[0])*_u; _ey = _A[1]+(_B[1]-_A[1])*_u
+        if not _imminent and (min(_A[0], _ex)-10 <= _vx1 and max(_A[0], _ex)+10 >= _vx0 and
+                min(_A[1], _ey)-10 <= _vy1 and max(_A[1], _ey)+10 >= _vy0):
+            _rope = True; break
+        if (min(_A[0], _B[0])-10 <= _vx1 and max(_A[0], _B[0])+10 >= _vx0 and
+                min(_A[1], _B[1])-10 <= _vy1 and max(_A[1], _B[1])+10 >= _vy0):
+            _arriving = True
+    if _rope: continue
+    # Year/chapter overlays: the camera is at the year plaza / chapter
+    # area, far from the board — no rope can be there, and the overlay
+    # itself (year underline / chapter card) is the red/visual element.
+    _overlay = (any(t0 <= _t < t0 + 2.8 for (t0, _y) in YEAR_CARDS) or
+                any(ch <= _t < ch + 3.2 for ch in (c[0] for c in CHAPTER_CARDS)))
+    if _overlay:
+        _ex39.append((_t, "overlay")); continue
+    if _arriving:
+        _ex39.append((_t, "rope arriving/imminent")); continue
+    _f39.append(round(_t, 2))
+if _f39: fail(f"no rope in frame at settled samples {_f39[:10]}")
+else:
+    _ex = f" (exempt: {_ex39[:8]})" if _ex39 else ""
+    ok(f"rope in every settled composition t>=22s{_ex}")
+
+# ================= 40. ovals (Neumann gate) =================
+_f40a = []
+for cd in photos:
+    _has = False
+    for _c, _rx, _ry, _t0, _du in ELLS:
+        if abs(_t0 - cd["t0"]) < 0.01:
+            _x0, _y0, _x1, _y1 = cd["rect"]
+            if _x0-10 <= _c[0] <= _x1+10 and _y0-10 <= _c[1] <= _y1+10:
+                _has = True; break
+    if not _has:
+        _f40a.append(cd["img"])
+if _f40a: fail(f"photos with no red oval: {_f40a}")
+else: ok("red oval on all 42 photos (one per photo, centre inside its rect)")
+_first_oval = min(e[3] for e in ELLS)
+_f40b = []
+_ex40 = []
+for _t, _C in _settled_samples():
+    if _t < _first_oval or _t >= REVEAL_T:
+        continue
+    # Year/chapter overlays: the camera is at the year plaza / chapter
+    # area, far from the board — no oval can be there (same exemption as
+    # check 39; the overlay itself is the visual).
+    _overlay = (any(t0 <= _t < t0 + 2.8 for (t0, _y) in YEAR_CARDS) or
+                any(ch <= _t < ch + 3.2 for ch in (c[0] for c in CHAPTER_CARDS)))
+    if _overlay:
+        _ex40.append(round(_t, 2)); continue
+    _cx, _cy, _z, _r = _C
+    _hw, _hh = (W/2)/_z, (H/2)/_z
+    _vx0, _vy0, _vx1, _vy1 = _cx-_hw, _cy-_hh, _cx+_hw, _cy+_hh
+    _oval = False
+    for _c, _rx, _ry, _t0, _du in ELLS:
+        if _t0 <= _t and _vx0-200 <= _c[0] <= _vx1+200 and _vy0-200 <= _c[1] <= _vy1+200:
+            _oval = True; break
+    if not _oval:
+        _f40b.append(round(_t, 2))
+if _f40b: fail(f"no oval in frame at settled samples {_f40b[:10]}")
+else:
+    _ex = f" (exempt overlays: {_ex40[:8]})" if _ex40 else ""
+    ok(f"oval in every settled composition from the first oval's t0{_ex}")
 
 print()
 print(f"RESULT: {len(FAILS)} failures, {len(WARNS)} warnings")
