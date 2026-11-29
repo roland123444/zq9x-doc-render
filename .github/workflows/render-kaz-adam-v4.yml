@@ -27,7 +27,7 @@ name: Render Kaz proof (Adam Neumann v4)
 # the SFX bed) are sought to (start_frame/30) so they stay in sync. Mux
 # duration comes from the frame range, not a hardcoded 60 s (mid-film
 # proofs were truncated before this fix — see Spartacus v2).
-on:on:
+on:
   workflow_dispatch:
     inputs:
       start_frame:

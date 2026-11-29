@@ -16,7 +16,7 @@ name: Render Kaz full film (Adam Neumann v4)
 # Dispatch: default chunks [0,1,2,3,4,5,6,7]. To re-render failed chunks
 # only, dispatch with e.g. '[3,5]'. A re-dispatch is a FRESH run (gh run
 # rerun would re-run the original commit — never use it after a fix push).
-on:on:
+on:
   workflow_dispatch:
     inputs:
       chunks:

@@ -13,7 +13,7 @@ name: Join Kaz film + captions (Adam Neumann v4)
 # Board chunks are silent; voice comes only from voice/voice.wav here,
 # with explicit -map 0:v:0 -map "[aout]". Join drops any stray audio from
 # the parts (-an on the concat).
-on:on:
+on:
   workflow_dispatch:
     inputs:
       run_id:
