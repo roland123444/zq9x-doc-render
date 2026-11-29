@@ -1,0 +1,718 @@
+#!/usr/bin/env python3
+"""Jack Ma — static code audit (no rendering, no engine import).
+
+Adapted 2026-11-28 from audit_jack.py for Jack Ma (video #4 of 50). Parses board_engine.py /
+vintage_engine.py with ast, reads image DIMENSIONS only (PIL .size, no
+pixels), and checks geometry against words.json / line_spans.json.
+
+Checks:
+ 1. IMG keys/files exist; on-disk assets == referenced (excl. credits.json)
+ 2. sources/ never loaded by the engine
+ 3. Constants DUR/REVEAL_T/TITLE_T; warning/disclaimer times + exact texts
+ 4. Chapter cards at L01/L09/L14/L23/L31 film starts
+ 5. K strictly increasing in [0, DUR], count 103
+ 6. Counts: 91 cards (54 photos / 37 papers), 34 tags, 0 strings, 1 route,
+    1 circle, 2 X, 3 underlines, 5 chapter cards, 0 stamps
+ 7. Every tag/card/route/ellipse/underline/stamp t0 is a word start (±0.05 s)
+ 8. Every line L01-L40 has >=1 card
+ 9. Longest card/tag/mark gap < 20 s
+10. Frustum: every card centre in frame at SOME sample in
+    [t0+0.2, min(t0+4.0, next key)]
+11. Occlusion: no card's centre covered by a later card at its first
+    visible sample
+12. Underlines/X-marks inside their paper bounds
+13. B&W: convert("L") unconditional in make_card + _gray_map; no sepia path
+14. Vintage INSERTS ranges + IMPACT parked at T1 + intertitles, no insert stamp
+15. Captions ASS: 762 events, first 0.0, last ends 648.12; project.json
+16. Undefined-name check on build()
+17. Mark visibility: every underline/X/route/ellipse/stamp in frame while
+    drawing; every stamp lands on a card
+18. Tag-text visibility at t0+0.4 (full text box in frame)
+19. Tag-anchor rule: no anchor inside a paper/portrait card rect (10u margin)
+20. KILLED stamps land on a place photo (none in this film — no one was killed)
+21. (no insert stamp in this film — checked in 14)
+22. SHAKE_TIMES == stamp times (0)
+23. Stamp fade-outs: a stamp whose position is later reused must fade by then;
+    a stamp whose position is never reused persists (t1=None)
+24. Board layout: no two cards overlap anywhere in the film (USER RULE 2026-11-28)
+25. Bold year cards: every spoken year has a YEAR_CARD at its word start
+26. Photo in every composition: each camera hold shows a photo >=20% visible
+27. Photo-led time >= 70% by the camera-time measure (photo vs paper area)
+28. Every place/person pictured (code part; pixels verified in proof frames)
+29. Typewriter tags 46px/10 chars/s + wide holds (code part; pixels in proof)
+"""
+import ast, json, math, os, sys
+from PIL import Image, ImageFont
+
+PROJ = os.path.expanduser("~/workspace/long-form-videos/alexandria/gh-repo/projects/jackma-doc-v2")
+JACKMA = os.path.expanduser("~/workspace/long-form-videos/jack-ma")
+FONT_DIR = os.path.expanduser("~/workspace/long-form-videos/alexandria/gh-repo/fonts")
+W, H, DUR = 1920, 1080, 648.12
+FAILS, WARNS = [], []
+
+def fail(msg): FAILS.append(msg); print("FAIL:", msg)
+def warn(msg): WARNS.append(msg); print("warn:", msg)
+def ok(msg): print("ok:  ", msg)
+
+def load_ast(path):
+    with open(path) as f: src = f.read()
+    return ast.parse(src), src
+
+tree, src = load_ast(os.path.join(PROJ, "board_engine.py"))
+vtree, vsrc = load_ast(os.path.join(PROJ, "vintage_engine.py"))
+
+# ---- module-level assignments via ast ----
+# literal-evaluable first (incl. tuple unpacking like MAP_US_X0, ... = ...),
+# then evaluate the rest (ROUTES/ELLS reference MITRE_SQ/GOULSTON) with only
+# those names in scope — no builtins, our code.
+def _unpack(target, value, out):
+    if isinstance(target, ast.Name):
+        out[target.id] = value
+    elif isinstance(target, ast.Tuple) and isinstance(value, (list, tuple)):
+        for t, v in zip(target.elts, value): _unpack(t, v, out)
+assigns = {}
+for node in tree.body:
+    if isinstance(node, ast.Assign):
+        try:
+            v = ast.literal_eval(node.value)
+            for t in node.targets: _unpack(t, v, assigns)
+        except Exception: pass
+for node in tree.body:
+    if isinstance(node, ast.Assign):
+        names = []
+        for t in node.targets:
+            if isinstance(t, ast.Name): names.append(t.id)
+            elif isinstance(t, ast.Tuple): names += [e.id for e in t.elts if isinstance(e, ast.Name)]
+        if not names or all(n in assigns for n in names): continue
+        try:
+            ns = dict(assigns)
+            # _us_xy/_dc_xy are pure map-fraction helpers; replicate them
+            # from the extracted map constants so pins evaluate.
+            if all(k in ns for k in ("MAP_US_X0", "MAP_US_Y0", "MAP_US_W", "MAP_US_H")):
+                ns["_us_xy"] = lambda fx, fy, ns=ns: (ns["MAP_US_X0"] + fx*ns["MAP_US_W"], ns["MAP_US_Y0"] + fy*ns["MAP_US_H"])
+            if all(k in ns for k in ("MAP_DC_X0", "MAP_DC_Y0", "MAP_DC_W", "MAP_DC_H")):
+                ns["_dc_xy"] = lambda fx, fy, ns=ns: (ns["MAP_DC_X0"] + fx*ns["MAP_DC_W"], ns["MAP_DC_Y0"] + fy*ns["MAP_DC_H"])
+            v = eval(compile(ast.Expression(node.value), "<ast>", "eval"),
+                     {"__builtins__": {}}, ns)
+            for t in node.targets: _unpack(t, v, assigns)
+        except Exception as e:
+            print(f"note: could not evaluate {names}: {e}")
+
+def get(name):
+    if name not in assigns: fail(f"missing assignment {name}"); return None
+    return assigns[name]
+
+K = get("K"); TAGS = get("TAGS"); LINES = get("LINES"); ROUTES = get("ROUTES")
+ELLS = get("ELLS"); XMARKS = get("XMARKS"); UNDERLINES = get("UNDERLINES")
+CHAPTER_CARDS = get("CHAPTER_CARDS"); SHAKE_TIMES = get("SHAKE_TIMES")
+REVEAL_T = get("REVEAL_T"); TITLE_T = get("TITLE_T"); DUR_V = get("DUR")
+
+# ---- IMG dict (dict(...) call inside the DictComp) ----
+img_map = {}
+for node in tree.body:
+    if isinstance(node, ast.Assign) and isinstance(node.targets[0], ast.Name) and node.targets[0].id == "IMG":
+        for sub in ast.walk(node.value):
+            if isinstance(sub, ast.Call) and isinstance(sub.func, ast.Name) and sub.func.id == "dict":
+                for kw in sub.keywords:
+                    img_map[kw.arg] = kw.value.value
+# aliases
+for node in tree.body:
+    if isinstance(node, ast.Assign) and isinstance(node.value, ast.Subscript):
+        try:
+            key = node.targets[0].slice.value
+            img_map[key] = img_map[node.value.slice.value]
+        except Exception: pass
+
+# ---- build(): add() calls + stamps return ----
+build_fn = next(n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name == "build")
+cards, stamps = [], []
+for node in ast.walk(build_fn):
+    if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id == "add":
+        a = node.args
+        kind = None; imgkey = None; wworld = None; hworld = None
+        first = a[0]
+        if isinstance(first, ast.Call) and isinstance(first.func, ast.Name):
+            kind = first.func.id  # make_card / make_paper
+            if kind == "make_card":
+                sub = first.args[0]
+                imgkey = sub.slice.value if isinstance(sub, ast.Subscript) else None
+                wworld = ast.literal_eval(first.args[1])
+            elif kind == "make_paper":
+                wworld = ast.literal_eval(first.args[1]); hworld = ast.literal_eval(first.args[2])
+        cards.append(dict(kind=kind, img=imgkey, w=wworld, h=hworld,
+                          c=(ast.literal_eval(a[1]), ast.literal_eval(a[2])),
+                          rot=ast.literal_eval(a[3]), t0=ast.literal_eval(a[4])))
+    if isinstance(node, ast.Return):
+        for el in node.value.elts:
+            txt = el.elts[0].args[0].value
+            t1 = ast.literal_eval(el.elts[4]) if len(el.elts) > 4 else None
+            stamps.append(dict(text=txt, c=ast.literal_eval(el.elts[1]),
+                               rot=ast.literal_eval(el.elts[2]), t0=ast.literal_eval(el.elts[3]),
+                               t1=t1))
+
+# card world rects (photo height from image aspect; paper h given)
+for cd in cards:
+    if cd["kind"] == "make_card":
+        path = os.path.join(PROJ, "assets", img_map[cd["img"]])
+        iw, ih = Image.open(path).size
+        cd["h"] = cd["w"] * ih / iw
+    cd["rect"] = (cd["c"][0]-cd["w"]/2, cd["c"][1]-cd["h"]/2,
+                  cd["c"][0]+cd["w"]/2, cd["c"][1]+cd["h"]/2)
+
+# ---- words + lines ----
+words = json.load(open(os.path.join(PROJ, "voice", "words.json")))
+word_starts = sorted(w["start"] for w in words)  # film = voice (no cards prepend)
+spans = json.load(open(os.path.join(PROJ, "voice", "line_spans.json")))
+# Jack Ma line_spans uses vstart/vend (voice) + fstart/fend (film);
+# the Ripper's used start/end. Film times are voice times here (no cards prepend).
+line_times = {f"L{s['line']:02d}": (s["fstart"], s["fend"]) for s in spans}
+
+def is_word_start(t, tol=0.05):
+    import bisect
+    i = bisect.bisect_left(word_starts, t)
+    for j in (i-1, i):
+        if 0 <= j < len(word_starts) and abs(word_starts[j] - t) <= tol: return True
+    return False
+
+# ---- camera (mirror of engine cam() + to_screen) ----
+def ease(x):
+    x = max(0, min(1, x)); return 4*x*x*x if x < .5 else 1 - (-2*x+2)**3/2
+def cam(t):
+    for i in range(len(K)-1):
+        a, b = K[i], K[i+1]
+        if a[0] <= t <= b[0]:
+            u = ease((t-a[0])/(b[0]-a[0]))
+            z = math.exp(math.log(a[3]) + (math.log(b[3])-math.log(a[3]))*u)
+            return (a[1]+(b[1]-a[1])*u, a[2]+(b[2]-a[2])*u, z, a[4]+(b[4]-a[4])*u)
+    return K[-1][1:]
+def to_screen(p, C):
+    cx, cy, z, r = C; a = math.radians(-r)
+    x, y = (p[0]-cx)*z, (p[1]-cy)*z
+    return (x*math.cos(a) - y*math.sin(a) + W/2, x*math.sin(a) + y*math.cos(a) + H/2)
+def in_frame(p, C, margin=0):
+    sx, sy = to_screen(p, C)
+    return -margin <= sx <= W+margin and -margin <= sy <= H+margin
+
+# ================= 1. assets =================
+assets_dir = os.path.join(PROJ, "assets")
+on_disk = sorted(f for f in os.listdir(assets_dir)
+                 if os.path.isfile(os.path.join(assets_dir, f)) and f != "credits.json")
+referenced = sorted(set(img_map.values()))
+if on_disk == referenced: ok(f"assets: {len(on_disk)} on disk == {len(referenced)} referenced")
+else:
+    fail(f"assets mismatch: on disk {len(on_disk)} vs referenced {len(referenced)}; "
+         f"missing={sorted(set(referenced)-set(on_disk))} extra={sorted(set(on_disk)-set(referenced))}")
+for k, v in img_map.items():
+    if not os.path.exists(os.path.join(assets_dir, v)): fail(f"IMG {k} -> {v} missing on disk")
+
+# ================= 2. sources/ never loaded =================
+# "sources/" is mentioned in the module docstring (Forbidden note) — the
+# check is that no asset path the engine loads comes from sources/.
+if any("sources" in v for v in img_map.values()): fail("an IMG entry points into sources/")
+else: ok("sources/ never loaded by the engine (IMG paths are all assets/)")
+if any(cd["img"] == "gulfstream" for cd in cards if cd["kind"] == "make_card"): fail("gulfstream lives only in the VANISHED insert, never on the board")
+else: ok("gulfstream not on the board (insert-only); shanghai_bund is a board photo and the SPEECH insert image")
+
+# ================= 3. constants =================
+if DUR_V == 648.12: ok("DUR 648.12")
+else: fail(f"DUR {DUR_V}")
+if REVEAL_T == 611.19: ok("REVEAL_T 611.19")
+else: fail(f"REVEAL_T {REVEAL_T}")
+if TITLE_T == 643.12: ok("TITLE_T 643.12")
+else: fail(f"TITLE_T {TITLE_T}")
+wt = (assigns.get("WARNING_T0"), assigns.get("WARNING_T1")); dt = (assigns.get("DISCLAIMER_T0"), assigns.get("DISCLAIMER_T1"))
+if wt == (None, None) and dt == (None, None): ok("no warning/disclaimer cards (user rule 2026-11-28)")
+else: fail(f"warning/disclaimer times present: {wt} {dt}")
+if assigns.get("WARNING_TEXT") is None: ok("no WARNING_TEXT (no warning card)")
+else: fail(f"WARNING_TEXT present: {assigns.get('WARNING_TEXT')!r}")
+if assigns.get("DISCLAIMER_TEXT") is None: ok("no DISCLAIMER_TEXT (no disclaimer card)")
+else: fail(f"DISCLAIMER_TEXT present: {assigns.get('DISCLAIMER_TEXT')!r}")
+
+# ================= 4. chapter cards =================
+expect_ch = [(0.0, "THE TEACHER"), (138.57, "THE EMPIRE"), (263.88, "THE LISTING"),
+             (366.23, "THE VANISHING"), (484.73, "THE CRACKDOWN")]
+got_ch = [(c[0], c[2]) for c in CHAPTER_CARDS]
+if got_ch == expect_ch: ok("chapter cards at L01/L11/L19/L26/L33 starts")
+else: fail(f"chapter cards {got_ch} != {expect_ch}")
+
+# ================= 5. camera keys =================
+if len(K) == 103: ok("103 camera keys")
+else: fail(f"{len(K)} camera keys (want 103)")
+kt = [k[0] for k in K]
+if all(kt[i] < kt[i+1] for i in range(len(kt)-1)) and kt[0] >= 0 and kt[-1] <= DUR:
+    ok("K strictly increasing in [0, 648.12]")
+else: fail("K not strictly increasing / out of range")
+
+# ================= 6. counts =================
+photos = [c for c in cards if c["kind"] == "make_card"]
+papers = [c for c in cards if c["kind"] == "make_paper"]
+counts = {"cards": len(cards), "photos": len(photos), "papers": len(papers),
+          "tags": len(TAGS), "strings": len(LINES), "routes": len(ROUTES),
+          "circles": len(ELLS), "x": len(XMARKS), "underlines": len(UNDERLINES),
+          "chapters": len(CHAPTER_CARDS), "stamps": len(stamps)}
+want = {"cards": 91, "photos": 54, "papers": 37, "tags": 34, "strings": 0,
+        "routes": 1, "circles": 1, "x": 2, "underlines": 3, "chapters": 5, "stamps": 0}
+for k, v in want.items():
+    if counts[k] == v: ok(f"{k} {v}")
+    else: fail(f"{k} {counts[k]} (want {v})")
+
+# ================= 7. t0 is a word start =================
+bad_t0 = []
+for i, cd in enumerate(cards):
+    if not is_word_start(cd["t0"]): bad_t0.append(f"card#{i} {cd['img'] or 'paper'} t0={cd['t0']}")
+for i, tg in enumerate(TAGS):
+    if not is_word_start(tg[2]): bad_t0.append(f"tag#{i} {tg[1]!r} t0={tg[2]}")
+for pts, t0 in ROUTES:
+    if not is_word_start(t0): bad_t0.append(f"route t0={t0}")
+for c, rx, ry, t0, du in ELLS:
+    if not is_word_start(t0): bad_t0.append(f"ellipse t0={t0}")
+for (cx, cy), hw, hh, t0, du in XMARKS:
+    if not is_word_start(t0): bad_t0.append(f"xmark t0={t0}")
+for p1, p2, t0, du in UNDERLINES:
+    if not is_word_start(t0): bad_t0.append(f"underline t0={t0}")
+# stamps are NOT word starts by design: ERASED slams 0.3 s after "washed",
+# RESIGNED 0.25 s after "resigned" (the stamp lands just after the word);
+# the word-start check covers tag/card/route/ellipse/underline only.
+if not bad_t0: ok("every tag/card/route/ellipse/underline t0 is a word start (±0.05)")
+else:
+    for b in bad_t0: fail(b)
+
+# ================= 8. every line has >=1 card =================
+for ln, (s, e) in line_times.items():
+    n = sum(1 for cd in cards if s <= cd["t0"] < e)
+    if n < 1: fail(f"{ln} has no card")
+ok("every line L01-L40 has >=1 card") if not [f for f in FAILS if "has no card" in f] else None
+
+# ================= 9. longest gap =================
+events = sorted(set([cd["t0"] for cd in cards] + [tg[2] for tg in TAGS] +
+                    [t0 for _, t0 in ROUTES] + [e[3] for e in ELLS] +
+                    [x[3] for x in XMARKS] + [u[2] for u in UNDERLINES] +
+                    [st["t0"] for st in stamps] + [c[0] for c in CHAPTER_CARDS]))
+gaps = [(events[i+1]-events[i], events[i], events[i+1]) for i in range(len(events)-1)]
+mg = max(gaps)
+if mg[0] < 20: ok(f"longest card/tag/mark gap {mg[0]:.2f}s ({mg[1]:.2f}->{mg[2]:.2f}) < 20s")
+else: fail(f"longest gap {mg[0]:.2f}s ({mg[1]:.2f}->{mg[2]:.2f}) >= 20s")
+
+# ================= 10+11. frustum + occlusion =================
+def first_visible(cd):
+    # samples in [t0+0.2, min(t0+4.0, next key)] — a single t0+1.5 check
+    # wrongly fails transition cards followed 1-2 s later by the next key.
+    nxt = min([k[0] for k in K if k[0] > cd["t0"]] or [DUR])
+    end = min(cd["t0"] + 4.0, nxt)
+    t = cd["t0"] + 0.2
+    while t <= end + 1e-9:
+        if in_frame(cd["c"], cam(t)): return t
+        t += 0.2
+    return None
+for i, cd in enumerate(cards):
+    fv = first_visible(cd)
+    if fv is None:
+        fail(f"card#{i} {cd['img'] or 'paper'} at {cd['c']} t0={cd['t0']} never in frame in [t0+0.2, min(t0+4, next key)]")
+    else:
+        # occlusion at first visible sample: a LATER card covering the centre
+        C = cam(fv)
+        for j, other in enumerate(cards):
+            if j <= i or other["t0"] > fv: continue
+            x0, y0, x1, y1 = other["rect"]
+            if x0 <= cd["c"][0] <= x1 and y0 <= cd["c"][1] <= y1:
+                fail(f"card#{i} {cd['img'] or 'paper'} centre occluded by later card#{j} {other['img'] or 'paper'} at t={fv:.2f}")
+                break
+ok("frustum + occlusion checks done (see failures above if any)")
+
+# ================= 12. underlines/X inside paper bounds =================
+def paper_at(p, t0):
+    # the paper card whose rect contains p and whose t0 <= mark t0 (latest such)
+    cands = [cd for cd in cards if cd["kind"] == "make_paper" and cd["t0"] <= t0
+             and cd["rect"][0] <= p[0] <= cd["rect"][2] and cd["rect"][1] <= p[1] <= cd["rect"][3]]
+    return max(cands, key=lambda c: c["t0"]) if cands else None
+for p1, p2, t0, du in UNDERLINES:
+    for p in (p1, p2):
+        if paper_at(p, t0) is None: fail(f"underline endpoint {p} t0={t0} outside every paper")
+for (cx, cy), hw, hh, t0, du in XMARKS:
+    if paper_at((cx, cy), t0) is None: fail(f"xmark centre {(cx, cy)} t0={t0} outside every paper")
+ok("underlines/X-marks inside paper bounds") if not [f for f in FAILS if "outside every paper" in f] else None
+
+# ================= 13. B&W =================
+if '.convert("L")' in src: ok('convert("L") present')
+else: fail('no convert("L")')
+# "sepia" appears only in the module docstring / comments (notes that the
+# sepia branch is GONE); strip the docstring + comment lines, then check.
+_doc = ast.get_docstring(tree) or ""
+code_only = src.replace(_doc, "")
+code_only = "\n".join(l for l in code_only.splitlines() if not l.strip().startswith("#"))
+if "sepia" in code_only.lower(): fail("sepia code path present")
+else: ok("no sepia code path")
+if "gray=" in code_only or "sepia=" in code_only: fail("gray=/sepia= param present")
+else: ok("no gray=/sepia= param")
+
+# ================= 14. vintage inserts =================
+vinserts = {}
+for node in vtree.body:
+    if isinstance(node, ast.Assign) and isinstance(node.targets[0], ast.Name) and node.targets[0].id == "INSERTS":
+        vinserts = eval(compile(ast.Expression(node.value), "<ast>", "eval"),
+                        {"__builtins__": {}, "dict": dict}, {})
+g = vinserts.get("speech", {}); m = vinserts.get("vanished", {})
+if (g.get("T0"), g.get("T1")) == (8874/30, 9226/30) and (m.get("T0"), m.get("T1")) == (10987/30, 11437/30):
+    ok("vintage insert ranges [8874,9226) / [10987,11437)")
+else: fail(f"vintage insert ranges {g} {m}")
+if g.get("IMPACT") == g.get("T1") and m.get("IMPACT") == m.get("T1"):
+    ok("IMPACT parked at T1 in both inserts")
+else: fail("IMPACT not parked at T1")
+if (g.get("S2"), g.get("IT0")) == (9024/30, 9121/30) and (m.get("S2"), m.get("IT0")) == (11137/30, 11332/30):
+    ok("vintage insert S2/IT0 speech 9024/30,9121/30, vanished 11137/30,11332/30")
+else: fail(f"vintage insert S2/IT0 {g} {m}")
+if "TWENTY-ONE MINUTES." in vsrc and "THREE MONTHS." in vsrc:
+    ok("vintage intertitles speech + vanished present")
+else: fail("vintage intertitle text missing")
+if "KILLED" in vsrc: fail("vintage insert must carry no KILLED stamp (no killing is reported in L21/L26)")
+else: ok("no KILLED stamp in the vintage inserts")
+if "shanghai_bund" in vsrc and "gulfstream" in vsrc:
+    ok("vintage inserts use the Shanghai Bund + Gulfstream photos")
+else: fail("vintage photo files missing")
+
+# ================= 15. captions + project.json =================
+ass = open(os.path.join(PROJ, "jack-ma-captions.ass")).read()
+events_ass = [l for l in ass.splitlines() if l.startswith("Dialogue:")]
+if len(events_ass) == 762: ok("captions 762 events")
+else: fail(f"captions {len(events_ass)} events (want 762)")
+first = events_ass[0].split(",")[1]; last = events_ass[-1].split(",")[2]
+if first.strip() == "0:00:00.00": ok("captions first event 0.0")
+else: fail(f"captions first event {first}")
+if last.strip() == "0:10:48.12": ok("captions last ends 648.12")
+else: fail(f"captions last end {last}")
+pj = json.load(open(os.path.join(PROJ, "project.json")))
+if (pj.get("duration"), pj.get("fps"), pj.get("width"), pj.get("height")) == (648.12, 30, 1920, 1080):
+    ok("project.json 648.12s / 30fps / 1920x1080")
+else: fail(f"project.json {pj}")
+
+# ================= 16. undefined names in build() =================
+defined = set()
+for node in tree.body:
+    if isinstance(node, (ast.FunctionDef, ast.ClassDef)): defined.add(node.name)
+    elif isinstance(node, ast.Assign):
+        for t in node.targets:
+            if isinstance(t, ast.Name): defined.add(t.id)
+    elif isinstance(node, ast.Import):
+        for a in node.names: defined.add((a.asname or a.name).split(".")[0])
+    elif isinstance(node, ast.ImportFrom):
+        for a in node.names: defined.add(a.asname or a.name)
+import builtins
+builtins_set = set(dir(builtins))
+locals_build = set()
+for node in ast.walk(build_fn):
+    if isinstance(node, ast.Assign):
+        for t in node.targets:
+            if isinstance(t, ast.Name): locals_build.add(t.id)
+undef = set()
+for node in ast.walk(build_fn):
+    if isinstance(node, ast.Name) and isinstance(node.ctx, ast.Load):
+        if node.id not in defined and node.id not in locals_build and node.id not in builtins_set:
+            undef.add(node.id)
+if not undef: ok("no undefined names in build()")
+else: fail(f"undefined names in build(): {sorted(undef)}")
+
+# ================= 17. mark visibility + stamps land on cards =================
+def mark_visible(p, t0, dur, label):
+    # in frame at some sample in [t0, t0+dur] (stamps persist: check up to +4)
+    end = t0 + max(dur, 4.0) if label.startswith("stamp") else t0 + dur
+    t = t0
+    while t <= end + 1e-9:
+        if in_frame(p, cam(t)): return True
+        t += 0.1
+    return False
+for p1, p2, t0, du in UNDERLINES:
+    if not (mark_visible(p1, t0, du, "underline") and mark_visible(p2, t0, du, "underline")):
+        fail(f"underline t0={t0} never in frame while drawing")
+for (cx, cy), hw, hh, t0, du in XMARKS:
+    if not mark_visible((cx, cy), t0, du, "xmark"): fail(f"xmark {(cx, cy)} t0={t0} never in frame")
+for pts, t0 in ROUTES:
+    if not all(mark_visible(p, t0, 1.2, "route") for p in pts): fail(f"route t0={t0} never in frame")
+for c, rx, ry, t0, du in ELLS:
+    if not mark_visible(c, t0, du, "ellipse"): fail(f"ellipse {c} t0={t0} never in frame")
+for st in stamps:
+    if not mark_visible(st["c"], st["t0"], 0.2, "stamp"):
+        fail(f"stamp {st['text']} at {st['c']} t0={st['t0']} never in frame")
+    # lands on a card with t0' <= stamp t0
+    landed = [cd for cd in cards if cd["t0"] <= st["t0"] and
+              cd["rect"][0] <= st["c"][0] <= cd["rect"][2] and cd["rect"][1] <= st["c"][1] <= cd["rect"][3]]
+    if not landed: fail(f"stamp {st['text']} at {st['c']} t0={st['t0']} lands on no card")
+ok("mark visibility + stamps land on cards") if not [f for f in FAILS if "never in frame" in f or "lands on no card" in f] else None
+
+# ================= 18. tag-text visibility at t0+0.4 =================
+fm = ImageFont.truetype(os.path.join(FONT_DIR, "CourierPrime-Bold.ttf"), 46)
+for anchor, txt, t0, off in TAGS:
+    C = cam(t0 + 0.4)
+    p = to_screen(anchor, C); q = (p[0]+off[0], p[1]+off[1])
+    tw = fm.getbbox(txt + "_")[2]
+    x0, y0, x1, y1 = q[0]-10, q[1]-4, q[0]+tw+10, q[1]+60
+    if not (0 <= x0 and x1 <= W and 0 <= y0 and y1 <= H):
+        fail(f"tag {txt!r} t0={t0} text box ({x0:.0f},{y0:.0f})-({x1:.0f},{y1:.0f}) off frame at t0+0.4")
+ok("tag-text boxes in frame at t0+0.4") if not [f for f in FAILS if "text box" in f and "off frame" in f] else None
+
+# ================= 19. tag-anchor rule =================
+# Jack Ma v2 has 7 portrait photos on the board (Ma 2007/2008/2017/2018,
+# Ma Davos 2018, Ma St Gallen, Xi 2024); tag anchors must stay clear of
+# their rects (audit check 19).
+PORTRAITS = {"jack_ma_2007", "jack_ma_2008", "jack_ma_2017", "jack_ma_2018",
+             "jack_ma_davos2018", "jack_ma_stgallen", "xi_jinping_2024"}
+for anchor, txt, t0, off in TAGS:
+    for cd in cards:
+        if cd["kind"] == "make_paper" or (cd["kind"] == "make_card" and cd["img"] in PORTRAITS):
+            x0, y0, x1, y1 = cd["rect"]
+            if x0-10 <= anchor[0] <= x1+10 and y0-10 <= anchor[1] <= y1+10:
+                fail(f"tag {txt!r} anchor {anchor} inside paper/portrait card {cd['img'] or 'paper'} at {cd['c']} (t0={cd['t0']})")
+                break
+ok("tag anchors clear of paper/portrait rects") if not [f for f in FAILS if "anchor" in f and "inside" in f] else None
+
+# ================= 20. KILLED stamps on place photos =================
+# Jack Ma has NO KILLED stamps, so no place photo needs to carry one.
+# (Check 20 loops over stamps and passes vacuously with none.)
+PLACE_PHOTOS = set()
+for st in stamps:
+    if st["text"] != "KILLED": continue
+    landed = [cd for cd in cards if cd["kind"] == "make_card" and cd["img"] in PLACE_PHOTOS
+              and cd["t0"] <= st["t0"] and cd["rect"][0] <= st["c"][0] <= cd["rect"][2]
+              and cd["rect"][1] <= st["c"][1] <= cd["rect"][3]]
+    if not landed:
+        fail(f"KILLED stamp at {st['c']} t0={st['t0']} not on a place photo")
+    else:
+        print(f"ok:   KILLED stamp t0={st['t0']} on {landed[-1]['img']} at {landed[-1]['c']}")
+
+# ================= 21. (no insert stamp in this film) =================
+# The Ripper's check 21 verified a KILLED stamp inside its first
+# insert. Jack Ma reports no killing in L21/L26, so the
+# inserts carry no stamp — check 14 above asserts that instead.
+
+# ================= 22. SHAKE_TIMES == stamp times (0) =================
+if tuple(sorted(SHAKE_TIMES)) == tuple(sorted(st["t0"] for st in stamps)) and len(SHAKE_TIMES) == 0:
+    ok(f"SHAKE_TIMES == 0 stamp times {SHAKE_TIMES}")
+else:
+    fail(f"SHAKE_TIMES {SHAKE_TIMES} != stamp times {[st['t0'] for st in stamps]}")
+
+# ================= 23. stamp fade-outs (position reuse) =================
+# A stamp persists once slammed. If a later card arrives at the stamp's
+# exact centre, it covers the stamped card and the stamp ends up on the
+# no stamps in this film (no one was killed), so the fade-out rule is
+# vacuous here. (Ripper proof v03: a stamp sat on the wrong card.)
+# earliest covering card's t0; a stamp whose position is never reused has
+# t1=None and persists.
+for st in stamps:
+    covering = [cd for cd in cards if cd["c"] == st["c"] and cd["t0"] > st["t0"]]
+    if covering:
+        first = min(cd["t0"] for cd in covering)
+        if st["t1"] is None:
+            fail(f"stamp {st['text']} at {st['c']} t0={st['t0']} has no fade-out but its position is covered at {first} by {covering[0]['img'] or 'paper'}")
+        elif st["t1"] > first:
+            fail(f"stamp {st['text']} at {st['c']} fades at {st['t1']} but its position is covered at {first}")
+        elif st["t1"] <= st["t0"]:
+            fail(f"stamp {st['text']} at {st['c']} fades at {st['t1']} <= its slam {st['t0']}")
+        else:
+            print(f"ok:   stamp {st['text']} at {st['c']} fades at {st['t1']} (position covered at {first})")
+    else:
+        if st["t1"] is not None:
+            fail(f"stamp {st['text']} at {st['c']} has fade-out {st['t1']} but its position is never reused")
+        else:
+            print(f"ok:   stamp {st['text']} at {st['c']} persists (position never reused)")
+
+# ================= 24. board layout: no two cards overlap =================
+# USER RULE (2026-11-28): no card sits on top of another card. Every card
+# fully visible on its own spot, no overlap. Cards persist once placed, so
+# ANY rect intersection means the later card covers part of the earlier
+# one. Checked over the WHOLE timeline (the proof only covers the first
+# 60s; the failures were late-film).
+_n_overlap = 0
+for _i in range(len(cards)):
+    for _j in range(_i + 1, len(cards)):
+        _a = cards[_i]["rect"]; _b = cards[_j]["rect"]
+        _ox = min(_a[2], _b[2]) - max(_a[0], _b[0])
+        _oy = min(_a[3], _b[3]) - max(_a[1], _b[1])
+        if _ox > 0 and _oy > 0:
+            _n_overlap += 1
+            if _n_overlap <= 10:
+                fail(f"cards overlap: card#{_i} {cards[_i]['img'] or 'paper'} t0={cards[_i]['t0']} at {cards[_i]['c']} and card#{_j} {cards[_j]['img'] or 'paper'} t0={cards[_j]['t0']} at {cards[_j]['c']} (overlap {_ox:.0f}x{_oy:.0f})")
+if _n_overlap == 0:
+    ok("board layout: no two cards overlap (whole timeline)")
+else:
+    fail(f"board layout: {_n_overlap} overlapping card pairs (cards must never stack)")
+
+
+# ================= 25. bold year cards (Kaz YEAR_CARD) =================
+# USER RULE (2026-11-28): every year the narration mentions gets a BIG BOLD
+# year on screen at the moment it is spoken. The expected list was verified
+# against voice/words.json with a hyphen-normalised scan (spoken years are
+# phrases like "two thousand and twenty"; "two thousand" @125.7 IS the year
+# 2000 — "In the year two thousand, Goldman Sachs...").
+EXPECT_YEARS = [("1964", 18.59), ("1995", 63.67), ("1999", 96.90), ("2000", 125.70),
+                ("2002", 130.21), ("2003", 138.64), ("2006", 160.31), ("2014", 188.30),
+                ("2018", 214.14), ("2018", 230.79), ("2019", 238.28),
+                ("2020", 258.84), ("2020", 288.24), ("2020", 417.96), ("2020", 487.76),
+                ("2021", 435.22), ("2021", 506.33),
+                ("2023", 541.48), ("2023", 559.99), ("2023", 577.99), ("2025", 595.87)]
+YEAR_CARDS = get("YEAR_CARDS")
+YEAR_DUR = get("YEAR_CARD_DUR")
+if YEAR_CARDS is None or YEAR_DUR is None:
+    fail("YEAR_CARDS / YEAR_CARD_DUR missing from engine")
+else:
+    _got = sorted((str(y), round(float(t), 2)) for y, t in YEAR_CARDS)
+    _exp = sorted(EXPECT_YEARS)
+    if _got == _exp:
+        ok(f"bold year cards: {len(_exp)} year cards at the spoken times")
+    else:
+        fail(f"year cards {_got} != expected {_exp}")
+    for _y, _t in YEAR_CARDS:
+        if not is_word_start(_t):
+            fail(f"year card {_y} t0={_t} is not a word start")
+    if "for (ys, yt0) in YEAR_CARDS" in src and "YEAR_CARD_DUR" in src:
+        ok("year-card rendering present in screen_overlays (dim + flash + serif year)")
+    else:
+        fail("year-card rendering missing from screen_overlays")
+
+# ================= 26. photo in every composition =================
+# USER RULE (2026-11-28): every board composition shows at least one photo,
+# prominently. A composition is a camera hold: a key segment >= 2 s (shorter
+# segments are the 0.5 s moves between holds). At each hold midpoint the
+# frame must contain a landed photo card with >= 20% of its area visible
+# (or the China map, which is a real image, at >= 20%).
+def _frame_rect(C):
+    cx, cy, z, r = C
+    return (cx - 960 / z, cy - 540 / z, cx + 960 / z, cy + 540 / z)
+def _inter(a, b):
+    ox = min(a[2], b[2]) - max(a[0], b[0])
+    oy = min(a[3], b[3]) - max(a[1], b[1])
+    return ox * oy if ox > 0 and oy > 0 else 0.0
+MAP_RECTS = [(500, 350, 2000, 1575), (275, 2150, 1375, 3048)]
+_n26 = 0
+for _i in range(len(K) - 1):
+    _t0, _t1 = K[_i][0], K[_i + 1][0]
+    if _t0 >= REVEAL_T or _t1 - _t0 < 2.0:
+        continue
+    _mid = (_t0 + _t1) / 2
+    if (8874 / 30 <= _mid < 9226 / 30) or (10987 / 30 <= _mid < 11437 / 30):
+        continue  # vintage insert ranges are photos themselves
+    _n26 += 1
+    _fr = _frame_rect(cam(_mid))
+    _ok26 = False
+    for _cd in cards:
+        if _cd["kind"] == "make_card" and _cd["t0"] <= _mid:
+            _rc = _cd["rect"]
+            _full = (_rc[2] - _rc[0]) * (_rc[3] - _rc[1])
+            if _inter(_rc, _fr) >= 0.20 * _full:
+                _ok26 = True
+                break
+    if not _ok26:
+        for _mr in MAP_RECTS:
+            if _inter(_mr, _fr) >= 0.20 * (_mr[2] - _mr[0]) * (_mr[3] - _mr[1]):
+                _ok26 = True
+                break
+    if not _ok26:
+        fail(f"composition {_t0:.2f}-{_t1:.2f} (mid {_mid:.2f}) shows no photo >=20% visible")
+if not [f for f in FAILS if "shows no photo" in f]:
+    ok(f"photo in every composition: {_n26} holds checked, each shows a photo")
+
+# ================= 27. photo-led time >= 70% (camera-time measure) =================
+# USER RULE (2026-11-28): photos are the dominant visual for ~70% of the
+# runtime. Measured on the CAMERA: at each moment, what the camera is
+# framed on — photo area vs paper area inside the camera frame (landed
+# cards only; the China map counts as image area). Vintage inserts are
+# photos; the end title is not photo-led. Chapter/year overlays do not
+# change what the camera is framed on, so they count by the framing.
+_led = 0
+_n27 = 0
+_t = 0.0
+while _t < DUR:
+    _n27 += 1
+    if (8874 / 30 <= _t < 9226 / 30) or (10987 / 30 <= _t < 11437 / 30):
+        _led += 1
+    elif _t >= TITLE_T:
+        pass
+    else:
+        _fr = _frame_rect(cam(_t))
+        _pa = sum(_inter(_cd["rect"], _fr) for _cd in cards
+                  if _cd["kind"] == "make_card" and _cd["t0"] <= _t)
+        _pa += sum(_inter(_mr, _fr) for _mr in MAP_RECTS)
+        _pp = sum(_inter(_cd["rect"], _fr) for _cd in cards
+                  if _cd["kind"] == "make_paper" and _cd["t0"] <= _t)
+        if _pa > _pp:
+            _led += 1
+    _t += 0.25
+_pct27 = _led / _n27 * 100
+print(f"photo-led share (camera-time): {_pct27:.1f}% ({_led}/{_n27} samples)")
+if _pct27 >= 70.0:
+    ok(f"photo-led time {_pct27:.1f}% >= 70%")
+else:
+    fail(f"photo-led time {_pct27:.1f}% < 70% (need >= 70%)")
+
+# ================= 28. every place/person pictured (code part) =================
+# USER RULE (2026-11-28): any place or person the narration mentions gets a
+# picture on screen at that moment. Code check: a photo card of the place
+# (or a portrait of the person) lands inside the line that mentions it.
+# Pixel verification is in the proof frames. Two people have no verified
+# portrait on Commons — Daniel Zhang (named in L17) and Governor Yi Gang
+# (named in L21) — those moments show Ma / the Bund insert instead, with
+# the name on a paper card; that fallback is recorded here, not hidden.
+PLACES = [
+    ("Hangzhou", "hangzhou", 3), ("Harvard", "harvard_yard", 4),
+    ("KFC", "kfc_hangzhou", 4), ("United States", "jack_ma_2008", 6),
+    ("Alibaba HQ", "alibaba_hq", 8), ("Taobao", "taobao_city", 11),
+    ("NYSE", "nyse", 14), ("Shanghai", "pudong_bund", 19),
+    ("Hong Kong", "hong_kong_exchange", 19), ("The Bund", "shanghai_bund", 20),
+    ("Beijing", "great_hall", 23), ("Hainan", "hainan", 28),
+    ("rural school", "rural_school", 30), ("Xi Jinping", "xi_jinping_2024", 39),
+    ("Hangzhou school", "hangzhou", 38),
+]
+for _name, _img, _ln in PLACES:
+    _s, _e = line_times[f"L{_ln:02d}"]
+    _hit = [cd for cd in cards if cd["kind"] == "make_card" and cd["img"] == _img
+            and _s <= cd["t0"] < _e]
+    if _hit:
+        ok(f"pictured: {_name} ({_img} in L{_ln:02d})")
+    else:
+        fail(f"not pictured: {_name} (want {_img} in L{_ln:02d})")
+# fallbacks (no verified portrait exists on Commons for these two people)
+_fallbacks = [
+    ("Daniel Zhang", 17, "jack_ma_2017"),   # L17: Ma's photo at the handover beat
+    ("Governor Yi Gang", 21, None),         # L21: the SPEECH insert (Bund photo)
+]
+for _name, _ln, _img in _fallbacks:
+    _s, _e = line_times[f"L{_ln:02d}"]
+    if _img is None:
+        if (8874 / 30 <= _s < 9226 / 30) or (8874 / 30 < _e <= 9226 / 30):
+            ok(f"pictured (fallback, no portrait exists): {_name} — SPEECH insert covers L{_ln:02d}")
+        else:
+            fail(f"fallback insert does not cover {_name} L{_ln:02d}")
+    else:
+        _hit = [cd for cd in cards if cd["kind"] == "make_card" and cd["img"] == _img
+                and _s <= cd["t0"] < _e]
+        if _hit:
+            ok(f"pictured (fallback, no portrait exists): {_name} — {_img} in L{_ln:02d}")
+        else:
+            fail(f"fallback photo missing for {_name} L{_ln:02d}")
+
+# ================= 29. typewriter tags + dressed board (code part) =================
+# USER RULE (2026-11-28): the typewriter labels must be VISIBLE typing —
+# big mono capitals on black bars, letter by letter with a blinking
+# cursor — and the board must read as a dressed board in wide holds, not
+# single papers on empty dark space. Code checks: tag font 46, typing
+# 10 chars/s, cursor present; pre-reveal keys are wide holds (z <= 1.05 —
+# the only wider key is the 1.50 map visit). Pixel verification is in the
+# proof frames.
+if "font(MONO, 46)" in src and "(t-t0)*10" in src:
+    ok("typewriter tags: 46px mono, typing 10 chars/s")
+else:
+    fail("typewriter tag size/rate not 46px / 10 chars/s")
+if "s += \"_\"" in src:
+    ok("typewriter cursor present")
+else:
+    fail("typewriter cursor missing")
+_wide = [k for k in K if k[0] < REVEAL_T and k[3] <= 1.05]
+_allk = [k for k in K if k[0] < REVEAL_T]
+if _allk and len(_wide) / len(_allk) >= 0.8:
+    ok(f"dressed board: {len(_wide)}/{len(_allk)} pre-reveal keys are wide holds (z<=1.05)")
+else:
+    fail(f"only {len(_wide)}/{len(_allk)} pre-reveal keys are wide holds")
+
+
+print()
+print(f"RESULT: {len(FAILS)} failures, {len(WARNS)} warnings")
+for f in FAILS: print("  FAIL:", f)
+sys.exit(1 if FAILS else 0)

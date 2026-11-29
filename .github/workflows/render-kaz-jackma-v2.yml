@@ -1,0 +1,145 @@
+name: Render Kaz proof (Jack Ma v2)
+
+# Proof render for the Jack Ma v2 Kaz-engine build (REBUILD under all new rules): board frames for a frame
+# range + voice mux (loudnorm -15). Film: 1920x1080, 30 fps, 19,444 frames
+# (648.12 s = narration only — NO warning/disclaimer cards; the video starts
+# straight into the story, per the user rule 2026-11-28).
+# Full-film rendering (chunk matrix + concat + vintage inserts + splice +
+# captions join) is added after the proof stills are confirmed.
+# Nothing renders locally.
+#
+# Proof dispatch: frames 0-1800 (first ~60 s of narration, the story opening),
+# or a mid-film range for a targeted check — e.g. 5600-7400 (the vanishing +
+# crackdown chapters). Voice is NOT delayed (film time = voice time); for a
+# mid-film proof the voice is sought to (start_frame/30) so it stays in sync.
+# Every dispatch also renders six vintage stills of the two photo inserts at
+# 298.3 / 302.42 / 306.03 s (speech, Shanghai Bund) and 368.73 / 374.48 /
+# 379.73 s (vanished, Gulfstream) — mid S1 zoom, mid S2 pan, intertitle ~2/3
+# typed. (S2 stills at the exact S2 time are black by construction — the iris
+# is closed at S2 — and IT0 stills catch the intertitle title at 0 letters,
+# since it types on over IT0..IT0+3.0 — so these times sit mid-scene.)
+# The board proof does not render vintage inserts, so the stills are the
+# only proof-time check of them.
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_frame:
+        description: First frame (inclusive)
+        required: true
+        default: '0'
+        type: string
+      end_frame:
+        description: End frame (exclusive)
+        required: true
+        default: '1800'
+        type: string
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/jackma-doc-v2
+      SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p "$SUNOFF_FONTS"
+          cp fonts/*.ttf "$SUNOFF_FONTS/"
+          ls -la "$SUNOFF_FONTS"
+
+      - name: Check project assets
+        run: |
+          cd projects/jackma-doc-v2
+          ls -la assets/
+          ls -la voice/
+          test -f assets/china_map.png
+          test -f assets/shanghai_bund.jpg
+          test -f assets/gulfstream.jpg
+          test -f assets/kfc_hangzhou.jpg
+          test -f assets/harvard_yard.jpg
+          test -f assets/xi_jinping_2024.jpg
+          test -f assets/jack_ma_2017.jpg
+          test -f assets/jack_ma_davos2018.jpg
+          test -f voice/voice.wav
+          test -f voice/words.json
+
+      - name: Render board proof
+        run: |
+          cd projects/jackma-doc-v2
+          python board_engine.py full ${{ inputs.start_frame }} ${{ inputs.end_frame }} proof_board.mp4
+          ls -la proof_board.mp4
+
+      - name: Render vintage stills (speech + vanished inserts)
+        run: |
+          cd projects/jackma-doc-v2
+          # mid-scene times: S2 stills at the exact S2 time are black (iris
+          # closed at S2) and IT0 stills catch the intertitle title at 0
+          # letters (it types on over IT0..IT0+3.0) — so take the S1 zoom
+          # mid-run, the S2 pan mid-run, and the title card ~2/3 typed.
+          python vintage_engine.py stills speech 298.3,302.42,306.03
+          python vintage_engine.py stills vanished 368.73,374.48,379.73
+          ls -la v_speech_*.jpg v_vanished_*.jpg
+
+      - name: Mux voice + loudnorm -15
+        run: |
+          cd projects/jackma-doc-v2
+          # Film time = voice time (no warning/disclaimer prepend). For a
+          # proof starting at frame 0 the voice runs from 0; for a mid-film
+          # proof the voice must instead start at voice-time start_frame/30
+          # — seek it.
+          START_S=$(( ${{ inputs.start_frame }} / 30 ))
+          if [ "$START_S" -gt 0 ]; then
+            VOICE_IN="-ss $START_S -i voice/voice.wav"
+          else
+            VOICE_IN="-i voice/voice.wav"
+          fi
+          ffmpeg -y -i proof_board.mp4 $VOICE_IN \
+            -map 0:v:0 -map 1:a:0 -filter:a "loudnorm=I=-15:TP=-1.5:LRA=11" -t 60 \
+            -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart proof_v01.mp4
+          ls -la proof_v01.mp4
+
+      - name: Verify proof
+        run: |
+          cd projects/jackma-doc-v2
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 proof_v01.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 proof_v01.mp4)
+          EXPECTED=$(( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ))
+          echo "proof frames: $FRAMES (expected $EXPECTED)"
+          test "$FRAMES" = "$EXPECTED"
+          ffmpeg -i proof_v01.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload proof artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: jackma-v2-proof
+          path: projects/jackma-doc-v2/proof_v01.mp4
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload vintage stills artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: jackma-v2-vintage-stills
+          path: |
+            projects/jackma-doc-v2/v_speech_*.jpg
+            projects/jackma-doc-v2/v_vanished_*.jpg
+          if-no-files-found: error
+          retention-days: 30
