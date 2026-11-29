@@ -37,6 +37,9 @@ connection, breathing room (the board-plan reference).
 3 underlines, 5 chapter cards, 0 routes, 74 red ovals, 105 ropes.
 The 75th v3 tag (708.6) is dropped by the reveal-clean rule (see the tag
 section): no tag starts at/after REVEAL_T, so the reveal is tag-free.
+v4.1.1: chapter title y 860 -> 800 (re-proof pixels showed the SERIF-170
+title glyphs 930-1040 striking through its own sub at y=1010 on all 5
+chapter cards; year card untouched).
 NO map in this film; the board anchor is the WeWork logo in the empty
 slot (row 5, col 6) at (19050,9741), 1500x318. No pins, no routes.
 Film time is VOICE time: DUR 725.78 (21,773 frames @30fps). No
@@ -756,7 +759,7 @@ def screen_overlays(img, t):
             n = min(len(title), int(max(0, t-t0-0.3)*14))
             f2 = font(SERIF, 170)
             w2 = f2.getbbox(title)[2]
-            d.text(((W-w2)/2, 860), title[:n], font=f2, fill=(240, 236, 225, al))
+            d.text(((W-w2)/2, 800), title[:n], font=f2, fill=(240, 236, 225, al))
             return cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR)
     # thesis: mono line, red strike, serif answer, red full stop.
     # Disabled for Adam Neumann (THESIS_T0 == THESIS_T1 == 0.0) — the L40 card
