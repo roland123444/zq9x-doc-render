@@ -12,8 +12,9 @@ Checks:
  4. Chapter cards at 6.50/L10/L16/L21/L29 overlay starts (ch1 moved to 6.50 so the 2019 year card is not hidden)
  5. K strictly increasing in [0, DUR], count 62 (77 before the wide-hold
     removal, audit fix 2026-11-29)
- 6. Counts: 126 cards (58 photos / 68 papers), 75 tags, 105 ropes, 0 routes,
-    75 ovals, 2 X, 3 underlines, 5 chapter cards, 0 stamps
+ 6. Counts: 126 cards (58 photos / 68 papers), 74 tags, 105 ropes, 0 routes,
+    74 ovals, 2 X, 3 underlines, 5 chapter cards, 0 stamps
+    (75 v3 tags minus the 708.6 reveal-clean skip — see check 18)
  7. Every tag/card/route/ellipse/underline/stamp t0 is a word start (±0.05 s)
  8. Every line L01-L40 has >=1 card
  9. Longest card/tag/mark gap < 20 s
@@ -53,7 +54,7 @@ Checks:
     max(7,16*z) (~8px at holds), oval width max(5,12*z)
 37. Crops: all 33 ar-0.70 crops in bounds, aspect 0.70 (face-intact is
     a proof-gate, verified in pixels)
-38. SFX bed (gate k): sfx_events.json 75 type + 105 scratch
+38. SFX bed (gate k): sfx_events.json 74 type + 105 scratch
 """
 import ast, json, math, os, sys
 from PIL import Image, ImageFont
@@ -281,8 +282,8 @@ counts = {"cards": len(cards), "photos": len(photos), "papers": len(papers),
           "tags": len(TAGS), "ropes": len(LINES), "routes": len(ROUTES),
           "ovals": len(ELLS), "x": len(XMARKS), "underlines": len(UNDERLINES),
           "chapters": len(CHAPTER_CARDS), "stamps": len(stamps)}
-want = {"cards": 126, "photos": 58, "papers": 68, "tags": 75, "ropes": 105,
-        "routes": 0, "ovals": 75, "x": 2, "underlines": 3, "chapters": 5, "stamps": 0}
+want = {"cards": 126, "photos": 58, "papers": 68, "tags": 74, "ropes": 105,
+        "routes": 0, "ovals": 74, "x": 2, "underlines": 3, "chapters": 5, "stamps": 0}
 for k, v in want.items():
     if counts[k] == v: ok(f"{k} {v}")
     else: fail(f"{k} {counts[k]} (want {v})")
@@ -465,16 +466,92 @@ for st in stamps:
     if not landed: fail(f"stamp {st['text']} at {st['c']} t0={st['t0']} lands on no card")
 ok("mark visibility + stamps land on cards") if not [f for f in FAILS if "never in frame" in f or "lands on no card" in f] else None
 
-# ================= 18. tag-text visibility at t0+0.4 =================
+# ================= 18. tag-text visibility, dense (v4.1) =================
+# v4.1 (2026-11-29, proof defect 2): the old check sampled t0+0.4 only,
+# with the same blind spot as the old generator search — the hold drift
+# (~95 world over a tag's 7s life) slid left-aligned bars ~22-49px
+# off-frame by t0+7, and the 0.6s pan-in finished after t0+0.4. New rule
+# (mirrors the generator search): sample every 0.25s over [t0, t0+7];
+# at every sample the box's VISIBLE part must not overlap any card rect
+# (photos full rect, papers TEXT rect) or live tag bar; at non-pan
+# samples while the anchor photo is visible the box must ALSO be fully
+# in frame and clear of the caption band. Pan samples are exempt from
+# in-frame/caption-band (the bar sweeps with the anchor during the 0.6s
+# pan); anchor-off-frame samples are exempt from in-frame.
 fm = ImageFont.truetype(os.path.join(FONT_DIR, "CourierPrime-Bold.ttf"), 44)
-for anchor, txt, t0, off in TAGS:
-    C = cam(t0 + 0.4)
-    p = to_screen(anchor, C); q = (p[0]+off[0], p[1]+off[1])
-    tw = fm.getbbox(txt + "_")[2]
-    x0, y0, x1, y1 = q[0]-10, q[1]-4, q[0]+tw+10, q[1]+60
-    if not (0 <= x0 and x1 <= W and 0 <= y0 and y1 <= H):
-        fail(f"tag {txt!r} t0={t0} text box ({x0:.0f},{y0:.0f})-({x1:.0f},{y1:.0f}) off frame at t0+0.4")
-ok("tag-text boxes in frame at t0+0.4") if not [f for f in FAILS if "text box" in f and "off frame" in f] else None
+_CAP18 = (450, 740, 1470, 850)
+def _sr18(_rc, _t):
+    _C = cam(_t)
+    _pts = [to_screen((_rc[0], _rc[1]), _C), to_screen((_rc[2], _rc[1]), _C),
+            to_screen((_rc[0], _rc[3]), _C), to_screen((_rc[2], _rc[3]), _C)]
+    return (min(p[0] for p in _pts), min(p[1] for p in _pts),
+            max(p[0] for p in _pts), max(p[1] for p in _pts))
+def _i18(_a, _b):
+    return max(0.0, min(_a[2], _b[2]) - max(_a[0], _b[0])) * \
+           max(0.0, min(_a[3], _b[3]) - max(_a[1], _b[1]))
+_f18 = {}
+def _txt18(_cd):
+    _lines = _cd.get("lines") or []
+    _wmax = 0
+    for _t, _s in _lines:
+        if _s not in _f18:
+            _f18[_s] = ImageFont.truetype(os.path.join(FONT_DIR, "CourierPrime-Bold.ttf"), int(_s * 2))
+        _wmax = max(_wmax, _f18[_s].getbbox(_t)[2] / 2.0)
+    _tb = 40 + sum(_s * 1.7 for _, _s in _lines[:-1]) + (_lines[-1][1] if _lines else 0)
+    _x0 = _cd["c"][0] - _cd["w"] / 2 + 36
+    _y0 = _cd["c"][1] - _cd["h"] / 2 + 40
+    return (_x0, _y0, _x0 + _wmax, _y0 + (_tb - 40))
+def _pan18(_t):
+    return any(_h[0] - 0.1 <= _t <= _h[0] + 0.5 for _h in HOLDS_META)
+# card hit rects in world coords, precomputed once (photos full rect,
+# papers TEXT rect) — the per-sample loop below only converts to screen
+_hit18 = [_c["rect"] if _c["kind"] == "make_card" else _txt18(_c) for _c in cards]
+for _ti, (_anchor, _txt, _t0, _off) in enumerate(TAGS):
+    _tw = fm.getbbox(_txt + "_")[2]
+    _ph = next((_c for _c in cards if _c["kind"] == "make_card" and
+                abs(_c["c"][0] - _anchor[0]) < 1 and abs(_c["c"][1] - _anchor[1]) < 1), None)
+    if _ph is None:
+        fail(f"tag {_txt!r} t0={_t0}: anchor photo not found")
+        continue
+    for _k in range(29):
+        _tt = round(_t0 + 0.25 * _k, 2)
+        _C = cam(_tt)
+        _p = to_screen(_anchor, _C); _q = (_p[0] + _off[0], _p[1] + _off[1])
+        _box = (_q[0] - 10, _q[1] - 4, _q[0] + _tw + 10, _q[1] + 60)
+        _avis = _i18(_sr18(_ph["rect"], _tt), (0, 0, W, H)) > 0
+        _pan = _pan18(_tt)
+        if _avis and not _pan and not (0 <= _box[0] and _box[2] <= W and 0 <= _box[1] and _box[3] <= H):
+            fail(f"tag {_txt!r} t0={_t0} text box ({_box[0]:.0f},{_box[1]:.0f})-({_box[2]:.0f},{_box[3]:.0f}) off frame at t={_tt}")
+            break
+        _boxv = (max(_box[0], 0), max(_box[1], 0), min(_box[2], W), min(_box[3], H))
+        if _boxv[0] >= _boxv[2] or _boxv[1] >= _boxv[3]:
+            continue
+        if not _pan and _i18(_boxv, _CAP18) > 0:
+            fail(f"tag {_txt!r} t0={_t0} text box in caption band at t={_tt}")
+            break
+        _hit = None
+        for _ci, _c in enumerate(cards):
+            if _c["t0"] > _tt:
+                continue
+            _sr = _sr18(_hit18[_ci], _tt)
+            if _i18(_boxv, _sr) > 0:
+                _hit = _c.get("img") or "paper"
+                break
+        if _hit:
+            fail(f"tag {_txt!r} t0={_t0} text box overlaps {_hit} at t={_tt}")
+            break
+        for _a2, _t2, _t02, _o2 in TAGS[:_ti]:
+            if _t02 <= _tt <= _t02 + 7:
+                _p2 = to_screen(_a2, _C); _q2 = (_p2[0] + _o2[0], _p2[1] + _o2[1])
+                _tw2 = fm.getbbox(_t2 + "_")[2]
+                _b2 = (_q2[0] - 10, _q2[1] - 4, _q2[0] + _tw2 + 10, _q2[1] + 60)
+                if _i18(_boxv, _b2) > 0:
+                    _hit = f"live tag {_t2!r}"
+                    break
+        if _hit:
+            fail(f"tag {_txt!r} t0={_t0} text box overlaps {_hit} at t={_tt}")
+            break
+ok("tag-text boxes in frame + clear of cards/captions at every 0.25s sample (dense v4.1 rule)") if not [f for f in FAILS if "text box" in f] else None
 
 # ================= 19. tag-anchor rule =================
 # Adam Neumann v3 has 18 portrait-orientation photos on the board;
@@ -707,9 +784,9 @@ else:
 # G wide holds: wide holds (z_end<=0.80) show >=min(3, landed photos in
 # this hold) photos and >=min(1, landed papers in this hold) at the mid.
 LINES30 = LINES  # v4 engine LINES: (A, B, t0, dur, 'spoke'/'rail'), 105
-ELLS30 = ELLS  # v4 engine ELLS: (centre, rx, ry, t0, dur), 75
+ELLS30 = ELLS  # v4 engine ELLS: (centre, rx, ry, t0, dur), 74
 HOLDS30 = [[h[0], h[1], h[2], h[3], h[4], h[5]] for h in HOLDS_META]  # 29 cluster holds
-TAGS30 = TAGS  # v4 engine TAGS: (anchor, text, t0, offset), 75
+TAGS30 = TAGS  # v4 engine TAGS: (anchor, text, t0, offset), 74
 YEARS30 = YEAR_CARDS  # 22 bold year cards
 CHAPTERS30 = CHAPTER_CARDS  # 5 chapter cards
 CARD_HOLD30 = CARD_HOLD  # v4_meta: card -> cluster index, 126
@@ -1011,7 +1088,7 @@ if "max(7, int(16*z))" in src:
 else:
     fail("ropes thick: engine does not draw ropes at max(7,16*z)")
 if "max(5, int(12*z))" in src:
-    ok(f"ovals visible (gate q): width max(5,12*z) = {max(5, int(12*0.525))}px at hold zooms, 75 ovals")
+    ok(f"ovals visible (gate q): width max(5,12*z) = {max(5, int(12*0.525))}px at hold zooms, {len(ELLS)} ovals")
 else:
     fail("ovals visible: engine does not draw ovals at max(5,12*z)")
 
@@ -1033,9 +1110,9 @@ else:
 # ================= 38. SFX bed (gate k) =================
 _sfx = json.load(open(os.path.join(PROJ, "sfx_events.json")))
 if (len(_sfx.get("type", [])), len(_sfx.get("scratch", []))) == (len(TAGS), len(LINES)):
-    ok(f"SFX bed (gate k): sfx_events.json 75 type + 105 scratch (== 75 tags + 105 ropes)")
+    ok(f"SFX bed (gate k): sfx_events.json {len(_sfx.get('type', []))} type + {len(_sfx.get('scratch', []))} scratch (== {len(TAGS)} tags + {len(LINES)} ropes)")
 else:
-    fail(f"SFX bed: sfx_events.json type={len(_sfx.get('type', []))} scratch={len(_sfx.get('scratch', []))} (want 75/105)")
+    fail(f"SFX bed: sfx_events.json type={len(_sfx.get('type', []))} scratch={len(_sfx.get('scratch', []))} (want {len(TAGS)}/{len(LINES)})")
 if os.path.exists(os.path.join(PROJ, "scripts", "gen_sfx_bed.py")):
     ok("SFX bed: scripts/gen_sfx_bed.py present")
 else:
