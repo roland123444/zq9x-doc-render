@@ -256,8 +256,8 @@ if got_ch == expect_ch: ok("chapter cards at L01/L11/L19/L26/L33 starts")
 else: fail(f"chapter cards {got_ch} != {expect_ch}")
 
 # ================= 5. camera keys =================
-if len(K) == 120: ok("120 camera keys")
-else: fail(f"{len(K)} camera keys (want 120)")
+if len(K) == 117: ok("117 camera keys")
+else: fail(f"{len(K)} camera keys (want 117)")
 kt = [k[0] for k in K]
 if all(kt[i] < kt[i+1] for i in range(len(kt)-1)) and kt[0] >= 0 and kt[-1] <= DUR:
     ok("K strictly increasing in [0, 648.12]")
@@ -959,15 +959,25 @@ for _si, _s in enumerate(_starts):
         continue  # vintage insert window: the board is covered, the camera
         # glides underneath (e.g. the 366.23-374.75 hold); its motion is moot
     _n33 += 1
-    # keys of this hold only: _s.._e-1 (the key at _e starts the NEXT hold
-    # and its jump must not count toward this hold's motion); the LAST
-    # hold runs to the final key, which is its own.
+    # v4.1: SAMPLE the camera over the hold interval (cam() mirrors the
+    # engine's eased interpolation) instead of reading the hold's keys.
+    # A hold whose motion is one long segment has ONE key by the
+    # hold-slicing — the reveal zoom-out [611.19, 634.55] is a single key
+    # at 611.19 (then the next hold's key), so the key-based measurement
+    # read zoom range 0% / path 0 while the camera actually zooms
+    # 0.44 -> 0.105 and pans ~7650 world units. Sampling measures the
+    # real motion. Sample up to _t1 - 0.5 for a non-last hold (the
+    # inter-hold move is 0.5s; the jump to the next hold must not count
+    # as this hold's motion); the last hold runs to the final key.
     _last = _si + 1 >= len(_starts)
-    _kend = _e + 1 if _last else _e
-    _zs = [K[_j][3] for _j in range(_s, _kend) if K[_j][3] > 0]
+    _t_end = _t1 if _last else (_t1 - 0.5 if _t1 - 0.5 > _t0 else _t1)
+    _ns = 25
+    _samples = [cam(_t0 + (_t_end - _t0) * _k / (_ns - 1)) for _k in range(_ns)]
+    _zs = [_c[2] for _c in _samples if _c[2] > 0]
     _zrange = max(_zs) / min(_zs) - 1 if _zs else 0
-    _path = sum(math.dist((K[_j][1], K[_j][2]), (K[_j + 1][1], K[_j + 1][2]))
-                for _j in range(_s, _kend - 1))
+    _path = sum(math.dist((_samples[_k][0], _samples[_k][1]),
+                          (_samples[_k + 1][0], _samples[_k + 1][1]))
+                for _k in range(_ns - 1))
     if _zrange < 0.05 and _path < 50:
         fail(f"frozen hold {_t0:.2f}-{_t1:.2f} ({_t1 - _t0:.1f}s): "
              f"zoom range {_zrange * 100:.1f}%, centre path {_path:.0f}u")
@@ -1136,6 +1146,53 @@ for _ai, (_anchor, _txt, _t0, _off) in enumerate(TAGS):
                      f"{_txt2!r} @{_t02}")
 if not [f for f in FAILS if f.startswith("tag ")]:
     ok(f"tag-bar clearance: {_n36} tag samples, no bar cut / on a photo / on paper text / on another tag")
+
+# ================= 37. hold opening has a photo (gate b) =================
+# v4.1 regression guard for the v4 defect: clusters opened on papers-only
+# holds (cl10 22.5s, cl14 13.6s, cl15 frozen black + blank paper) because
+# the camera arrived at the first card's t0, not the hub photo's. Check 26
+# samples holds at their MATURE end, so it never saw the openings. This
+# check samples each pre-reveal hold at its START (+0.5s, after the
+# arrival move settles): at least one landed PHOTO must intersect the
+# frame. A hold that opens on papers only (or empty board) fails.
+def _hold_starts37():
+    _starts = [0]
+    _sx, _sy = K[0][1], K[0][2]
+    for _i in range(1, len(K)):
+        _cx, _cy = K[_i][1], K[_i][2]
+        _in_map = (500 - 200 <= _cx <= 2000 + 200 and
+                   350 - 200 <= _cy <= 1575 + 200)
+        if not _in_map and math.dist((_cx, _cy), (_sx, _sy)) > 800:
+            _starts.append(_i)
+            _sx, _sy = _cx, _cy
+    return _starts
+_n37 = 0
+_starts37 = _hold_starts37()
+for _si37, _s37 in enumerate(_starts37):
+    _e37 = _starts37[_si37 + 1] if _si37 + 1 < len(_starts37) else len(K) - 1
+    _t037, _t137 = K[_s37][0], K[_e37][0]
+    if _t037 >= REVEAL_T or _t137 - _t037 < 2.0:
+        continue
+    _t37 = _t037 + 0.5
+    if (8874 / 30 <= _t37 < 9226 / 30) or (10987 / 30 <= _t37 < 11437 / 30):
+        continue
+    if 337.10 <= _t37 < 341.58:
+        continue  # map visit
+    _n37 += 1
+    _C37 = cam(_t37)
+    _has_photo = False
+    for _cd in cards:
+        if _cd["kind"] != "make_card" or _cd["t0"] > _t37:
+            continue
+        _sb = _screen_bbox(_rendered_rect(_cd), _C37)
+        if not (_sb[2] < 0 or _sb[0] > W or _sb[3] < 0 or _sb[1] > H):
+            _has_photo = True
+            break
+    if not _has_photo:
+        fail(f"hold opening {_t037:.2f}: no landed photo in frame at +0.5s "
+             f"(papers-only / empty-board opening)")
+if not [f for f in FAILS if f.startswith("hold opening ")]:
+    ok(f"hold openings have a photo: {_n37} holds checked")
 
 print()
 print(f"RESULT: {len(FAILS)} failures, {len(WARNS)} warnings")
