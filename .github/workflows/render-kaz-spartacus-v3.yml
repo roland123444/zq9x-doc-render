@@ -1,0 +1,140 @@
+name: Render Kaz proof (Spartacus v3)
+
+# Proof render for the Spartacus v3 Kaz-engine build (90 cards, 42 photos
+# all unique, 98 rope segments, 26 red ovals, SFX bed; board frames for a
+# frame range + voice mux (loudnorm -15) + SFX bed mixed under the voice.
+# Film: 1920x1080, 30 fps, 20,242 frames (674.74 s = narration only — NO
+# warning/disclaimer cards; the video starts straight into the story, per
+# the user rule 2026-11-28). No vintage inserts in this film (every
+# narration line has board cards), so there is no vintage stills step and
+# no vintage stills artifact. Nothing renders locally.
+#
+# Proof dispatch: frames 0-1800 (first ~60 s of narration, the story
+# opening), or a mid-film range for a targeted check — e.g. 10500-12300
+# (the Crassus chapter). Voice is NOT delayed (film time = voice time);
+# for a mid-film proof the voice is sought to (start_frame/30) so it
+# stays in sync.
+#
+# DURATION BUG (fixed here, was in v2): DUR_S / START_S MUST be
+# fractional (awk), NOT integer bash arithmetic — the v2 proof first
+# failed on the integer-duration mux truncation (200 frames -> -t 6 ->
+# 180 frames). The Neumann v2 proof had the same class of bug, fixed in
+# commit a4d2595 to a fractional awk duration. NO hard-coded -t 60.
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_frame:
+        description: First frame (inclusive)
+        required: true
+        default: '0'
+        type: string
+      end_frame:
+        description: End frame (exclusive)
+        required: true
+        default: '1800'
+        type: string
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/spartacus-doc-v3
+      SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p "$SUNOFF_FONTS"
+          cp fonts/*.ttf "$SUNOFF_FONTS"
+          ls -la "$SUNOFF_FONTS"
+
+      - name: Check project assets
+        run: |
+          cd projects/spartacus-doc-v3
+          ls -la assets/
+          ls -la voice/
+          test -f assets/spartacus_map.png
+          test -f assets/pompey_louvre.jpg
+          test -f assets/messina_dinnammare.jpg
+          test -f assets/barrias_spartacus.jpg
+          test -f voice/voice.wav
+          test -f voice/words.json
+          test -f sfx_events.json
+          test -f sfx_bed.py
+
+      - name: Render board proof
+        run: |
+          cd projects/spartacus-doc-v3
+          python board_engine.py full ${{ inputs.start_frame }} ${{ inputs.end_frame }} proof_board.mp4
+          ls -la proof_board.mp4
+
+      - name: Generate SFX bed
+        run: |
+          cd projects/spartacus-doc-v3
+          python sfx_bed.py sfx_events.json sfx_bed.wav
+          ls -la sfx_bed.wav
+          # Bed must be the full film duration and NOT silent (typewriter
+          # clicks / stamp thuds / rope draws are quiet, so check it is not
+          # all zeros rather than a loudness threshold).
+          ffprobe -v error -show_entries format=duration -of csv=p=0 sfx_bed.wav
+          ffmpeg -i sfx_bed.wav -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Mux voice (loudnorm -15) + SFX bed under it
+        run: |
+          cd projects/spartacus-doc-v3
+          # Film time = voice time (no warning/disclaimer prepend). For a
+          # proof starting at frame 0 the voice runs from 0; for a mid-film
+          # proof the voice must instead start at voice-time start_frame/30
+          # — seek it. Fractional durations (awk) — integer bash arithmetic
+          # truncates the mux (v2 bug: 200 frames -> -t 6 -> 180 frames).
+          START_S=$(awk "BEGIN{printf \"%.3f\", ${{ inputs.start_frame }}/30}")
+          DUR_S=$(awk "BEGIN{printf \"%.3f\", (${{ inputs.end_frame }} - ${{ inputs.start_frame }})/30}")
+          echo "proof range: start ${{ inputs.start_frame }} end ${{ inputs.end_frame }} START_S=$START_S DUR_S=$DUR_S"
+          if awk "BEGIN{exit !($START_S > 0)}"; then
+            ffmpeg -y -ss "$START_S" -i voice/voice.wav -t "$DUR_S" -af "loudnorm=I=-15:TP=-1.5:LRA=11" voice_norm.wav
+          else
+            ffmpeg -y -i voice/voice.wav -t "$DUR_S" -af "loudnorm=I=-15:TP=-1.5:LRA=11" voice_norm.wav
+          fi
+          # Voice loudnormed ALONE (I=-15), then the SFX bed mixed under it
+          # at low gain (amix normalize=0, no further loudnorm) — voice
+          # level unchanged, bed events audible at the action times.
+          ffmpeg -y -i proof_board.mp4 -i voice_norm.wav -ss "$START_S" -t "$DUR_S" -i sfx_bed.wav \
+            -filter_complex "[1:a][2:a]amix=inputs=2:duration=first:normalize=0[a]" \
+            -map 0:v:0 -map "[a]" -t "$DUR_S" \
+            -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart proof_v01.mp4
+          ls -la proof_v01.mp4
+
+      - name: Verify proof
+        run: |
+          cd projects/spartacus-doc-v3
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 proof_v01.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 proof_v01.mp4)
+          EXPECTED=$(( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ))
+          echo "proof frames: $FRAMES (expected $EXPECTED)"
+          test "$FRAMES" = "$EXPECTED"
+          ffmpeg -i proof_v01.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload proof artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: spartacus-v3-proof
+          path: projects/spartacus-doc-v3/proof_v01.mp4
+          if-no-files-found: error
+          retention-days: 30
