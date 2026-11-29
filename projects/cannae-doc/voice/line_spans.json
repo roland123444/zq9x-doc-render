@@ -1,0 +1,322 @@
+[
+ {
+  "line": 1,
+  "vstart": 0.0,
+  "vend": 19.72,
+  "fstart": 0.0,
+  "fend": 19.72,
+  "words": 76
+ },
+ {
+  "line": 2,
+  "vstart": 20.08,
+  "vend": 37.27,
+  "fstart": 20.08,
+  "fend": 37.27,
+  "words": 62
+ },
+ {
+  "line": 3,
+  "vstart": 37.64,
+  "vend": 56.45,
+  "fstart": 37.64,
+  "fend": 56.45,
+  "words": 70
+ },
+ {
+  "line": 4,
+  "vstart": 56.81,
+  "vend": 74.5,
+  "fstart": 56.81,
+  "fend": 74.5,
+  "words": 67
+ },
+ {
+  "line": 5,
+  "vstart": 74.85,
+  "vend": 94.77,
+  "fstart": 74.85,
+  "fend": 94.77,
+  "words": 71
+ },
+ {
+  "line": 6,
+  "vstart": 95.12,
+  "vend": 114.88,
+  "fstart": 95.12,
+  "fend": 114.88,
+  "words": 67
+ },
+ {
+  "line": 7,
+  "vstart": 115.25,
+  "vend": 131.86,
+  "fstart": 115.25,
+  "fend": 131.86,
+  "words": 60
+ },
+ {
+  "line": 8,
+  "vstart": 132.24,
+  "vend": 150.39,
+  "fstart": 132.24,
+  "fend": 150.39,
+  "words": 58
+ },
+ {
+  "line": 9,
+  "vstart": 150.77,
+  "vend": 167.64,
+  "fstart": 150.77,
+  "fend": 167.64,
+  "words": 56
+ },
+ {
+  "line": 10,
+  "vstart": 168.0,
+  "vend": 186.24,
+  "fstart": 168.0,
+  "fend": 186.24,
+  "words": 65
+ },
+ {
+  "line": 11,
+  "vstart": 186.64,
+  "vend": 203.92,
+  "fstart": 186.64,
+  "fend": 203.92,
+  "words": 64
+ },
+ {
+  "line": 12,
+  "vstart": 204.28,
+  "vend": 221.93,
+  "fstart": 204.28,
+  "fend": 221.93,
+  "words": 57
+ },
+ {
+  "line": 13,
+  "vstart": 222.3,
+  "vend": 237.94,
+  "fstart": 222.3,
+  "fend": 237.94,
+  "words": 61
+ },
+ {
+  "line": 14,
+  "vstart": 238.31,
+  "vend": 255.13,
+  "fstart": 238.31,
+  "fend": 255.13,
+  "words": 62
+ },
+ {
+  "line": 15,
+  "vstart": 255.46,
+  "vend": 271.05,
+  "fstart": 255.46,
+  "fend": 271.05,
+  "words": 56
+ },
+ {
+  "line": 16,
+  "vstart": 271.42,
+  "vend": 289.0,
+  "fstart": 271.42,
+  "fend": 289.0,
+  "words": 54
+ },
+ {
+  "line": 17,
+  "vstart": 289.42,
+  "vend": 306.06,
+  "fstart": 289.42,
+  "fend": 306.06,
+  "words": 61
+ },
+ {
+  "line": 18,
+  "vstart": 306.44,
+  "vend": 324.48,
+  "fstart": 306.44,
+  "fend": 324.48,
+  "words": 61
+ },
+ {
+  "line": 19,
+  "vstart": 324.85,
+  "vend": 340.79,
+  "fstart": 324.85,
+  "fend": 340.79,
+  "words": 53
+ },
+ {
+  "line": 20,
+  "vstart": 341.15,
+  "vend": 357.16,
+  "fstart": 341.15,
+  "fend": 357.16,
+  "words": 55
+ },
+ {
+  "line": 21,
+  "vstart": 357.54,
+  "vend": 372.79,
+  "fstart": 357.54,
+  "fend": 372.79,
+  "words": 53
+ },
+ {
+  "line": 22,
+  "vstart": 373.16,
+  "vend": 389.76,
+  "fstart": 373.16,
+  "fend": 389.76,
+  "words": 57
+ },
+ {
+  "line": 23,
+  "vstart": 390.13,
+  "vend": 405.5,
+  "fstart": 390.13,
+  "fend": 405.5,
+  "words": 50
+ },
+ {
+  "line": 24,
+  "vstart": 405.86,
+  "vend": 422.46,
+  "fstart": 405.86,
+  "fend": 422.46,
+  "words": 56
+ },
+ {
+  "line": 25,
+  "vstart": 422.82,
+  "vend": 437.28,
+  "fstart": 422.82,
+  "fend": 437.28,
+  "words": 51
+ },
+ {
+  "line": 26,
+  "vstart": 437.66,
+  "vend": 452.18,
+  "fstart": 437.66,
+  "fend": 452.18,
+  "words": 56
+ },
+ {
+  "line": 27,
+  "vstart": 452.53,
+  "vend": 469.44,
+  "fstart": 452.53,
+  "fend": 469.44,
+  "words": 54
+ },
+ {
+  "line": 28,
+  "vstart": 469.78,
+  "vend": 487.69,
+  "fstart": 469.78,
+  "fend": 487.69,
+  "words": 59
+ },
+ {
+  "line": 29,
+  "vstart": 488.06,
+  "vend": 505.94,
+  "fstart": 488.06,
+  "fend": 505.94,
+  "words": 66
+ },
+ {
+  "line": 30,
+  "vstart": 506.29,
+  "vend": 522.68,
+  "fstart": 506.29,
+  "fend": 522.68,
+  "words": 56
+ },
+ {
+  "line": 31,
+  "vstart": 523.09,
+  "vend": 539.59,
+  "fstart": 523.09,
+  "fend": 539.59,
+  "words": 59
+ },
+ {
+  "line": 32,
+  "vstart": 539.95,
+  "vend": 557.83,
+  "fstart": 539.95,
+  "fend": 557.83,
+  "words": 62
+ },
+ {
+  "line": 33,
+  "vstart": 558.21,
+  "vend": 574.65,
+  "fstart": 558.21,
+  "fend": 574.65,
+  "words": 60
+ },
+ {
+  "line": 34,
+  "vstart": 575.04,
+  "vend": 592.16,
+  "fstart": 575.04,
+  "fend": 592.16,
+  "words": 62
+ },
+ {
+  "line": 35,
+  "vstart": 592.54,
+  "vend": 610.02,
+  "fstart": 592.54,
+  "fend": 610.02,
+  "words": 60
+ },
+ {
+  "line": 36,
+  "vstart": 610.42,
+  "vend": 628.1,
+  "fstart": 610.42,
+  "fend": 628.1,
+  "words": 62
+ },
+ {
+  "line": 37,
+  "vstart": 628.46,
+  "vend": 646.93,
+  "fstart": 628.46,
+  "fend": 646.93,
+  "words": 58
+ },
+ {
+  "line": 38,
+  "vstart": 647.27,
+  "vend": 663.84,
+  "fstart": 647.27,
+  "fend": 663.84,
+  "words": 54
+ },
+ {
+  "line": 39,
+  "vstart": 664.2,
+  "vend": 683.35,
+  "fstart": 664.2,
+  "fend": 683.35,
+  "words": 70
+ },
+ {
+  "line": 40,
+  "vstart": 683.72,
+  "vend": 713.09,
+  "fstart": 683.72,
+  "fend": 713.09,
+  "words": 106
+ }
+]
