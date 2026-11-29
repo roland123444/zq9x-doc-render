@@ -87,7 +87,11 @@ jobs:
           # proof the voice must instead start at voice-time start_frame/30
           # — seek it.
           START_S=$(( ${{ inputs.start_frame }} / 30 ))
-          DUR_S=$(( ( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ) / 30 ))
+          # Fractional duration (awk, not integer division): (end-start)/30
+          # is 19.1s for the 21200-21773 reveal/title proof, and integer
+          # division truncated it to 19s = 570 frames, failing the verify
+          # (expected 573). -t takes a fractional seconds value.
+          DUR_S=$(awk "BEGIN {print (${{ inputs.end_frame }} - ${{ inputs.start_frame }})/30}")
           if [ "$START_S" -gt 0 ]; then
             VOICE_IN="-ss $START_S -i voice/voice.wav"
           else
