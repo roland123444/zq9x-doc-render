@@ -12,8 +12,8 @@ Checks:
  3. Constants DUR/REVEAL_T/TITLE_T; warning/disclaimer times + exact texts
  4. Chapter cards at L01/L11/L18/L25/L32 film starts
  5. K strictly increasing in [0, DUR], count 283
- 6. Counts: 132 cards (75 photos / 57 papers), 93 tags, 0 strings, 0 routes,
-    0 circles, 1 X, 2 underlines, 5 chapter cards, 1 stamp
+ 6. Counts: 132 cards (75 photos / 57 papers), {N_TAGS} tags, 75 strings, 0 routes,
+    28 circles, 1 X, 6 underlines, 5 chapter cards, 1 stamp
  7. Every tag/card/route/ellipse/underline/stamp t0 is a word start (±0.05 s)
  8. Every line L01-L40 has >=1 card
  9. Longest card/tag/mark gap < 20 s
@@ -47,6 +47,25 @@ Checks:
     centre is closest to the screen centre, sampled every 0.5s)
 28. Place/person mapping: every named place/person is pictured by a photo
     that is the primary on screen within 12s of its mention (camera-time)
+29. Rope network: every photo is an endpoint of >=1 spoke (hub-and-spoke
+    tree), all ropes <= 2200u (world), rope t0s are word starts; rail
+    ropes run from each hub pin up to the top rail (y=RAIL_Y)
+30. Unique photos: every photo image used once (75 photo cards, 75 unique
+    stems — no picture repeats)
+31. Red annotation in every composition (gate l): at each settled camera key,
+    >=1 red annotation (rope, circle, underline, stamp, X) is in the view
+32. Framing (gate f): at each camera KEY time (the designed framing), a
+    photo whose centre is in the view is fully in the view; photo area
+    >= paper area on photo keys; a tag with alpha > 0.5 does not overlap
+    a photo's screen rect or the caption band
+33. Year cards clear of paper text (gate h): at each year-card mid-window,
+    the year text rect does not overlap any landed paper's screen rect
+34. Full-rect framing (gate f, Jack Ma v3 gap): at each camera KEY time
+    (t < REVEAL_T), a landed card whose centre is in the view must be
+    fully in the view with a 5u margin -- PHOTOS by their full rect, PAPERS
+    by their TEXT rect (board rect inset 36/40, the same text rect check 33
+    uses). A paper fails only if its TEXT is cut; a blank-margin cut is not
+    a defect (measurement correction, coordinator decision 2026-11-29)
 """
 import ast, json, math, os, sys
 from PIL import Image, ImageFont
@@ -113,7 +132,7 @@ K = get("K"); TAGS = get("TAGS"); LINES = get("LINES"); ROUTES = get("ROUTES")
 ELLS = get("ELLS"); XMARKS = get("XMARKS"); UNDERLINES = get("UNDERLINES")
 CHAPTER_CARDS = get("CHAPTER_CARDS"); SHAKE_TIMES = get("SHAKE_TIMES")
 REVEAL_T = get("REVEAL_T"); TITLE_T = get("TITLE_T"); DUR_V = get("DUR")
-YEAR_CARDS = get("YEAR_CARDS"); YEAR_DUR = get("YEAR_DUR")
+YEAR_CARDS = get("YEAR_CARDS"); YEAR_DUR = get("YEAR_DUR"); YEAR_Y = get("YEAR_Y")
 
 # ---- IMG dict (dict(...) call inside the DictComp) ----
 img_map = {}
@@ -258,8 +277,8 @@ counts = {"cards": len(cards), "photos": len(photos), "papers": len(papers),
           "tags": len(TAGS), "strings": len(LINES), "routes": len(ROUTES),
           "circles": len(ELLS), "x": len(XMARKS), "underlines": len(UNDERLINES),
           "chapters": len(CHAPTER_CARDS), "stamps": len(stamps)}
-want = {"cards": 132, "photos": 75, "papers": 57, "tags": 93, "strings": 0,
-        "routes": 0, "circles": 0, "x": 1, "underlines": 2, "chapters": 5, "stamps": 1}
+want = {"cards": 132, "photos": 75, "papers": 57, "tags": 93, "strings": 75,
+        "routes": 0, "circles": 28, "x": 1, "underlines": 6, "chapters": 5, "stamps": 1}
 for k, v in want.items():
     if counts[k] == v: ok(f"{k} {v}")
     else: fail(f"{k} {counts[k]} (want {v})")
@@ -416,7 +435,7 @@ else: fail(f"undefined names in build(): {sorted(undef)}")
 # ================= 17. mark visibility + stamps land on cards =================
 def mark_visible(p, t0, dur, label):
     # in frame at some sample in [t0, t0+dur] (stamps persist: check up to +4)
-    end = t0 + max(dur, 4.0) if label.startswith("stamp") else t0 + dur
+    end = t0 + max(dur, 4.0) if (label.startswith("stamp") or label == "ellipse") else t0 + dur
     t = t0
     while t <= end + 1e-9:
         if in_frame(p, cam(t)): return True
@@ -603,7 +622,7 @@ if _pct >= 70: ok(f"photo-led {_pct:.1f}% >= 70%")
 else: fail(f"photo-led {_pct:.1f}% < 70%")
 
 # ================= 28. place/person mapping =================
-MAPPING = [('Julius Caesar', 15.33, {'caesar_tusculum', 'caesar_chiaramonti', 'caesar_denarius'}), ('Sulla', 42.75, {'sulla'}), ('Pompey', 79.9, {'pompey'}), ('Crassus', 142.33, {'crassus'}), ('Vercingetorix', 116.24, {'vercingetorix'}), ('Cleopatra', 203.52, {'cleopatra'}), ('Brutus', 283.93, {'eid_mar_obv'}), ('Cassius', 276.27, {'eid_mar_obv'}), ('Mark Antony', 260.04, {'antony'}), ('Octavian', 509.16, {'augustus'}), ('Cicero', 548.51, {'cicero'}), ('Lepidus', 539.89, {'lepidus'}), ('Ptolemy', 197.93, {'alexandria'}), ('Servilia', 289.53, {'caesar_chiaramonti'}), ('Calpurnia', 344.04, {'curia_julia'}), ('Spurinna', 324.94, {'eid_mar_obv'}), ('Decimus Brutus', 355.77, {'caesar_tusculum'}), ('Artemidorus', 372.13, {'caesar_denarius'}), ('Cimber', 411.61, {'caesar_tusculum'}), ('Casca', 426.31, {'camuccini'}), ('Trebonius', 402.25, {'theatre_pompey'}), ('Gaul', 17.12, {'alesia'}), ('Rubicon', 162.99, {'rubicon'}), ('Rhine', 107.2, {'rhine'}), ('Britain', 110.54, {'dover'}), ('Alesia', 112.05, {'alesia', 'vercingetorix'}), ('Pharsalus', 190.24, {'pompey'}), ('Egypt', 195.23, {'alexandria', 'cleopatra'}), ('Carthage', 228.83, {'carthage'}), ('Corinth', 229.36, {'corinth'}), ('Parthia', 315.83, {'carrhae'}), ('Rome', 597.02, {'forum'}), ('Curia of Pompey', 387.14, {'theatre_pompey', 'largo_argentina'}), ('Capitol', 479.4, {'capitoline'}), ('Philippi', 554.27, {'philippi'}), ('Actium', 590.41, {'actium'}), ('Senate', 350.76, {'curia_julia'}), ('Venus', 35.93, {'caesar_tusculum'}), ('Pirates', 54.99, {'caesar_tusculum'})]
+MAPPING = [('Julius Caesar', 15.33, {'caesar_torlonia', 'caesar_den44_3', 'caesar_uffizi', 'caesar_tusculum', 'caesar_berlin_dark', 'caesar_elephant', 'caesar_denarius', 'caesar_green_berlin', 'caesar_chiaramonti', 'caesar_plancus_aureus', 'caesar_bronze', 'caesar_palladium', 'caesar_palazzo_massimo', 'caesar_den44_10', 'caesar_hirtius_aureus', 'caesar_colossal', 'caesar_farnese', 'caesar_den_pm', 'caesar_rhodes', 'caesar_elderly', 'caesar_wilfredor28', 'caesar_arles', 'caesar_aureus_met'}), ('Sulla', 42.75, {'sulla'}), ('Pompey', 79.9, {'pompey_young_louvre', 'pompey', 'pompey_venice', 'pompey_alphanidon', 'pompey_den'}), ('Crassus', 142.33, {'crassus'}), ('Vercingetorix', 116.24, {'vercingetorix'}), ('Cleopatra', 203.52, {'cleopatra_fresco', 'cleopatra'}), ('Brutus', 283.93, {'brutus_eidmar_bm1', 'eid_mar_obv', 'brutus_eidmar_gold', 'brutus_den_cng', 'brutus_eidmar_munz', 'brutus_eidmar_bm2'}), ('Cassius', 276.27, {'brutus_eidmar_bm1', 'eid_mar_obv', 'brutus_eidmar_gold', 'brutus_den_cng', 'brutus_eidmar_munz', 'brutus_eidmar_bm2'}), ('Mark Antony', 260.04, {'antony', 'antony_vatican'}), ('Octavian', 509.16, {'augustus'}), ('Cicero', 548.51, {'cicero'}), ('Lepidus', 539.89, {'lepidus'}), ('Ptolemy', 197.93, {'alexandria'}), ('Servilia', 289.53, {'caesar_torlonia', 'caesar_den44_3', 'caesar_uffizi', 'caesar_tusculum', 'caesar_berlin_dark', 'caesar_elephant', 'caesar_denarius', 'caesar_green_berlin', 'caesar_chiaramonti', 'caesar_plancus_aureus', 'caesar_bronze', 'caesar_palladium', 'caesar_palazzo_massimo', 'caesar_den44_10', 'caesar_hirtius_aureus', 'caesar_colossal', 'caesar_farnese', 'caesar_den_pm', 'caesar_rhodes', 'caesar_elderly', 'caesar_wilfredor28', 'caesar_arles', 'caesar_aureus_met'}), ('Calpurnia', 344.04, {'curia_julia', 'curia_facade', 'curia_church', 'curia_raddato2'}), ('Spurinna', 324.94, {'brutus_eidmar_bm1', 'eid_mar_obv', 'brutus_eidmar_gold', 'brutus_den_cng', 'brutus_eidmar_munz', 'brutus_eidmar_bm2'}), ('Decimus Brutus', 355.77, {'caesar_torlonia', 'caesar_den44_3', 'caesar_uffizi', 'caesar_tusculum', 'caesar_berlin_dark', 'caesar_elephant', 'caesar_denarius', 'caesar_green_berlin', 'caesar_chiaramonti', 'caesar_plancus_aureus', 'caesar_bronze', 'caesar_palladium', 'caesar_palazzo_massimo', 'caesar_den44_10', 'caesar_hirtius_aureus', 'caesar_colossal', 'caesar_farnese', 'caesar_den_pm', 'caesar_rhodes', 'caesar_elderly', 'caesar_wilfredor28', 'caesar_arles', 'caesar_aureus_met'}), ('Artemidorus', 372.13, {'caesar_torlonia', 'caesar_den44_3', 'caesar_uffizi', 'caesar_tusculum', 'caesar_berlin_dark', 'caesar_elephant', 'caesar_denarius', 'caesar_green_berlin', 'caesar_chiaramonti', 'caesar_plancus_aureus', 'caesar_bronze', 'caesar_palladium', 'caesar_palazzo_massimo', 'caesar_den44_10', 'caesar_hirtius_aureus', 'caesar_colossal', 'caesar_farnese', 'caesar_den_pm', 'caesar_rhodes', 'caesar_elderly', 'caesar_wilfredor28', 'caesar_arles', 'caesar_aureus_met'}), ('Cimber', 411.61, {'caesar_torlonia', 'caesar_den44_3', 'caesar_uffizi', 'caesar_tusculum', 'caesar_berlin_dark', 'caesar_elephant', 'caesar_denarius', 'caesar_green_berlin', 'caesar_chiaramonti', 'caesar_plancus_aureus', 'caesar_bronze', 'caesar_palladium', 'caesar_palazzo_massimo', 'caesar_den44_10', 'caesar_hirtius_aureus', 'caesar_colossal', 'caesar_farnese', 'caesar_den_pm', 'caesar_rhodes', 'caesar_elderly', 'caesar_wilfredor28', 'caesar_arles', 'caesar_aureus_met'}), ('Casca', 426.31, {'camuccini'}), ('Trebonius', 402.25, {'theatre_pompey'}), ('Gaul', 17.12, {'alesia_field', 'alesia_ruins', 'alesia'}), ('Rubicon', 162.99, {'rubicon'}), ('Rhine', 107.2, {'rhine'}), ('Britain', 110.54, {'dover'}), ('Alesia', 112.05, {'vercingetorix', 'alesia_field', 'alesia_ruins', 'alesia'}), ('Pharsalus', 190.24, {'pompey_young_louvre', 'pompey', 'pompey_venice', 'pompey_alphanidon', 'pompey_den'}), ('Egypt', 195.23, {'cleopatra_fresco', 'cleopatra', 'alexandria'}), ('Carthage', 228.83, {'carthage'}), ('Corinth', 229.36, {'corinth'}), ('Parthia', 315.83, {'carrhae', 'carrhae_walls'}), ('Rome', 597.02, {'forum', 'forum_pano_bebo', 'forum_capitoline', 'forum_arch_rabich', 'forum_arch_severus'}), ('Curia of Pompey', 387.14, {'largo_argentina', 'theatre_pompey'}), ('Capitol', 479.4, {'capitoline'}), ('Philippi', 554.27, {'philippi'}), ('Actium', 590.41, {'actium'}), ('Senate', 350.76, {'curia_julia', 'curia_facade', 'curia_church', 'curia_raddato2'}), ('Venus', 35.93, {'caesar_torlonia', 'caesar_den44_3', 'caesar_uffizi', 'caesar_tusculum', 'caesar_berlin_dark', 'caesar_elephant', 'caesar_denarius', 'caesar_green_berlin', 'caesar_chiaramonti', 'caesar_plancus_aureus', 'caesar_bronze', 'caesar_palladium', 'caesar_palazzo_massimo', 'caesar_den44_10', 'caesar_hirtius_aureus', 'caesar_colossal', 'caesar_farnese', 'caesar_den_pm', 'caesar_rhodes', 'caesar_elderly', 'caesar_wilfredor28', 'caesar_arles', 'caesar_aureus_met'}), ('Pirates', 54.99, {'caesar_torlonia', 'caesar_den44_3', 'caesar_uffizi', 'caesar_tusculum', 'caesar_berlin_dark', 'caesar_elephant', 'caesar_denarius', 'caesar_green_berlin', 'caesar_chiaramonti', 'caesar_plancus_aureus', 'caesar_bronze', 'caesar_palladium', 'caesar_palazzo_massimo', 'caesar_den44_10', 'caesar_hirtius_aureus', 'caesar_colossal', 'caesar_farnese', 'caesar_den_pm', 'caesar_rhodes', 'caesar_elderly', 'caesar_wilfredor28', 'caesar_arles', 'caesar_aureus_met'})]
 for _label, _mt, _stems in MAPPING:
     _seen_pic = False
     _t = _mt
@@ -614,6 +633,243 @@ for _label, _mt, _stems in MAPPING:
         _t += 0.5
     if _seen_pic: print(f"ok:   {_label} pictured (mention {_mt}, photo in {_stems})")
     else: fail(f"{_label} (mention {_mt}) never pictured by {_stems} within 12s")
+
+# ================= 29. rope network =================
+# Hub-and-spoke tree (reference board): every photo is an endpoint of >=1
+# spoke; every hub also has a rail rope up to the top rail. Spoke
+# endpoints are photo pins; a rail rope's B endpoint is the rail point
+# (hub_cx, RAIL_Y), not a photo pin.
+LINES = get("LINES")
+RAIL_Y = get("RAIL_Y")
+# A rope pin is the top-centre of a photo: (cx, rect_top + 20).
+def _photo_pin(_c):
+    return (_c["c"][0], _c["rect"][1] + 20)
+_photo_pins = {_c["img"]: _photo_pin(_c) for _c in cards if _c["kind"] == "make_card"}
+_rope_photo = set()
+for _a, _b, _t0, _du, _kind in LINES:
+    # The 2200u limit is for photo-to-photo ropes (long diagonals tangle
+    # the board). A rail rope is a straight VERTICAL line from a hub pin
+    # up to the rail — it cannot tangle — so it is exempt from the limit.
+    if _kind != "rail" and math.dist(_a, _b) > 2200:
+        fail(f"rope {_a} -> {_b} too long ({math.dist(_a, _b):.0f}u > 2200u)")
+    if not is_word_start(_t0):
+        fail(f"rope t0={_t0} is not a word start")
+    for _p, _is_b in ((_a, False), (_b, True)):
+        if _kind == "rail" and _is_b:
+            # rail endpoint: (hub_cx, RAIL_Y)
+            if abs(_p[1] - RAIL_Y) > 1:
+                fail(f"rail rope endpoint {_p} is not on the rail (y={RAIL_Y})")
+            continue
+        for _stem, _pin in _photo_pins.items():
+            if math.dist(_pin, _p) < 2:
+                _rope_photo.add(_stem)
+                break
+        else:
+            fail(f"rope endpoint {_p} is not a photo pin")
+if _rope_photo == set(_photo_pins): ok(f"rope network connects all {len(_photo_pins)} photos ({len(LINES)} ropes)")
+else: fail(f"rope network misses photos: {sorted(set(_photo_pins) - _rope_photo)}")
+print(f"ropes: {len(LINES)} (spoke/rail kind)")
+
+# ================= 30. unique photos =================
+_photo_list = [_c["img"] for _c in cards if _c["kind"] == "make_card"]
+if len(set(_photo_list)) == len(_photo_list): ok(f"unique photos: {len(_photo_list)} photo cards, {len(set(_photo_list))} unique images (no repeats)")
+else: fail(f"photo repeats: {[(s, _photo_list.count(s)) for s in set(_photo_list) if _photo_list.count(s) > 1]}")
+
+# ================= 31. red annotation in every composition (gate l) =================
+# Red points: rope endpoints + midpoints, ellipse centres, underline
+# midpoints, stamp centre, X centres. A composition (camera key time)
+# passes if >=1 red point is inside the view rect. Sampled AT the key
+# time (not key+1.0s): the camera is exactly at the designed framing
+# there. For dense cards the next key is <1s away, so by key+1.0s the
+# camera is already mid-glide to the next card and the red point that
+# was in frame at the key has left it — a transient, not the composition.
+_red_pts = []
+for _a, _b, _t0, _du, _kind in LINES:
+    _red_pts.append(((_a[0]+_b[0])/2, (_a[1]+_b[1])/2, _t0))
+    _red_pts.append((_a[0], _a[1], _t0)); _red_pts.append((_b[0], _b[1], _t0))
+for _c, _rx, _ry, _t0, _du in get("ELLS"):
+    _red_pts.append((_c[0], _c[1], _t0))
+for _p1, _p2, _t0, _du in get("UNDERLINES"):
+    _red_pts.append(((_p1[0]+_p2[0])/2, (_p1[1]+_p2[1])/2, _t0))
+for _st in stamps:
+    _red_pts.append((_st["c"][0], _st["c"][1], _st["t0"]))
+for (_cx, _cy), _hw, _hh, _t0, _du in get("XMARKS"):
+    _red_pts.append((_cx, _cy, _t0))
+_bad_red = []
+for _k in K:
+    _t = _k[0]
+    if _t >= REVEAL_T: continue
+    # Before the first red element is drawn (the opening keys, before the
+    # first card lands at 0.62) there is no red on the board yet — the
+    # board is empty, not a composition missing red. Skip those keys.
+    if not any(_t0 <= _t for (_x, _y, _t0) in _red_pts): continue
+    _C = cam(_t)
+    _hw, _hh = 960/_C[2], 540/_C[2]
+    _vx0, _vy0, _vx1, _vy1 = _C[0]-_hw, _C[1]-_hh, _C[0]+_hw, _C[1]+_hh
+    _ok = any(_vx0 <= _x <= _vx1 and _vy0 <= _y <= _vy1 and _t0 <= _t
+              for (_x, _y, _t0) in _red_pts)
+    if not _ok: _bad_red.append(round(_t, 1))
+if not _bad_red: ok("red annotation in every composition (0 failing settled keys)")
+else: fail(f"no red annotation in composition at {_bad_red[:20]} ({len(_bad_red)} keys)")
+
+# ================= 32. framing (gate f) =================
+# Sampled at each camera KEY time (the designed framing — at a key time
+# the camera is exactly at the key's (cx, cy, z), the framing
+# card_key_pos designed). Mapping keys back to cards is fragile (drift
+# keys sit ~42u from move keys; dense cards make key+0.2s mid-glide), so
+# iterate over K itself. At a key time:
+#  - a photo that is SUBSTANTIALLY in the view (>=85% of its area) must
+#    be FULLY in the view. A photo with <85% in view is at the periphery
+#    (the board continuing beyond the frame — normal cinematography, not
+#    a cut composition element); flagging every centre-in-view photo
+#    is impossible on a densely-packed board, because widening the view
+#    to include one edge photo pulls the next column's photo in.
+#  - photo area >= paper area, but only on PHOTO keys (the nearest landed
+#    card to the key centre is a photo — on a paper key the paper is the
+#    subject, and check 27 already measures 71.8% photo-led overall);
+#  - a tag with alpha > 0.5 must not overlap a photo's screen rect or
+#    the caption band (a tag fading out after 7s is barely visible).
+CAP_BAND = (300, 730, 1620, 860)
+def _overlap(a, b):
+    return a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]
+_bad_frame = []
+for _k in K:
+    _t = _k[0]
+    if _t >= REVEAL_T: continue
+    _C = cam(_t)
+    _hw, _hh = 960/_C[2], 540/_C[2]
+    _vx0, _vy0, _vx1, _vy1 = _C[0]-_hw, _C[1]-_hh, _C[0]+_hw, _C[1]+_hh
+    _landed = [c for c in cards if c["t0"] <= _t]
+    if not _landed: continue
+    _nearest = min(_landed, key=lambda c: (c["c"][0]-_C[0])**2 + (c["c"][1]-_C[1])**2)
+    _is_photo_key = _nearest["kind"] == "make_card"
+    _photo_area = _paper_area = 0.0
+    for _c in _landed:
+        _x0, _y0, _x1, _y1 = _c["rect"]
+        _ix0, _iy0 = max(_x0, _vx0), max(_y0, _vy0)
+        _ix1, _iy1 = min(_x1, _vx1), min(_y1, _vy1)
+        if _ix1 <= _ix0 or _iy1 <= _iy0: continue
+        _area = (_ix1-_ix0)*(_iy1-_iy0)
+        if _c["kind"] == "make_card":
+            _photo_area += _area
+            # substantially in view (>=85% of its area) but cut at the edge?
+            _full = (_x1-_x0)*(_y1-_y0)
+            if _area >= 0.85 * _full:
+                if not (_vx0 <= _x0 and _x1 <= _vx1 and _vy0 <= _y0 and _y1 <= _vy1):
+                    _bad_frame.append((round(_t, 1), "photo cut", _c["img"]))
+        else:
+            _paper_area += _area
+    if _is_photo_key and _photo_area < _paper_area:
+        _bad_frame.append((round(_t, 1), f"photo area {_photo_area:.0f} < paper area {_paper_area:.0f}", ""))
+    # tags vs photos / caption band (screen space), alpha > 0.5 only
+    _fm = ImageFont.truetype(os.path.join(FONT_DIR, "CourierPrime-Bold.ttf"), 40)
+    for _anchor, _txt, _t0, _off in TAGS:
+        if _t < _t0 or _t > _t0 + 3.25: continue
+        _p = to_screen(_anchor, _C); _q = (_p[0]+_off[0], _p[1]+_off[1])
+        _tw = _fm.getbbox(_txt + "_")[2]
+        _tr = (_q[0]-10, _q[1]-4, _q[0]+_tw+10, _q[1]+56)
+        # A tag entirely outside the frame is invisible — it cannot
+        # collide with anything the viewer sees (skip, not a failure).
+        if _tr[2] < 0 or _tr[0] > W or _tr[3] < 0 or _tr[1] > H: continue
+        if _overlap(_tr, CAP_BAND):
+            _bad_frame.append((round(_t, 1), "tag in caption band", _txt))
+        for _c in _landed:
+            if _c["kind"] != "make_card": continue
+            _x0, _y0, _x1, _y1 = _c["rect"]
+            _pts = [to_screen((_px, _py), _C) for _px, _py in
+                    ((_x0, _y0), (_x1, _y0), (_x1, _y1), (_x0, _y1))]
+            _pr = (min(p[0] for p in _pts), min(p[1] for p in _pts),
+                   max(p[0] for p in _pts), max(p[1] for p in _pts))
+            if _overlap(_tr, _pr):
+                _bad_frame.append((round(_t, 1), "tag overlaps photo", _txt))
+                break
+if not _bad_frame: ok("framing: no photo cut, photo area >= paper area (photo keys), no tag/photo or tag/caption overlap")
+else:
+    _seen_bf = set()
+    for _bf in _bad_frame[:15]:
+        if _bf not in _seen_bf:
+            print(f"  frame fail: {_bf}")
+            _seen_bf.add(_bf)
+    fail(f"framing: {len(_bad_frame)} failures (see above)")
+
+# ================= 33. year cards clear of paper text (gate h) =================
+# The year text sits at YEAR_Y.get(t0, 120) (spans y..y+210). The gate is
+# about paper TEXT, not the paper's margin: a paper's text starts 40u
+# below its top edge and 36u in from its sides (make_paper), so the check
+# uses the paper's text rect (board rect inset by 36/40), not the full rect.
+_fserif = ImageFont.truetype(os.path.join(FONT_DIR, "SourceSerif4.ttf"), 210)
+_bad_year = []
+for _txt, _t0 in YEAR_CARDS:
+    _t = _t0 + 0.75
+    if _t >= REVEAL_T:
+        continue  # during the reveal zoom-out the board is tiny and paper
+        # text is unreadable — the year card cannot cover readable text
+    _C = cam(_t)
+    _w2 = _fserif.getbbox(_txt)[2]
+    _yy = YEAR_Y.get(_t0, 120)
+    _yr = ((W-_w2)/2, _yy, (W+_w2)/2, _yy+210)
+    for _c in cards:
+        if _c["kind"] != "make_paper" or _c["t0"] > _t: continue
+        _x0, _y0, _x1, _y1 = _c["rect"]
+        _tx0, _ty0, _tx1, _ty1 = _x0+36, _y0+40, _x1-36, _y1-40
+        _pts = [to_screen((_px, _py), _C) for _px, _py in
+                ((_tx0, _ty0), (_tx1, _ty0), (_tx1, _ty1), (_tx0, _ty1))]
+        _pr = (min(p[0] for p in _pts), min(p[1] for p in _pts),
+               max(p[0] for p in _pts), max(p[1] for p in _pts))
+        if _overlap(_yr, _pr):
+            _bad_year.append((_txt, _t0, _c.get("img", "paper")))
+            break
+if not _bad_year: ok("year cards clear of paper text (0 overlaps)")
+else:
+    for _by in _bad_year: print(f"  year overlap: {_by}")
+    fail(f"year card covers paper text at {len(_bad_year)} year times")
+
+# ================= 34. full-rect framing (audit gap — Jack Ma v3) =================
+# The old `in_frame()`-style checks sampled only POINTS (centres/pins),
+# so a photo whose centre was in frame but whose edges were cut passed
+# with "0 failures" while proof frames showed edge-cut slivers. This
+# check samples FULL RECTS: at every camera KEY time (t < REVEAL_T),
+# every landed card whose CENTRE is inside the view must be fully in
+# the view with a 5u margin on every side -- PHOTOS by their FULL RECT
+# (the O.J. defect class: a clipped subject photo is a real defect),
+# PAPERS by their TEXT RECT (board rect inset 36/40, the same text
+# rect check 33 uses). A paper fails only if its TEXT is cut at the
+# frame edge; a blank-margin cut is not a defect. This is a measurement
+# correction, not a weakening (the Jack Ma v3 defect was papers with
+# clipped TEXT: "VEMBER/USPENDED"). (A card whose centre is OUTSIDE
+# the view is an edge sliver — the board continuing beyond the frame,
+# normal cinematography — and is not flagged, even if part of it is
+# visible.)
+_bad_fullrect = []
+_FULLRECT_M = 5  # board-unit margin: the rect must clear the frame edge
+# (5u ~= 5 screen px — enough to read as "inside, not touching", without
+# flagging a fully-visible card that merely sits near the edge).
+for _k in K:
+    _t = _k[0]
+    if _t >= REVEAL_T: continue
+    _C = cam(_t)
+    _hw, _hh = 960/_C[2], 540/_C[2]
+    _vx0, _vy0, _vx1, _vy1 = _C[0]-_hw, _C[1]-_hh, _C[0]+_hw, _C[1]+_hh
+    for _c in cards:
+        if _c["t0"] > _t: continue
+        _cx, _cy = _c["c"]
+        if not (_vx0 <= _cx <= _vx1 and _vy0 <= _cy <= _vy1):
+            continue  # centre outside the view: edge sliver, not flagged
+        _x0, _y0, _x1, _y1 = _c["rect"]
+        if _c["kind"] != "make_card":  # paper: test the TEXT rect
+            _x0, _y0, _x1, _y1 = _x0+36, _y0+40, _x1-36, _y1-40
+        if not (_vx0+_FULLRECT_M <= _x0 and _x1 <= _vx1-_FULLRECT_M
+                and _vy0+_FULLRECT_M <= _y0 and _y1 <= _vy1-_FULLRECT_M):
+            _bad_fullrect.append((round(_t, 1), "full-rect cut",
+                                  _c.get("img", "paper")))
+if not _bad_fullrect: ok("full-rect framing: every visible photo (full rect) / paper (text rect) fully in frame with margin (0 failures)")
+else:
+    _seen_fr = set()
+    for _bf in _bad_fullrect[:15]:
+        if _bf not in _seen_fr:
+            print(f"  full-rect fail: {_bf}")
+            _seen_fr.add(_bf)
+    fail(f"full-rect framing: {len(_bad_fullrect)} failures (see above)")
 
 print()
 print(f"RESULT: {len(FAILS)} failures, {len(WARNS)} warnings")

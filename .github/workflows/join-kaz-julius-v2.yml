@@ -9,7 +9,9 @@ name: Join Kaz film + captions (Julius Caesar v2 rework)
 #
 # Frame budget: 19,523 frames = 650.77 s at 30 fps (narration only).
 # Board chunks are silent; voice comes only from voice/voice.wav here,
-# with explicit -map 0:v:0 -map 1:a:0. Join drops any stray audio from
+# mixed under it the SFX bed voice/sfx_bed.wav (gate k: key-clicks, stamp
+# thud, rope-draw scratches — SFX only, no music bed), loudnorm -15,
+# with explicit -map 0:v:0 -map "[aout]". Join drops any stray audio from
 # the parts (-an on the concat). Output is julius-caesar-documentary-
 # long-v2.mp4 (NEW filename — the user's phone caches the v1 download).
 
@@ -74,11 +76,16 @@ jobs:
           echo "board master frames: $FRAMES (expected 19523)"
           test "$FRAMES" = "19523"
 
-      - name: Burn captions + mux voice (CRF-30 final)
+      - name: Burn captions + mux voice + SFX bed (CRF-30 final)
         run: |
-          ffmpeg -y -i board-master.mp4 -i projects/julius-doc-v2/voice/voice.wav \
+          echo "SFX bed check (gate k): voice/sfx_bed.wav must exist, 650.77s, non-silent at tag/rope times"
+          ls -la projects/julius-doc-v2/voice/sfx_bed.wav
+          ffprobe -v error -show_entries format=duration -of csv=p=0 projects/julius-doc-v2/voice/sfx_bed.wav
+          ffmpeg -i projects/julius-doc-v2/voice/sfx_bed.wav -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+          ffmpeg -y -i board-master.mp4 -i projects/julius-doc-v2/voice/voice.wav -i projects/julius-doc-v2/voice/sfx_bed.wav \
             -vf "ass=projects/julius-doc-v2/julius-caesar-captions.ass" \
-            -map 0:v:0 -map 1:a:0 -filter:a "loudnorm=I=-15:TP=-1.5:LRA=11" \
+            -filter_complex "[1:a][2:a]amix=inputs=2:duration=first:dropout_transition=0, loudnorm=I=-15:TP=-1.5:LRA=11[aout]" \
+            -map 0:v:0 -map "[aout]" \
             -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
             -movflags +faststart julius-caesar-documentary-long-v2.mp4
           ls -la julius-caesar-documentary-long-v2.mp4
