@@ -1,0 +1,11477 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "the",
+  "start": 0.1,
+  "end": 0.18
+ },
+ {
+  "word": "year",
+  "start": 0.18,
+  "end": 0.39
+ },
+ {
+  "word": "seventy-three",
+  "start": 0.39,
+  "end": 1.07
+ },
+ {
+  "word": "BC",
+  "start": 1.07,
+  "end": 1.62
+ },
+ {
+  "word": "a",
+  "start": 1.8,
+  "end": 1.84
+ },
+ {
+  "word": "slave",
+  "start": 1.84,
+  "end": 2.26
+ },
+ {
+  "word": "stood",
+  "start": 2.26,
+  "end": 2.52
+ },
+ {
+  "word": "in",
+  "start": 2.52,
+  "end": 2.64
+ },
+ {
+  "word": "chains",
+  "start": 2.64,
+  "end": 3.05
+ },
+ {
+  "word": "in",
+  "start": 3.05,
+  "end": 3.13
+ },
+ {
+  "word": "a",
+  "start": 3.13,
+  "end": 3.16
+ },
+ {
+  "word": "gladiator",
+  "start": 3.16,
+  "end": 3.72
+ },
+ {
+  "word": "school",
+  "start": 3.72,
+  "end": 4.11
+ },
+ {
+  "word": "in",
+  "start": 4.11,
+  "end": 4.22
+ },
+ {
+  "word": "southern",
+  "start": 4.22,
+  "end": 4.59
+ },
+ {
+  "word": "Italy",
+  "start": 4.59,
+  "end": 4.96
+ },
+ {
+  "word": "and",
+  "start": 5.35,
+  "end": 5.45
+ },
+ {
+  "word": "within",
+  "start": 5.45,
+  "end": 5.7
+ },
+ {
+  "word": "two",
+  "start": 5.7,
+  "end": 5.93
+ },
+ {
+  "word": "years",
+  "start": 5.93,
+  "end": 6.26
+ },
+ {
+  "word": "the",
+  "start": 6.26,
+  "end": 6.34
+ },
+ {
+  "word": "whole",
+  "start": 6.34,
+  "end": 6.64
+ },
+ {
+  "word": "Roman",
+  "start": 6.64,
+  "end": 6.95
+ },
+ {
+  "word": "Republic",
+  "start": 6.95,
+  "end": 7.46
+ },
+ {
+  "word": "would",
+  "start": 7.46,
+  "end": 7.55
+ },
+ {
+  "word": "be",
+  "start": 7.55,
+  "end": 7.64
+ },
+ {
+  "word": "terrified",
+  "start": 7.64,
+  "end": 8.18
+ },
+ {
+  "word": "of",
+  "start": 8.18,
+  "end": 8.24
+ },
+ {
+  "word": "his",
+  "start": 8.24,
+  "end": 8.4
+ },
+ {
+  "word": "name",
+  "start": 8.4,
+  "end": 8.72
+ },
+ {
+  "word": "for",
+  "start": 9.09,
+  "end": 9.2
+ },
+ {
+  "word": "that",
+  "start": 9.2,
+  "end": 9.4
+ },
+ {
+  "word": "slave",
+  "start": 9.4,
+  "end": 9.77
+ },
+ {
+  "word": "was",
+  "start": 9.77,
+  "end": 9.87
+ },
+ {
+  "word": "Spartacus",
+  "start": 9.87,
+  "end": 10.64
+ },
+ {
+  "word": "and",
+  "start": 10.98,
+  "end": 11.1
+ },
+ {
+  "word": "Rome",
+  "start": 11.1,
+  "end": 11.54
+ },
+ {
+  "word": "the",
+  "start": 11.71,
+  "end": 11.79
+ },
+ {
+  "word": "greatest",
+  "start": 11.79,
+  "end": 12.2
+ },
+ {
+  "word": "power",
+  "start": 12.2,
+  "end": 12.5
+ },
+ {
+  "word": "the",
+  "start": 12.5,
+  "end": 12.66
+ },
+ {
+  "word": "ancient",
+  "start": 12.66,
+  "end": 12.97
+ },
+ {
+  "word": "world",
+  "start": 12.97,
+  "end": 13.21
+ },
+ {
+  "word": "had",
+  "start": 13.21,
+  "end": 13.33
+ },
+ {
+  "word": "ever",
+  "start": 13.33,
+  "end": 13.53
+ },
+ {
+  "word": "known",
+  "start": 13.53,
+  "end": 13.9
+ },
+ {
+  "word": "would",
+  "start": 14.25,
+  "end": 14.38
+ },
+ {
+  "word": "learn",
+  "start": 14.38,
+  "end": 14.63
+ },
+ {
+  "word": "what",
+  "start": 14.63,
+  "end": 14.8
+ },
+ {
+  "word": "it",
+  "start": 14.8,
+  "end": 14.86
+ },
+ {
+  "word": "meant",
+  "start": 14.86,
+  "end": 15.04
+ },
+ {
+  "word": "to",
+  "start": 15.04,
+  "end": 15.11
+ },
+ {
+  "word": "be",
+  "start": 15.11,
+  "end": 15.22
+ },
+ {
+  "word": "scared",
+  "start": 15.22,
+  "end": 15.57
+ },
+ {
+  "word": "to",
+  "start": 15.57,
+  "end": 15.66
+ },
+ {
+  "word": "death",
+  "start": 15.66,
+  "end": 15.99
+ },
+ {
+  "word": "by",
+  "start": 15.99,
+  "end": 16.16
+ },
+ {
+  "word": "a",
+  "start": 16.16,
+  "end": 16.2
+ },
+ {
+  "word": "man",
+  "start": 16.2,
+  "end": 16.46
+ },
+ {
+  "word": "it",
+  "start": 16.46,
+  "end": 16.56
+ },
+ {
+  "word": "owned",
+  "start": 16.56,
+  "end": 16.9
+ },
+ {
+  "word": "This",
+  "start": 17.27,
+  "end": 17.45
+ },
+ {
+  "word": "is",
+  "start": 17.45,
+  "end": 17.59
+ },
+ {
+  "word": "the",
+  "start": 17.59,
+  "end": 17.68
+ },
+ {
+  "word": "story",
+  "start": 17.68,
+  "end": 18.1
+ },
+ {
+  "word": "of",
+  "start": 18.1,
+  "end": 18.18
+ },
+ {
+  "word": "Spartacus",
+  "start": 18.18,
+  "end": 18.93
+ },
+ {
+  "word": "the",
+  "start": 19.14,
+  "end": 19.21
+ },
+ {
+  "word": "slave",
+  "start": 19.21,
+  "end": 19.65
+ },
+ {
+  "word": "who",
+  "start": 19.65,
+  "end": 19.78
+ },
+ {
+  "word": "scared",
+  "start": 19.78,
+  "end": 20.12
+ },
+ {
+  "word": "Rome",
+  "start": 20.12,
+  "end": 20.4
+ },
+ {
+  "word": "to",
+  "start": 20.4,
+  "end": 20.51
+ },
+ {
+  "word": "death",
+  "start": 20.51,
+  "end": 20.87
+ },
+ {
+  "word": "a",
+  "start": 21.21,
+  "end": 21.28
+ },
+ {
+  "word": "gladiator",
+  "start": 21.28,
+  "end": 21.86
+ },
+ {
+  "word": "who",
+  "start": 21.86,
+  "end": 22.01
+ },
+ {
+  "word": "escaped",
+  "start": 22.01,
+  "end": 22.46
+ },
+ {
+  "word": "with",
+  "start": 22.46,
+  "end": 22.59
+ },
+ {
+  "word": "about",
+  "start": 22.59,
+  "end": 22.84
+ },
+ {
+  "word": "seventy",
+  "start": 22.84,
+  "end": 23.27
+ },
+ {
+  "word": "men",
+  "start": 23.27,
+  "end": 23.53
+ },
+ {
+  "word": "and",
+  "start": 23.53,
+  "end": 23.64
+ },
+ {
+  "word": "kitchen",
+  "start": 23.64,
+  "end": 23.95
+ },
+ {
+  "word": "knives",
+  "start": 23.95,
+  "end": 24.43
+ },
+ {
+  "word": "and",
+  "start": 24.77,
+  "end": 24.89
+ },
+ {
+  "word": "who",
+  "start": 24.89,
+  "end": 25.03
+ },
+ {
+  "word": "built",
+  "start": 25.03,
+  "end": 25.26
+ },
+ {
+  "word": "an",
+  "start": 25.26,
+  "end": 25.36
+ },
+ {
+  "word": "army",
+  "start": 25.36,
+  "end": 25.73
+ },
+ {
+  "word": "out",
+  "start": 25.73,
+  "end": 25.81
+ },
+ {
+  "word": "of",
+  "start": 25.81,
+  "end": 25.9
+ },
+ {
+  "word": "slaves",
+  "start": 25.9,
+  "end": 26.4
+ },
+ {
+  "word": "until",
+  "start": 26.4,
+  "end": 26.62
+ },
+ {
+  "word": "the",
+  "start": 26.62,
+  "end": 26.69
+ },
+ {
+  "word": "Senate",
+  "start": 26.69,
+  "end": 27.09
+ },
+ {
+  "word": "the",
+  "start": 27.3,
+  "end": 27.39
+ },
+ {
+  "word": "richest",
+  "start": 27.39,
+  "end": 27.84
+ },
+ {
+  "word": "and",
+  "start": 27.84,
+  "end": 27.96
+ },
+ {
+  "word": "proudest",
+  "start": 27.96,
+  "end": 28.39
+ },
+ {
+  "word": "men",
+  "start": 28.39,
+  "end": 28.58
+ },
+ {
+  "word": "in",
+  "start": 28.58,
+  "end": 28.69
+ },
+ {
+  "word": "Rome",
+  "start": 28.69,
+  "end": 29.02
+ },
+ {
+  "word": "could",
+  "start": 29.25,
+  "end": 29.42
+ },
+ {
+  "word": "not",
+  "start": 29.42,
+  "end": 29.64
+ },
+ {
+  "word": "sleep",
+  "start": 29.64,
+  "end": 29.96
+ },
+ {
+  "word": "for",
+  "start": 29.96,
+  "end": 30.06
+ },
+ {
+  "word": "fear",
+  "start": 30.06,
+  "end": 30.33
+ },
+ {
+  "word": "of",
+  "start": 30.33,
+  "end": 30.42
+ },
+ {
+  "word": "him",
+  "start": 30.42,
+  "end": 30.65
+ },
+ {
+  "word": "Spartacus",
+  "start": 31.0,
+  "end": 31.6
+ },
+ {
+  "word": "was",
+  "start": 31.6,
+  "end": 31.72
+ },
+ {
+  "word": "a",
+  "start": 31.72,
+  "end": 31.77
+ },
+ {
+  "word": "Thracian",
+  "start": 31.77,
+  "end": 32.43
+ },
+ {
+  "word": "a",
+  "start": 32.73,
+  "end": 32.78
+ },
+ {
+  "word": "man",
+  "start": 32.78,
+  "end": 33.1
+ },
+ {
+  "word": "from",
+  "start": 33.1,
+  "end": 33.28
+ },
+ {
+  "word": "the",
+  "start": 33.28,
+  "end": 33.34
+ },
+ {
+  "word": "wild",
+  "start": 33.34,
+  "end": 33.76
+ },
+ {
+  "word": "hill",
+  "start": 33.76,
+  "end": 33.92
+ },
+ {
+  "word": "country",
+  "start": 33.92,
+  "end": 34.28
+ },
+ {
+  "word": "north",
+  "start": 34.28,
+  "end": 34.55
+ },
+ {
+  "word": "of",
+  "start": 34.55,
+  "end": 34.63
+ },
+ {
+  "word": "Greece",
+  "start": 34.63,
+  "end": 35.02
+ },
+ {
+  "word": "though",
+  "start": 35.31,
+  "end": 35.46
+ },
+ {
+  "word": "even",
+  "start": 35.46,
+  "end": 35.75
+ },
+ {
+  "word": "that",
+  "start": 35.75,
+  "end": 35.91
+ },
+ {
+  "word": "much",
+  "start": 35.91,
+  "end": 36.16
+ },
+ {
+  "word": "is",
+  "start": 36.16,
+  "end": 36.28
+ },
+ {
+  "word": "disputed",
+  "start": 36.28,
+  "end": 36.83
+ },
+ {
+  "word": "for",
+  "start": 37.09,
+  "end": 37.18
+ },
+ {
+  "word": "the",
+  "start": 37.18,
+  "end": 37.34
+ },
+ {
+  "word": "ancient",
+  "start": 37.34,
+  "end": 37.64
+ },
+ {
+  "word": "writers",
+  "start": 37.64,
+  "end": 38.06
+ },
+ {
+  "word": "disagree",
+  "start": 38.06,
+  "end": 38.57
+ },
+ {
+  "word": "about",
+  "start": 38.57,
+  "end": 38.83
+ },
+ {
+  "word": "who",
+  "start": 38.83,
+  "end": 38.96
+ },
+ {
+  "word": "he",
+  "start": 38.96,
+  "end": 39.04
+ },
+ {
+  "word": "was",
+  "start": 39.04,
+  "end": 39.21
+ },
+ {
+  "word": "before",
+  "start": 39.21,
+  "end": 39.54
+ },
+ {
+  "word": "he",
+  "start": 39.54,
+  "end": 39.61
+ },
+ {
+  "word": "was",
+  "start": 39.61,
+  "end": 39.76
+ },
+ {
+  "word": "a",
+  "start": 39.76,
+  "end": 39.8
+ },
+ {
+  "word": "slave",
+  "start": 39.8,
+  "end": 40.35
+ },
+ {
+  "word": "and",
+  "start": 40.81,
+  "end": 40.94
+ },
+ {
+  "word": "some",
+  "start": 40.94,
+  "end": 41.16
+ },
+ {
+  "word": "say",
+  "start": 41.16,
+  "end": 41.41
+ },
+ {
+  "word": "he",
+  "start": 41.41,
+  "end": 41.55
+ },
+ {
+  "word": "had",
+  "start": 41.55,
+  "end": 41.66
+ },
+ {
+  "word": "served",
+  "start": 41.66,
+  "end": 42.01
+ },
+ {
+  "word": "as",
+  "start": 42.01,
+  "end": 42.11
+ },
+ {
+  "word": "a",
+  "start": 42.11,
+  "end": 42.15
+ },
+ {
+  "word": "soldier",
+  "start": 42.15,
+  "end": 42.65
+ },
+ {
+  "word": "beside",
+  "start": 42.65,
+  "end": 43.01
+ },
+ {
+  "word": "the",
+  "start": 43.01,
+  "end": 43.07
+ },
+ {
+  "word": "Romans",
+  "start": 43.07,
+  "end": 43.61
+ },
+ {
+  "word": "and",
+  "start": 43.93,
+  "end": 44.07
+ },
+ {
+  "word": "others",
+  "start": 44.07,
+  "end": 44.38
+ },
+ {
+  "word": "say",
+  "start": 44.38,
+  "end": 44.59
+ },
+ {
+  "word": "he",
+  "start": 44.59,
+  "end": 44.68
+ },
+ {
+  "word": "was",
+  "start": 44.68,
+  "end": 44.81
+ },
+ {
+  "word": "taken",
+  "start": 44.81,
+  "end": 45.12
+ },
+ {
+  "word": "captive",
+  "start": 45.12,
+  "end": 45.53
+ },
+ {
+  "word": "in",
+  "start": 45.53,
+  "end": 45.61
+ },
+ {
+  "word": "war",
+  "start": 45.61,
+  "end": 46.08
+ },
+ {
+  "word": "and",
+  "start": 46.43,
+  "end": 46.54
+ },
+ {
+  "word": "the",
+  "start": 46.54,
+  "end": 46.6
+ },
+ {
+  "word": "truth",
+  "start": 46.6,
+  "end": 46.95
+ },
+ {
+  "word": "is",
+  "start": 46.95,
+  "end": 47.1
+ },
+ {
+  "word": "that",
+  "start": 47.1,
+  "end": 47.27
+ },
+ {
+  "word": "Rome",
+  "start": 47.27,
+  "end": 47.56
+ },
+ {
+  "word": "never",
+  "start": 47.56,
+  "end": 47.82
+ },
+ {
+  "word": "bothered",
+  "start": 47.82,
+  "end": 48.19
+ },
+ {
+  "word": "to",
+  "start": 48.19,
+  "end": 48.26
+ },
+ {
+  "word": "write",
+  "start": 48.26,
+  "end": 48.57
+ },
+ {
+  "word": "down",
+  "start": 48.57,
+  "end": 48.75
+ },
+ {
+  "word": "the",
+  "start": 48.75,
+  "end": 48.81
+ },
+ {
+  "word": "life",
+  "start": 48.81,
+  "end": 49.08
+ },
+ {
+  "word": "of",
+  "start": 49.08,
+  "end": 49.15
+ },
+ {
+  "word": "a",
+  "start": 49.15,
+  "end": 49.18
+ },
+ {
+  "word": "slave",
+  "start": 49.18,
+  "end": 49.67
+ },
+ {
+  "word": "until",
+  "start": 49.67,
+  "end": 49.88
+ },
+ {
+  "word": "he",
+  "start": 49.88,
+  "end": 49.97
+ },
+ {
+  "word": "became",
+  "start": 49.97,
+  "end": 50.36
+ },
+ {
+  "word": "its",
+  "start": 50.36,
+  "end": 50.52
+ },
+ {
+  "word": "nightmare",
+  "start": 50.52,
+  "end": 51.0
+ },
+ {
+  "word": "The",
+  "start": 51.38,
+  "end": 51.45
+ },
+ {
+  "word": "story",
+  "start": 51.45,
+  "end": 51.81
+ },
+ {
+  "word": "the",
+  "start": 51.81,
+  "end": 51.94
+ },
+ {
+  "word": "ancient",
+  "start": 51.94,
+  "end": 52.23
+ },
+ {
+  "word": "writers",
+  "start": 52.23,
+  "end": 52.63
+ },
+ {
+  "word": "do",
+  "start": 52.63,
+  "end": 52.78
+ },
+ {
+  "word": "tell",
+  "start": 52.78,
+  "end": 53.13
+ },
+ {
+  "word": "is",
+  "start": 53.13,
+  "end": 53.24
+ },
+ {
+  "word": "that",
+  "start": 53.24,
+  "end": 53.35
+ },
+ {
+  "word": "he",
+  "start": 53.35,
+  "end": 53.44
+ },
+ {
+  "word": "had",
+  "start": 53.44,
+  "end": 53.56
+ },
+ {
+  "word": "been",
+  "start": 53.56,
+  "end": 53.67
+ },
+ {
+  "word": "a",
+  "start": 53.67,
+  "end": 53.71
+ },
+ {
+  "word": "soldier",
+  "start": 53.71,
+  "end": 54.27
+ },
+ {
+  "word": "in",
+  "start": 54.27,
+  "end": 54.37
+ },
+ {
+  "word": "a",
+  "start": 54.37,
+  "end": 54.4
+ },
+ {
+  "word": "Roman",
+  "start": 54.4,
+  "end": 54.83
+ },
+ {
+  "word": "auxiliary",
+  "start": 54.83,
+  "end": 55.45
+ },
+ {
+  "word": "unit",
+  "start": 55.45,
+  "end": 55.84
+ },
+ {
+  "word": "that",
+  "start": 56.17,
+  "end": 56.29
+ },
+ {
+  "word": "he",
+  "start": 56.29,
+  "end": 56.39
+ },
+ {
+  "word": "deserted",
+  "start": 56.39,
+  "end": 56.91
+ },
+ {
+  "word": "or",
+  "start": 56.91,
+  "end": 57.05
+ },
+ {
+  "word": "was",
+  "start": 57.05,
+  "end": 57.21
+ },
+ {
+  "word": "captured",
+  "start": 57.21,
+  "end": 57.75
+ },
+ {
+  "word": "that",
+  "start": 57.97,
+  "end": 58.07
+ },
+ {
+  "word": "he",
+  "start": 58.07,
+  "end": 58.16
+ },
+ {
+  "word": "turned",
+  "start": 58.16,
+  "end": 58.45
+ },
+ {
+  "word": "to",
+  "start": 58.45,
+  "end": 58.53
+ },
+ {
+  "word": "robbery",
+  "start": 58.53,
+  "end": 59.07
+ },
+ {
+  "word": "in",
+  "start": 59.07,
+  "end": 59.16
+ },
+ {
+  "word": "the",
+  "start": 59.16,
+  "end": 59.22
+ },
+ {
+  "word": "hills",
+  "start": 59.22,
+  "end": 59.52
+ },
+ {
+  "word": "of",
+  "start": 59.52,
+  "end": 59.59
+ },
+ {
+  "word": "Thrace",
+  "start": 59.59,
+  "end": 60.03
+ },
+ {
+  "word": "and",
+  "start": 60.52,
+  "end": 60.63
+ },
+ {
+  "word": "that",
+  "start": 60.63,
+  "end": 60.72
+ },
+ {
+  "word": "he",
+  "start": 60.72,
+  "end": 60.8
+ },
+ {
+  "word": "was",
+  "start": 60.8,
+  "end": 60.97
+ },
+ {
+  "word": "caught",
+  "start": 60.97,
+  "end": 61.27
+ },
+ {
+  "word": "sold",
+  "start": 61.45,
+  "end": 61.93
+ },
+ {
+  "word": "and",
+  "start": 62.15,
+  "end": 62.27
+ },
+ {
+  "word": "sent",
+  "start": 62.27,
+  "end": 62.53
+ },
+ {
+  "word": "to",
+  "start": 62.53,
+  "end": 62.61
+ },
+ {
+  "word": "the",
+  "start": 62.61,
+  "end": 62.69
+ },
+ {
+  "word": "gladiator",
+  "start": 62.69,
+  "end": 63.24
+ },
+ {
+  "word": "school",
+  "start": 63.24,
+  "end": 63.62
+ },
+ {
+  "word": "of",
+  "start": 63.62,
+  "end": 63.72
+ },
+ {
+  "word": "Lentulus",
+  "start": 63.72,
+  "end": 64.44
+ },
+ {
+  "word": "Batiatus",
+  "start": 64.44,
+  "end": 65.38
+ },
+ {
+  "word": "at",
+  "start": 65.38,
+  "end": 65.46
+ },
+ {
+  "word": "Capua",
+  "start": 65.46,
+  "end": 65.96
+ },
+ {
+  "word": "where",
+  "start": 66.34,
+  "end": 66.44
+ },
+ {
+  "word": "men",
+  "start": 66.44,
+  "end": 66.62
+ },
+ {
+  "word": "were",
+  "start": 66.62,
+  "end": 66.73
+ },
+ {
+  "word": "trained",
+  "start": 66.73,
+  "end": 67.04
+ },
+ {
+  "word": "to",
+  "start": 67.04,
+  "end": 67.11
+ },
+ {
+  "word": "kill",
+  "start": 67.11,
+  "end": 67.38
+ },
+ {
+  "word": "each",
+  "start": 67.38,
+  "end": 67.55
+ },
+ {
+  "word": "other",
+  "start": 67.55,
+  "end": 67.78
+ },
+ {
+  "word": "for",
+  "start": 67.78,
+  "end": 67.92
+ },
+ {
+  "word": "the",
+  "start": 67.92,
+  "end": 68.07
+ },
+ {
+  "word": "amusement",
+  "start": 68.07,
+  "end": 68.51
+ },
+ {
+  "word": "of",
+  "start": 68.51,
+  "end": 68.58
+ },
+ {
+  "word": "a",
+  "start": 68.58,
+  "end": 68.62
+ },
+ {
+  "word": "crowd",
+  "start": 68.62,
+  "end": 69.1
+ },
+ {
+  "word": "Plutarch",
+  "start": 69.44,
+  "end": 70.1
+ },
+ {
+  "word": "writing",
+  "start": 70.28,
+  "end": 70.58
+ },
+ {
+  "word": "nearly",
+  "start": 70.58,
+  "end": 70.85
+ },
+ {
+  "word": "two",
+  "start": 70.85,
+  "end": 71.1
+ },
+ {
+  "word": "hundred",
+  "start": 71.1,
+  "end": 71.35
+ },
+ {
+  "word": "years",
+  "start": 71.35,
+  "end": 71.56
+ },
+ {
+  "word": "later",
+  "start": 71.56,
+  "end": 71.83
+ },
+ {
+  "word": "says",
+  "start": 72.01,
+  "end": 72.21
+ },
+ {
+  "word": "Spartacus",
+  "start": 72.21,
+  "end": 72.83
+ },
+ {
+  "word": "was",
+  "start": 72.83,
+  "end": 73.01
+ },
+ {
+  "word": "no",
+  "start": 73.01,
+  "end": 73.24
+ },
+ {
+  "word": "ordinary",
+  "start": 73.24,
+  "end": 73.79
+ },
+ {
+  "word": "gladiator",
+  "start": 73.79,
+  "end": 74.48
+ },
+ {
+  "word": "for",
+  "start": 74.83,
+  "end": 74.94
+ },
+ {
+  "word": "he",
+  "start": 74.94,
+  "end": 75.02
+ },
+ {
+  "word": "describes",
+  "start": 75.02,
+  "end": 75.55
+ },
+ {
+  "word": "him",
+  "start": 75.55,
+  "end": 75.72
+ },
+ {
+  "word": "as",
+  "start": 75.72,
+  "end": 75.86
+ },
+ {
+  "word": "intelligent",
+  "start": 75.86,
+  "end": 76.5
+ },
+ {
+  "word": "and",
+  "start": 76.5,
+  "end": 76.61
+ },
+ {
+  "word": "cultured",
+  "start": 76.61,
+  "end": 77.14
+ },
+ {
+  "word": "more",
+  "start": 77.31,
+  "end": 77.49
+ },
+ {
+  "word": "like",
+  "start": 77.49,
+  "end": 77.66
+ },
+ {
+  "word": "a",
+  "start": 77.66,
+  "end": 77.7
+ },
+ {
+  "word": "Greek",
+  "start": 77.7,
+  "end": 78.02
+ },
+ {
+  "word": "than",
+  "start": 78.02,
+  "end": 78.15
+ },
+ {
+  "word": "a",
+  "start": 78.15,
+  "end": 78.21
+ },
+ {
+  "word": "Thracian",
+  "start": 78.21,
+  "end": 78.88
+ },
+ {
+  "word": "and",
+  "start": 79.31,
+  "end": 79.43
+ },
+ {
+  "word": "says",
+  "start": 79.43,
+  "end": 79.66
+ },
+ {
+  "word": "his",
+  "start": 79.66,
+  "end": 79.81
+ },
+ {
+  "word": "wife",
+  "start": 79.81,
+  "end": 80.13
+ },
+ {
+  "word": "a",
+  "start": 80.33,
+  "end": 80.43
+ },
+ {
+  "word": "Thracian",
+  "start": 80.43,
+  "end": 81.01
+ },
+ {
+  "word": "woman",
+  "start": 81.01,
+  "end": 81.32
+ },
+ {
+  "word": "who",
+  "start": 81.32,
+  "end": 81.45
+ },
+ {
+  "word": "shared",
+  "start": 81.45,
+  "end": 81.75
+ },
+ {
+  "word": "his",
+  "start": 81.75,
+  "end": 81.89
+ },
+ {
+  "word": "captivity",
+  "start": 81.89,
+  "end": 82.58
+ },
+ {
+  "word": "was",
+  "start": 82.74,
+  "end": 82.86
+ },
+ {
+  "word": "a",
+  "start": 82.86,
+  "end": 82.9
+ },
+ {
+  "word": "prophetess",
+  "start": 82.9,
+  "end": 83.5
+ },
+ {
+  "word": "who",
+  "start": 83.5,
+  "end": 83.6
+ },
+ {
+  "word": "had",
+  "start": 83.6,
+  "end": 83.7
+ },
+ {
+  "word": "once",
+  "start": 83.7,
+  "end": 83.99
+ },
+ {
+  "word": "seen",
+  "start": 83.99,
+  "end": 84.23
+ },
+ {
+  "word": "visions",
+  "start": 84.23,
+  "end": 84.58
+ },
+ {
+  "word": "of",
+  "start": 84.58,
+  "end": 84.65
+ },
+ {
+  "word": "his",
+  "start": 84.65,
+  "end": 84.79
+ },
+ {
+  "word": "greatness",
+  "start": 84.79,
+  "end": 85.37
+ },
+ {
+  "word": "and",
+  "start": 85.76,
+  "end": 85.88
+ },
+ {
+  "word": "who",
+  "start": 85.88,
+  "end": 85.98
+ },
+ {
+  "word": "warned",
+  "start": 85.98,
+  "end": 86.28
+ },
+ {
+  "word": "him",
+  "start": 86.28,
+  "end": 86.46
+ },
+ {
+  "word": "of",
+  "start": 86.46,
+  "end": 86.58
+ },
+ {
+  "word": "what",
+  "start": 86.58,
+  "end": 86.7
+ },
+ {
+  "word": "was",
+  "start": 86.7,
+  "end": 86.85
+ },
+ {
+  "word": "coming",
+  "start": 86.85,
+  "end": 87.22
+ },
+ {
+  "word": "In",
+  "start": 87.6,
+  "end": 87.68
+ },
+ {
+  "word": "the",
+  "start": 87.68,
+  "end": 87.76
+ },
+ {
+  "word": "school",
+  "start": 87.76,
+  "end": 88.05
+ },
+ {
+  "word": "at",
+  "start": 88.05,
+  "end": 88.13
+ },
+ {
+  "word": "Capua",
+  "start": 88.13,
+  "end": 88.57
+ },
+ {
+  "word": "in",
+  "start": 88.75,
+  "end": 88.88
+ },
+ {
+  "word": "the",
+  "start": 88.88,
+  "end": 88.95
+ },
+ {
+  "word": "spring",
+  "start": 88.95,
+  "end": 89.29
+ },
+ {
+  "word": "of",
+  "start": 89.29,
+  "end": 89.38
+ },
+ {
+  "word": "seventy-three",
+  "start": 89.38,
+  "end": 89.99
+ },
+ {
+  "word": "BC",
+  "start": 89.99,
+  "end": 90.53
+ },
+ {
+  "word": "about",
+  "start": 90.81,
+  "end": 91.06
+ },
+ {
+  "word": "two",
+  "start": 91.06,
+  "end": 91.28
+ },
+ {
+  "word": "hundred",
+  "start": 91.28,
+  "end": 91.54
+ },
+ {
+  "word": "gladiators",
+  "start": 91.54,
+  "end": 92.14
+ },
+ {
+  "word": "plotted",
+  "start": 92.14,
+  "end": 92.47
+ },
+ {
+  "word": "their",
+  "start": 92.47,
+  "end": 92.62
+ },
+ {
+  "word": "escape",
+  "start": 92.62,
+  "end": 93.11
+ },
+ {
+  "word": "but",
+  "start": 93.5,
+  "end": 93.61
+ },
+ {
+  "word": "the",
+  "start": 93.61,
+  "end": 93.69
+ },
+ {
+  "word": "plot",
+  "start": 93.69,
+  "end": 93.98
+ },
+ {
+  "word": "was",
+  "start": 93.98,
+  "end": 94.13
+ },
+ {
+  "word": "betrayed",
+  "start": 94.13,
+  "end": 94.61
+ },
+ {
+  "word": "before",
+  "start": 94.61,
+  "end": 94.96
+ },
+ {
+  "word": "it",
+  "start": 94.96,
+  "end": 95.02
+ },
+ {
+  "word": "could",
+  "start": 95.02,
+  "end": 95.16
+ },
+ {
+  "word": "begin",
+  "start": 95.16,
+  "end": 95.63
+ },
+ {
+  "word": "and",
+  "start": 95.98,
+  "end": 96.1
+ },
+ {
+  "word": "so",
+  "start": 96.1,
+  "end": 96.24
+ },
+ {
+  "word": "about",
+  "start": 96.24,
+  "end": 96.49
+ },
+ {
+  "word": "seventy",
+  "start": 96.49,
+  "end": 96.92
+ },
+ {
+  "word": "of",
+  "start": 96.92,
+  "end": 97.0
+ },
+ {
+  "word": "them",
+  "start": 97.0,
+  "end": 97.17
+ },
+ {
+  "word": "seized",
+  "start": 97.17,
+  "end": 97.53
+ },
+ {
+  "word": "what",
+  "start": 97.53,
+  "end": 97.65
+ },
+ {
+  "word": "they",
+  "start": 97.65,
+  "end": 97.76
+ },
+ {
+  "word": "could",
+  "start": 97.76,
+  "end": 97.93
+ },
+ {
+  "word": "find",
+  "start": 97.93,
+  "end": 98.27
+ },
+ {
+  "word": "in",
+  "start": 98.27,
+  "end": 98.34
+ },
+ {
+  "word": "the",
+  "start": 98.34,
+  "end": 98.4
+ },
+ {
+  "word": "kitchens",
+  "start": 98.4,
+  "end": 98.99
+ },
+ {
+  "word": "choppers",
+  "start": 99.19,
+  "end": 99.72
+ },
+ {
+  "word": "and",
+  "start": 99.72,
+  "end": 99.82
+ },
+ {
+  "word": "spits",
+  "start": 99.82,
+  "end": 100.17
+ },
+ {
+  "word": "and",
+  "start": 100.17,
+  "end": 100.28
+ },
+ {
+  "word": "knives",
+  "start": 100.28,
+  "end": 100.77
+ },
+ {
+  "word": "and",
+  "start": 101.01,
+  "end": 101.15
+ },
+ {
+  "word": "fought",
+  "start": 101.15,
+  "end": 101.37
+ },
+ {
+  "word": "their",
+  "start": 101.37,
+  "end": 101.48
+ },
+ {
+  "word": "way",
+  "start": 101.48,
+  "end": 101.76
+ },
+ {
+  "word": "out",
+  "start": 101.76,
+  "end": 101.93
+ },
+ {
+  "word": "through",
+  "start": 101.93,
+  "end": 102.12
+ },
+ {
+  "word": "the",
+  "start": 102.12,
+  "end": 102.19
+ },
+ {
+  "word": "gates",
+  "start": 102.19,
+  "end": 102.5
+ },
+ {
+  "word": "of",
+  "start": 102.5,
+  "end": 102.59
+ },
+ {
+  "word": "the",
+  "start": 102.59,
+  "end": 102.65
+ },
+ {
+  "word": "school",
+  "start": 102.65,
+  "end": 103.1
+ },
+ {
+  "word": "They",
+  "start": 103.44,
+  "end": 103.53
+ },
+ {
+  "word": "were",
+  "start": 103.53,
+  "end": 103.62
+ },
+ {
+  "word": "led",
+  "start": 103.62,
+  "end": 103.85
+ },
+ {
+  "word": "by",
+  "start": 103.85,
+  "end": 104.01
+ },
+ {
+  "word": "three",
+  "start": 104.01,
+  "end": 104.27
+ },
+ {
+  "word": "men",
+  "start": 104.27,
+  "end": 104.49
+ },
+ {
+  "word": "they",
+  "start": 104.49,
+  "end": 104.6
+ },
+ {
+  "word": "chose",
+  "start": 104.6,
+  "end": 104.93
+ },
+ {
+  "word": "themselves",
+  "start": 104.93,
+  "end": 105.5
+ },
+ {
+  "word": "Spartacus",
+  "start": 105.69,
+  "end": 106.26
+ },
+ {
+  "word": "the",
+  "start": 106.26,
+  "end": 106.35
+ },
+ {
+  "word": "Thracian",
+  "start": 106.35,
+  "end": 106.96
+ },
+ {
+  "word": "and",
+  "start": 107.14,
+  "end": 107.28
+ },
+ {
+  "word": "two",
+  "start": 107.28,
+  "end": 107.49
+ },
+ {
+  "word": "Gauls",
+  "start": 107.49,
+  "end": 107.95
+ },
+ {
+  "word": "Crixus",
+  "start": 108.1,
+  "end": 108.55
+ },
+ {
+  "word": "and",
+  "start": 108.55,
+  "end": 108.7
+ },
+ {
+  "word": "Oenomaus",
+  "start": 108.7,
+  "end": 109.57
+ },
+ {
+  "word": "and",
+  "start": 109.97,
+  "end": 110.09
+ },
+ {
+  "word": "once",
+  "start": 110.09,
+  "end": 110.34
+ },
+ {
+  "word": "they",
+  "start": 110.34,
+  "end": 110.42
+ },
+ {
+  "word": "were",
+  "start": 110.42,
+  "end": 110.51
+ },
+ {
+  "word": "free",
+  "start": 110.51,
+  "end": 110.86
+ },
+ {
+  "word": "they",
+  "start": 110.86,
+  "end": 110.99
+ },
+ {
+  "word": "fell",
+  "start": 110.99,
+  "end": 111.24
+ },
+ {
+  "word": "on",
+  "start": 111.24,
+  "end": 111.34
+ },
+ {
+  "word": "a",
+  "start": 111.34,
+  "end": 111.37
+ },
+ {
+  "word": "wagonload",
+  "start": 111.37,
+  "end": 112.03
+ },
+ {
+  "word": "of",
+  "start": 112.03,
+  "end": 112.12
+ },
+ {
+  "word": "gladiatorial",
+  "start": 112.12,
+  "end": 113.21
+ },
+ {
+  "word": "weapons",
+  "start": 113.21,
+  "end": 113.62
+ },
+ {
+  "word": "on",
+  "start": 113.62,
+  "end": 113.73
+ },
+ {
+  "word": "the",
+  "start": 113.73,
+  "end": 113.8
+ },
+ {
+  "word": "road",
+  "start": 113.8,
+  "end": 114.12
+ },
+ {
+  "word": "out",
+  "start": 114.12,
+  "end": 114.21
+ },
+ {
+  "word": "of",
+  "start": 114.21,
+  "end": 114.28
+ },
+ {
+  "word": "Capua",
+  "start": 114.28,
+  "end": 114.78
+ },
+ {
+  "word": "and",
+  "start": 115.07,
+  "end": 115.2
+ },
+ {
+  "word": "armed",
+  "start": 115.2,
+  "end": 115.44
+ },
+ {
+  "word": "themselves",
+  "start": 115.44,
+  "end": 115.91
+ },
+ {
+  "word": "properly",
+  "start": 115.91,
+  "end": 116.35
+ },
+ {
+  "word": "for",
+  "start": 116.35,
+  "end": 116.48
+ },
+ {
+  "word": "the",
+  "start": 116.48,
+  "end": 116.55
+ },
+ {
+  "word": "first",
+  "start": 116.55,
+  "end": 116.86
+ },
+ {
+  "word": "time",
+  "start": 116.86,
+  "end": 117.23
+ },
+ {
+  "word": "From",
+  "start": 117.59,
+  "end": 117.72
+ },
+ {
+  "word": "Capua",
+  "start": 117.72,
+  "end": 118.16
+ },
+ {
+  "word": "they",
+  "start": 118.16,
+  "end": 118.3
+ },
+ {
+  "word": "fled",
+  "start": 118.3,
+  "end": 118.6
+ },
+ {
+  "word": "to",
+  "start": 118.6,
+  "end": 118.69
+ },
+ {
+  "word": "the",
+  "start": 118.69,
+  "end": 118.77
+ },
+ {
+  "word": "slopes",
+  "start": 118.77,
+  "end": 119.18
+ },
+ {
+  "word": "of",
+  "start": 119.18,
+  "end": 119.24
+ },
+ {
+  "word": "Mount",
+  "start": 119.24,
+  "end": 119.47
+ },
+ {
+  "word": "Vesuvius",
+  "start": 119.47,
+  "end": 120.16
+ },
+ {
+  "word": "the",
+  "start": 120.42,
+  "end": 120.5
+ },
+ {
+  "word": "great",
+  "start": 120.5,
+  "end": 120.8
+ },
+ {
+  "word": "volcano",
+  "start": 120.8,
+  "end": 121.42
+ },
+ {
+  "word": "that",
+  "start": 121.42,
+  "end": 121.59
+ },
+ {
+  "word": "towered",
+  "start": 121.59,
+  "end": 121.98
+ },
+ {
+  "word": "over",
+  "start": 121.98,
+  "end": 122.14
+ },
+ {
+  "word": "the",
+  "start": 122.14,
+  "end": 122.22
+ },
+ {
+  "word": "bay",
+  "start": 122.22,
+  "end": 122.42
+ },
+ {
+  "word": "of",
+  "start": 122.42,
+  "end": 122.49
+ },
+ {
+  "word": "Naples",
+  "start": 122.49,
+  "end": 123.05
+ },
+ {
+  "word": "a",
+  "start": 123.37,
+  "end": 123.42
+ },
+ {
+  "word": "mountain",
+  "start": 123.42,
+  "end": 123.89
+ },
+ {
+  "word": "that",
+  "start": 123.89,
+  "end": 123.99
+ },
+ {
+  "word": "was",
+  "start": 123.99,
+  "end": 124.14
+ },
+ {
+  "word": "quiet",
+  "start": 124.14,
+  "end": 124.67
+ },
+ {
+  "word": "and",
+  "start": 124.67,
+  "end": 124.82
+ },
+ {
+  "word": "wooded",
+  "start": 124.82,
+  "end": 125.06
+ },
+ {
+  "word": "then",
+  "start": 125.06,
+  "end": 125.35
+ },
+ {
+  "word": "and",
+  "start": 125.65,
+  "end": 125.78
+ },
+ {
+  "word": "that",
+  "start": 125.78,
+  "end": 125.95
+ },
+ {
+  "word": "would",
+  "start": 125.95,
+  "end": 126.05
+ },
+ {
+  "word": "not",
+  "start": 126.05,
+  "end": 126.25
+ },
+ {
+  "word": "erupt",
+  "start": 126.25,
+  "end": 126.69
+ },
+ {
+  "word": "and",
+  "start": 126.69,
+  "end": 126.82
+ },
+ {
+  "word": "bury",
+  "start": 126.82,
+  "end": 127.06
+ },
+ {
+  "word": "Pompeii",
+  "start": 127.06,
+  "end": 127.65
+ },
+ {
+  "word": "for",
+  "start": 127.65,
+  "end": 127.84
+ },
+ {
+  "word": "another",
+  "start": 127.84,
+  "end": 128.14
+ },
+ {
+  "word": "hundred",
+  "start": 128.14,
+  "end": 128.45
+ },
+ {
+  "word": "and",
+  "start": 128.45,
+  "end": 128.55
+ },
+ {
+  "word": "fifty-two",
+  "start": 128.55,
+  "end": 129.05
+ },
+ {
+  "word": "years",
+  "start": 129.05,
+  "end": 129.45
+ },
+ {
+  "word": "and",
+  "start": 129.8,
+  "end": 129.95
+ },
+ {
+  "word": "there",
+  "start": 129.95,
+  "end": 130.16
+ },
+ {
+  "word": "they",
+  "start": 130.16,
+  "end": 130.29
+ },
+ {
+  "word": "made",
+  "start": 130.29,
+  "end": 130.55
+ },
+ {
+  "word": "their",
+  "start": 130.55,
+  "end": 130.67
+ },
+ {
+  "word": "camp",
+  "start": 130.67,
+  "end": 131.03
+ },
+ {
+  "word": "Rome",
+  "start": 131.44,
+  "end": 131.74
+ },
+ {
+  "word": "did",
+  "start": 131.74,
+  "end": 131.88
+ },
+ {
+  "word": "not",
+  "start": 131.88,
+  "end": 132.07
+ },
+ {
+  "word": "take",
+  "start": 132.07,
+  "end": 132.27
+ },
+ {
+  "word": "them",
+  "start": 132.27,
+  "end": 132.39
+ },
+ {
+  "word": "seriously",
+  "start": 132.39,
+  "end": 133.0
+ },
+ {
+  "word": "at",
+  "start": 133.0,
+  "end": 133.07
+ },
+ {
+  "word": "first",
+  "start": 133.07,
+  "end": 133.51
+ },
+ {
+  "word": "for",
+  "start": 133.84,
+  "end": 133.93
+ },
+ {
+  "word": "the",
+  "start": 133.93,
+  "end": 134.01
+ },
+ {
+  "word": "Senate",
+  "start": 134.01,
+  "end": 134.37
+ },
+ {
+  "word": "saw",
+  "start": 134.37,
+  "end": 134.57
+ },
+ {
+  "word": "a",
+  "start": 134.57,
+  "end": 134.61
+ },
+ {
+  "word": "band",
+  "start": 134.61,
+  "end": 134.91
+ },
+ {
+  "word": "of",
+  "start": 134.91,
+  "end": 135.06
+ },
+ {
+  "word": "runaway",
+  "start": 135.06,
+  "end": 135.44
+ },
+ {
+  "word": "slaves",
+  "start": 135.44,
+  "end": 135.99
+ },
+ {
+  "word": "not",
+  "start": 136.17,
+  "end": 136.36
+ },
+ {
+  "word": "an",
+  "start": 136.36,
+  "end": 136.45
+ },
+ {
+  "word": "army",
+  "start": 136.45,
+  "end": 136.87
+ },
+ {
+  "word": "and",
+  "start": 137.24,
+  "end": 137.34
+ },
+ {
+  "word": "sent",
+  "start": 137.34,
+  "end": 137.54
+ },
+ {
+  "word": "a",
+  "start": 137.54,
+  "end": 137.58
+ },
+ {
+  "word": "praetor",
+  "start": 137.58,
+  "end": 137.91
+ },
+ {
+  "word": "named",
+  "start": 137.91,
+  "end": 138.2
+ },
+ {
+  "word": "Gaius",
+  "start": 138.2,
+  "end": 138.64
+ },
+ {
+  "word": "Claudius",
+  "start": 138.64,
+  "end": 139.14
+ },
+ {
+  "word": "Glaber",
+  "start": 139.14,
+  "end": 139.74
+ },
+ {
+  "word": "with",
+  "start": 139.74,
+  "end": 139.91
+ },
+ {
+  "word": "about",
+  "start": 139.91,
+  "end": 140.14
+ },
+ {
+  "word": "three",
+  "start": 140.14,
+  "end": 140.42
+ },
+ {
+  "word": "thousand",
+  "start": 140.42,
+  "end": 140.83
+ },
+ {
+  "word": "hastily",
+  "start": 140.83,
+  "end": 141.33
+ },
+ {
+  "word": "raised",
+  "start": 141.33,
+  "end": 141.67
+ },
+ {
+  "word": "militiamen",
+  "start": 141.67,
+  "end": 142.43
+ },
+ {
+  "word": "not",
+  "start": 142.63,
+  "end": 142.81
+ },
+ {
+  "word": "legionaries",
+  "start": 142.81,
+  "end": 143.59
+ },
+ {
+  "word": "to",
+  "start": 143.94,
+  "end": 144.05
+ },
+ {
+  "word": "pen",
+  "start": 144.05,
+  "end": 144.27
+ },
+ {
+  "word": "them",
+  "start": 144.27,
+  "end": 144.4
+ },
+ {
+  "word": "up",
+  "start": 144.4,
+  "end": 144.52
+ },
+ {
+  "word": "on",
+  "start": 144.52,
+  "end": 144.64
+ },
+ {
+  "word": "the",
+  "start": 144.64,
+  "end": 144.7
+ },
+ {
+  "word": "mountain",
+  "start": 144.7,
+  "end": 145.19
+ },
+ {
+  "word": "and",
+  "start": 145.19,
+  "end": 145.33
+ },
+ {
+  "word": "wait",
+  "start": 145.33,
+  "end": 145.61
+ },
+ {
+  "word": "for",
+  "start": 145.61,
+  "end": 145.73
+ },
+ {
+  "word": "hunger",
+  "start": 145.73,
+  "end": 146.06
+ },
+ {
+  "word": "to",
+  "start": 146.06,
+  "end": 146.17
+ },
+ {
+  "word": "do",
+  "start": 146.17,
+  "end": 146.31
+ },
+ {
+  "word": "the",
+  "start": 146.31,
+  "end": 146.38
+ },
+ {
+  "word": "work",
+  "start": 146.38,
+  "end": 146.72
+ },
+ {
+  "word": "Glaber",
+  "start": 147.07,
+  "end": 147.55
+ },
+ {
+  "word": "blocked",
+  "start": 147.55,
+  "end": 147.89
+ },
+ {
+  "word": "the",
+  "start": 147.89,
+  "end": 147.96
+ },
+ {
+  "word": "one",
+  "start": 147.96,
+  "end": 148.22
+ },
+ {
+  "word": "easy",
+  "start": 148.22,
+  "end": 148.56
+ },
+ {
+  "word": "path",
+  "start": 148.56,
+  "end": 148.85
+ },
+ {
+  "word": "up",
+  "start": 148.85,
+  "end": 148.94
+ },
+ {
+  "word": "the",
+  "start": 148.94,
+  "end": 149.01
+ },
+ {
+  "word": "mountain",
+  "start": 149.01,
+  "end": 149.45
+ },
+ {
+  "word": "and",
+  "start": 149.45,
+  "end": 149.57
+ },
+ {
+  "word": "settled",
+  "start": 149.57,
+  "end": 149.92
+ },
+ {
+  "word": "down",
+  "start": 149.92,
+  "end": 150.15
+ },
+ {
+  "word": "to",
+  "start": 150.15,
+  "end": 150.25
+ },
+ {
+  "word": "wait",
+  "start": 150.25,
+  "end": 150.59
+ },
+ {
+  "word": "but",
+  "start": 150.99,
+  "end": 151.11
+ },
+ {
+  "word": "Spartacus",
+  "start": 151.11,
+  "end": 151.78
+ },
+ {
+  "word": "had",
+  "start": 151.78,
+  "end": 151.92
+ },
+ {
+  "word": "his",
+  "start": 151.92,
+  "end": 152.07
+ },
+ {
+  "word": "men",
+  "start": 152.07,
+  "end": 152.3
+ },
+ {
+  "word": "twist",
+  "start": 152.3,
+  "end": 152.63
+ },
+ {
+  "word": "ladders",
+  "start": 152.63,
+  "end": 153.07
+ },
+ {
+  "word": "out",
+  "start": 153.07,
+  "end": 153.15
+ },
+ {
+  "word": "of",
+  "start": 153.15,
+  "end": 153.22
+ },
+ {
+  "word": "the",
+  "start": 153.22,
+  "end": 153.28
+ },
+ {
+  "word": "wild",
+  "start": 153.28,
+  "end": 153.72
+ },
+ {
+  "word": "vines",
+  "start": 153.72,
+  "end": 154.15
+ },
+ {
+  "word": "that",
+  "start": 154.15,
+  "end": 154.25
+ },
+ {
+  "word": "grew",
+  "start": 154.25,
+  "end": 154.48
+ },
+ {
+  "word": "thick",
+  "start": 154.48,
+  "end": 154.74
+ },
+ {
+  "word": "on",
+  "start": 154.74,
+  "end": 154.86
+ },
+ {
+  "word": "the",
+  "start": 154.86,
+  "end": 154.93
+ },
+ {
+  "word": "crater",
+  "start": 154.93,
+  "end": 155.42
+ },
+ {
+  "word": "and",
+  "start": 155.85,
+  "end": 155.97
+ },
+ {
+  "word": "in",
+  "start": 155.97,
+  "end": 156.04
+ },
+ {
+  "word": "the",
+  "start": 156.04,
+  "end": 156.11
+ },
+ {
+  "word": "night",
+  "start": 156.11,
+  "end": 156.44
+ },
+ {
+  "word": "they",
+  "start": 156.44,
+  "end": 156.6
+ },
+ {
+  "word": "climbed",
+  "start": 156.6,
+  "end": 156.97
+ },
+ {
+  "word": "down",
+  "start": 156.97,
+  "end": 157.17
+ },
+ {
+  "word": "the",
+  "start": 157.17,
+  "end": 157.23
+ },
+ {
+  "word": "steep",
+  "start": 157.23,
+  "end": 157.52
+ },
+ {
+  "word": "cliff",
+  "start": 157.52,
+  "end": 157.81
+ },
+ {
+  "word": "face",
+  "start": 157.81,
+  "end": 158.08
+ },
+ {
+  "word": "that",
+  "start": 158.08,
+  "end": 158.22
+ },
+ {
+  "word": "Glaber",
+  "start": 158.22,
+  "end": 158.76
+ },
+ {
+  "word": "had",
+  "start": 158.76,
+  "end": 158.89
+ },
+ {
+  "word": "left",
+  "start": 158.89,
+  "end": 159.16
+ },
+ {
+  "word": "unguarded",
+  "start": 159.16,
+  "end": 159.74
+ },
+ {
+  "word": "fell",
+  "start": 160.08,
+  "end": 160.32
+ },
+ {
+  "word": "on",
+  "start": 160.32,
+  "end": 160.44
+ },
+ {
+  "word": "the",
+  "start": 160.44,
+  "end": 160.5
+ },
+ {
+  "word": "Roman",
+  "start": 160.5,
+  "end": 160.88
+ },
+ {
+  "word": "camp",
+  "start": 160.88,
+  "end": 161.19
+ },
+ {
+  "word": "from",
+  "start": 161.19,
+  "end": 161.35
+ },
+ {
+  "word": "behind",
+  "start": 161.35,
+  "end": 161.88
+ },
+ {
+  "word": "and",
+  "start": 162.03,
+  "end": 162.14
+ },
+ {
+  "word": "routed",
+  "start": 162.14,
+  "end": 162.52
+ },
+ {
+  "word": "it",
+  "start": 162.52,
+  "end": 162.6
+ },
+ {
+  "word": "completely",
+  "start": 162.6,
+  "end": 163.19
+ },
+ {
+  "word": "The",
+  "start": 163.59,
+  "end": 163.65
+ },
+ {
+  "word": "next",
+  "start": 163.65,
+  "end": 163.94
+ },
+ {
+  "word": "Roman",
+  "start": 163.94,
+  "end": 164.18
+ },
+ {
+  "word": "commander",
+  "start": 164.18,
+  "end": 164.57
+ },
+ {
+  "word": "sent",
+  "start": 164.57,
+  "end": 164.83
+ },
+ {
+  "word": "against",
+  "start": 164.83,
+  "end": 165.13
+ },
+ {
+  "word": "them",
+  "start": 165.13,
+  "end": 165.3
+ },
+ {
+  "word": "was",
+  "start": 165.3,
+  "end": 165.45
+ },
+ {
+  "word": "the",
+  "start": 165.45,
+  "end": 165.52
+ },
+ {
+  "word": "praetor",
+  "start": 165.52,
+  "end": 165.84
+ },
+ {
+  "word": "Publius",
+  "start": 165.84,
+  "end": 166.42
+ },
+ {
+  "word": "Varinius",
+  "start": 166.42,
+  "end": 167.33
+ },
+ {
+  "word": "and",
+  "start": 167.69,
+  "end": 167.8
+ },
+ {
+  "word": "Spartacus",
+  "start": 167.8,
+  "end": 168.4
+ },
+ {
+  "word": "beat",
+  "start": 168.4,
+  "end": 168.63
+ },
+ {
+  "word": "him",
+  "start": 168.63,
+  "end": 168.77
+ },
+ {
+  "word": "too",
+  "start": 168.77,
+  "end": 169.04
+ },
+ {
+  "word": "again",
+  "start": 169.21,
+  "end": 169.47
+ },
+ {
+  "word": "and",
+  "start": 169.47,
+  "end": 169.57
+ },
+ {
+  "word": "again",
+  "start": 169.57,
+  "end": 169.97
+ },
+ {
+  "word": "killing",
+  "start": 170.28,
+  "end": 170.57
+ },
+ {
+  "word": "his",
+  "start": 170.57,
+  "end": 170.7
+ },
+ {
+  "word": "lieutenant",
+  "start": 170.7,
+  "end": 171.08
+ },
+ {
+  "word": "Cossinius",
+  "start": 171.08,
+  "end": 171.96
+ },
+ {
+  "word": "in",
+  "start": 171.96,
+  "end": 172.05
+ },
+ {
+  "word": "a",
+  "start": 172.05,
+  "end": 172.08
+ },
+ {
+  "word": "surprise",
+  "start": 172.08,
+  "end": 172.57
+ },
+ {
+  "word": "attack",
+  "start": 172.57,
+  "end": 172.92
+ },
+ {
+  "word": "on",
+  "start": 172.92,
+  "end": 173.0
+ },
+ {
+  "word": "his",
+  "start": 173.0,
+  "end": 173.14
+ },
+ {
+  "word": "camp",
+  "start": 173.14,
+  "end": 173.49
+ },
+ {
+  "word": "capturing",
+  "start": 173.87,
+  "end": 174.35
+ },
+ {
+  "word": "the",
+  "start": 174.35,
+  "end": 174.42
+ },
+ {
+  "word": "praetor's",
+  "start": 174.42,
+  "end": 174.94
+ },
+ {
+  "word": "own",
+  "start": 174.94,
+  "end": 175.15
+ },
+ {
+  "word": "horse",
+  "start": 175.15,
+  "end": 175.53
+ },
+ {
+  "word": "and",
+  "start": 175.53,
+  "end": 175.65
+ },
+ {
+  "word": "the",
+  "start": 175.65,
+  "end": 175.71
+ },
+ {
+  "word": "rods",
+  "start": 175.71,
+  "end": 176.15
+ },
+ {
+  "word": "and",
+  "start": 176.15,
+  "end": 176.25
+ },
+ {
+  "word": "axes",
+  "start": 176.25,
+  "end": 176.64
+ },
+ {
+  "word": "of",
+  "start": 176.64,
+  "end": 176.7
+ },
+ {
+  "word": "his",
+  "start": 176.7,
+  "end": 176.85
+ },
+ {
+  "word": "office",
+  "start": 176.85,
+  "end": 177.29
+ },
+ {
+  "word": "the",
+  "start": 177.63,
+  "end": 177.71
+ },
+ {
+  "word": "very",
+  "start": 177.71,
+  "end": 177.96
+ },
+ {
+  "word": "symbols",
+  "start": 177.96,
+  "end": 178.4
+ },
+ {
+  "word": "of",
+  "start": 178.4,
+  "end": 178.51
+ },
+ {
+  "word": "Roman",
+  "start": 178.51,
+  "end": 178.81
+ },
+ {
+  "word": "power",
+  "start": 178.81,
+  "end": 179.28
+ },
+ {
+  "word": "and",
+  "start": 179.52,
+  "end": 179.63
+ },
+ {
+  "word": "carrying",
+  "start": 179.63,
+  "end": 180.01
+ },
+ {
+  "word": "them",
+  "start": 180.01,
+  "end": 180.13
+ },
+ {
+  "word": "away",
+  "start": 180.13,
+  "end": 180.5
+ },
+ {
+  "word": "as",
+  "start": 180.5,
+  "end": 180.65
+ },
+ {
+  "word": "trophies",
+  "start": 180.65,
+  "end": 181.25
+ },
+ {
+  "word": "With",
+  "start": 181.63,
+  "end": 181.76
+ },
+ {
+  "word": "every",
+  "start": 181.76,
+  "end": 182.05
+ },
+ {
+  "word": "victory",
+  "start": 182.05,
+  "end": 182.39
+ },
+ {
+  "word": "more",
+  "start": 182.39,
+  "end": 182.69
+ },
+ {
+  "word": "slaves",
+  "start": 182.69,
+  "end": 183.16
+ },
+ {
+  "word": "fled",
+  "start": 183.16,
+  "end": 183.39
+ },
+ {
+  "word": "their",
+  "start": 183.39,
+  "end": 183.5
+ },
+ {
+  "word": "masters",
+  "start": 183.5,
+  "end": 184.04
+ },
+ {
+  "word": "and",
+  "start": 184.04,
+  "end": 184.17
+ },
+ {
+  "word": "joined",
+  "start": 184.17,
+  "end": 184.45
+ },
+ {
+  "word": "the",
+  "start": 184.45,
+  "end": 184.51
+ },
+ {
+  "word": "camp",
+  "start": 184.51,
+  "end": 184.88
+ },
+ {
+  "word": "and",
+  "start": 185.24,
+  "end": 185.35
+ },
+ {
+  "word": "runaway",
+  "start": 185.35,
+  "end": 185.73
+ },
+ {
+  "word": "slaves",
+  "start": 185.73,
+  "end": 186.19
+ },
+ {
+  "word": "and",
+  "start": 186.19,
+  "end": 186.31
+ },
+ {
+  "word": "poor",
+  "start": 186.31,
+  "end": 186.56
+ },
+ {
+  "word": "free",
+  "start": 186.56,
+  "end": 186.76
+ },
+ {
+  "word": "men",
+  "start": 186.76,
+  "end": 187.01
+ },
+ {
+  "word": "came",
+  "start": 187.01,
+  "end": 187.23
+ },
+ {
+  "word": "from",
+  "start": 187.23,
+  "end": 187.39
+ },
+ {
+  "word": "all",
+  "start": 187.39,
+  "end": 187.69
+ },
+ {
+  "word": "over",
+  "start": 187.69,
+  "end": 187.89
+ },
+ {
+  "word": "southern",
+  "start": 187.89,
+  "end": 188.22
+ },
+ {
+  "word": "Italy",
+  "start": 188.22,
+  "end": 188.54
+ },
+ {
+  "word": "Gauls",
+  "start": 188.92,
+  "end": 189.33
+ },
+ {
+  "word": "and",
+  "start": 189.33,
+  "end": 189.44
+ },
+ {
+  "word": "Thracians",
+  "start": 189.44,
+  "end": 190.27
+ },
+ {
+  "word": "and",
+  "start": 190.27,
+  "end": 190.42
+ },
+ {
+  "word": "Germans",
+  "start": 190.42,
+  "end": 190.98
+ },
+ {
+  "word": "until",
+  "start": 191.38,
+  "end": 191.58
+ },
+ {
+  "word": "the",
+  "start": 191.58,
+  "end": 191.71
+ },
+ {
+  "word": "ancient",
+  "start": 191.71,
+  "end": 191.99
+ },
+ {
+  "word": "writers",
+  "start": 191.99,
+  "end": 192.36
+ },
+ {
+  "word": "say",
+  "start": 192.36,
+  "end": 192.57
+ },
+ {
+  "word": "the",
+  "start": 192.57,
+  "end": 192.71
+ },
+ {
+  "word": "army",
+  "start": 192.71,
+  "end": 192.97
+ },
+ {
+  "word": "numbered",
+  "start": 192.97,
+  "end": 193.31
+ },
+ {
+  "word": "seventy",
+  "start": 193.31,
+  "end": 193.72
+ },
+ {
+  "word": "thousand",
+  "start": 193.72,
+  "end": 194.13
+ },
+ {
+  "word": "men",
+  "start": 194.13,
+  "end": 194.43
+ },
+ {
+  "word": "though",
+  "start": 194.79,
+  "end": 194.9
+ },
+ {
+  "word": "modern",
+  "start": 194.9,
+  "end": 195.22
+ },
+ {
+  "word": "historians",
+  "start": 195.22,
+  "end": 195.84
+ },
+ {
+  "word": "warn",
+  "start": 195.84,
+  "end": 196.24
+ },
+ {
+  "word": "that",
+  "start": 196.24,
+  "end": 196.38
+ },
+ {
+  "word": "the",
+  "start": 196.38,
+  "end": 196.53
+ },
+ {
+  "word": "ancient",
+  "start": 196.53,
+  "end": 196.81
+ },
+ {
+  "word": "numbers",
+  "start": 196.81,
+  "end": 197.24
+ },
+ {
+  "word": "are",
+  "start": 197.24,
+  "end": 197.38
+ },
+ {
+  "word": "almost",
+  "start": 197.38,
+  "end": 197.78
+ },
+ {
+  "word": "certainly",
+  "start": 197.78,
+  "end": 198.18
+ },
+ {
+  "word": "inflated",
+  "start": 198.18,
+  "end": 198.78
+ },
+ {
+  "word": "Spartacus",
+  "start": 199.13,
+  "end": 199.73
+ },
+ {
+  "word": "set",
+  "start": 199.73,
+  "end": 199.89
+ },
+ {
+  "word": "his",
+  "start": 199.89,
+  "end": 200.04
+ },
+ {
+  "word": "men",
+  "start": 200.04,
+  "end": 200.26
+ },
+ {
+  "word": "to",
+  "start": 200.26,
+  "end": 200.37
+ },
+ {
+  "word": "work",
+  "start": 200.37,
+  "end": 200.66
+ },
+ {
+  "word": "like",
+  "start": 200.66,
+  "end": 200.82
+ },
+ {
+  "word": "a",
+  "start": 200.82,
+  "end": 200.86
+ },
+ {
+  "word": "real",
+  "start": 200.86,
+  "end": 201.26
+ },
+ {
+  "word": "army",
+  "start": 201.26,
+  "end": 201.68
+ },
+ {
+  "word": "for",
+  "start": 201.85,
+  "end": 201.96
+ },
+ {
+  "word": "he",
+  "start": 201.96,
+  "end": 202.05
+ },
+ {
+  "word": "had",
+  "start": 202.05,
+  "end": 202.21
+ },
+ {
+  "word": "weapons",
+  "start": 202.21,
+  "end": 202.62
+ },
+ {
+  "word": "forged",
+  "start": 202.62,
+  "end": 203.28
+ },
+ {
+  "word": "he",
+  "start": 203.28,
+  "end": 203.39
+ },
+ {
+  "word": "had",
+  "start": 203.39,
+  "end": 203.56
+ },
+ {
+  "word": "his",
+  "start": 203.56,
+  "end": 203.71
+ },
+ {
+  "word": "men",
+  "start": 203.71,
+  "end": 203.94
+ },
+ {
+  "word": "trained",
+  "start": 203.94,
+  "end": 204.33
+ },
+ {
+  "word": "in",
+  "start": 204.33,
+  "end": 204.43
+ },
+ {
+  "word": "Roman",
+  "start": 204.43,
+  "end": 204.81
+ },
+ {
+  "word": "drill",
+  "start": 204.81,
+  "end": 205.17
+ },
+ {
+  "word": "and",
+  "start": 205.56,
+  "end": 205.66
+ },
+ {
+  "word": "he",
+  "start": 205.66,
+  "end": 205.74
+ },
+ {
+  "word": "is",
+  "start": 205.74,
+  "end": 205.83
+ },
+ {
+  "word": "said",
+  "start": 205.83,
+  "end": 206.04
+ },
+ {
+  "word": "to",
+  "start": 206.04,
+  "end": 206.12
+ },
+ {
+  "word": "have",
+  "start": 206.12,
+  "end": 206.33
+ },
+ {
+  "word": "forbidden",
+  "start": 206.33,
+  "end": 206.81
+ },
+ {
+  "word": "gold",
+  "start": 206.81,
+  "end": 207.2
+ },
+ {
+  "word": "and",
+  "start": 207.2,
+  "end": 207.31
+ },
+ {
+  "word": "silver",
+  "start": 207.31,
+  "end": 207.74
+ },
+ {
+  "word": "in",
+  "start": 207.74,
+  "end": 207.81
+ },
+ {
+  "word": "his",
+  "start": 207.81,
+  "end": 207.95
+ },
+ {
+  "word": "camp",
+  "start": 207.95,
+  "end": 208.3
+ },
+ {
+  "word": "allowing",
+  "start": 208.66,
+  "end": 209.07
+ },
+ {
+  "word": "only",
+  "start": 209.07,
+  "end": 209.47
+ },
+ {
+  "word": "iron",
+  "start": 209.47,
+  "end": 209.92
+ },
+ {
+  "word": "and",
+  "start": 209.92,
+  "end": 210.05
+ },
+ {
+  "word": "brass",
+  "start": 210.05,
+  "end": 210.49
+ },
+ {
+  "word": "the",
+  "start": 210.67,
+  "end": 210.75
+ },
+ {
+  "word": "metals",
+  "start": 210.75,
+  "end": 211.11
+ },
+ {
+  "word": "of",
+  "start": 211.11,
+  "end": 211.2
+ },
+ {
+  "word": "weapons",
+  "start": 211.2,
+  "end": 211.66
+ },
+ {
+  "word": "because",
+  "start": 211.98,
+  "end": 212.24
+ },
+ {
+  "word": "he",
+  "start": 212.24,
+  "end": 212.33
+ },
+ {
+  "word": "knew",
+  "start": 212.33,
+  "end": 212.53
+ },
+ {
+  "word": "that",
+  "start": 212.53,
+  "end": 212.68
+ },
+ {
+  "word": "plunder",
+  "start": 212.68,
+  "end": 212.99
+ },
+ {
+  "word": "would",
+  "start": 212.99,
+  "end": 213.15
+ },
+ {
+  "word": "rot",
+  "start": 213.15,
+  "end": 213.4
+ },
+ {
+  "word": "an",
+  "start": 213.4,
+  "end": 213.5
+ },
+ {
+  "word": "army",
+  "start": 213.5,
+  "end": 213.81
+ },
+ {
+  "word": "faster",
+  "start": 213.81,
+  "end": 214.25
+ },
+ {
+  "word": "than",
+  "start": 214.25,
+  "end": 214.41
+ },
+ {
+  "word": "any",
+  "start": 214.41,
+  "end": 214.63
+ },
+ {
+  "word": "enemy",
+  "start": 214.63,
+  "end": 215.0
+ },
+ {
+  "word": "Through",
+  "start": 215.38,
+  "end": 215.53
+ },
+ {
+  "word": "the",
+  "start": 215.53,
+  "end": 215.6
+ },
+ {
+  "word": "winter",
+  "start": 215.6,
+  "end": 215.9
+ },
+ {
+  "word": "of",
+  "start": 215.9,
+  "end": 215.98
+ },
+ {
+  "word": "seventy-three",
+  "start": 215.98,
+  "end": 216.56
+ },
+ {
+  "word": "to",
+  "start": 216.56,
+  "end": 216.63
+ },
+ {
+  "word": "seventy-two",
+  "start": 216.63,
+  "end": 217.18
+ },
+ {
+  "word": "BC",
+  "start": 217.18,
+  "end": 217.64
+ },
+ {
+  "word": "the",
+  "start": 217.64,
+  "end": 217.72
+ },
+ {
+  "word": "rebels",
+  "start": 217.72,
+  "end": 218.11
+ },
+ {
+  "word": "held",
+  "start": 218.11,
+  "end": 218.3
+ },
+ {
+  "word": "the",
+  "start": 218.3,
+  "end": 218.37
+ },
+ {
+  "word": "south",
+  "start": 218.37,
+  "end": 218.79
+ },
+ {
+  "word": "raiding",
+  "start": 219.11,
+  "end": 219.46
+ },
+ {
+  "word": "the",
+  "start": 219.46,
+  "end": 219.52
+ },
+ {
+  "word": "rich",
+  "start": 219.52,
+  "end": 219.78
+ },
+ {
+  "word": "towns",
+  "start": 219.78,
+  "end": 220.14
+ },
+ {
+  "word": "of",
+  "start": 220.14,
+  "end": 220.21
+ },
+ {
+  "word": "Nola",
+  "start": 220.21,
+  "end": 220.61
+ },
+ {
+  "word": "and",
+  "start": 220.61,
+  "end": 220.74
+ },
+ {
+  "word": "Nuceria",
+  "start": 220.74,
+  "end": 221.7
+ },
+ {
+  "word": "Thurii",
+  "start": 222.06,
+  "end": 222.59
+ },
+ {
+  "word": "and",
+  "start": 222.59,
+  "end": 222.7
+ },
+ {
+  "word": "Metapontum",
+  "start": 222.7,
+  "end": 223.61
+ },
+ {
+  "word": "and",
+  "start": 223.78,
+  "end": 223.87
+ },
+ {
+  "word": "wintering",
+  "start": 223.87,
+  "end": 224.38
+ },
+ {
+  "word": "in",
+  "start": 224.38,
+  "end": 224.45
+ },
+ {
+  "word": "the",
+  "start": 224.45,
+  "end": 224.52
+ },
+ {
+  "word": "hills",
+  "start": 224.52,
+  "end": 224.95
+ },
+ {
+  "word": "and",
+  "start": 225.29,
+  "end": 225.41
+ },
+ {
+  "word": "somewhere",
+  "start": 225.41,
+  "end": 225.82
+ },
+ {
+  "word": "in",
+  "start": 225.82,
+  "end": 225.89
+ },
+ {
+  "word": "that",
+  "start": 225.89,
+  "end": 226.04
+ },
+ {
+  "word": "winter",
+  "start": 226.04,
+  "end": 226.41
+ },
+ {
+  "word": "Oenomaus",
+  "start": 226.41,
+  "end": 227.28
+ },
+ {
+  "word": "one",
+  "start": 227.46,
+  "end": 227.66
+ },
+ {
+  "word": "of",
+  "start": 227.66,
+  "end": 227.72
+ },
+ {
+  "word": "the",
+  "start": 227.72,
+  "end": 227.79
+ },
+ {
+  "word": "three",
+  "start": 227.79,
+  "end": 228.05
+ },
+ {
+  "word": "leaders",
+  "start": 228.05,
+  "end": 228.43
+ },
+ {
+  "word": "disappears",
+  "start": 228.61,
+  "end": 229.11
+ },
+ {
+  "word": "from",
+  "start": 229.11,
+  "end": 229.26
+ },
+ {
+  "word": "the",
+  "start": 229.26,
+  "end": 229.32
+ },
+ {
+  "word": "story",
+  "start": 229.32,
+  "end": 229.8
+ },
+ {
+  "word": "for",
+  "start": 230.07,
+  "end": 230.18
+ },
+ {
+  "word": "he",
+  "start": 230.18,
+  "end": 230.26
+ },
+ {
+  "word": "was",
+  "start": 230.26,
+  "end": 230.41
+ },
+ {
+  "word": "probably",
+  "start": 230.41,
+  "end": 230.89
+ },
+ {
+  "word": "killed",
+  "start": 230.89,
+  "end": 231.18
+ },
+ {
+  "word": "in",
+  "start": 231.18,
+  "end": 231.3
+ },
+ {
+  "word": "battle",
+  "start": 231.3,
+  "end": 231.7
+ },
+ {
+  "word": "and",
+  "start": 231.91,
+  "end": 232.01
+ },
+ {
+  "word": "the",
+  "start": 232.01,
+  "end": 232.14
+ },
+ {
+  "word": "ancient",
+  "start": 232.14,
+  "end": 232.42
+ },
+ {
+  "word": "writers",
+  "start": 232.42,
+  "end": 232.83
+ },
+ {
+  "word": "never",
+  "start": 232.83,
+  "end": 233.09
+ },
+ {
+  "word": "mention",
+  "start": 233.09,
+  "end": 233.41
+ },
+ {
+  "word": "him",
+  "start": 233.41,
+  "end": 233.54
+ },
+ {
+  "word": "again",
+  "start": 233.54,
+  "end": 233.86
+ },
+ {
+  "word": "In",
+  "start": 234.22,
+  "end": 234.32
+ },
+ {
+  "word": "the",
+  "start": 234.32,
+  "end": 234.38
+ },
+ {
+  "word": "spring",
+  "start": 234.38,
+  "end": 234.69
+ },
+ {
+  "word": "of",
+  "start": 234.69,
+  "end": 234.76
+ },
+ {
+  "word": "seventy-two",
+  "start": 234.76,
+  "end": 235.33
+ },
+ {
+  "word": "BC",
+  "start": 235.33,
+  "end": 235.81
+ },
+ {
+  "word": "the",
+  "start": 235.81,
+  "end": 235.91
+ },
+ {
+  "word": "Senate",
+  "start": 235.91,
+  "end": 236.2
+ },
+ {
+  "word": "woke",
+  "start": 236.2,
+  "end": 236.42
+ },
+ {
+  "word": "up",
+  "start": 236.42,
+  "end": 236.54
+ },
+ {
+  "word": "at",
+  "start": 236.54,
+  "end": 236.62
+ },
+ {
+  "word": "last",
+  "start": 236.62,
+  "end": 237.02
+ },
+ {
+  "word": "and",
+  "start": 237.2,
+  "end": 237.34
+ },
+ {
+  "word": "sent",
+  "start": 237.34,
+  "end": 237.56
+ },
+ {
+  "word": "two",
+  "start": 237.56,
+  "end": 237.75
+ },
+ {
+  "word": "consular",
+  "start": 237.75,
+  "end": 238.29
+ },
+ {
+  "word": "armies",
+  "start": 238.29,
+  "end": 238.63
+ },
+ {
+  "word": "against",
+  "start": 238.63,
+  "end": 238.89
+ },
+ {
+  "word": "the",
+  "start": 238.89,
+  "end": 238.96
+ },
+ {
+  "word": "rebels",
+  "start": 238.96,
+  "end": 239.43
+ },
+ {
+  "word": "under",
+  "start": 239.84,
+  "end": 240.0
+ },
+ {
+  "word": "the",
+  "start": 240.0,
+  "end": 240.09
+ },
+ {
+  "word": "consuls",
+  "start": 240.09,
+  "end": 240.54
+ },
+ {
+  "word": "Lucius",
+  "start": 240.54,
+  "end": 240.93
+ },
+ {
+  "word": "Gellius",
+  "start": 240.93,
+  "end": 241.57
+ },
+ {
+  "word": "and",
+  "start": 241.57,
+  "end": 241.69
+ },
+ {
+  "word": "Gnaeus",
+  "start": 241.69,
+  "end": 242.03
+ },
+ {
+  "word": "Cornelius",
+  "start": 242.03,
+  "end": 242.67
+ },
+ {
+  "word": "Lentulus",
+  "start": 242.67,
+  "end": 243.4
+ },
+ {
+  "word": "and",
+  "start": 243.75,
+  "end": 243.87
+ },
+ {
+  "word": "by",
+  "start": 243.87,
+  "end": 244.01
+ },
+ {
+  "word": "then",
+  "start": 244.01,
+  "end": 244.2
+ },
+ {
+  "word": "the",
+  "start": 244.2,
+  "end": 244.28
+ },
+ {
+  "word": "rebel",
+  "start": 244.28,
+  "end": 244.62
+ },
+ {
+  "word": "army",
+  "start": 244.62,
+  "end": 244.92
+ },
+ {
+  "word": "was",
+  "start": 244.92,
+  "end": 245.06
+ },
+ {
+  "word": "splitting",
+  "start": 245.06,
+  "end": 245.45
+ },
+ {
+  "word": "apart",
+  "start": 245.45,
+  "end": 245.83
+ },
+ {
+  "word": "for",
+  "start": 246.2,
+  "end": 246.3
+ },
+ {
+  "word": "Crixus",
+  "start": 246.3,
+  "end": 246.82
+ },
+ {
+  "word": "with",
+  "start": 247.0,
+  "end": 247.17
+ },
+ {
+  "word": "about",
+  "start": 247.17,
+  "end": 247.45
+ },
+ {
+  "word": "thirty",
+  "start": 247.45,
+  "end": 247.76
+ },
+ {
+  "word": "thousand",
+  "start": 247.76,
+  "end": 248.16
+ },
+ {
+  "word": "Gauls",
+  "start": 248.16,
+  "end": 248.5
+ },
+ {
+  "word": "and",
+  "start": 248.5,
+  "end": 248.61
+ },
+ {
+  "word": "Germans",
+  "start": 248.61,
+  "end": 249.05
+ },
+ {
+  "word": "broke",
+  "start": 249.27,
+  "end": 249.48
+ },
+ {
+  "word": "away",
+  "start": 249.48,
+  "end": 249.72
+ },
+ {
+  "word": "from",
+  "start": 249.72,
+  "end": 249.9
+ },
+ {
+  "word": "Spartacus",
+  "start": 249.9,
+  "end": 250.59
+ },
+ {
+  "word": "to",
+  "start": 250.59,
+  "end": 250.69
+ },
+ {
+  "word": "fight",
+  "start": 250.69,
+  "end": 250.96
+ },
+ {
+  "word": "the",
+  "start": 250.96,
+  "end": 251.03
+ },
+ {
+  "word": "war",
+  "start": 251.03,
+  "end": 251.33
+ },
+ {
+  "word": "on",
+  "start": 251.33,
+  "end": 251.42
+ },
+ {
+  "word": "his",
+  "start": 251.42,
+  "end": 251.57
+ },
+ {
+  "word": "own",
+  "start": 251.57,
+  "end": 251.77
+ },
+ {
+  "word": "terms",
+  "start": 251.77,
+  "end": 252.22
+ },
+ {
+  "word": "The",
+  "start": 252.6,
+  "end": 252.73
+ },
+ {
+  "word": "ancient",
+  "start": 252.73,
+  "end": 253.01
+ },
+ {
+  "word": "writers",
+  "start": 253.01,
+  "end": 253.43
+ },
+ {
+  "word": "disagree",
+  "start": 253.43,
+  "end": 253.9
+ },
+ {
+  "word": "about",
+  "start": 253.9,
+  "end": 254.11
+ },
+ {
+  "word": "why",
+  "start": 254.11,
+  "end": 254.32
+ },
+ {
+  "word": "they",
+  "start": 254.32,
+  "end": 254.48
+ },
+ {
+  "word": "split",
+  "start": 254.48,
+  "end": 254.86
+ },
+ {
+  "word": "for",
+  "start": 255.25,
+  "end": 255.37
+ },
+ {
+  "word": "some",
+  "start": 255.37,
+  "end": 255.58
+ },
+ {
+  "word": "say",
+  "start": 255.58,
+  "end": 255.8
+ },
+ {
+  "word": "Crixus",
+  "start": 255.8,
+  "end": 256.33
+ },
+ {
+  "word": "wanted",
+  "start": 256.33,
+  "end": 256.6
+ },
+ {
+  "word": "to",
+  "start": 256.6,
+  "end": 256.67
+ },
+ {
+  "word": "stay",
+  "start": 256.67,
+  "end": 257.05
+ },
+ {
+  "word": "and",
+  "start": 257.05,
+  "end": 257.19
+ },
+ {
+  "word": "plunder",
+  "start": 257.19,
+  "end": 257.56
+ },
+ {
+  "word": "Italy",
+  "start": 257.56,
+  "end": 257.85
+ },
+ {
+  "word": "while",
+  "start": 257.85,
+  "end": 258.04
+ },
+ {
+  "word": "Spartacus",
+  "start": 258.04,
+  "end": 258.74
+ },
+ {
+  "word": "wanted",
+  "start": 258.74,
+  "end": 259.01
+ },
+ {
+  "word": "to",
+  "start": 259.01,
+  "end": 259.09
+ },
+ {
+  "word": "march",
+  "start": 259.09,
+  "end": 259.44
+ },
+ {
+  "word": "north",
+  "start": 259.44,
+  "end": 259.82
+ },
+ {
+  "word": "and",
+  "start": 259.82,
+  "end": 259.92
+ },
+ {
+  "word": "escape",
+  "start": 259.92,
+  "end": 260.29
+ },
+ {
+  "word": "across",
+  "start": 260.29,
+  "end": 260.62
+ },
+ {
+  "word": "the",
+  "start": 260.62,
+  "end": 260.75
+ },
+ {
+  "word": "Alps",
+  "start": 260.75,
+  "end": 261.16
+ },
+ {
+  "word": "and",
+  "start": 261.61,
+  "end": 261.74
+ },
+ {
+  "word": "others",
+  "start": 261.74,
+  "end": 262.07
+ },
+ {
+  "word": "say",
+  "start": 262.07,
+  "end": 262.24
+ },
+ {
+  "word": "the",
+  "start": 262.24,
+  "end": 262.32
+ },
+ {
+  "word": "split",
+  "start": 262.32,
+  "end": 262.65
+ },
+ {
+  "word": "was",
+  "start": 262.65,
+  "end": 262.83
+ },
+ {
+  "word": "a",
+  "start": 262.83,
+  "end": 262.88
+ },
+ {
+  "word": "deliberate",
+  "start": 262.88,
+  "end": 263.31
+ },
+ {
+  "word": "plan",
+  "start": 263.31,
+  "end": 263.62
+ },
+ {
+  "word": "to",
+  "start": 263.62,
+  "end": 263.72
+ },
+ {
+  "word": "divide",
+  "start": 263.72,
+  "end": 264.12
+ },
+ {
+  "word": "the",
+  "start": 264.12,
+  "end": 264.18
+ },
+ {
+  "word": "Romans",
+  "start": 264.18,
+  "end": 264.74
+ },
+ {
+  "word": "and",
+  "start": 265.1,
+  "end": 265.23
+ },
+ {
+  "word": "no",
+  "start": 265.23,
+  "end": 265.43
+ },
+ {
+  "word": "slave's",
+  "start": 265.43,
+  "end": 266.0
+ },
+ {
+  "word": "voice",
+  "start": 266.0,
+  "end": 266.28
+ },
+ {
+  "word": "survives",
+  "start": 266.28,
+  "end": 266.77
+ },
+ {
+  "word": "to",
+  "start": 266.77,
+  "end": 266.88
+ },
+ {
+  "word": "tell",
+  "start": 266.88,
+  "end": 267.16
+ },
+ {
+  "word": "us",
+  "start": 267.16,
+  "end": 267.26
+ },
+ {
+  "word": "which",
+  "start": 267.26,
+  "end": 267.47
+ },
+ {
+  "word": "of",
+  "start": 267.47,
+  "end": 267.55
+ },
+ {
+  "word": "them",
+  "start": 267.55,
+  "end": 267.73
+ },
+ {
+  "word": "was",
+  "start": 267.73,
+  "end": 267.89
+ },
+ {
+  "word": "right",
+  "start": 267.89,
+  "end": 268.22
+ },
+ {
+  "word": "Whatever",
+  "start": 268.6,
+  "end": 268.94
+ },
+ {
+  "word": "the",
+  "start": 268.94,
+  "end": 269.03
+ },
+ {
+  "word": "reason",
+  "start": 269.03,
+  "end": 269.42
+ },
+ {
+  "word": "the",
+  "start": 269.59,
+  "end": 269.66
+ },
+ {
+  "word": "split",
+  "start": 269.66,
+  "end": 269.94
+ },
+ {
+  "word": "was",
+  "start": 269.94,
+  "end": 270.12
+ },
+ {
+  "word": "fatal",
+  "start": 270.12,
+  "end": 270.37
+ },
+ {
+  "word": "to",
+  "start": 270.37,
+  "end": 270.48
+ },
+ {
+  "word": "Crixus",
+  "start": 270.48,
+  "end": 271.01
+ },
+ {
+  "word": "for",
+  "start": 271.41,
+  "end": 271.49
+ },
+ {
+  "word": "the",
+  "start": 271.49,
+  "end": 271.57
+ },
+ {
+  "word": "consul",
+  "start": 271.57,
+  "end": 271.95
+ },
+ {
+  "word": "Gellius",
+  "start": 271.95,
+  "end": 272.59
+ },
+ {
+  "word": "fell",
+  "start": 272.59,
+  "end": 272.78
+ },
+ {
+  "word": "on",
+  "start": 272.78,
+  "end": 272.87
+ },
+ {
+  "word": "his",
+  "start": 272.87,
+  "end": 272.98
+ },
+ {
+  "word": "separate",
+  "start": 272.98,
+  "end": 273.31
+ },
+ {
+  "word": "army",
+  "start": 273.31,
+  "end": 273.58
+ },
+ {
+  "word": "near",
+  "start": 273.58,
+  "end": 273.8
+ },
+ {
+  "word": "Mount",
+  "start": 273.8,
+  "end": 274.06
+ },
+ {
+  "word": "Garganus",
+  "start": 274.06,
+  "end": 274.74
+ },
+ {
+  "word": "in",
+  "start": 274.74,
+  "end": 274.85
+ },
+ {
+  "word": "Apulia",
+  "start": 274.85,
+  "end": 275.66
+ },
+ {
+  "word": "and",
+  "start": 275.88,
+  "end": 276.01
+ },
+ {
+  "word": "killed",
+  "start": 276.01,
+  "end": 276.3
+ },
+ {
+  "word": "him",
+  "start": 276.3,
+  "end": 276.47
+ },
+ {
+  "word": "there",
+  "start": 276.47,
+  "end": 276.74
+ },
+ {
+  "word": "and",
+  "start": 276.99,
+  "end": 277.1
+ },
+ {
+  "word": "the",
+  "start": 277.1,
+  "end": 277.21
+ },
+ {
+  "word": "ancient",
+  "start": 277.21,
+  "end": 277.46
+ },
+ {
+  "word": "accounts",
+  "start": 277.46,
+  "end": 277.85
+ },
+ {
+  "word": "say",
+  "start": 277.85,
+  "end": 278.03
+ },
+ {
+  "word": "twenty",
+  "start": 278.03,
+  "end": 278.36
+ },
+ {
+  "word": "thousand",
+  "start": 278.36,
+  "end": 278.78
+ },
+ {
+  "word": "of",
+  "start": 278.78,
+  "end": 278.84
+ },
+ {
+  "word": "his",
+  "start": 278.84,
+  "end": 279.0
+ },
+ {
+  "word": "men",
+  "start": 279.0,
+  "end": 279.23
+ },
+ {
+  "word": "died",
+  "start": 279.23,
+  "end": 279.51
+ },
+ {
+  "word": "with",
+  "start": 279.51,
+  "end": 279.65
+ },
+ {
+  "word": "him",
+  "start": 279.65,
+  "end": 279.86
+ },
+ {
+  "word": "though",
+  "start": 280.26,
+  "end": 280.38
+ },
+ {
+  "word": "that",
+  "start": 280.38,
+  "end": 280.57
+ },
+ {
+  "word": "number",
+  "start": 280.57,
+  "end": 280.92
+ },
+ {
+  "word": "like",
+  "start": 281.09,
+  "end": 281.31
+ },
+ {
+  "word": "all",
+  "start": 281.31,
+  "end": 281.55
+ },
+ {
+  "word": "the",
+  "start": 281.55,
+  "end": 281.62
+ },
+ {
+  "word": "numbers",
+  "start": 281.62,
+  "end": 282.01
+ },
+ {
+  "word": "in",
+  "start": 282.01,
+  "end": 282.12
+ },
+ {
+  "word": "this",
+  "start": 282.12,
+  "end": 282.28
+ },
+ {
+  "word": "story",
+  "start": 282.28,
+  "end": 282.69
+ },
+ {
+  "word": "comes",
+  "start": 282.93,
+  "end": 283.2
+ },
+ {
+  "word": "from",
+  "start": 283.2,
+  "end": 283.36
+ },
+ {
+  "word": "writers",
+  "start": 283.36,
+  "end": 283.82
+ },
+ {
+  "word": "who",
+  "start": 283.82,
+  "end": 283.92
+ },
+ {
+  "word": "loved",
+  "start": 283.92,
+  "end": 284.19
+ },
+ {
+  "word": "a",
+  "start": 284.19,
+  "end": 284.22
+ },
+ {
+  "word": "large",
+  "start": 284.22,
+  "end": 284.7
+ },
+ {
+  "word": "round",
+  "start": 284.7,
+  "end": 284.97
+ },
+ {
+  "word": "figure",
+  "start": 284.97,
+  "end": 285.38
+ },
+ {
+  "word": "When",
+  "start": 285.77,
+  "end": 285.87
+ },
+ {
+  "word": "the",
+  "start": 285.87,
+  "end": 285.93
+ },
+ {
+  "word": "news",
+  "start": 285.93,
+  "end": 286.21
+ },
+ {
+  "word": "reached",
+  "start": 286.21,
+  "end": 286.48
+ },
+ {
+  "word": "Spartacus",
+  "start": 286.48,
+  "end": 287.16
+ },
+ {
+  "word": "he",
+  "start": 287.28,
+  "end": 287.4
+ },
+ {
+  "word": "honoured",
+  "start": 287.4,
+  "end": 287.67
+ },
+ {
+  "word": "his",
+  "start": 287.67,
+  "end": 287.83
+ },
+ {
+  "word": "dead",
+  "start": 287.83,
+  "end": 288.04
+ },
+ {
+  "word": "friend",
+  "start": 288.04,
+  "end": 288.39
+ },
+ {
+  "word": "in",
+  "start": 288.39,
+  "end": 288.46
+ },
+ {
+  "word": "the",
+  "start": 288.46,
+  "end": 288.53
+ },
+ {
+  "word": "grimmest",
+  "start": 288.53,
+  "end": 288.91
+ },
+ {
+  "word": "way",
+  "start": 288.91,
+  "end": 289.15
+ },
+ {
+  "word": "a",
+  "start": 289.15,
+  "end": 289.22
+ },
+ {
+  "word": "Roman-trained",
+  "start": 289.22,
+  "end": 289.99
+ },
+ {
+  "word": "gladiator",
+  "start": 289.99,
+  "end": 290.52
+ },
+ {
+  "word": "could",
+  "start": 290.52,
+  "end": 290.88
+ },
+ {
+  "word": "for",
+  "start": 291.33,
+  "end": 291.45
+ },
+ {
+  "word": "Appian",
+  "start": 291.45,
+  "end": 291.8
+ },
+ {
+  "word": "says",
+  "start": 291.8,
+  "end": 292.18
+ },
+ {
+  "word": "he",
+  "start": 292.44,
+  "end": 292.54
+ },
+ {
+  "word": "forced",
+  "start": 292.54,
+  "end": 292.91
+ },
+ {
+  "word": "three",
+  "start": 292.91,
+  "end": 293.11
+ },
+ {
+  "word": "hundred",
+  "start": 293.11,
+  "end": 293.43
+ },
+ {
+  "word": "captured",
+  "start": 293.43,
+  "end": 293.88
+ },
+ {
+  "word": "Roman",
+  "start": 293.88,
+  "end": 294.2
+ },
+ {
+  "word": "prisoners",
+  "start": 294.2,
+  "end": 294.69
+ },
+ {
+  "word": "to",
+  "start": 294.69,
+  "end": 294.79
+ },
+ {
+  "word": "fight",
+  "start": 294.79,
+  "end": 295.08
+ },
+ {
+  "word": "to",
+  "start": 295.08,
+  "end": 295.19
+ },
+ {
+  "word": "the",
+  "start": 295.19,
+  "end": 295.27
+ },
+ {
+  "word": "death",
+  "start": 295.27,
+  "end": 295.62
+ },
+ {
+  "word": "as",
+  "start": 295.62,
+  "end": 295.76
+ },
+ {
+  "word": "gladiators",
+  "start": 295.76,
+  "end": 296.43
+ },
+ {
+  "word": "at",
+  "start": 296.43,
+  "end": 296.51
+ },
+ {
+  "word": "the",
+  "start": 296.51,
+  "end": 296.58
+ },
+ {
+  "word": "funeral",
+  "start": 296.58,
+  "end": 296.97
+ },
+ {
+  "word": "games",
+  "start": 296.97,
+  "end": 297.34
+ },
+ {
+  "word": "for",
+  "start": 297.34,
+  "end": 297.45
+ },
+ {
+  "word": "Crixus",
+  "start": 297.45,
+  "end": 297.97
+ },
+ {
+  "word": "turning",
+  "start": 298.4,
+  "end": 298.72
+ },
+ {
+  "word": "Rome's",
+  "start": 298.72,
+  "end": 299.08
+ },
+ {
+  "word": "own",
+  "start": 299.08,
+  "end": 299.31
+ },
+ {
+  "word": "cruel",
+  "start": 299.31,
+  "end": 299.64
+ },
+ {
+  "word": "sport",
+  "start": 299.64,
+  "end": 300.03
+ },
+ {
+  "word": "back",
+  "start": 300.03,
+  "end": 300.31
+ },
+ {
+  "word": "on",
+  "start": 300.31,
+  "end": 300.39
+ },
+ {
+  "word": "its",
+  "start": 300.39,
+  "end": 300.52
+ },
+ {
+  "word": "own",
+  "start": 300.52,
+  "end": 300.7
+ },
+ {
+  "word": "soldiers",
+  "start": 300.7,
+  "end": 301.32
+ },
+ {
+  "word": "Then",
+  "start": 301.7,
+  "end": 301.86
+ },
+ {
+  "word": "Spartacus",
+  "start": 301.86,
+  "end": 302.5
+ },
+ {
+  "word": "turned",
+  "start": 302.5,
+  "end": 302.82
+ },
+ {
+  "word": "on",
+  "start": 302.82,
+  "end": 302.94
+ },
+ {
+  "word": "the",
+  "start": 302.94,
+  "end": 303.01
+ },
+ {
+  "word": "consuls",
+  "start": 303.01,
+  "end": 303.47
+ },
+ {
+  "word": "themselves",
+  "start": 303.47,
+  "end": 304.1
+ },
+ {
+  "word": "and",
+  "start": 304.3,
+  "end": 304.42
+ },
+ {
+  "word": "defeated",
+  "start": 304.42,
+  "end": 304.85
+ },
+ {
+  "word": "them",
+  "start": 304.85,
+  "end": 305.03
+ },
+ {
+  "word": "one",
+  "start": 305.03,
+  "end": 305.23
+ },
+ {
+  "word": "after",
+  "start": 305.23,
+  "end": 305.47
+ },
+ {
+  "word": "the",
+  "start": 305.47,
+  "end": 305.61
+ },
+ {
+  "word": "other",
+  "start": 305.61,
+  "end": 305.95
+ },
+ {
+  "word": "first",
+  "start": 306.07,
+  "end": 306.4
+ },
+ {
+  "word": "Lentulus",
+  "start": 306.4,
+  "end": 307.12
+ },
+ {
+  "word": "whose",
+  "start": 307.46,
+  "end": 307.67
+ },
+ {
+  "word": "army",
+  "start": 307.67,
+  "end": 308.02
+ },
+ {
+  "word": "he",
+  "start": 308.02,
+  "end": 308.14
+ },
+ {
+  "word": "broke",
+  "start": 308.14,
+  "end": 308.47
+ },
+ {
+  "word": "and",
+  "start": 308.47,
+  "end": 308.57
+ },
+ {
+  "word": "stripped",
+  "start": 308.57,
+  "end": 308.9
+ },
+ {
+  "word": "of",
+  "start": 308.9,
+  "end": 308.97
+ },
+ {
+  "word": "its",
+  "start": 308.97,
+  "end": 309.09
+ },
+ {
+  "word": "baggage",
+  "start": 309.09,
+  "end": 309.63
+ },
+ {
+  "word": "and",
+  "start": 309.85,
+  "end": 309.98
+ },
+ {
+  "word": "then",
+  "start": 309.98,
+  "end": 310.14
+ },
+ {
+  "word": "Gellius",
+  "start": 310.14,
+  "end": 310.79
+ },
+ {
+  "word": "who",
+  "start": 310.96,
+  "end": 311.06
+ },
+ {
+  "word": "came",
+  "start": 311.06,
+  "end": 311.25
+ },
+ {
+  "word": "up",
+  "start": 311.25,
+  "end": 311.35
+ },
+ {
+  "word": "behind",
+  "start": 311.35,
+  "end": 311.76
+ },
+ {
+  "word": "him",
+  "start": 311.76,
+  "end": 311.95
+ },
+ {
+  "word": "and",
+  "start": 312.22,
+  "end": 312.35
+ },
+ {
+  "word": "suddenly",
+  "start": 312.35,
+  "end": 312.77
+ },
+ {
+  "word": "the",
+  "start": 312.77,
+  "end": 312.86
+ },
+ {
+  "word": "road",
+  "start": 312.86,
+  "end": 313.13
+ },
+ {
+  "word": "north",
+  "start": 313.13,
+  "end": 313.44
+ },
+ {
+  "word": "was",
+  "start": 313.44,
+  "end": 313.61
+ },
+ {
+  "word": "open",
+  "start": 313.61,
+  "end": 314.04
+ },
+ {
+  "word": "and",
+  "start": 314.26,
+  "end": 314.35
+ },
+ {
+  "word": "the",
+  "start": 314.35,
+  "end": 314.47
+ },
+ {
+  "word": "Alps",
+  "start": 314.47,
+  "end": 314.8
+ },
+ {
+  "word": "and",
+  "start": 314.98,
+  "end": 315.09
+ },
+ {
+  "word": "freedom",
+  "start": 315.09,
+  "end": 315.53
+ },
+ {
+  "word": "were",
+  "start": 315.71,
+  "end": 315.83
+ },
+ {
+  "word": "in",
+  "start": 315.83,
+  "end": 315.91
+ },
+ {
+  "word": "front",
+  "start": 315.91,
+  "end": 316.17
+ },
+ {
+  "word": "of",
+  "start": 316.17,
+  "end": 316.25
+ },
+ {
+  "word": "him",
+  "start": 316.25,
+  "end": 316.45
+ },
+ {
+  "word": "He",
+  "start": 316.83,
+  "end": 316.93
+ },
+ {
+  "word": "marched",
+  "start": 316.93,
+  "end": 317.25
+ },
+ {
+  "word": "north",
+  "start": 317.25,
+  "end": 317.56
+ },
+ {
+  "word": "through",
+  "start": 317.56,
+  "end": 317.76
+ },
+ {
+  "word": "Picenum",
+  "start": 317.76,
+  "end": 318.49
+ },
+ {
+  "word": "and",
+  "start": 318.49,
+  "end": 318.61
+ },
+ {
+  "word": "into",
+  "start": 318.61,
+  "end": 318.79
+ },
+ {
+  "word": "Cisalpine",
+  "start": 318.79,
+  "end": 319.62
+ },
+ {
+  "word": "Gaul",
+  "start": 319.62,
+  "end": 319.97
+ },
+ {
+  "word": "and",
+  "start": 320.33,
+  "end": 320.44
+ },
+ {
+  "word": "there",
+  "start": 320.44,
+  "end": 320.59
+ },
+ {
+  "word": "the",
+  "start": 320.59,
+  "end": 320.69
+ },
+ {
+  "word": "governor",
+  "start": 320.69,
+  "end": 321.07
+ },
+ {
+  "word": "of",
+  "start": 321.07,
+  "end": 321.14
+ },
+ {
+  "word": "the",
+  "start": 321.14,
+  "end": 321.22
+ },
+ {
+  "word": "province",
+  "start": 321.22,
+  "end": 321.76
+ },
+ {
+  "word": "Gaius",
+  "start": 321.94,
+  "end": 322.36
+ },
+ {
+  "word": "Cassius",
+  "start": 322.36,
+  "end": 322.77
+ },
+ {
+  "word": "Longinus",
+  "start": 322.77,
+  "end": 323.49
+ },
+ {
+  "word": "met",
+  "start": 323.82,
+  "end": 324.01
+ },
+ {
+  "word": "him",
+  "start": 324.01,
+  "end": 324.12
+ },
+ {
+  "word": "with",
+  "start": 324.12,
+  "end": 324.27
+ },
+ {
+  "word": "ten",
+  "start": 324.27,
+  "end": 324.53
+ },
+ {
+  "word": "thousand",
+  "start": 324.53,
+  "end": 324.89
+ },
+ {
+  "word": "men",
+  "start": 324.89,
+  "end": 325.11
+ },
+ {
+  "word": "near",
+  "start": 325.11,
+  "end": 325.33
+ },
+ {
+  "word": "Mutina",
+  "start": 325.33,
+  "end": 326.1
+ },
+ {
+  "word": "and",
+  "start": 326.33,
+  "end": 326.45
+ },
+ {
+  "word": "Spartacus",
+  "start": 326.45,
+  "end": 327.05
+ },
+ {
+  "word": "beat",
+  "start": 327.05,
+  "end": 327.28
+ },
+ {
+  "word": "him",
+  "start": 327.28,
+  "end": 327.42
+ },
+ {
+  "word": "too",
+  "start": 327.42,
+  "end": 327.78
+ },
+ {
+  "word": "and",
+  "start": 328.03,
+  "end": 328.15
+ },
+ {
+  "word": "Cassius",
+  "start": 328.15,
+  "end": 328.56
+ },
+ {
+  "word": "barely",
+  "start": 328.56,
+  "end": 328.98
+ },
+ {
+  "word": "escaped",
+  "start": 328.98,
+  "end": 329.43
+ },
+ {
+  "word": "with",
+  "start": 329.43,
+  "end": 329.54
+ },
+ {
+  "word": "his",
+  "start": 329.54,
+  "end": 329.7
+ },
+ {
+  "word": "life",
+  "start": 329.7,
+  "end": 330.01
+ },
+ {
+  "word": "and",
+  "start": 330.35,
+  "end": 330.45
+ },
+ {
+  "word": "the",
+  "start": 330.45,
+  "end": 330.51
+ },
+ {
+  "word": "way",
+  "start": 330.51,
+  "end": 330.75
+ },
+ {
+  "word": "out",
+  "start": 330.75,
+  "end": 330.84
+ },
+ {
+  "word": "of",
+  "start": 330.84,
+  "end": 330.93
+ },
+ {
+  "word": "Italy",
+  "start": 330.93,
+  "end": 331.21
+ },
+ {
+  "word": "lay",
+  "start": 331.21,
+  "end": 331.45
+ },
+ {
+  "word": "open",
+  "start": 331.45,
+  "end": 331.84
+ },
+ {
+  "word": "before",
+  "start": 331.84,
+  "end": 332.11
+ },
+ {
+  "word": "the",
+  "start": 332.11,
+  "end": 332.19
+ },
+ {
+  "word": "rebel",
+  "start": 332.19,
+  "end": 332.53
+ },
+ {
+  "word": "army",
+  "start": 332.53,
+  "end": 332.89
+ },
+ {
+  "word": "And",
+  "start": 333.26,
+  "end": 333.38
+ },
+ {
+  "word": "then",
+  "start": 333.38,
+  "end": 333.56
+ },
+ {
+  "word": "at",
+  "start": 333.74,
+  "end": 333.84
+ },
+ {
+  "word": "the",
+  "start": 333.84,
+  "end": 333.9
+ },
+ {
+  "word": "moment",
+  "start": 333.9,
+  "end": 334.21
+ },
+ {
+  "word": "of",
+  "start": 334.21,
+  "end": 334.28
+ },
+ {
+  "word": "escape",
+  "start": 334.28,
+  "end": 334.69
+ },
+ {
+  "word": "the",
+  "start": 334.87,
+  "end": 335.0
+ },
+ {
+  "word": "army",
+  "start": 335.0,
+  "end": 335.28
+ },
+ {
+  "word": "turned",
+  "start": 335.28,
+  "end": 335.55
+ },
+ {
+  "word": "back",
+  "start": 335.55,
+  "end": 335.89
+ },
+ {
+  "word": "for",
+  "start": 336.2,
+  "end": 336.31
+ },
+ {
+  "word": "Plutarch",
+  "start": 336.31,
+  "end": 336.88
+ },
+ {
+  "word": "says",
+  "start": 336.88,
+  "end": 337.11
+ },
+ {
+  "word": "the",
+  "start": 337.11,
+  "end": 337.2
+ },
+ {
+  "word": "men",
+  "start": 337.2,
+  "end": 337.52
+ },
+ {
+  "word": "drunk",
+  "start": 337.73,
+  "end": 338.07
+ },
+ {
+  "word": "on",
+  "start": 338.07,
+  "end": 338.24
+ },
+ {
+  "word": "victory",
+  "start": 338.24,
+  "end": 338.68
+ },
+ {
+  "word": "and",
+  "start": 338.68,
+  "end": 338.78
+ },
+ {
+  "word": "hungry",
+  "start": 338.78,
+  "end": 339.15
+ },
+ {
+  "word": "for",
+  "start": 339.15,
+  "end": 339.3
+ },
+ {
+  "word": "plunder",
+  "start": 339.3,
+  "end": 339.75
+ },
+ {
+  "word": "refused",
+  "start": 339.95,
+  "end": 340.39
+ },
+ {
+  "word": "to",
+  "start": 340.39,
+  "end": 340.46
+ },
+ {
+  "word": "leave",
+  "start": 340.46,
+  "end": 340.68
+ },
+ {
+  "word": "Italy",
+  "start": 340.68,
+  "end": 341.03
+ },
+ {
+  "word": "and",
+  "start": 341.25,
+  "end": 341.36
+ },
+ {
+  "word": "forced",
+  "start": 341.36,
+  "end": 341.67
+ },
+ {
+  "word": "their",
+  "start": 341.67,
+  "end": 341.79
+ },
+ {
+  "word": "leader",
+  "start": 341.79,
+  "end": 342.08
+ },
+ {
+  "word": "to",
+  "start": 342.08,
+  "end": 342.18
+ },
+ {
+  "word": "march",
+  "start": 342.18,
+  "end": 342.49
+ },
+ {
+  "word": "south",
+  "start": 342.49,
+  "end": 342.75
+ },
+ {
+  "word": "again",
+  "start": 342.75,
+  "end": 343.1
+ },
+ {
+  "word": "while",
+  "start": 343.51,
+  "end": 343.7
+ },
+ {
+  "word": "other",
+  "start": 343.7,
+  "end": 343.93
+ },
+ {
+  "word": "ancient",
+  "start": 343.93,
+  "end": 344.21
+ },
+ {
+  "word": "writers",
+  "start": 344.21,
+  "end": 344.57
+ },
+ {
+  "word": "say",
+  "start": 344.57,
+  "end": 344.76
+ },
+ {
+  "word": "Spartacus",
+  "start": 344.76,
+  "end": 345.41
+ },
+ {
+  "word": "meant",
+  "start": 345.41,
+  "end": 345.58
+ },
+ {
+  "word": "to",
+  "start": 345.58,
+  "end": 345.68
+ },
+ {
+  "word": "attack",
+  "start": 345.68,
+  "end": 346.05
+ },
+ {
+  "word": "Rome",
+  "start": 346.05,
+  "end": 346.29
+ },
+ {
+  "word": "itself",
+  "start": 346.29,
+  "end": 346.71
+ },
+ {
+  "word": "and",
+  "start": 347.1,
+  "end": 347.22
+ },
+ {
+  "word": "the",
+  "start": 347.22,
+  "end": 347.28
+ },
+ {
+  "word": "truth",
+  "start": 347.28,
+  "end": 347.61
+ },
+ {
+  "word": "is",
+  "start": 347.61,
+  "end": 347.75
+ },
+ {
+  "word": "that",
+  "start": 347.75,
+  "end": 347.9
+ },
+ {
+  "word": "no",
+  "start": 347.9,
+  "end": 348.12
+ },
+ {
+  "word": "slave's",
+  "start": 348.12,
+  "end": 348.69
+ },
+ {
+  "word": "voice",
+  "start": 348.69,
+  "end": 348.98
+ },
+ {
+  "word": "survives",
+  "start": 348.98,
+  "end": 349.46
+ },
+ {
+  "word": "to",
+  "start": 349.46,
+  "end": 349.57
+ },
+ {
+  "word": "tell",
+  "start": 349.57,
+  "end": 349.85
+ },
+ {
+  "word": "us",
+  "start": 349.85,
+  "end": 349.95
+ },
+ {
+  "word": "what",
+  "start": 349.95,
+  "end": 350.12
+ },
+ {
+  "word": "they",
+  "start": 350.12,
+  "end": 350.23
+ },
+ {
+  "word": "wanted",
+  "start": 350.23,
+  "end": 350.72
+ },
+ {
+  "word": "The",
+  "start": 351.06,
+  "end": 351.13
+ },
+ {
+  "word": "man",
+  "start": 351.13,
+  "end": 351.39
+ },
+ {
+  "word": "Rome",
+  "start": 351.39,
+  "end": 351.65
+ },
+ {
+  "word": "sent",
+  "start": 351.65,
+  "end": 351.85
+ },
+ {
+  "word": "to",
+  "start": 351.85,
+  "end": 351.91
+ },
+ {
+  "word": "finish",
+  "start": 351.91,
+  "end": 352.21
+ },
+ {
+  "word": "the",
+  "start": 352.21,
+  "end": 352.29
+ },
+ {
+  "word": "war",
+  "start": 352.29,
+  "end": 352.59
+ },
+ {
+  "word": "was",
+  "start": 352.59,
+  "end": 352.79
+ },
+ {
+  "word": "Marcus",
+  "start": 352.79,
+  "end": 353.23
+ },
+ {
+  "word": "Licinius",
+  "start": 353.23,
+  "end": 354.01
+ },
+ {
+  "word": "Crassus",
+  "start": 354.01,
+  "end": 354.74
+ },
+ {
+  "word": "the",
+  "start": 355.02,
+  "end": 355.1
+ },
+ {
+  "word": "richest",
+  "start": 355.1,
+  "end": 355.46
+ },
+ {
+  "word": "man",
+  "start": 355.46,
+  "end": 355.67
+ },
+ {
+  "word": "in",
+  "start": 355.67,
+  "end": 355.77
+ },
+ {
+  "word": "Rome",
+  "start": 355.77,
+  "end": 356.11
+ },
+ {
+  "word": "a",
+  "start": 356.45,
+  "end": 356.49
+ },
+ {
+  "word": "man",
+  "start": 356.49,
+  "end": 356.77
+ },
+ {
+  "word": "who",
+  "start": 356.77,
+  "end": 356.89
+ },
+ {
+  "word": "had",
+  "start": 356.89,
+  "end": 357.0
+ },
+ {
+  "word": "made",
+  "start": 357.0,
+  "end": 357.2
+ },
+ {
+  "word": "his",
+  "start": 357.2,
+  "end": 357.36
+ },
+ {
+  "word": "fortune",
+  "start": 357.36,
+  "end": 357.7
+ },
+ {
+  "word": "in",
+  "start": 357.7,
+  "end": 357.8
+ },
+ {
+  "word": "property",
+  "start": 357.8,
+  "end": 358.36
+ },
+ {
+  "word": "and",
+  "start": 358.36,
+  "end": 358.5
+ },
+ {
+  "word": "in",
+  "start": 358.5,
+  "end": 358.57
+ },
+ {
+  "word": "the",
+  "start": 358.57,
+  "end": 358.64
+ },
+ {
+  "word": "proscriptions",
+  "start": 358.64,
+  "end": 359.75
+ },
+ {
+  "word": "of",
+  "start": 359.75,
+  "end": 359.83
+ },
+ {
+  "word": "Sulla",
+  "start": 359.83,
+  "end": 360.43
+ },
+ {
+  "word": "and",
+  "start": 360.83,
+  "end": 360.96
+ },
+ {
+  "word": "who",
+  "start": 360.96,
+  "end": 361.08
+ },
+ {
+  "word": "volunteered",
+  "start": 361.08,
+  "end": 361.7
+ },
+ {
+  "word": "for",
+  "start": 361.7,
+  "end": 361.83
+ },
+ {
+  "word": "a",
+  "start": 361.83,
+  "end": 361.86
+ },
+ {
+  "word": "command",
+  "start": 361.86,
+  "end": 362.29
+ },
+ {
+  "word": "no",
+  "start": 362.29,
+  "end": 362.46
+ },
+ {
+  "word": "one",
+  "start": 362.46,
+  "end": 362.61
+ },
+ {
+  "word": "else",
+  "start": 362.61,
+  "end": 362.81
+ },
+ {
+  "word": "wanted",
+  "start": 362.81,
+  "end": 363.3
+ },
+ {
+  "word": "because",
+  "start": 363.64,
+  "end": 363.87
+ },
+ {
+  "word": "he",
+  "start": 363.87,
+  "end": 363.96
+ },
+ {
+  "word": "saw",
+  "start": 363.96,
+  "end": 364.19
+ },
+ {
+  "word": "that",
+  "start": 364.19,
+  "end": 364.35
+ },
+ {
+  "word": "the",
+  "start": 364.35,
+  "end": 364.42
+ },
+ {
+  "word": "slave",
+  "start": 364.42,
+  "end": 364.83
+ },
+ {
+  "word": "war",
+  "start": 364.83,
+  "end": 365.09
+ },
+ {
+  "word": "was",
+  "start": 365.09,
+  "end": 365.28
+ },
+ {
+  "word": "his",
+  "start": 365.28,
+  "end": 365.42
+ },
+ {
+  "word": "chance",
+  "start": 365.42,
+  "end": 365.77
+ },
+ {
+  "word": "to",
+  "start": 365.77,
+  "end": 365.87
+ },
+ {
+  "word": "win",
+  "start": 365.87,
+  "end": 366.07
+ },
+ {
+  "word": "the",
+  "start": 366.07,
+  "end": 366.14
+ },
+ {
+  "word": "military",
+  "start": 366.14,
+  "end": 366.65
+ },
+ {
+  "word": "glory",
+  "start": 366.65,
+  "end": 367.11
+ },
+ {
+  "word": "he",
+  "start": 367.11,
+  "end": 367.24
+ },
+ {
+  "word": "had",
+  "start": 367.24,
+  "end": 367.35
+ },
+ {
+  "word": "always",
+  "start": 367.35,
+  "end": 367.78
+ },
+ {
+  "word": "been",
+  "start": 367.78,
+  "end": 367.95
+ },
+ {
+  "word": "denied",
+  "start": 367.95,
+  "end": 368.43
+ },
+ {
+  "word": "Crassus",
+  "start": 368.77,
+  "end": 369.35
+ },
+ {
+  "word": "took",
+  "start": 369.35,
+  "end": 369.53
+ },
+ {
+  "word": "command",
+  "start": 369.53,
+  "end": 369.95
+ },
+ {
+  "word": "in",
+  "start": 369.95,
+  "end": 370.07
+ },
+ {
+  "word": "seventy-one",
+  "start": 370.07,
+  "end": 370.72
+ },
+ {
+  "word": "BC",
+  "start": 370.72,
+  "end": 371.15
+ },
+ {
+  "word": "with",
+  "start": 371.15,
+  "end": 371.37
+ },
+ {
+  "word": "eight",
+  "start": 371.37,
+  "end": 371.54
+ },
+ {
+  "word": "legions",
+  "start": 371.54,
+  "end": 372.13
+ },
+ {
+  "word": "and",
+  "start": 372.46,
+  "end": 372.58
+ },
+ {
+  "word": "his",
+  "start": 372.58,
+  "end": 372.74
+ },
+ {
+  "word": "first",
+  "start": 372.74,
+  "end": 373.04
+ },
+ {
+  "word": "act",
+  "start": 373.04,
+  "end": 373.27
+ },
+ {
+  "word": "was",
+  "start": 373.27,
+  "end": 373.4
+ },
+ {
+  "word": "to",
+  "start": 373.4,
+  "end": 373.5
+ },
+ {
+  "word": "show",
+  "start": 373.5,
+  "end": 373.77
+ },
+ {
+  "word": "his",
+  "start": 373.77,
+  "end": 373.94
+ },
+ {
+  "word": "own",
+  "start": 373.94,
+  "end": 374.15
+ },
+ {
+  "word": "men",
+  "start": 374.15,
+  "end": 374.37
+ },
+ {
+  "word": "what",
+  "start": 374.37,
+  "end": 374.56
+ },
+ {
+  "word": "disobedience",
+  "start": 374.56,
+  "end": 375.26
+ },
+ {
+  "word": "would",
+  "start": 375.26,
+  "end": 375.42
+ },
+ {
+  "word": "cost",
+  "start": 375.42,
+  "end": 375.91
+ },
+ {
+  "word": "for",
+  "start": 376.39,
+  "end": 376.48
+ },
+ {
+  "word": "when",
+  "start": 376.48,
+  "end": 376.6
+ },
+ {
+  "word": "his",
+  "start": 376.6,
+  "end": 376.73
+ },
+ {
+  "word": "lieutenant",
+  "start": 376.73,
+  "end": 377.13
+ },
+ {
+  "word": "Mummius",
+  "start": 377.13,
+  "end": 377.63
+ },
+ {
+  "word": "fought",
+  "start": 377.63,
+  "end": 377.82
+ },
+ {
+  "word": "against",
+  "start": 377.82,
+  "end": 378.16
+ },
+ {
+  "word": "orders",
+  "start": 378.16,
+  "end": 378.55
+ },
+ {
+  "word": "and",
+  "start": 378.55,
+  "end": 378.64
+ },
+ {
+  "word": "was",
+  "start": 378.64,
+  "end": 378.78
+ },
+ {
+  "word": "defeated",
+  "start": 378.78,
+  "end": 379.33
+ },
+ {
+  "word": "Crassus",
+  "start": 379.7,
+  "end": 380.32
+ },
+ {
+  "word": "revived",
+  "start": 380.32,
+  "end": 380.75
+ },
+ {
+  "word": "the",
+  "start": 380.75,
+  "end": 380.88
+ },
+ {
+  "word": "ancient",
+  "start": 380.88,
+  "end": 381.16
+ },
+ {
+  "word": "punishment",
+  "start": 381.16,
+  "end": 381.64
+ },
+ {
+  "word": "of",
+  "start": 381.64,
+  "end": 381.72
+ },
+ {
+  "word": "decimation",
+  "start": 381.72,
+  "end": 382.45
+ },
+ {
+  "word": "choosing",
+  "start": 382.85,
+  "end": 383.19
+ },
+ {
+  "word": "five",
+  "start": 383.19,
+  "end": 383.52
+ },
+ {
+  "word": "hundred",
+  "start": 383.52,
+  "end": 383.75
+ },
+ {
+  "word": "of",
+  "start": 383.75,
+  "end": 383.81
+ },
+ {
+  "word": "the",
+  "start": 383.81,
+  "end": 383.88
+ },
+ {
+  "word": "worst",
+  "start": 383.88,
+  "end": 384.2
+ },
+ {
+  "word": "cowards",
+  "start": 384.2,
+  "end": 384.63
+ },
+ {
+  "word": "by",
+  "start": 384.63,
+  "end": 384.79
+ },
+ {
+  "word": "lot",
+  "start": 384.79,
+  "end": 385.12
+ },
+ {
+  "word": "and",
+  "start": 385.28,
+  "end": 385.41
+ },
+ {
+  "word": "executing",
+  "start": 385.41,
+  "end": 386.02
+ },
+ {
+  "word": "one",
+  "start": 386.02,
+  "end": 386.21
+ },
+ {
+  "word": "man",
+  "start": 386.21,
+  "end": 386.48
+ },
+ {
+  "word": "in",
+  "start": 386.48,
+  "end": 386.59
+ },
+ {
+  "word": "every",
+  "start": 386.59,
+  "end": 386.89
+ },
+ {
+  "word": "ten",
+  "start": 386.89,
+  "end": 387.25
+ },
+ {
+  "word": "Modern",
+  "start": 387.62,
+  "end": 387.93
+ },
+ {
+  "word": "historians",
+  "start": 387.93,
+  "end": 388.58
+ },
+ {
+  "word": "doubt",
+  "start": 388.58,
+  "end": 388.83
+ },
+ {
+  "word": "whether",
+  "start": 388.83,
+  "end": 389.05
+ },
+ {
+  "word": "the",
+  "start": 389.05,
+  "end": 389.15
+ },
+ {
+  "word": "decimation",
+  "start": 389.15,
+  "end": 389.79
+ },
+ {
+  "word": "really",
+  "start": 389.79,
+  "end": 390.11
+ },
+ {
+  "word": "happened",
+  "start": 390.11,
+  "end": 390.54
+ },
+ {
+  "word": "as",
+  "start": 390.54,
+  "end": 390.73
+ },
+ {
+  "word": "Plutarch",
+  "start": 390.73,
+  "end": 391.33
+ },
+ {
+  "word": "tells",
+  "start": 391.33,
+  "end": 391.64
+ },
+ {
+  "word": "it",
+  "start": 391.64,
+  "end": 391.77
+ },
+ {
+  "word": "for",
+  "start": 392.14,
+  "end": 392.28
+ },
+ {
+  "word": "it",
+  "start": 392.28,
+  "end": 392.34
+ },
+ {
+  "word": "reads",
+  "start": 392.34,
+  "end": 392.66
+ },
+ {
+  "word": "like",
+  "start": 392.66,
+  "end": 392.82
+ },
+ {
+  "word": "a",
+  "start": 392.82,
+  "end": 392.87
+ },
+ {
+  "word": "moral",
+  "start": 392.87,
+  "end": 393.26
+ },
+ {
+  "word": "tale",
+  "start": 393.26,
+  "end": 393.6
+ },
+ {
+  "word": "about",
+  "start": 393.6,
+  "end": 393.84
+ },
+ {
+  "word": "discipline",
+  "start": 393.84,
+  "end": 394.39
+ },
+ {
+  "word": "and",
+  "start": 394.74,
+  "end": 394.85
+ },
+ {
+  "word": "it",
+  "start": 394.85,
+  "end": 394.92
+ },
+ {
+  "word": "may",
+  "start": 394.92,
+  "end": 395.12
+ },
+ {
+  "word": "have",
+  "start": 395.12,
+  "end": 395.21
+ },
+ {
+  "word": "been",
+  "start": 395.21,
+  "end": 395.35
+ },
+ {
+  "word": "invented",
+  "start": 395.35,
+  "end": 395.81
+ },
+ {
+  "word": "to",
+  "start": 395.81,
+  "end": 395.9
+ },
+ {
+  "word": "make",
+  "start": 395.9,
+  "end": 396.09
+ },
+ {
+  "word": "Crassus",
+  "start": 396.09,
+  "end": 396.72
+ },
+ {
+  "word": "look",
+  "start": 396.72,
+  "end": 396.89
+ },
+ {
+  "word": "stern",
+  "start": 396.89,
+  "end": 397.36
+ },
+ {
+  "word": "but",
+  "start": 397.76,
+  "end": 397.88
+ },
+ {
+  "word": "the",
+  "start": 397.88,
+  "end": 398.04
+ },
+ {
+  "word": "ancient",
+  "start": 398.04,
+  "end": 398.34
+ },
+ {
+  "word": "writers",
+  "start": 398.34,
+  "end": 398.76
+ },
+ {
+  "word": "agree",
+  "start": 398.76,
+  "end": 399.05
+ },
+ {
+  "word": "that",
+  "start": 399.05,
+  "end": 399.18
+ },
+ {
+  "word": "Crassus",
+  "start": 399.18,
+  "end": 399.86
+ },
+ {
+  "word": "did",
+  "start": 399.86,
+  "end": 400.0
+ },
+ {
+  "word": "what",
+  "start": 400.0,
+  "end": 400.18
+ },
+ {
+  "word": "no",
+  "start": 400.18,
+  "end": 400.41
+ },
+ {
+  "word": "Roman",
+  "start": 400.41,
+  "end": 400.81
+ },
+ {
+  "word": "commander",
+  "start": 400.81,
+  "end": 401.23
+ },
+ {
+  "word": "before",
+  "start": 401.23,
+  "end": 401.56
+ },
+ {
+  "word": "him",
+  "start": 401.56,
+  "end": 401.69
+ },
+ {
+  "word": "had",
+  "start": 401.69,
+  "end": 401.81
+ },
+ {
+  "word": "done",
+  "start": 401.81,
+  "end": 402.11
+ },
+ {
+  "word": "for",
+  "start": 402.55,
+  "end": 402.65
+ },
+ {
+  "word": "he",
+  "start": 402.65,
+  "end": 402.75
+ },
+ {
+  "word": "made",
+  "start": 402.75,
+  "end": 402.99
+ },
+ {
+  "word": "his",
+  "start": 402.99,
+  "end": 403.15
+ },
+ {
+  "word": "legions",
+  "start": 403.15,
+  "end": 403.59
+ },
+ {
+  "word": "afraid",
+  "start": 403.59,
+  "end": 403.95
+ },
+ {
+  "word": "of",
+  "start": 403.95,
+  "end": 404.04
+ },
+ {
+  "word": "him",
+  "start": 404.04,
+  "end": 404.25
+ },
+ {
+  "word": "before",
+  "start": 404.25,
+  "end": 404.53
+ },
+ {
+  "word": "he",
+  "start": 404.53,
+  "end": 404.62
+ },
+ {
+  "word": "made",
+  "start": 404.62,
+  "end": 404.82
+ },
+ {
+  "word": "them",
+  "start": 404.82,
+  "end": 404.94
+ },
+ {
+  "word": "fight",
+  "start": 404.94,
+  "end": 405.22
+ },
+ {
+  "word": "the",
+  "start": 405.22,
+  "end": 405.29
+ },
+ {
+  "word": "slaves",
+  "start": 405.29,
+  "end": 405.86
+ },
+ {
+  "word": "Spartacus",
+  "start": 406.23,
+  "end": 406.84
+ },
+ {
+  "word": "meanwhile",
+  "start": 407.01,
+  "end": 407.56
+ },
+ {
+  "word": "had",
+  "start": 407.74,
+  "end": 407.9
+ },
+ {
+  "word": "marched",
+  "start": 407.9,
+  "end": 408.25
+ },
+ {
+  "word": "south",
+  "start": 408.25,
+  "end": 408.53
+ },
+ {
+  "word": "to",
+  "start": 408.53,
+  "end": 408.64
+ },
+ {
+  "word": "the",
+  "start": 408.64,
+  "end": 408.73
+ },
+ {
+  "word": "sea",
+  "start": 408.73,
+  "end": 409.04
+ },
+ {
+  "word": "at",
+  "start": 409.04,
+  "end": 409.14
+ },
+ {
+  "word": "Rhegium",
+  "start": 409.14,
+  "end": 409.85
+ },
+ {
+  "word": "at",
+  "start": 410.07,
+  "end": 410.16
+ },
+ {
+  "word": "the",
+  "start": 410.16,
+  "end": 410.23
+ },
+ {
+  "word": "very",
+  "start": 410.23,
+  "end": 410.5
+ },
+ {
+  "word": "toe",
+  "start": 410.5,
+  "end": 410.77
+ },
+ {
+  "word": "of",
+  "start": 410.77,
+  "end": 410.87
+ },
+ {
+  "word": "Italy",
+  "start": 410.87,
+  "end": 411.23
+ },
+ {
+  "word": "where",
+  "start": 411.58,
+  "end": 411.68
+ },
+ {
+  "word": "he",
+  "start": 411.68,
+  "end": 411.76
+ },
+ {
+  "word": "made",
+  "start": 411.76,
+  "end": 411.93
+ },
+ {
+  "word": "a",
+  "start": 411.93,
+  "end": 411.96
+ },
+ {
+  "word": "bargain",
+  "start": 411.96,
+  "end": 412.39
+ },
+ {
+  "word": "with",
+  "start": 412.39,
+  "end": 412.54
+ },
+ {
+  "word": "Cilician",
+  "start": 412.54,
+  "end": 413.33
+ },
+ {
+  "word": "pirates",
+  "start": 413.33,
+  "end": 413.77
+ },
+ {
+  "word": "to",
+  "start": 413.77,
+  "end": 413.87
+ },
+ {
+  "word": "carry",
+  "start": 413.87,
+  "end": 414.12
+ },
+ {
+  "word": "two",
+  "start": 414.12,
+  "end": 414.36
+ },
+ {
+  "word": "thousand",
+  "start": 414.36,
+  "end": 414.77
+ },
+ {
+  "word": "of",
+  "start": 414.77,
+  "end": 414.84
+ },
+ {
+  "word": "his",
+  "start": 414.84,
+  "end": 415.0
+ },
+ {
+  "word": "men",
+  "start": 415.0,
+  "end": 415.25
+ },
+ {
+  "word": "across",
+  "start": 415.25,
+  "end": 415.54
+ },
+ {
+  "word": "the",
+  "start": 415.54,
+  "end": 415.63
+ },
+ {
+  "word": "straits",
+  "start": 415.63,
+  "end": 415.99
+ },
+ {
+  "word": "to",
+  "start": 415.99,
+  "end": 416.1
+ },
+ {
+  "word": "Sicily",
+  "start": 416.1,
+  "end": 416.59
+ },
+ {
+  "word": "where",
+  "start": 417.05,
+  "end": 417.17
+ },
+ {
+  "word": "a",
+  "start": 417.17,
+  "end": 417.2
+ },
+ {
+  "word": "slave",
+  "start": 417.2,
+  "end": 417.6
+ },
+ {
+  "word": "war",
+  "start": 417.6,
+  "end": 417.84
+ },
+ {
+  "word": "had",
+  "start": 417.84,
+  "end": 417.96
+ },
+ {
+  "word": "burned",
+  "start": 417.96,
+  "end": 418.35
+ },
+ {
+  "word": "only",
+  "start": 418.35,
+  "end": 418.72
+ },
+ {
+  "word": "a",
+  "start": 418.72,
+  "end": 418.76
+ },
+ {
+  "word": "few",
+  "start": 418.76,
+  "end": 418.99
+ },
+ {
+  "word": "years",
+  "start": 418.99,
+  "end": 419.24
+ },
+ {
+  "word": "before",
+  "start": 419.24,
+  "end": 419.77
+ },
+ {
+  "word": "and",
+  "start": 420.07,
+  "end": 420.18
+ },
+ {
+  "word": "where",
+  "start": 420.18,
+  "end": 420.3
+ },
+ {
+  "word": "he",
+  "start": 420.3,
+  "end": 420.39
+ },
+ {
+  "word": "hoped",
+  "start": 420.39,
+  "end": 420.67
+ },
+ {
+  "word": "to",
+  "start": 420.67,
+  "end": 420.77
+ },
+ {
+  "word": "kindle",
+  "start": 420.77,
+  "end": 421.18
+ },
+ {
+  "word": "the",
+  "start": 421.18,
+  "end": 421.25
+ },
+ {
+  "word": "rebellion",
+  "start": 421.25,
+  "end": 421.77
+ },
+ {
+  "word": "again",
+  "start": 421.77,
+  "end": 422.14
+ },
+ {
+  "word": "The",
+  "start": 422.51,
+  "end": 422.59
+ },
+ {
+  "word": "pirates",
+  "start": 422.59,
+  "end": 423.03
+ },
+ {
+  "word": "took",
+  "start": 423.03,
+  "end": 423.21
+ },
+ {
+  "word": "his",
+  "start": 423.21,
+  "end": 423.35
+ },
+ {
+  "word": "money",
+  "start": 423.35,
+  "end": 423.7
+ },
+ {
+  "word": "and",
+  "start": 423.7,
+  "end": 423.81
+ },
+ {
+  "word": "sailed",
+  "start": 423.81,
+  "end": 424.14
+ },
+ {
+  "word": "away",
+  "start": 424.14,
+  "end": 424.38
+ },
+ {
+  "word": "without",
+  "start": 424.38,
+  "end": 424.79
+ },
+ {
+  "word": "him",
+  "start": 424.79,
+  "end": 424.99
+ },
+ {
+  "word": "and",
+  "start": 425.27,
+  "end": 425.39
+ },
+ {
+  "word": "Spartacus",
+  "start": 425.39,
+  "end": 426.14
+ },
+ {
+  "word": "stranded",
+  "start": 426.3,
+  "end": 426.71
+ },
+ {
+  "word": "on",
+  "start": 426.71,
+  "end": 426.83
+ },
+ {
+  "word": "the",
+  "start": 426.83,
+  "end": 426.91
+ },
+ {
+  "word": "toe",
+  "start": 426.91,
+  "end": 427.18
+ },
+ {
+  "word": "of",
+  "start": 427.18,
+  "end": 427.27
+ },
+ {
+  "word": "Italy",
+  "start": 427.27,
+  "end": 427.56
+ },
+ {
+  "word": "with",
+  "start": 427.56,
+  "end": 427.73
+ },
+ {
+  "word": "the",
+  "start": 427.73,
+  "end": 427.8
+ },
+ {
+  "word": "sea",
+  "start": 427.8,
+  "end": 428.05
+ },
+ {
+  "word": "in",
+  "start": 428.05,
+  "end": 428.15
+ },
+ {
+  "word": "front",
+  "start": 428.15,
+  "end": 428.41
+ },
+ {
+  "word": "of",
+  "start": 428.41,
+  "end": 428.49
+ },
+ {
+  "word": "him",
+  "start": 428.49,
+  "end": 428.68
+ },
+ {
+  "word": "and",
+  "start": 428.68,
+  "end": 428.81
+ },
+ {
+  "word": "Crassus",
+  "start": 428.81,
+  "end": 429.38
+ },
+ {
+  "word": "behind",
+  "start": 429.38,
+  "end": 429.82
+ },
+ {
+  "word": "him",
+  "start": 429.82,
+  "end": 429.99
+ },
+ {
+  "word": "tried",
+  "start": 430.33,
+  "end": 430.55
+ },
+ {
+  "word": "to",
+  "start": 430.55,
+  "end": 430.62
+ },
+ {
+  "word": "cross",
+  "start": 430.62,
+  "end": 430.94
+ },
+ {
+  "word": "on",
+  "start": 430.94,
+  "end": 431.08
+ },
+ {
+  "word": "rafts",
+  "start": 431.08,
+  "end": 431.57
+ },
+ {
+  "word": "and",
+  "start": 431.57,
+  "end": 431.73
+ },
+ {
+  "word": "wicker",
+  "start": 431.73,
+  "end": 431.97
+ },
+ {
+  "word": "boats",
+  "start": 431.97,
+  "end": 432.28
+ },
+ {
+  "word": "of",
+  "start": 432.28,
+  "end": 432.35
+ },
+ {
+  "word": "his",
+  "start": 432.35,
+  "end": 432.51
+ },
+ {
+  "word": "own",
+  "start": 432.51,
+  "end": 432.7
+ },
+ {
+  "word": "making",
+  "start": 432.7,
+  "end": 433.17
+ },
+ {
+  "word": "and",
+  "start": 433.36,
+  "end": 433.49
+ },
+ {
+  "word": "failed",
+  "start": 433.49,
+  "end": 433.99
+ },
+ {
+  "word": "and",
+  "start": 434.22,
+  "end": 434.34
+ },
+ {
+  "word": "the",
+  "start": 434.34,
+  "end": 434.4
+ },
+ {
+  "word": "trap",
+  "start": 434.4,
+  "end": 434.74
+ },
+ {
+  "word": "began",
+  "start": 434.74,
+  "end": 435.06
+ },
+ {
+  "word": "to",
+  "start": 435.06,
+  "end": 435.16
+ },
+ {
+  "word": "close",
+  "start": 435.16,
+  "end": 435.71
+ },
+ {
+  "word": "Crassus",
+  "start": 436.08,
+  "end": 436.61
+ },
+ {
+  "word": "saw",
+  "start": 436.61,
+  "end": 436.74
+ },
+ {
+  "word": "the",
+  "start": 436.74,
+  "end": 436.83
+ },
+ {
+  "word": "shape",
+  "start": 436.83,
+  "end": 437.1
+ },
+ {
+  "word": "of",
+  "start": 437.1,
+  "end": 437.19
+ },
+ {
+  "word": "the",
+  "start": 437.19,
+  "end": 437.26
+ },
+ {
+  "word": "land",
+  "start": 437.26,
+  "end": 437.63
+ },
+ {
+  "word": "and",
+  "start": 437.63,
+  "end": 437.76
+ },
+ {
+  "word": "used",
+  "start": 437.76,
+  "end": 438.03
+ },
+ {
+  "word": "it",
+  "start": 438.03,
+  "end": 438.17
+ },
+ {
+  "word": "for",
+  "start": 438.41,
+  "end": 438.53
+ },
+ {
+  "word": "he",
+  "start": 438.53,
+  "end": 438.63
+ },
+ {
+  "word": "built",
+  "start": 438.63,
+  "end": 438.85
+ },
+ {
+  "word": "a",
+  "start": 438.85,
+  "end": 438.89
+ },
+ {
+  "word": "wall",
+  "start": 438.89,
+  "end": 439.3
+ },
+ {
+  "word": "across",
+  "start": 439.3,
+  "end": 439.63
+ },
+ {
+  "word": "the",
+  "start": 439.63,
+  "end": 439.72
+ },
+ {
+  "word": "narrow",
+  "start": 439.72,
+  "end": 440.08
+ },
+ {
+  "word": "neck",
+  "start": 440.08,
+  "end": 440.32
+ },
+ {
+  "word": "of",
+  "start": 440.32,
+  "end": 440.41
+ },
+ {
+  "word": "the",
+  "start": 440.41,
+  "end": 440.48
+ },
+ {
+  "word": "Rhegium",
+  "start": 440.48,
+  "end": 441.19
+ },
+ {
+  "word": "peninsula",
+  "start": 441.19,
+  "end": 441.82
+ },
+ {
+  "word": "a",
+  "start": 442.21,
+  "end": 442.26
+ },
+ {
+  "word": "ditch",
+  "start": 442.26,
+  "end": 442.56
+ },
+ {
+  "word": "three",
+  "start": 442.56,
+  "end": 442.77
+ },
+ {
+  "word": "hundred",
+  "start": 442.77,
+  "end": 443.03
+ },
+ {
+  "word": "furlongs",
+  "start": 443.03,
+  "end": 443.63
+ },
+ {
+  "word": "long",
+  "start": 443.63,
+  "end": 444.04
+ },
+ {
+  "word": "fifteen",
+  "start": 444.31,
+  "end": 444.61
+ },
+ {
+  "word": "feet",
+  "start": 444.61,
+  "end": 444.84
+ },
+ {
+  "word": "wide",
+  "start": 444.84,
+  "end": 445.21
+ },
+ {
+  "word": "and",
+  "start": 445.21,
+  "end": 445.33
+ },
+ {
+  "word": "fifteen",
+  "start": 445.33,
+  "end": 445.66
+ },
+ {
+  "word": "feet",
+  "start": 445.66,
+  "end": 445.91
+ },
+ {
+  "word": "deep",
+  "start": 445.91,
+  "end": 446.16
+ },
+ {
+  "word": "with",
+  "start": 446.36,
+  "end": 446.47
+ },
+ {
+  "word": "a",
+  "start": 446.47,
+  "end": 446.52
+ },
+ {
+  "word": "high",
+  "start": 446.52,
+  "end": 446.79
+ },
+ {
+  "word": "wall",
+  "start": 446.79,
+  "end": 447.05
+ },
+ {
+  "word": "above",
+  "start": 447.05,
+  "end": 447.3
+ },
+ {
+  "word": "it",
+  "start": 447.3,
+  "end": 447.43
+ },
+ {
+  "word": "running",
+  "start": 447.76,
+  "end": 448.08
+ },
+ {
+  "word": "from",
+  "start": 448.08,
+  "end": 448.26
+ },
+ {
+  "word": "sea",
+  "start": 448.26,
+  "end": 448.5
+ },
+ {
+  "word": "to",
+  "start": 448.5,
+  "end": 448.6
+ },
+ {
+  "word": "sea",
+  "start": 448.6,
+  "end": 448.97
+ },
+ {
+  "word": "and",
+  "start": 449.14,
+  "end": 449.26
+ },
+ {
+  "word": "he",
+  "start": 449.26,
+  "end": 449.34
+ },
+ {
+  "word": "shut",
+  "start": 449.34,
+  "end": 449.6
+ },
+ {
+  "word": "Spartacus",
+  "start": 449.6,
+  "end": 450.25
+ },
+ {
+  "word": "inside",
+  "start": 450.25,
+  "end": 450.7
+ },
+ {
+  "word": "it",
+  "start": 450.7,
+  "end": 450.85
+ },
+ {
+  "word": "as",
+  "start": 450.85,
+  "end": 450.96
+ },
+ {
+  "word": "if",
+  "start": 450.96,
+  "end": 451.04
+ },
+ {
+  "word": "the",
+  "start": 451.04,
+  "end": 451.12
+ },
+ {
+  "word": "whole",
+  "start": 451.12,
+  "end": 451.38
+ },
+ {
+  "word": "peninsula",
+  "start": 451.38,
+  "end": 451.95
+ },
+ {
+  "word": "were",
+  "start": 451.95,
+  "end": 452.1
+ },
+ {
+  "word": "a",
+  "start": 452.1,
+  "end": 452.13
+ },
+ {
+  "word": "cage",
+  "start": 452.13,
+  "end": 452.64
+ },
+ {
+  "word": "At",
+  "start": 452.99,
+  "end": 453.11
+ },
+ {
+  "word": "first",
+  "start": 453.11,
+  "end": 453.41
+ },
+ {
+  "word": "Spartacus",
+  "start": 453.41,
+  "end": 453.96
+ },
+ {
+  "word": "despised",
+  "start": 453.96,
+  "end": 454.49
+ },
+ {
+  "word": "the",
+  "start": 454.49,
+  "end": 454.55
+ },
+ {
+  "word": "wall",
+  "start": 454.55,
+  "end": 454.94
+ },
+ {
+  "word": "but",
+  "start": 455.2,
+  "end": 455.32
+ },
+ {
+  "word": "when",
+  "start": 455.32,
+  "end": 455.43
+ },
+ {
+  "word": "the",
+  "start": 455.43,
+  "end": 455.5
+ },
+ {
+  "word": "food",
+  "start": 455.5,
+  "end": 455.79
+ },
+ {
+  "word": "ran",
+  "start": 455.79,
+  "end": 456.02
+ },
+ {
+  "word": "out",
+  "start": 456.02,
+  "end": 456.25
+ },
+ {
+  "word": "and",
+  "start": 456.25,
+  "end": 456.34
+ },
+ {
+  "word": "there",
+  "start": 456.34,
+  "end": 456.43
+ },
+ {
+  "word": "was",
+  "start": 456.43,
+  "end": 456.56
+ },
+ {
+  "word": "nothing",
+  "start": 456.56,
+  "end": 456.86
+ },
+ {
+  "word": "left",
+  "start": 456.86,
+  "end": 457.1
+ },
+ {
+  "word": "to",
+  "start": 457.1,
+  "end": 457.21
+ },
+ {
+  "word": "forage",
+  "start": 457.21,
+  "end": 457.65
+ },
+ {
+  "word": "in",
+  "start": 457.65,
+  "end": 457.73
+ },
+ {
+  "word": "the",
+  "start": 457.73,
+  "end": 457.81
+ },
+ {
+  "word": "peninsula",
+  "start": 457.81,
+  "end": 458.47
+ },
+ {
+  "word": "he",
+  "start": 458.79,
+  "end": 458.9
+ },
+ {
+  "word": "waited",
+  "start": 458.9,
+  "end": 459.25
+ },
+ {
+  "word": "for",
+  "start": 459.25,
+  "end": 459.43
+ },
+ {
+  "word": "a",
+  "start": 459.43,
+  "end": 459.46
+ },
+ {
+  "word": "snowy",
+  "start": 459.46,
+  "end": 459.89
+ },
+ {
+  "word": "winter",
+  "start": 459.89,
+  "end": 460.2
+ },
+ {
+  "word": "night",
+  "start": 460.2,
+  "end": 460.52
+ },
+ {
+  "word": "filled",
+  "start": 460.85,
+  "end": 461.14
+ },
+ {
+  "word": "part",
+  "start": 461.14,
+  "end": 461.36
+ },
+ {
+  "word": "of",
+  "start": 461.36,
+  "end": 461.42
+ },
+ {
+  "word": "the",
+  "start": 461.42,
+  "end": 461.51
+ },
+ {
+  "word": "ditch",
+  "start": 461.51,
+  "end": 461.77
+ },
+ {
+  "word": "with",
+  "start": 461.77,
+  "end": 462.01
+ },
+ {
+  "word": "earth",
+  "start": 462.01,
+  "end": 462.24
+ },
+ {
+  "word": "and",
+  "start": 462.24,
+  "end": 462.36
+ },
+ {
+  "word": "branches",
+  "start": 462.36,
+  "end": 462.91
+ },
+ {
+  "word": "and",
+  "start": 463.08,
+  "end": 463.22
+ },
+ {
+  "word": "got",
+  "start": 463.22,
+  "end": 463.41
+ },
+ {
+  "word": "a",
+  "start": 463.41,
+  "end": 463.45
+ },
+ {
+  "word": "third",
+  "start": 463.45,
+  "end": 463.75
+ },
+ {
+  "word": "of",
+  "start": 463.75,
+  "end": 463.81
+ },
+ {
+  "word": "his",
+  "start": 463.81,
+  "end": 463.97
+ },
+ {
+  "word": "army",
+  "start": 463.97,
+  "end": 464.25
+ },
+ {
+  "word": "across",
+  "start": 464.25,
+  "end": 464.69
+ },
+ {
+  "word": "and",
+  "start": 464.86,
+  "end": 464.99
+ },
+ {
+  "word": "broke",
+  "start": 464.99,
+  "end": 465.25
+ },
+ {
+  "word": "out",
+  "start": 465.25,
+  "end": 465.35
+ },
+ {
+  "word": "of",
+  "start": 465.35,
+  "end": 465.41
+ },
+ {
+  "word": "the",
+  "start": 465.41,
+  "end": 465.48
+ },
+ {
+  "word": "cage",
+  "start": 465.48,
+  "end": 465.93
+ },
+ {
+  "word": "and",
+  "start": 466.16,
+  "end": 466.35
+ },
+ {
+  "word": "Rome",
+  "start": 466.35,
+  "end": 466.62
+ },
+ {
+  "word": "was",
+  "start": 466.62,
+  "end": 466.8
+ },
+ {
+  "word": "terrified",
+  "start": 466.8,
+  "end": 467.38
+ },
+ {
+  "word": "all",
+  "start": 467.38,
+  "end": 467.66
+ },
+ {
+  "word": "over",
+  "start": 467.66,
+  "end": 467.87
+ },
+ {
+  "word": "again",
+  "start": 467.87,
+  "end": 468.2
+ },
+ {
+  "word": "But",
+  "start": 468.55,
+  "end": 468.66
+ },
+ {
+  "word": "the",
+  "start": 468.66,
+  "end": 468.81
+ },
+ {
+  "word": "army",
+  "start": 468.81,
+  "end": 469.09
+ },
+ {
+  "word": "was",
+  "start": 469.09,
+  "end": 469.26
+ },
+ {
+  "word": "breaking",
+  "start": 469.26,
+  "end": 469.59
+ },
+ {
+  "word": "apart",
+  "start": 469.59,
+  "end": 469.95
+ },
+ {
+  "word": "once",
+  "start": 469.95,
+  "end": 470.17
+ },
+ {
+  "word": "more",
+  "start": 470.17,
+  "end": 470.53
+ },
+ {
+  "word": "for",
+  "start": 470.77,
+  "end": 470.88
+ },
+ {
+  "word": "two",
+  "start": 470.88,
+  "end": 471.06
+ },
+ {
+  "word": "of",
+  "start": 471.06,
+  "end": 471.13
+ },
+ {
+  "word": "his",
+  "start": 471.13,
+  "end": 471.29
+ },
+ {
+  "word": "generals",
+  "start": 471.29,
+  "end": 471.73
+ },
+ {
+  "word": "Gannicus",
+  "start": 471.91,
+  "end": 472.56
+ },
+ {
+  "word": "and",
+  "start": 472.56,
+  "end": 472.66
+ },
+ {
+  "word": "Castus",
+  "start": 472.66,
+  "end": 473.22
+ },
+ {
+  "word": "split",
+  "start": 473.58,
+  "end": 473.84
+ },
+ {
+  "word": "off",
+  "start": 473.84,
+  "end": 474.0
+ },
+ {
+  "word": "with",
+  "start": 474.0,
+  "end": 474.11
+ },
+ {
+  "word": "their",
+  "start": 474.11,
+  "end": 474.24
+ },
+ {
+  "word": "men",
+  "start": 474.24,
+  "end": 474.52
+ },
+ {
+  "word": "and",
+  "start": 474.52,
+  "end": 474.64
+ },
+ {
+  "word": "camped",
+  "start": 474.64,
+  "end": 474.96
+ },
+ {
+  "word": "by",
+  "start": 474.96,
+  "end": 475.09
+ },
+ {
+  "word": "themselves",
+  "start": 475.09,
+  "end": 475.59
+ },
+ {
+  "word": "near",
+  "start": 475.59,
+  "end": 475.77
+ },
+ {
+  "word": "the",
+  "start": 475.77,
+  "end": 475.85
+ },
+ {
+  "word": "Lucanian",
+  "start": 475.85,
+  "end": 476.7
+ },
+ {
+  "word": "lake",
+  "start": 476.7,
+  "end": 476.98
+ },
+ {
+  "word": "and",
+  "start": 477.34,
+  "end": 477.46
+ },
+ {
+  "word": "Crassus",
+  "start": 477.46,
+  "end": 478.08
+ },
+ {
+  "word": "fell",
+  "start": 478.08,
+  "end": 478.29
+ },
+ {
+  "word": "on",
+  "start": 478.29,
+  "end": 478.42
+ },
+ {
+  "word": "them",
+  "start": 478.42,
+  "end": 478.58
+ },
+ {
+  "word": "there",
+  "start": 478.58,
+  "end": 478.85
+ },
+ {
+  "word": "and",
+  "start": 479.02,
+  "end": 479.13
+ },
+ {
+  "word": "Spartacus",
+  "start": 479.13,
+  "end": 479.79
+ },
+ {
+  "word": "had",
+  "start": 479.79,
+  "end": 479.96
+ },
+ {
+  "word": "to",
+  "start": 479.96,
+  "end": 480.04
+ },
+ {
+  "word": "rush",
+  "start": 480.04,
+  "end": 480.37
+ },
+ {
+  "word": "to",
+  "start": 480.37,
+  "end": 480.48
+ },
+ {
+  "word": "their",
+  "start": 480.48,
+  "end": 480.62
+ },
+ {
+  "word": "rescue",
+  "start": 480.62,
+  "end": 481.13
+ },
+ {
+  "word": "and",
+  "start": 481.49,
+  "end": 481.62
+ },
+ {
+  "word": "though",
+  "start": 481.62,
+  "end": 481.74
+ },
+ {
+  "word": "he",
+  "start": 481.74,
+  "end": 481.83
+ },
+ {
+  "word": "saved",
+  "start": 481.83,
+  "end": 482.18
+ },
+ {
+  "word": "them",
+  "start": 482.18,
+  "end": 482.33
+ },
+ {
+  "word": "that",
+  "start": 482.33,
+  "end": 482.52
+ },
+ {
+  "word": "day",
+  "start": 482.52,
+  "end": 482.75
+ },
+ {
+  "word": "the",
+  "start": 482.93,
+  "end": 483.03
+ },
+ {
+  "word": "discipline",
+  "start": 483.03,
+  "end": 483.51
+ },
+ {
+  "word": "of",
+  "start": 483.51,
+  "end": 483.59
+ },
+ {
+  "word": "the",
+  "start": 483.59,
+  "end": 483.72
+ },
+ {
+  "word": "army",
+  "start": 483.72,
+  "end": 483.99
+ },
+ {
+  "word": "was",
+  "start": 483.99,
+  "end": 484.18
+ },
+ {
+  "word": "gone",
+  "start": 484.18,
+  "end": 484.57
+ },
+ {
+  "word": "Crassus",
+  "start": 484.91,
+  "end": 485.51
+ },
+ {
+  "word": "afraid",
+  "start": 485.73,
+  "end": 486.09
+ },
+ {
+  "word": "that",
+  "start": 486.09,
+  "end": 486.21
+ },
+ {
+  "word": "Pompey",
+  "start": 486.21,
+  "end": 486.58
+ },
+ {
+  "word": "who",
+  "start": 486.76,
+  "end": 486.87
+ },
+ {
+  "word": "was",
+  "start": 486.87,
+  "end": 487.02
+ },
+ {
+  "word": "marching",
+  "start": 487.02,
+  "end": 487.42
+ },
+ {
+  "word": "home",
+  "start": 487.42,
+  "end": 487.69
+ },
+ {
+  "word": "from",
+  "start": 487.69,
+  "end": 487.85
+ },
+ {
+  "word": "Spain",
+  "start": 487.85,
+  "end": 488.23
+ },
+ {
+  "word": "with",
+  "start": 488.23,
+  "end": 488.36
+ },
+ {
+  "word": "his",
+  "start": 488.36,
+  "end": 488.52
+ },
+ {
+  "word": "legions",
+  "start": 488.52,
+  "end": 489.03
+ },
+ {
+  "word": "would",
+  "start": 489.21,
+  "end": 489.33
+ },
+ {
+  "word": "arrive",
+  "start": 489.33,
+  "end": 489.77
+ },
+ {
+  "word": "and",
+  "start": 489.77,
+  "end": 489.89
+ },
+ {
+  "word": "steal",
+  "start": 489.89,
+  "end": 490.2
+ },
+ {
+  "word": "the",
+  "start": 490.2,
+  "end": 490.27
+ },
+ {
+  "word": "victory",
+  "start": 490.27,
+  "end": 490.73
+ },
+ {
+  "word": "had",
+  "start": 491.02,
+  "end": 491.15
+ },
+ {
+  "word": "already",
+  "start": 491.15,
+  "end": 491.54
+ },
+ {
+  "word": "written",
+  "start": 491.54,
+  "end": 491.78
+ },
+ {
+  "word": "to",
+  "start": 491.78,
+  "end": 491.87
+ },
+ {
+  "word": "the",
+  "start": 491.87,
+  "end": 491.96
+ },
+ {
+  "word": "Senate",
+  "start": 491.96,
+  "end": 492.32
+ },
+ {
+  "word": "asking",
+  "start": 492.32,
+  "end": 492.74
+ },
+ {
+  "word": "for",
+  "start": 492.74,
+  "end": 492.88
+ },
+ {
+  "word": "help",
+  "start": 492.88,
+  "end": 493.21
+ },
+ {
+  "word": "and",
+  "start": 493.63,
+  "end": 493.76
+ },
+ {
+  "word": "then",
+  "start": 493.76,
+  "end": 493.91
+ },
+ {
+  "word": "regretted",
+  "start": 493.91,
+  "end": 494.39
+ },
+ {
+  "word": "it",
+  "start": 494.39,
+  "end": 494.57
+ },
+ {
+  "word": "and",
+  "start": 494.95,
+  "end": 495.07
+ },
+ {
+  "word": "did",
+  "start": 495.07,
+  "end": 495.26
+ },
+ {
+  "word": "everything",
+  "start": 495.26,
+  "end": 495.72
+ },
+ {
+  "word": "he",
+  "start": 495.72,
+  "end": 495.84
+ },
+ {
+  "word": "could",
+  "start": 495.84,
+  "end": 496.05
+ },
+ {
+  "word": "to",
+  "start": 496.05,
+  "end": 496.13
+ },
+ {
+  "word": "finish",
+  "start": 496.13,
+  "end": 496.43
+ },
+ {
+  "word": "the",
+  "start": 496.43,
+  "end": 496.51
+ },
+ {
+  "word": "war",
+  "start": 496.51,
+  "end": 496.74
+ },
+ {
+  "word": "quickly",
+  "start": 496.74,
+  "end": 497.24
+ },
+ {
+  "word": "before",
+  "start": 497.4,
+  "end": 497.65
+ },
+ {
+  "word": "Pompey",
+  "start": 497.65,
+  "end": 498.02
+ },
+ {
+  "word": "could",
+  "start": 498.02,
+  "end": 498.17
+ },
+ {
+  "word": "claim",
+  "start": 498.17,
+  "end": 498.41
+ },
+ {
+  "word": "a",
+  "start": 498.41,
+  "end": 498.44
+ },
+ {
+  "word": "share",
+  "start": 498.44,
+  "end": 498.76
+ },
+ {
+  "word": "of",
+  "start": 498.76,
+  "end": 498.84
+ },
+ {
+  "word": "the",
+  "start": 498.84,
+  "end": 498.92
+ },
+ {
+  "word": "glory",
+  "start": 498.92,
+  "end": 499.42
+ },
+ {
+  "word": "In",
+  "start": 499.81,
+  "end": 499.88
+ },
+ {
+  "word": "the",
+  "start": 499.88,
+  "end": 499.95
+ },
+ {
+  "word": "spring",
+  "start": 499.95,
+  "end": 500.29
+ },
+ {
+  "word": "of",
+  "start": 500.29,
+  "end": 500.37
+ },
+ {
+  "word": "seventy-one",
+  "start": 500.37,
+  "end": 501.01
+ },
+ {
+  "word": "BC",
+  "start": 501.01,
+  "end": 501.44
+ },
+ {
+  "word": "the",
+  "start": 501.44,
+  "end": 501.59
+ },
+ {
+  "word": "end",
+  "start": 501.59,
+  "end": 501.77
+ },
+ {
+  "word": "came",
+  "start": 501.77,
+  "end": 502.13
+ },
+ {
+  "word": "for",
+  "start": 502.37,
+  "end": 502.48
+ },
+ {
+  "word": "near",
+  "start": 502.48,
+  "end": 502.69
+ },
+ {
+  "word": "the",
+  "start": 502.69,
+  "end": 502.78
+ },
+ {
+  "word": "head",
+  "start": 502.78,
+  "end": 502.96
+ },
+ {
+  "word": "of",
+  "start": 502.96,
+  "end": 503.04
+ },
+ {
+  "word": "the",
+  "start": 503.04,
+  "end": 503.11
+ },
+ {
+  "word": "river",
+  "start": 503.11,
+  "end": 503.37
+ },
+ {
+  "word": "Silarus",
+  "start": 503.37,
+  "end": 504.2
+ },
+ {
+  "word": "in",
+  "start": 504.38,
+  "end": 504.49
+ },
+ {
+  "word": "Lucania",
+  "start": 504.49,
+  "end": 505.33
+ },
+ {
+  "word": "Spartacus",
+  "start": 505.58,
+  "end": 506.14
+ },
+ {
+  "word": "turned",
+  "start": 506.14,
+  "end": 506.36
+ },
+ {
+  "word": "his",
+  "start": 506.36,
+  "end": 506.53
+ },
+ {
+  "word": "army",
+  "start": 506.53,
+  "end": 506.8
+ },
+ {
+  "word": "to",
+  "start": 506.8,
+  "end": 506.92
+ },
+ {
+  "word": "face",
+  "start": 506.92,
+  "end": 507.21
+ },
+ {
+  "word": "Crassus",
+  "start": 507.21,
+  "end": 507.85
+ },
+ {
+  "word": "in",
+  "start": 507.85,
+  "end": 507.96
+ },
+ {
+  "word": "open",
+  "start": 507.96,
+  "end": 508.31
+ },
+ {
+  "word": "battle",
+  "start": 508.31,
+  "end": 508.71
+ },
+ {
+  "word": "and",
+  "start": 509.12,
+  "end": 509.22
+ },
+ {
+  "word": "the",
+  "start": 509.22,
+  "end": 509.32
+ },
+ {
+  "word": "ancient",
+  "start": 509.32,
+  "end": 509.58
+ },
+ {
+  "word": "writers",
+  "start": 509.58,
+  "end": 509.96
+ },
+ {
+  "word": "say",
+  "start": 509.96,
+  "end": 510.15
+ },
+ {
+  "word": "that",
+  "start": 510.15,
+  "end": 510.3
+ },
+ {
+  "word": "before",
+  "start": 510.3,
+  "end": 510.53
+ },
+ {
+  "word": "the",
+  "start": 510.53,
+  "end": 510.6
+ },
+ {
+  "word": "fighting",
+  "start": 510.6,
+  "end": 511.03
+ },
+ {
+  "word": "began",
+  "start": 511.03,
+  "end": 511.39
+ },
+ {
+  "word": "he",
+  "start": 511.39,
+  "end": 511.51
+ },
+ {
+  "word": "killed",
+  "start": 511.51,
+  "end": 511.81
+ },
+ {
+  "word": "his",
+  "start": 511.81,
+  "end": 511.97
+ },
+ {
+  "word": "own",
+  "start": 511.97,
+  "end": 512.16
+ },
+ {
+  "word": "horse",
+  "start": 512.16,
+  "end": 512.59
+ },
+ {
+  "word": "saying",
+  "start": 512.8,
+  "end": 513.15
+ },
+ {
+  "word": "that",
+  "start": 513.15,
+  "end": 513.27
+ },
+ {
+  "word": "if",
+  "start": 513.27,
+  "end": 513.37
+ },
+ {
+  "word": "he",
+  "start": 513.37,
+  "end": 513.44
+ },
+ {
+  "word": "won",
+  "start": 513.44,
+  "end": 513.71
+ },
+ {
+  "word": "he",
+  "start": 513.71,
+  "end": 513.82
+ },
+ {
+  "word": "would",
+  "start": 513.82,
+  "end": 513.94
+ },
+ {
+  "word": "have",
+  "start": 513.94,
+  "end": 514.03
+ },
+ {
+  "word": "plenty",
+  "start": 514.03,
+  "end": 514.38
+ },
+ {
+  "word": "of",
+  "start": 514.38,
+  "end": 514.46
+ },
+ {
+  "word": "horses",
+  "start": 514.46,
+  "end": 515.01
+ },
+ {
+  "word": "and",
+  "start": 515.35,
+  "end": 515.47
+ },
+ {
+  "word": "if",
+  "start": 515.47,
+  "end": 515.57
+ },
+ {
+  "word": "he",
+  "start": 515.57,
+  "end": 515.65
+ },
+ {
+  "word": "lost",
+  "start": 515.65,
+  "end": 516.05
+ },
+ {
+  "word": "he",
+  "start": 516.05,
+  "end": 516.14
+ },
+ {
+  "word": "would",
+  "start": 516.14,
+  "end": 516.28
+ },
+ {
+  "word": "not",
+  "start": 516.28,
+  "end": 516.48
+ },
+ {
+  "word": "need",
+  "start": 516.48,
+  "end": 516.74
+ },
+ {
+  "word": "one",
+  "start": 516.74,
+  "end": 517.0
+ },
+ {
+  "word": "Appian",
+  "start": 517.36,
+  "end": 517.7
+ },
+ {
+  "word": "says",
+  "start": 517.7,
+  "end": 517.94
+ },
+ {
+  "word": "Spartacus",
+  "start": 517.94,
+  "end": 518.57
+ },
+ {
+  "word": "fought",
+  "start": 518.57,
+  "end": 518.77
+ },
+ {
+  "word": "his",
+  "start": 518.77,
+  "end": 518.91
+ },
+ {
+  "word": "way",
+  "start": 518.91,
+  "end": 519.12
+ },
+ {
+  "word": "toward",
+  "start": 519.12,
+  "end": 519.43
+ },
+ {
+  "word": "Crassus",
+  "start": 519.43,
+  "end": 519.97
+ },
+ {
+  "word": "himself",
+  "start": 519.97,
+  "end": 520.47
+ },
+ {
+  "word": "wounded",
+  "start": 520.87,
+  "end": 521.22
+ },
+ {
+  "word": "in",
+  "start": 521.22,
+  "end": 521.3
+ },
+ {
+  "word": "the",
+  "start": 521.3,
+  "end": 521.37
+ },
+ {
+  "word": "leg",
+  "start": 521.37,
+  "end": 521.65
+ },
+ {
+  "word": "by",
+  "start": 521.65,
+  "end": 521.77
+ },
+ {
+  "word": "a",
+  "start": 521.77,
+  "end": 521.86
+ },
+ {
+  "word": "javelin",
+  "start": 521.86,
+  "end": 522.4
+ },
+ {
+  "word": "fighting",
+  "start": 522.57,
+  "end": 523.0
+ },
+ {
+  "word": "on",
+  "start": 523.0,
+  "end": 523.09
+ },
+ {
+  "word": "his",
+  "start": 523.09,
+  "end": 523.24
+ },
+ {
+  "word": "knees",
+  "start": 523.24,
+  "end": 523.61
+ },
+ {
+  "word": "refusing",
+  "start": 523.78,
+  "end": 524.28
+ },
+ {
+  "word": "to",
+  "start": 524.28,
+  "end": 524.37
+ },
+ {
+  "word": "give",
+  "start": 524.37,
+  "end": 524.57
+ },
+ {
+  "word": "up",
+  "start": 524.57,
+  "end": 524.72
+ },
+ {
+  "word": "until",
+  "start": 524.72,
+  "end": 524.93
+ },
+ {
+  "word": "he",
+  "start": 524.93,
+  "end": 525.0
+ },
+ {
+  "word": "was",
+  "start": 525.0,
+  "end": 525.17
+ },
+ {
+  "word": "overwhelmed",
+  "start": 525.17,
+  "end": 525.79
+ },
+ {
+  "word": "and",
+  "start": 525.79,
+  "end": 525.91
+ },
+ {
+  "word": "killed",
+  "start": 525.91,
+  "end": 526.33
+ },
+ {
+  "word": "and",
+  "start": 526.81,
+  "end": 526.94
+ },
+ {
+  "word": "Plutarch",
+  "start": 526.94,
+  "end": 527.54
+ },
+ {
+  "word": "says",
+  "start": 527.54,
+  "end": 527.8
+ },
+ {
+  "word": "only",
+  "start": 527.8,
+  "end": 528.16
+ },
+ {
+  "word": "that",
+  "start": 528.16,
+  "end": 528.28
+ },
+ {
+  "word": "he",
+  "start": 528.28,
+  "end": 528.36
+ },
+ {
+  "word": "fell",
+  "start": 528.36,
+  "end": 528.58
+ },
+ {
+  "word": "fighting",
+  "start": 528.58,
+  "end": 528.97
+ },
+ {
+  "word": "in",
+  "start": 528.97,
+  "end": 529.04
+ },
+ {
+  "word": "the",
+  "start": 529.04,
+  "end": 529.11
+ },
+ {
+  "word": "thick",
+  "start": 529.11,
+  "end": 529.35
+ },
+ {
+  "word": "of",
+  "start": 529.35,
+  "end": 529.44
+ },
+ {
+  "word": "the",
+  "start": 529.44,
+  "end": 529.52
+ },
+ {
+  "word": "battle",
+  "start": 529.52,
+  "end": 529.95
+ },
+ {
+  "word": "and",
+  "start": 530.2,
+  "end": 530.31
+ },
+ {
+  "word": "that",
+  "start": 530.31,
+  "end": 530.42
+ },
+ {
+  "word": "his",
+  "start": 530.42,
+  "end": 530.58
+ },
+ {
+  "word": "body",
+  "start": 530.58,
+  "end": 530.88
+ },
+ {
+  "word": "was",
+  "start": 530.88,
+  "end": 531.07
+ },
+ {
+  "word": "never",
+  "start": 531.07,
+  "end": 531.33
+ },
+ {
+  "word": "found",
+  "start": 531.33,
+  "end": 531.81
+ },
+ {
+  "word": "and",
+  "start": 532.04,
+  "end": 532.15
+ },
+ {
+  "word": "the",
+  "start": 532.15,
+  "end": 532.22
+ },
+ {
+  "word": "two",
+  "start": 532.22,
+  "end": 532.44
+ },
+ {
+  "word": "accounts",
+  "start": 532.44,
+  "end": 532.86
+ },
+ {
+  "word": "disagree",
+  "start": 532.86,
+  "end": 533.47
+ },
+ {
+  "word": "and",
+  "start": 533.69,
+  "end": 533.8
+ },
+ {
+  "word": "neither",
+  "start": 533.8,
+  "end": 534.11
+ },
+ {
+  "word": "can",
+  "start": 534.11,
+  "end": 534.25
+ },
+ {
+  "word": "be",
+  "start": 534.25,
+  "end": 534.34
+ },
+ {
+  "word": "proved",
+  "start": 534.34,
+  "end": 534.82
+ },
+ {
+  "word": "The",
+  "start": 535.17,
+  "end": 535.24
+ },
+ {
+  "word": "battle",
+  "start": 535.24,
+  "end": 535.58
+ },
+ {
+  "word": "was",
+  "start": 535.58,
+  "end": 535.75
+ },
+ {
+  "word": "a",
+  "start": 535.75,
+  "end": 535.79
+ },
+ {
+  "word": "slaughter",
+  "start": 535.79,
+  "end": 536.39
+ },
+ {
+  "word": "for",
+  "start": 536.58,
+  "end": 536.67
+ },
+ {
+  "word": "the",
+  "start": 536.67,
+  "end": 536.81
+ },
+ {
+  "word": "ancient",
+  "start": 536.81,
+  "end": 537.1
+ },
+ {
+  "word": "writers",
+  "start": 537.1,
+  "end": 537.49
+ },
+ {
+  "word": "say",
+  "start": 537.49,
+  "end": 537.69
+ },
+ {
+  "word": "tens",
+  "start": 537.69,
+  "end": 538.05
+ },
+ {
+  "word": "of",
+  "start": 538.05,
+  "end": 538.13
+ },
+ {
+  "word": "thousands",
+  "start": 538.13,
+  "end": 538.57
+ },
+ {
+  "word": "of",
+  "start": 538.57,
+  "end": 538.67
+ },
+ {
+  "word": "rebels",
+  "start": 538.67,
+  "end": 539.02
+ },
+ {
+  "word": "were",
+  "start": 539.02,
+  "end": 539.1
+ },
+ {
+  "word": "killed",
+  "start": 539.1,
+  "end": 539.4
+ },
+ {
+  "word": "on",
+  "start": 539.4,
+  "end": 539.52
+ },
+ {
+  "word": "the",
+  "start": 539.52,
+  "end": 539.59
+ },
+ {
+  "word": "field",
+  "start": 539.59,
+  "end": 540.07
+ },
+ {
+  "word": "though",
+  "start": 540.45,
+  "end": 540.56
+ },
+ {
+  "word": "modern",
+  "start": 540.56,
+  "end": 540.91
+ },
+ {
+  "word": "historians",
+  "start": 540.91,
+  "end": 541.54
+ },
+ {
+  "word": "put",
+  "start": 541.54,
+  "end": 541.69
+ },
+ {
+  "word": "the",
+  "start": 541.69,
+  "end": 541.76
+ },
+ {
+  "word": "number",
+  "start": 541.76,
+  "end": 542.02
+ },
+ {
+  "word": "far",
+  "start": 542.02,
+  "end": 542.36
+ },
+ {
+  "word": "lower",
+  "start": 542.36,
+  "end": 542.8
+ },
+ {
+  "word": "at",
+  "start": 542.99,
+  "end": 543.09
+ },
+ {
+  "word": "perhaps",
+  "start": 543.09,
+  "end": 543.5
+ },
+ {
+  "word": "five",
+  "start": 543.5,
+  "end": 543.76
+ },
+ {
+  "word": "to",
+  "start": 543.76,
+  "end": 543.88
+ },
+ {
+  "word": "ten",
+  "start": 543.88,
+  "end": 544.15
+ },
+ {
+  "word": "thousand",
+  "start": 544.15,
+  "end": 544.64
+ },
+ {
+  "word": "and",
+  "start": 545.03,
+  "end": 545.15
+ },
+ {
+  "word": "the",
+  "start": 545.15,
+  "end": 545.21
+ },
+ {
+  "word": "difference",
+  "start": 545.21,
+  "end": 545.61
+ },
+ {
+  "word": "is",
+  "start": 545.61,
+  "end": 545.75
+ },
+ {
+  "word": "a",
+  "start": 545.75,
+  "end": 545.79
+ },
+ {
+  "word": "warning",
+  "start": 545.79,
+  "end": 546.24
+ },
+ {
+  "word": "that",
+  "start": 546.24,
+  "end": 546.38
+ },
+ {
+  "word": "in",
+  "start": 546.38,
+  "end": 546.52
+ },
+ {
+  "word": "this",
+  "start": 546.52,
+  "end": 546.7
+ },
+ {
+  "word": "story",
+  "start": 546.7,
+  "end": 547.12
+ },
+ {
+  "word": "every",
+  "start": 547.12,
+  "end": 547.39
+ },
+ {
+  "word": "number",
+  "start": 547.39,
+  "end": 547.73
+ },
+ {
+  "word": "is",
+  "start": 547.73,
+  "end": 547.84
+ },
+ {
+  "word": "a",
+  "start": 547.84,
+  "end": 547.88
+ },
+ {
+  "word": "guess",
+  "start": 547.88,
+  "end": 548.3
+ },
+ {
+  "word": "and",
+  "start": 548.68,
+  "end": 548.8
+ },
+ {
+  "word": "the",
+  "start": 548.8,
+  "end": 548.9
+ },
+ {
+  "word": "only",
+  "start": 548.9,
+  "end": 549.18
+ },
+ {
+  "word": "certain",
+  "start": 549.18,
+  "end": 549.55
+ },
+ {
+  "word": "thing",
+  "start": 549.55,
+  "end": 549.83
+ },
+ {
+  "word": "is",
+  "start": 549.83,
+  "end": 549.96
+ },
+ {
+  "word": "that",
+  "start": 549.96,
+  "end": 550.12
+ },
+ {
+  "word": "the",
+  "start": 550.12,
+  "end": 550.19
+ },
+ {
+  "word": "slave",
+  "start": 550.19,
+  "end": 550.59
+ },
+ {
+  "word": "army",
+  "start": 550.59,
+  "end": 550.88
+ },
+ {
+  "word": "was",
+  "start": 550.88,
+  "end": 551.07
+ },
+ {
+  "word": "destroyed",
+  "start": 551.07,
+  "end": 551.72
+ },
+ {
+  "word": "The",
+  "start": 552.06,
+  "end": 552.13
+ },
+ {
+  "word": "survivors",
+  "start": 552.13,
+  "end": 552.71
+ },
+ {
+  "word": "were",
+  "start": 552.71,
+  "end": 552.79
+ },
+ {
+  "word": "made",
+  "start": 552.79,
+  "end": 553.06
+ },
+ {
+  "word": "into",
+  "start": 553.06,
+  "end": 553.31
+ },
+ {
+  "word": "a",
+  "start": 553.31,
+  "end": 553.34
+ },
+ {
+  "word": "warning",
+  "start": 553.34,
+  "end": 553.82
+ },
+ {
+  "word": "that",
+  "start": 553.82,
+  "end": 553.98
+ },
+ {
+  "word": "Rome",
+  "start": 553.98,
+  "end": 554.33
+ },
+ {
+  "word": "would",
+  "start": 554.33,
+  "end": 554.47
+ },
+ {
+  "word": "remember",
+  "start": 554.47,
+  "end": 554.89
+ },
+ {
+  "word": "for",
+  "start": 554.89,
+  "end": 555.05
+ },
+ {
+  "word": "generations",
+  "start": 555.05,
+  "end": 555.83
+ },
+ {
+  "word": "for",
+  "start": 556.24,
+  "end": 556.35
+ },
+ {
+  "word": "Crassus",
+  "start": 556.35,
+  "end": 556.99
+ },
+ {
+  "word": "had",
+  "start": 556.99,
+  "end": 557.15
+ },
+ {
+  "word": "six",
+  "start": 557.15,
+  "end": 557.47
+ },
+ {
+  "word": "thousand",
+  "start": 557.47,
+  "end": 557.85
+ },
+ {
+  "word": "of",
+  "start": 557.85,
+  "end": 557.93
+ },
+ {
+  "word": "them",
+  "start": 557.93,
+  "end": 558.1
+ },
+ {
+  "word": "crucified",
+  "start": 558.1,
+  "end": 558.75
+ },
+ {
+  "word": "along",
+  "start": 558.75,
+  "end": 559.06
+ },
+ {
+  "word": "the",
+  "start": 559.06,
+  "end": 559.16
+ },
+ {
+  "word": "Appian",
+  "start": 559.16,
+  "end": 559.51
+ },
+ {
+  "word": "Way",
+  "start": 559.51,
+  "end": 559.84
+ },
+ {
+  "word": "the",
+  "start": 560.2,
+  "end": 560.28
+ },
+ {
+  "word": "great",
+  "start": 560.28,
+  "end": 560.59
+ },
+ {
+  "word": "road",
+  "start": 560.59,
+  "end": 560.88
+ },
+ {
+  "word": "from",
+  "start": 560.88,
+  "end": 561.06
+ },
+ {
+  "word": "Capua",
+  "start": 561.06,
+  "end": 561.46
+ },
+ {
+  "word": "to",
+  "start": 561.46,
+  "end": 561.57
+ },
+ {
+  "word": "Rome",
+  "start": 561.57,
+  "end": 561.94
+ },
+ {
+  "word": "so",
+  "start": 562.3,
+  "end": 562.43
+ },
+ {
+  "word": "that",
+  "start": 562.43,
+  "end": 562.62
+ },
+ {
+  "word": "every",
+  "start": 562.62,
+  "end": 562.89
+ },
+ {
+  "word": "traveller",
+  "start": 562.89,
+  "end": 563.4
+ },
+ {
+  "word": "on",
+  "start": 563.4,
+  "end": 563.49
+ },
+ {
+  "word": "that",
+  "start": 563.49,
+  "end": 563.65
+ },
+ {
+  "word": "road",
+  "start": 563.65,
+  "end": 563.91
+ },
+ {
+  "word": "would",
+  "start": 563.91,
+  "end": 564.04
+ },
+ {
+  "word": "pass",
+  "start": 564.04,
+  "end": 564.31
+ },
+ {
+  "word": "a",
+  "start": 564.31,
+  "end": 564.34
+ },
+ {
+  "word": "line",
+  "start": 564.34,
+  "end": 564.55
+ },
+ {
+  "word": "of",
+  "start": 564.55,
+  "end": 564.63
+ },
+ {
+  "word": "crosses",
+  "start": 564.63,
+  "end": 565.16
+ },
+ {
+  "word": "and",
+  "start": 565.39,
+  "end": 565.54
+ },
+ {
+  "word": "understand",
+  "start": 565.54,
+  "end": 566.08
+ },
+ {
+  "word": "what",
+  "start": 566.08,
+  "end": 566.25
+ },
+ {
+  "word": "Rome",
+  "start": 566.25,
+  "end": 566.54
+ },
+ {
+  "word": "did",
+  "start": 566.54,
+  "end": 566.76
+ },
+ {
+  "word": "to",
+  "start": 566.76,
+  "end": 566.85
+ },
+ {
+  "word": "slaves",
+  "start": 566.85,
+  "end": 567.35
+ },
+ {
+  "word": "who",
+  "start": 567.35,
+  "end": 567.47
+ },
+ {
+  "word": "reached",
+  "start": 567.47,
+  "end": 567.74
+ },
+ {
+  "word": "for",
+  "start": 567.74,
+  "end": 567.83
+ },
+ {
+  "word": "freedom",
+  "start": 567.83,
+  "end": 568.26
+ },
+ {
+  "word": "Then",
+  "start": 568.63,
+  "end": 568.81
+ },
+ {
+  "word": "Pompey",
+  "start": 568.81,
+  "end": 569.2
+ },
+ {
+  "word": "arrived",
+  "start": 569.2,
+  "end": 569.71
+ },
+ {
+  "word": "and",
+  "start": 569.91,
+  "end": 570.03
+ },
+ {
+  "word": "his",
+  "start": 570.03,
+  "end": 570.18
+ },
+ {
+  "word": "legions",
+  "start": 570.18,
+  "end": 570.62
+ },
+ {
+  "word": "caught",
+  "start": 570.62,
+  "end": 570.85
+ },
+ {
+  "word": "about",
+  "start": 570.85,
+  "end": 571.06
+ },
+ {
+  "word": "five",
+  "start": 571.06,
+  "end": 571.4
+ },
+ {
+  "word": "thousand",
+  "start": 571.4,
+  "end": 571.81
+ },
+ {
+  "word": "fugitives",
+  "start": 571.81,
+  "end": 572.44
+ },
+ {
+  "word": "fleeing",
+  "start": 572.44,
+  "end": 572.77
+ },
+ {
+  "word": "north",
+  "start": 572.77,
+  "end": 573.13
+ },
+ {
+  "word": "and",
+  "start": 573.48,
+  "end": 573.63
+ },
+ {
+  "word": "Pompey",
+  "start": 573.63,
+  "end": 573.95
+ },
+ {
+  "word": "wrote",
+  "start": 573.95,
+  "end": 574.18
+ },
+ {
+  "word": "to",
+  "start": 574.18,
+  "end": 574.27
+ },
+ {
+  "word": "the",
+  "start": 574.27,
+  "end": 574.35
+ },
+ {
+  "word": "Senate",
+  "start": 574.35,
+  "end": 574.7
+ },
+ {
+  "word": "that",
+  "start": 574.7,
+  "end": 574.82
+ },
+ {
+  "word": "Crassus",
+  "start": 574.82,
+  "end": 575.45
+ },
+ {
+  "word": "had",
+  "start": 575.45,
+  "end": 575.57
+ },
+ {
+  "word": "conquered",
+  "start": 575.57,
+  "end": 575.98
+ },
+ {
+  "word": "the",
+  "start": 575.98,
+  "end": 576.04
+ },
+ {
+  "word": "slaves",
+  "start": 576.04,
+  "end": 576.5
+ },
+ {
+  "word": "in",
+  "start": 576.5,
+  "end": 576.62
+ },
+ {
+  "word": "open",
+  "start": 576.62,
+  "end": 576.99
+ },
+ {
+  "word": "battle",
+  "start": 576.99,
+  "end": 577.4
+ },
+ {
+  "word": "but",
+  "start": 577.8,
+  "end": 577.92
+ },
+ {
+  "word": "that",
+  "start": 577.92,
+  "end": 578.09
+ },
+ {
+  "word": "he",
+  "start": 578.09,
+  "end": 578.42
+ },
+ {
+  "word": "Pompey",
+  "start": 578.6,
+  "end": 579.01
+ },
+ {
+  "word": "had",
+  "start": 579.19,
+  "end": 579.36
+ },
+ {
+  "word": "ended",
+  "start": 579.36,
+  "end": 579.65
+ },
+ {
+  "word": "the",
+  "start": 579.65,
+  "end": 579.71
+ },
+ {
+  "word": "war",
+  "start": 579.71,
+  "end": 580.11
+ },
+ {
+  "word": "and",
+  "start": 580.3,
+  "end": 580.41
+ },
+ {
+  "word": "the",
+  "start": 580.41,
+  "end": 580.47
+ },
+ {
+  "word": "boast",
+  "start": 580.47,
+  "end": 580.76
+ },
+ {
+  "word": "stuck",
+  "start": 580.76,
+  "end": 581.05
+ },
+ {
+  "word": "in",
+  "start": 581.05,
+  "end": 581.16
+ },
+ {
+  "word": "Crassus's",
+  "start": 581.16,
+  "end": 582.1
+ },
+ {
+  "word": "throat",
+  "start": 582.1,
+  "end": 582.45
+ },
+ {
+  "word": "for",
+  "start": 582.45,
+  "end": 582.54
+ },
+ {
+  "word": "the",
+  "start": 582.54,
+  "end": 582.63
+ },
+ {
+  "word": "rest",
+  "start": 582.63,
+  "end": 582.88
+ },
+ {
+  "word": "of",
+  "start": 582.88,
+  "end": 582.94
+ },
+ {
+  "word": "his",
+  "start": 582.94,
+  "end": 583.1
+ },
+ {
+  "word": "life",
+  "start": 583.1,
+  "end": 583.48
+ },
+ {
+  "word": "Within",
+  "start": 583.83,
+  "end": 584.04
+ },
+ {
+  "word": "a",
+  "start": 584.04,
+  "end": 584.08
+ },
+ {
+  "word": "year",
+  "start": 584.08,
+  "end": 584.3
+ },
+ {
+  "word": "the",
+  "start": 584.3,
+  "end": 584.42
+ },
+ {
+  "word": "two",
+  "start": 584.42,
+  "end": 584.67
+ },
+ {
+  "word": "rivals",
+  "start": 584.67,
+  "end": 585.09
+ },
+ {
+  "word": "were",
+  "start": 585.09,
+  "end": 585.17
+ },
+ {
+  "word": "forced",
+  "start": 585.17,
+  "end": 585.49
+ },
+ {
+  "word": "to",
+  "start": 585.49,
+  "end": 585.56
+ },
+ {
+  "word": "share",
+  "start": 585.56,
+  "end": 585.84
+ },
+ {
+  "word": "power",
+  "start": 585.84,
+  "end": 586.3
+ },
+ {
+  "word": "for",
+  "start": 586.65,
+  "end": 586.77
+ },
+ {
+  "word": "in",
+  "start": 586.77,
+  "end": 586.86
+ },
+ {
+  "word": "seventy",
+  "start": 586.86,
+  "end": 587.28
+ },
+ {
+  "word": "BC",
+  "start": 587.28,
+  "end": 587.74
+ },
+ {
+  "word": "Crassus",
+  "start": 587.74,
+  "end": 588.41
+ },
+ {
+  "word": "and",
+  "start": 588.41,
+  "end": 588.52
+ },
+ {
+  "word": "Pompey",
+  "start": 588.52,
+  "end": 588.89
+ },
+ {
+  "word": "were",
+  "start": 588.89,
+  "end": 589.07
+ },
+ {
+  "word": "elected",
+  "start": 589.07,
+  "end": 589.46
+ },
+ {
+  "word": "consuls",
+  "start": 589.46,
+  "end": 589.9
+ },
+ {
+  "word": "together",
+  "start": 589.9,
+  "end": 590.38
+ },
+ {
+  "word": "and",
+  "start": 590.74,
+  "end": 590.9
+ },
+ {
+  "word": "ten",
+  "start": 590.9,
+  "end": 591.11
+ },
+ {
+  "word": "years",
+  "start": 591.11,
+  "end": 591.34
+ },
+ {
+  "word": "later",
+  "start": 591.34,
+  "end": 591.61
+ },
+ {
+  "word": "they",
+  "start": 591.61,
+  "end": 591.74
+ },
+ {
+  "word": "joined",
+  "start": 591.74,
+  "end": 592.08
+ },
+ {
+  "word": "Julius",
+  "start": 592.08,
+  "end": 592.57
+ },
+ {
+  "word": "Caesar",
+  "start": 592.57,
+  "end": 592.94
+ },
+ {
+  "word": "in",
+  "start": 592.94,
+  "end": 593.04
+ },
+ {
+  "word": "the",
+  "start": 593.04,
+  "end": 593.16
+ },
+ {
+  "word": "alliance",
+  "start": 593.16,
+  "end": 593.67
+ },
+ {
+  "word": "the",
+  "start": 593.67,
+  "end": 593.76
+ },
+ {
+  "word": "historians",
+  "start": 593.76,
+  "end": 594.38
+ },
+ {
+  "word": "call",
+  "start": 594.38,
+  "end": 594.64
+ },
+ {
+  "word": "the",
+  "start": 594.64,
+  "end": 594.7
+ },
+ {
+  "word": "First",
+  "start": 594.7,
+  "end": 595.03
+ },
+ {
+  "word": "Triumvirate",
+  "start": 595.03,
+  "end": 595.72
+ },
+ {
+  "word": "and",
+  "start": 596.19,
+  "end": 596.29
+ },
+ {
+  "word": "the",
+  "start": 596.29,
+  "end": 596.36
+ },
+ {
+  "word": "resentment",
+  "start": 596.36,
+  "end": 596.87
+ },
+ {
+  "word": "born",
+  "start": 596.87,
+  "end": 597.27
+ },
+ {
+  "word": "on",
+  "start": 597.27,
+  "end": 597.42
+ },
+ {
+  "word": "the",
+  "start": 597.42,
+  "end": 597.55
+ },
+ {
+  "word": "Appian",
+  "start": 597.55,
+  "end": 597.91
+ },
+ {
+  "word": "Way",
+  "start": 597.91,
+  "end": 598.19
+ },
+ {
+  "word": "helped",
+  "start": 598.19,
+  "end": 598.5
+ },
+ {
+  "word": "to",
+  "start": 598.5,
+  "end": 598.58
+ },
+ {
+  "word": "shape",
+  "start": 598.58,
+  "end": 598.9
+ },
+ {
+  "word": "the",
+  "start": 598.9,
+  "end": 598.98
+ },
+ {
+  "word": "politics",
+  "start": 598.98,
+  "end": 599.57
+ },
+ {
+  "word": "that",
+  "start": 599.57,
+  "end": 599.72
+ },
+ {
+  "word": "would",
+  "start": 599.72,
+  "end": 599.83
+ },
+ {
+  "word": "destroy",
+  "start": 599.83,
+  "end": 600.32
+ },
+ {
+  "word": "the",
+  "start": 600.32,
+  "end": 600.41
+ },
+ {
+  "word": "Republic",
+  "start": 600.41,
+  "end": 601.01
+ },
+ {
+  "word": "Rome",
+  "start": 601.35,
+  "end": 601.63
+ },
+ {
+  "word": "had",
+  "start": 601.63,
+  "end": 601.78
+ },
+ {
+  "word": "won",
+  "start": 601.78,
+  "end": 602.15
+ },
+ {
+  "word": "and",
+  "start": 602.38,
+  "end": 602.49
+ },
+ {
+  "word": "Rome",
+  "start": 602.49,
+  "end": 602.75
+ },
+ {
+  "word": "had",
+  "start": 602.75,
+  "end": 602.88
+ },
+ {
+  "word": "proved",
+  "start": 602.88,
+  "end": 603.27
+ },
+ {
+  "word": "that",
+  "start": 603.27,
+  "end": 603.38
+ },
+ {
+  "word": "it",
+  "start": 603.38,
+  "end": 603.44
+ },
+ {
+  "word": "could",
+  "start": 603.44,
+  "end": 603.6
+ },
+ {
+  "word": "crush",
+  "start": 603.6,
+  "end": 603.9
+ },
+ {
+  "word": "any",
+  "start": 603.9,
+  "end": 604.09
+ },
+ {
+  "word": "rebellion",
+  "start": 604.09,
+  "end": 604.63
+ },
+ {
+  "word": "however",
+  "start": 604.8,
+  "end": 605.15
+ },
+ {
+  "word": "brave",
+  "start": 605.15,
+  "end": 605.61
+ },
+ {
+  "word": "but",
+  "start": 605.99,
+  "end": 606.11
+ },
+ {
+  "word": "the",
+  "start": 606.11,
+  "end": 606.19
+ },
+ {
+  "word": "victory",
+  "start": 606.19,
+  "end": 606.58
+ },
+ {
+  "word": "changed",
+  "start": 606.58,
+  "end": 607.0
+ },
+ {
+  "word": "nothing",
+  "start": 607.0,
+  "end": 607.39
+ },
+ {
+  "word": "for",
+  "start": 607.39,
+  "end": 607.51
+ },
+ {
+  "word": "the",
+  "start": 607.51,
+  "end": 607.59
+ },
+ {
+  "word": "slaves",
+  "start": 607.59,
+  "end": 608.18
+ },
+ {
+  "word": "for",
+  "start": 608.52,
+  "end": 608.61
+ },
+ {
+  "word": "the",
+  "start": 608.61,
+  "end": 608.7
+ },
+ {
+  "word": "crucifixions",
+  "start": 608.7,
+  "end": 609.62
+ },
+ {
+  "word": "did",
+  "start": 609.62,
+  "end": 609.75
+ },
+ {
+  "word": "not",
+  "start": 609.75,
+  "end": 609.96
+ },
+ {
+  "word": "end",
+  "start": 609.96,
+  "end": 610.13
+ },
+ {
+  "word": "slavery",
+  "start": 610.13,
+  "end": 610.71
+ },
+ {
+  "word": "and",
+  "start": 610.95,
+  "end": 611.07
+ },
+ {
+  "word": "the",
+  "start": 611.07,
+  "end": 611.13
+ },
+ {
+  "word": "fields",
+  "start": 611.13,
+  "end": 611.49
+ },
+ {
+  "word": "of",
+  "start": 611.49,
+  "end": 611.58
+ },
+ {
+  "word": "Italy",
+  "start": 611.58,
+  "end": 611.86
+ },
+ {
+  "word": "were",
+  "start": 611.86,
+  "end": 612.0
+ },
+ {
+  "word": "worked",
+  "start": 612.0,
+  "end": 612.32
+ },
+ {
+  "word": "by",
+  "start": 612.32,
+  "end": 612.46
+ },
+ {
+  "word": "slaves",
+  "start": 612.46,
+  "end": 612.9
+ },
+ {
+  "word": "again",
+  "start": 612.9,
+  "end": 613.2
+ },
+ {
+  "word": "within",
+  "start": 613.2,
+  "end": 613.44
+ },
+ {
+  "word": "a",
+  "start": 613.44,
+  "end": 613.49
+ },
+ {
+  "word": "generation",
+  "start": 613.49,
+  "end": 614.26
+ },
+ {
+  "word": "and",
+  "start": 614.7,
+  "end": 614.82
+ },
+ {
+  "word": "the",
+  "start": 614.82,
+  "end": 614.88
+ },
+ {
+  "word": "men",
+  "start": 614.88,
+  "end": 615.09
+ },
+ {
+  "word": "who",
+  "start": 615.09,
+  "end": 615.21
+ },
+ {
+  "word": "had",
+  "start": 615.21,
+  "end": 615.32
+ },
+ {
+  "word": "followed",
+  "start": 615.32,
+  "end": 615.74
+ },
+ {
+  "word": "Spartacus",
+  "start": 615.74,
+  "end": 616.39
+ },
+ {
+  "word": "were",
+  "start": 616.39,
+  "end": 616.53
+ },
+ {
+  "word": "dead",
+  "start": 616.53,
+  "end": 616.9
+ },
+ {
+  "word": "or",
+  "start": 617.17,
+  "end": 617.34
+ },
+ {
+  "word": "crucified",
+  "start": 617.34,
+  "end": 618.01
+ },
+ {
+  "word": "or",
+  "start": 618.19,
+  "end": 618.37
+ },
+ {
+  "word": "scattered",
+  "start": 618.37,
+  "end": 618.87
+ },
+ {
+  "word": "Yet",
+  "start": 619.22,
+  "end": 619.37
+ },
+ {
+  "word": "the",
+  "start": 619.37,
+  "end": 619.44
+ },
+ {
+  "word": "name",
+  "start": 619.44,
+  "end": 619.7
+ },
+ {
+  "word": "lived",
+  "start": 619.7,
+  "end": 619.98
+ },
+ {
+  "word": "on",
+  "start": 619.98,
+  "end": 620.29
+ },
+ {
+  "word": "for",
+  "start": 620.51,
+  "end": 620.64
+ },
+ {
+  "word": "Spartacus",
+  "start": 620.64,
+  "end": 621.3
+ },
+ {
+  "word": "left",
+  "start": 621.3,
+  "end": 621.53
+ },
+ {
+  "word": "no",
+  "start": 621.53,
+  "end": 621.74
+ },
+ {
+  "word": "writings",
+  "start": 621.74,
+  "end": 622.28
+ },
+ {
+  "word": "and",
+  "start": 622.28,
+  "end": 622.4
+ },
+ {
+  "word": "no",
+  "start": 622.4,
+  "end": 622.6
+ },
+ {
+  "word": "statues",
+  "start": 622.6,
+  "end": 623.1
+ },
+ {
+  "word": "of",
+  "start": 623.1,
+  "end": 623.16
+ },
+ {
+  "word": "his",
+  "start": 623.16,
+  "end": 623.33
+ },
+ {
+  "word": "own",
+  "start": 623.33,
+  "end": 623.65
+ },
+ {
+  "word": "and",
+  "start": 624.0,
+  "end": 624.13
+ },
+ {
+  "word": "everything",
+  "start": 624.13,
+  "end": 624.59
+ },
+ {
+  "word": "we",
+  "start": 624.59,
+  "end": 624.69
+ },
+ {
+  "word": "know",
+  "start": 624.69,
+  "end": 624.89
+ },
+ {
+  "word": "about",
+  "start": 624.89,
+  "end": 625.14
+ },
+ {
+  "word": "him",
+  "start": 625.14,
+  "end": 625.33
+ },
+ {
+  "word": "was",
+  "start": 625.33,
+  "end": 625.51
+ },
+ {
+  "word": "written",
+  "start": 625.51,
+  "end": 625.79
+ },
+ {
+  "word": "by",
+  "start": 625.79,
+  "end": 625.95
+ },
+ {
+  "word": "his",
+  "start": 625.95,
+  "end": 626.14
+ },
+ {
+  "word": "enemies",
+  "start": 626.14,
+  "end": 626.64
+ },
+ {
+  "word": "and",
+  "start": 627.1,
+  "end": 627.22
+ },
+ {
+  "word": "still",
+  "start": 627.22,
+  "end": 627.49
+ },
+ {
+  "word": "the",
+  "start": 627.49,
+  "end": 627.56
+ },
+ {
+  "word": "story",
+  "start": 627.56,
+  "end": 627.9
+ },
+ {
+  "word": "survived",
+  "start": 627.9,
+  "end": 628.49
+ },
+ {
+  "word": "because",
+  "start": 628.69,
+  "end": 628.93
+ },
+ {
+  "word": "a",
+  "start": 628.93,
+  "end": 628.97
+ },
+ {
+  "word": "slave",
+  "start": 628.97,
+  "end": 629.43
+ },
+ {
+  "word": "who",
+  "start": 629.43,
+  "end": 629.56
+ },
+ {
+  "word": "had",
+  "start": 629.56,
+  "end": 629.67
+ },
+ {
+  "word": "made",
+  "start": 629.67,
+  "end": 629.92
+ },
+ {
+  "word": "Rome",
+  "start": 629.92,
+  "end": 630.21
+ },
+ {
+  "word": "tremble",
+  "start": 630.21,
+  "end": 630.66
+ },
+ {
+  "word": "was",
+  "start": 630.66,
+  "end": 630.85
+ },
+ {
+  "word": "too",
+  "start": 630.85,
+  "end": 631.08
+ },
+ {
+  "word": "good",
+  "start": 631.08,
+  "end": 631.28
+ },
+ {
+  "word": "a",
+  "start": 631.28,
+  "end": 631.31
+ },
+ {
+  "word": "story",
+  "start": 631.31,
+  "end": 631.7
+ },
+ {
+  "word": "for",
+  "start": 631.7,
+  "end": 631.85
+ },
+ {
+  "word": "Rome",
+  "start": 631.85,
+  "end": 632.16
+ },
+ {
+  "word": "to",
+  "start": 632.16,
+  "end": 632.26
+ },
+ {
+  "word": "forget",
+  "start": 632.26,
+  "end": 632.67
+ },
+ {
+  "word": "and",
+  "start": 633.07,
+  "end": 633.21
+ },
+ {
+  "word": "too",
+  "start": 633.21,
+  "end": 633.45
+ },
+ {
+  "word": "dangerous",
+  "start": 633.45,
+  "end": 633.91
+ },
+ {
+  "word": "a",
+  "start": 633.91,
+  "end": 633.95
+ },
+ {
+  "word": "story",
+  "start": 633.95,
+  "end": 634.35
+ },
+ {
+  "word": "for",
+  "start": 634.35,
+  "end": 634.52
+ },
+ {
+  "word": "Rome",
+  "start": 634.52,
+  "end": 634.83
+ },
+ {
+  "word": "to",
+  "start": 634.83,
+  "end": 634.95
+ },
+ {
+  "word": "tell",
+  "start": 634.95,
+  "end": 635.22
+ },
+ {
+  "word": "honestly",
+  "start": 635.22,
+  "end": 635.74
+ },
+ {
+  "word": "That",
+  "start": 636.08,
+  "end": 636.25
+ },
+ {
+  "word": "is",
+  "start": 636.25,
+  "end": 636.4
+ },
+ {
+  "word": "why",
+  "start": 636.4,
+  "end": 636.56
+ },
+ {
+  "word": "the",
+  "start": 636.56,
+  "end": 636.66
+ },
+ {
+  "word": "numbers",
+  "start": 636.66,
+  "end": 637.1
+ },
+ {
+  "word": "in",
+  "start": 637.1,
+  "end": 637.21
+ },
+ {
+  "word": "this",
+  "start": 637.21,
+  "end": 637.36
+ },
+ {
+  "word": "story",
+  "start": 637.36,
+  "end": 637.73
+ },
+ {
+  "word": "are",
+  "start": 637.73,
+  "end": 637.87
+ },
+ {
+  "word": "always",
+  "start": 637.87,
+  "end": 638.31
+ },
+ {
+  "word": "the",
+  "start": 638.31,
+  "end": 638.46
+ },
+ {
+  "word": "ancient",
+  "start": 638.46,
+  "end": 638.73
+ },
+ {
+  "word": "writers'",
+  "start": 638.73,
+  "end": 639.15
+ },
+ {
+  "word": "numbers",
+  "start": 639.15,
+  "end": 639.65
+ },
+ {
+  "word": "and",
+  "start": 640.03,
+  "end": 640.15
+ },
+ {
+  "word": "why",
+  "start": 640.15,
+  "end": 640.34
+ },
+ {
+  "word": "their",
+  "start": 640.34,
+  "end": 640.49
+ },
+ {
+  "word": "accounts",
+  "start": 640.49,
+  "end": 640.91
+ },
+ {
+  "word": "are",
+  "start": 640.91,
+  "end": 641.03
+ },
+ {
+  "word": "always",
+  "start": 641.03,
+  "end": 641.46
+ },
+ {
+  "word": "named",
+  "start": 641.46,
+  "end": 641.82
+ },
+ {
+  "word": "and",
+  "start": 642.0,
+  "end": 642.13
+ },
+ {
+  "word": "their",
+  "start": 642.13,
+  "end": 642.24
+ },
+ {
+  "word": "disagreements",
+  "start": 642.24,
+  "end": 642.93
+ },
+ {
+  "word": "always",
+  "start": 642.93,
+  "end": 643.32
+ },
+ {
+  "word": "shown",
+  "start": 643.32,
+  "end": 643.77
+ },
+ {
+  "word": "for",
+  "start": 644.05,
+  "end": 644.13
+ },
+ {
+  "word": "the",
+  "start": 644.13,
+  "end": 644.21
+ },
+ {
+  "word": "story",
+  "start": 644.21,
+  "end": 644.56
+ },
+ {
+  "word": "of",
+  "start": 644.56,
+  "end": 644.63
+ },
+ {
+  "word": "Spartacus",
+  "start": 644.63,
+  "end": 645.29
+ },
+ {
+  "word": "is",
+  "start": 645.29,
+  "end": 645.44
+ },
+ {
+  "word": "not",
+  "start": 645.44,
+  "end": 645.63
+ },
+ {
+  "word": "a",
+  "start": 645.63,
+  "end": 645.66
+ },
+ {
+  "word": "story",
+  "start": 645.66,
+  "end": 646.03
+ },
+ {
+  "word": "Rome",
+  "start": 646.03,
+  "end": 646.35
+ },
+ {
+  "word": "wrote",
+  "start": 646.35,
+  "end": 646.58
+ },
+ {
+  "word": "down",
+  "start": 646.58,
+  "end": 646.79
+ },
+ {
+  "word": "carefully",
+  "start": 646.79,
+  "end": 647.33
+ },
+ {
+  "word": "it",
+  "start": 647.78,
+  "end": 647.87
+ },
+ {
+  "word": "is",
+  "start": 647.87,
+  "end": 648.0
+ },
+ {
+  "word": "a",
+  "start": 648.0,
+  "end": 648.03
+ },
+ {
+  "word": "story",
+  "start": 648.03,
+  "end": 648.42
+ },
+ {
+  "word": "Rome",
+  "start": 648.42,
+  "end": 648.71
+ },
+ {
+  "word": "tried",
+  "start": 648.71,
+  "end": 648.98
+ },
+ {
+  "word": "to",
+  "start": 648.98,
+  "end": 649.09
+ },
+ {
+  "word": "bury",
+  "start": 649.09,
+  "end": 649.5
+ },
+ {
+  "word": "and",
+  "start": 649.69,
+  "end": 649.84
+ },
+ {
+  "word": "buried",
+  "start": 649.84,
+  "end": 650.23
+ },
+ {
+  "word": "badly",
+  "start": 650.23,
+  "end": 650.72
+ },
+ {
+  "word": "Spartacus",
+  "start": 651.08,
+  "end": 651.58
+ },
+ {
+  "word": "was",
+  "start": 651.58,
+  "end": 651.72
+ },
+ {
+  "word": "a",
+  "start": 651.72,
+  "end": 651.76
+ },
+ {
+  "word": "slave",
+  "start": 651.76,
+  "end": 652.24
+ },
+ {
+  "word": "a",
+  "start": 652.42,
+  "end": 652.48
+ },
+ {
+  "word": "gladiator",
+  "start": 652.48,
+  "end": 653.04
+ },
+ {
+  "word": "and",
+  "start": 653.22,
+  "end": 653.31
+ },
+ {
+  "word": "a",
+  "start": 653.31,
+  "end": 653.35
+ },
+ {
+  "word": "general",
+  "start": 653.35,
+  "end": 653.88
+ },
+ {
+  "word": "and",
+  "start": 654.21,
+  "end": 654.31
+ },
+ {
+  "word": "for",
+  "start": 654.31,
+  "end": 654.42
+ },
+ {
+  "word": "two",
+  "start": 654.42,
+  "end": 654.62
+ },
+ {
+  "word": "years",
+  "start": 654.62,
+  "end": 654.88
+ },
+ {
+  "word": "he",
+  "start": 654.88,
+  "end": 654.95
+ },
+ {
+  "word": "held",
+  "start": 654.95,
+  "end": 655.14
+ },
+ {
+  "word": "an",
+  "start": 655.14,
+  "end": 655.22
+ },
+ {
+  "word": "army",
+  "start": 655.22,
+  "end": 655.49
+ },
+ {
+  "word": "together",
+  "start": 655.49,
+  "end": 655.89
+ },
+ {
+  "word": "beat",
+  "start": 656.06,
+  "end": 656.34
+ },
+ {
+  "word": "every",
+  "start": 656.34,
+  "end": 656.59
+ },
+ {
+  "word": "general",
+  "start": 656.59,
+  "end": 656.91
+ },
+ {
+  "word": "Rome",
+  "start": 656.91,
+  "end": 657.16
+ },
+ {
+  "word": "sent",
+  "start": 657.16,
+  "end": 657.41
+ },
+ {
+  "word": "against",
+  "start": 657.41,
+  "end": 657.78
+ },
+ {
+  "word": "him",
+  "start": 657.78,
+  "end": 657.89
+ },
+ {
+  "word": "and",
+  "start": 658.06,
+  "end": 658.16
+ },
+ {
+  "word": "made",
+  "start": 658.16,
+  "end": 658.32
+ },
+ {
+  "word": "the",
+  "start": 658.32,
+  "end": 658.38
+ },
+ {
+  "word": "greatest",
+  "start": 658.38,
+  "end": 658.75
+ },
+ {
+  "word": "power",
+  "start": 658.75,
+  "end": 659.06
+ },
+ {
+  "word": "on",
+  "start": 659.06,
+  "end": 659.18
+ },
+ {
+  "word": "earth",
+  "start": 659.18,
+  "end": 659.38
+ },
+ {
+  "word": "afraid",
+  "start": 659.38,
+  "end": 659.71
+ },
+ {
+  "word": "of",
+  "start": 659.71,
+  "end": 659.78
+ },
+ {
+  "word": "its",
+  "start": 659.78,
+  "end": 659.9
+ },
+ {
+  "word": "own",
+  "start": 659.9,
+  "end": 660.04
+ },
+ {
+  "word": "slaves",
+  "start": 660.04,
+  "end": 660.58
+ },
+ {
+  "word": "and",
+  "start": 660.96,
+  "end": 661.06
+ },
+ {
+  "word": "when",
+  "start": 661.06,
+  "end": 661.16
+ },
+ {
+  "word": "he",
+  "start": 661.16,
+  "end": 661.25
+ },
+ {
+  "word": "died",
+  "start": 661.25,
+  "end": 661.56
+ },
+ {
+  "word": "on",
+  "start": 661.56,
+  "end": 661.66
+ },
+ {
+  "word": "the",
+  "start": 661.66,
+  "end": 661.73
+ },
+ {
+  "word": "banks",
+  "start": 661.73,
+  "end": 662.01
+ },
+ {
+  "word": "of",
+  "start": 662.01,
+  "end": 662.08
+ },
+ {
+  "word": "the",
+  "start": 662.08,
+  "end": 662.15
+ },
+ {
+  "word": "Silarus",
+  "start": 662.15,
+  "end": 662.79
+ },
+ {
+  "word": "his",
+  "start": 662.97,
+  "end": 663.11
+ },
+ {
+  "word": "body",
+  "start": 663.11,
+  "end": 663.38
+ },
+ {
+  "word": "was",
+  "start": 663.38,
+  "end": 663.53
+ },
+ {
+  "word": "never",
+  "start": 663.53,
+  "end": 663.73
+ },
+ {
+  "word": "found",
+  "start": 663.73,
+  "end": 664.15
+ },
+ {
+  "word": "and",
+  "start": 664.37,
+  "end": 664.5
+ },
+ {
+  "word": "Rome",
+  "start": 664.5,
+  "end": 664.75
+ },
+ {
+  "word": "nailed",
+  "start": 664.75,
+  "end": 664.98
+ },
+ {
+  "word": "six",
+  "start": 664.98,
+  "end": 665.29
+ },
+ {
+  "word": "thousand",
+  "start": 665.29,
+  "end": 665.63
+ },
+ {
+  "word": "men",
+  "start": 665.63,
+  "end": 665.84
+ },
+ {
+  "word": "to",
+  "start": 665.84,
+  "end": 665.93
+ },
+ {
+  "word": "crosses",
+  "start": 665.93,
+  "end": 666.38
+ },
+ {
+  "word": "along",
+  "start": 666.38,
+  "end": 666.67
+ },
+ {
+  "word": "the",
+  "start": 666.67,
+  "end": 666.76
+ },
+ {
+  "word": "Appian",
+  "start": 666.76,
+  "end": 667.11
+ },
+ {
+  "word": "Way",
+  "start": 667.11,
+  "end": 667.4
+ },
+ {
+  "word": "and",
+  "start": 667.82,
+  "end": 667.91
+ },
+ {
+  "word": "still",
+  "start": 667.91,
+  "end": 668.21
+ },
+ {
+  "word": "two",
+  "start": 668.42,
+  "end": 668.62
+ },
+ {
+  "word": "thousand",
+  "start": 668.62,
+  "end": 669.01
+ },
+ {
+  "word": "years",
+  "start": 669.01,
+  "end": 669.24
+ },
+ {
+  "word": "later",
+  "start": 669.24,
+  "end": 669.51
+ },
+ {
+  "word": "we",
+  "start": 669.68,
+  "end": 669.81
+ },
+ {
+  "word": "remember",
+  "start": 669.81,
+  "end": 670.16
+ },
+ {
+  "word": "the",
+  "start": 670.16,
+  "end": 670.25
+ },
+ {
+  "word": "slave",
+  "start": 670.25,
+  "end": 670.67
+ },
+ {
+  "word": "and",
+  "start": 670.84,
+  "end": 670.97
+ },
+ {
+  "word": "we",
+  "start": 670.97,
+  "end": 671.05
+ },
+ {
+  "word": "have",
+  "start": 671.05,
+  "end": 671.17
+ },
+ {
+  "word": "forgotten",
+  "start": 671.17,
+  "end": 671.61
+ },
+ {
+  "word": "the",
+  "start": 671.61,
+  "end": 671.68
+ },
+ {
+  "word": "men",
+  "start": 671.68,
+  "end": 671.88
+ },
+ {
+  "word": "who",
+  "start": 671.88,
+  "end": 672.0
+ },
+ {
+  "word": "crucified",
+  "start": 672.0,
+  "end": 672.6
+ },
+ {
+  "word": "him",
+  "start": 672.6,
+  "end": 672.72
+ }
+]
