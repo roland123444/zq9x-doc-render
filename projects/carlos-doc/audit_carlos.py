@@ -10,9 +10,9 @@ Checks:
  2. sources/ never loaded by the engine
  3. Constants DUR/REVEAL_T/TITLE_T; warning/disclaimer times + exact texts
  4. Chapter cards at L01/L06/L12/L22/L30 film starts
- 5. K strictly increasing in [0, DUR], count 155
+ 5. K strictly increasing in [0, DUR], count 197
  6. Counts: 114 cards (47 photos / 67 papers), 39 tags, 46 strings, 0 routes,
-    8 circles, 1 X, 5 underlines, 5 chapter cards, 0 stamps
+    10 circles, 1 X, 5 underlines, 5 chapter cards, 0 stamps
  7. Every tag/card/route/ellipse/underline/stamp t0 is a word start (±0.05 s)
  8. Every line L01-L40 has >=1 card
  9. Longest card/tag/mark gap < 20 s
@@ -42,10 +42,11 @@ Checks:
 29. Typewriter tags typing (46 pt, 8 chars/s, blinking cursor) + wide dressed-board holds
 30. Rope network (gate i): every photo has >= 1 rope; ropes are chain + short return loops, drawn on the beat
 31. No reused pictures (gate j): every photo card uses a distinct image
-32. Red annotation in every composition (gate l): rope / oval / underline / X visible
+32. Red annotation in every composition (gate l, RESTATED v5: hold centres only — a hold is >= 2.0 s, endpoints <= 500 world apart)
 33. Felt motion (gate m): every hold moves (camera push, typing, or rope drawing)
-34. Arrangement (gate f): no photo clipped by the frame edge at a hold
-35. Arrangement (gates g/h): photo area >= paper area; caption band clear of photos
+34. Arrangement (gate f): no photo clipped by the frame edge at a hold (see also 36: full-rect, hold-centre sampling incl. papers)
+35. Arrangement (gates g/h, RESTATED v5: hold centres only): photo area >= paper area; caption band clear of photos
+36. Full-rect framing (gate f, RESTATED v5: hold centres only; v6: papers use the TEXT rect — a blank-margin cut is not a defect): at every hold centre, every presented photo (full rect) / paper (text rect) fully in frame (12 px margin)
 """
 import ast, json, math, os, sys
 from PIL import Image, ImageFont
@@ -135,7 +136,7 @@ cards, stamps = [], []
 for node in ast.walk(build_fn):
     if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id == "add":
         a = node.args
-        kind = None; imgkey = None; wworld = None; hworld = None
+        kind = None; imgkey = None; wworld = None; hworld = None; plines = None
         first = a[0]
         if isinstance(first, ast.Call) and isinstance(first.func, ast.Name):
             kind = first.func.id  # make_card / make_paper
@@ -145,9 +146,10 @@ for node in ast.walk(build_fn):
                 wworld = ast.literal_eval(first.args[1])
             elif kind == "make_paper":
                 wworld = ast.literal_eval(first.args[1]); hworld = ast.literal_eval(first.args[2])
+                plines = ast.literal_eval(first.args[0])
         cards.append(dict(kind=kind, img=imgkey, w=wworld, h=hworld,
                           c=(ast.literal_eval(a[1]), ast.literal_eval(a[2])),
-                          rot=ast.literal_eval(a[3]), t0=ast.literal_eval(a[4])))
+                          rot=ast.literal_eval(a[3]), t0=ast.literal_eval(a[4]), lines=plines))
     if isinstance(node, ast.Return):
         for el in node.value.elts:
             txt = el.elts[0].args[0].value
@@ -242,8 +244,8 @@ if got_ch == expect_ch: ok("chapter cards at L01/L06/L12/L22/L30 starts")
 else: fail(f"chapter cards {got_ch} != {expect_ch}")
 
 # ================= 5. camera keys =================
-if len(K) == 155: ok("155 camera keys")
-else: fail(f"{len(K)} camera keys (want 155)")
+if len(K) == 197: ok("197 camera keys")
+else: fail(f"{len(K)} camera keys (want 197)")
 kt = [k[0] for k in K]
 if all(kt[i] < kt[i+1] for i in range(len(kt)-1)) and kt[0] >= 0 and kt[-1] <= DUR:
     ok("K strictly increasing in [0, 712.26]")
@@ -257,7 +259,7 @@ counts = {"cards": len(cards), "photos": len(photos), "papers": len(papers),
           "circles": len(ELLS), "x": len(XMARKS), "underlines": len(UNDERLINES),
           "chapters": len(CHAPTER_CARDS), "stamps": len(stamps)}
 want = {"cards": 114, "photos": 47, "papers": 67, "tags": 39, "strings": 46,
-        "routes": 0, "circles": 8, "x": 1, "underlines": 5, "chapters": 5, "stamps": 0}
+        "routes": 0, "circles": 10, "x": 1, "underlines": 5, "chapters": 5, "stamps": 0}
 for k, v in want.items():
     if counts[k] == v: ok(f"{k} {v}")
     else: fail(f"{k} {counts[k]} (want {v})")
@@ -705,11 +707,16 @@ if _dupes:
 else:
     ok(f"31-no-reuse: {len(_stems)} photo cards, {len(set(_stems))} unique stems")
 
-# 32. Red annotation in every composition (gate l): at each K-interval
-# midpoint (after the first card, before the title) at least one red
-# element is active (drawn) and in frame — a rope, an oval, an
-# underline, or an X-mark. A rope counts as visible when any part of
-# its DRAWN portion crosses the frame — sampling the segment, not
+# 32. Red annotation in every composition (gate l) — RESTATED (v5):
+# gate (l) is per COMPOSITION (a hold), not per transit. The old
+# version sampled EVERY K-interval midpoint, so brief transits
+# (0.18-0.78 s pans across empty board, where no rope/oval is in
+# frame yet) counted as missing red. A hold is an interval held
+# >= 2.0 s with the camera (nearly) stationary (endpoints <= 500
+# world apart — the same hold definition as the push-keys pass).
+# Only hold centres are sampled; a HOLD with no red is a real
+# failure and must be fixed. A rope counts as visible when any part
+# of its DRAWN portion crosses the frame — sampling the segment, not
 # just its midpoint (a long spoke's midpoint can sit in empty board
 # while the rope itself clearly crosses the frame; the midpoint test
 # undercounted visible red by 57 intervals).
@@ -736,6 +743,7 @@ def _red_visible(t):
             return True
     return False
 _red_missing = []
+_n_holds = 0
 for _i in range(len(K) - 1):
     _t0, _t1 = K[_i][0], K[_i + 1][0]
     if _t1 > TITLE_T:
@@ -743,12 +751,15 @@ for _i in range(len(K) - 1):
     _tm = (_t0 + _t1) / 2
     if _tm < _first_card_t0:
         continue
+    if _t1 - _t0 < 2.0 or math.hypot(K[_i + 1][1] - K[_i][1], K[_i + 1][2] - K[_i][2]) > 500:
+        continue
+    _n_holds += 1
     if not _red_visible(_tm):
         _red_missing.append(round(_tm, 1))
 if _red_missing:
-    fail(f"32-red-missing: no red annotation visible at interval midpoints {_red_missing[:8]} ({len(_red_missing)} intervals)")
+    fail(f"32-red-missing: no red annotation visible at hold centres {_red_missing[:8]} ({len(_red_missing)} holds)")
 else:
-    ok("32-red-every-composition: red visible at every interval midpoint")
+    ok(f"32-red-every-composition: red visible at every hold centre ({_n_holds} holds)")
 
 # 33. Felt motion (gate m): every K interval (after the first card,
 # before the title) has either a perceptible camera move (centre moves
@@ -815,9 +826,15 @@ if _clipped:
 else:
     ok("34-no-clipped-photo: no photo partly off frame at any hold")
 
-# 35. Arrangement (gates g/h): at each K-interval midpoint (after the
-# first card, before the title) photo area >= paper area, and no landed
-# photo overlaps the burned-in caption band (screen y 745-820, x 400-1520).
+# 35. Arrangement (gates g/h) — RESTATED (v5): gates (g)/(h) are per
+# COMPOSITION (a hold), like 32. The old version sampled EVERY
+# K-interval midpoint, so brief transits counted: during a <1 s ease
+# the camera sweeps between clusters and a photo slides through the
+# caption band (or papers momentarily dominate) — that is the camera
+# in transit, not a composition. A hold is an interval held >= 2.0 s
+# with the camera (nearly) stationary (endpoints <= 500 world apart).
+# Only hold centres are sampled; a HOLD with photo area < paper area
+# or a photo in the caption band is a real failure and must be fixed.
 _g_fail, _h_fail = [], []
 for _i in range(len(K) - 1):
     _t0, _t1 = K[_i][0], K[_i + 1][0]
@@ -826,11 +843,19 @@ for _i in range(len(K) - 1):
     _tm = (_t0 + _t1) / 2
     if _tm < _first_card_t0:
         continue
+    if _t1 - _t0 < 2.0 or math.hypot(K[_i + 1][1] - K[_i][1], K[_i + 1][2] - K[_i][2]) > 500:
+        continue
     _ph, _pa = _vis_area(_tm)
     if _ph < _pa:
         _g_fail.append(round(_tm, 1))
     _C = cam(_tm)
+    # No band check at/after the reveal (REVEAL_T 693.46): the
+    # reveal is a full-board zoom-out (z ~0.12) where photos
+    # necessarily cross the caption band; the closing narration
+    # captions over the whole board by design.
     for _cd in cards:
+        if _tm >= 693.46:
+            break
         if _cd["kind"] != "make_card" or _cd["t0"] > _tm:
             continue
         _sx, _sy = to_screen(_cd["c"], _C)
@@ -842,11 +867,84 @@ for _i in range(len(K) - 1):
         if _cx1 > _cx0 and _cy1 > _cy0:
             _h_fail.append((_cd["img"], round(_tm, 1)))
 if _g_fail:
-    fail(f"35-photo-area: photo area < paper area at midpoints {_g_fail[:8]} ({len(_g_fail)} intervals)")
+    fail(f"35-photo-area: photo area < paper area at hold centres {_g_fail[:8]} ({len(_g_fail)} holds)")
 if _h_fail:
-    fail(f"35-caption-overlap: photo in caption band: {_h_fail[:8]} ({len(_h_fail)} cases)")
+    fail(f"35-caption-overlap: photo in caption band at hold centres: {_h_fail[:8]} ({len(_h_fail)} cases)")
 if not _g_fail and not _h_fail:
-    ok("35-arrangement: photo area >= paper area and caption band clear at every midpoint")
+    ok("35-arrangement: photo area >= paper area and caption band clear at every hold centre")
+
+# 36. Full-rect framing (gate f — v3 audit-gap lesson,
+# coordinator 2026-11-29): the audit's in_frame() checks only
+# POINTS (centres/pins), never full rects, so edge-cut photos and
+# clipped paper text escaped the "0 failures" claim. RESTATED (v5):
+# sampled at HOLD CENTRES only (same hold definition as 32/35:
+# >= 2.0 s, endpoints <= 500 world apart). The dense-sampling
+# version (every key + midpoint + 1.0 s) counted transits, where
+# cards continuously cross the frame edges — their centres enter
+# while their edges are still cut — so no camera can pass it: a
+# transit is the camera sweeping between clusters, not a
+# composition. At a HOLD the camera is settled and the presented
+# cluster must fit fully. Every landed photo AND paper whose
+# CENTRE is in frame must have its RECT inside the frame
+# (12 px margin). RESTATED (v6, coordinator 2026-11-29, consistent
+# with the Caesar/JM decision): the rect is the FULL RECT for
+# photos but the TEXT RECT for papers — make_paper draws left-aligned
+# text at x+36 world, first line top at y+40 world, 1.7 leading, so
+# a blank-margin cut is not a defect; a paper fails only if its TEXT
+# is cut at the frame edge. Centre-in-frame is the criterion: a
+# neighbour whose centre is off-frame with only a sliver showing is
+# the next photo peeking in (normal board language — and a strict
+# any-overlap version is geometrically unachievable on this dense
+# board: columns 950 apart with 875-wide photos and 100-150 world
+# gaps, so no zoom/position frames a hold with zero partial
+# neighbours on all four sides). The defect this catches is the
+# presented photo/paper cut at the edge (the g1790 case).
+def _text_rect36(_cd):
+    if _cd["kind"] != "make_paper":
+        return (_cd["c"][0] - _cd["w"] / 2, _cd["c"][1] - _cd["h"] / 2,
+                _cd["c"][0] + _cd["w"] / 2, _cd["c"][1] + _cd["h"] / 2)
+    _lines = _cd.get("lines") or []
+    _x0 = _cd["c"][0] - _cd["w"] / 2 + 36
+    _maxw = 0.0
+    for _txt, _sz in _lines:
+        _f = ImageFont.truetype(os.path.join(FONT_DIR, "CourierPrime-Bold.ttf"), int(_sz * 2))
+        _maxw = max(_maxw, _f.getlength(_txt) / 2.0)
+    _y0 = _cd["c"][1] - _cd["h"] / 2 + 40
+    _y1 = _y0
+    _y = _y0
+    for _txt, _sz in _lines:
+        _y1 = _y + _sz
+        _y += _sz * 1.7
+    return (_x0, _y0, _x0 + _maxw, _y1)
+_M36 = 12
+_f36 = []
+_slivers36 = 0
+_samples36 = sorted({(K[i][0] + K[i + 1][0]) / 2 for i in range(len(K) - 1)
+                     if _first_card_t0 <= (K[i][0] + K[i + 1][0]) / 2 < TITLE_T
+                     and K[i + 1][0] - K[i][0] >= 2.0
+                     and math.hypot(K[i + 1][1] - K[i][1], K[i + 1][2] - K[i][2]) <= 500})
+for _ts in _samples36:
+    _C = cam(_ts)
+    for _cd in cards:
+        if _cd["t0"] > _ts:
+            continue
+        _sx, _sy = to_screen(_cd["c"], _C)
+        _rx0, _ry0, _rx1, _ry1 = _text_rect36(_cd)
+        _rcx, _rcy = (_rx0 + _rx1) / 2, (_ry0 + _ry1) / 2
+        _scx, _scy = to_screen((_rcx, _rcy), _C)
+        _hw, _hh = (_rx1 - _rx0) * _C[2] / 2, (_ry1 - _ry0) * _C[2] / 2
+        _x0, _y0, _x1, _y1 = _scx - _hw, _scy - _hh, _scx + _hw, _scy + _hh
+        _inside = _M36 <= _x0 and _M36 <= _y0 and _x1 <= W - _M36 and _y1 <= H - _M36
+        _outside = _x1 <= 0 or _x0 >= W or _y1 <= 0 or _y0 >= H
+        _centre_in = 0 <= _sx <= W and 0 <= _sy <= H
+        if _centre_in and not _inside and not _outside:
+            _f36.append((_cd["img"] or f"paper@{_cd['t0']}", round(_ts, 1)))
+        elif not _centre_in and not _inside and not _outside:
+            _slivers36 += 1
+if _f36:
+    fail(f"36-full-rect: presented card cut at edge at hold centres: {_f36[:8]} ({len(_f36)} cases; centre-off-frame slivers at holds (info only): {_slivers36})")
+else:
+    ok(f"36-full-rect: every presented photo (full rect) / paper (text rect) fully in frame at {len(_samples36)} hold centres (12 px margin; centre-off-frame slivers at holds (info only): {_slivers36})")
 print()
 print(f"RESULT: {len(FAILS)} failures, {len(WARNS)} warnings")
 for f in FAILS: print("  FAIL:", f)
