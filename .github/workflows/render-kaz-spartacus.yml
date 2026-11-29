@@ -80,13 +80,14 @@ jobs:
           # proof the voice must instead start at voice-time start_frame/30
           # — seek it.
           START_S=$(( ${{ inputs.start_frame }} / 30 ))
+          DUR_S=$(( ( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ) / 30 ))
           if [ "$START_S" -gt 0 ]; then
             VOICE_IN="-ss $START_S -i voice/voice.wav"
           else
             VOICE_IN="-i voice/voice.wav"
           fi
           ffmpeg -y -i proof_board.mp4 $VOICE_IN \
-            -map 0:v:0 -map 1:a:0 -filter:a "loudnorm=I=-15:TP=-1.5:LRA=11" -t 60 \
+            -map 0:v:0 -map 1:a:0 -filter:a "loudnorm=I=-15:TP=-1.5:LRA=11" -t $DUR_S \
             -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
             -movflags +faststart proof_v01.mp4
           ls -la proof_v01.mp4
