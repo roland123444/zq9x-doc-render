@@ -1,0 +1,68 @@
+name: Render Kaz chunk 7 fix (O.J. Simpson v2 reveal fix)
+
+# Chunk-7-only re-render for the O.J. Simpson v2 reveal fix (2026-11-29).
+# The old engine forced all 80 tags back to full opacity at REVEAL_T
+# 607.51, so the wide reveal + title card showed every tag piled up
+# unreadably. The fix deletes that reveal-return line: tags fade 7s after
+# their own t0 and never return (last tag t0 596.79, gone by 604.29).
+# The flaw is confined to chunk 7 (frames 16499-18855, 2356 frames), so
+# ONLY chunk 7 is re-rendered here. Chunks 0-6 come from the verified-good
+# base run 46241865902; the fix join takes this run's part-7-fix artifact.
+#
+# Dispatch: fresh run, no inputs. NEVER gh run rerun.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  render:
+    name: chunk 7 fix
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/ojsimpson-doc-v2
+      SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p "$SUNOFF_FONTS"
+          cp fonts/*.ttf "$SUNOFF_FONTS/"
+          ls -la "$SUNOFF_FONTS"
+
+      - name: Render board chunk 7 (frames 16499-18855)
+        run: |
+          cd projects/ojsimpson-doc-v2
+          echo "chunk 7: frames 16499-18855 (2356 frames)"
+          python board_engine.py full 16499 18855 part-7-fix.mp4
+          ls -la part-7-fix.mp4
+
+      - name: Verify chunk 7
+        run: |
+          cd projects/ojsimpson-doc-v2
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 part-7-fix.mp4)
+          echo "chunk 7 fix frames: $FRAMES (expected 2356)"
+          test "$FRAMES" = "2356"
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -of default=nw=1 part-7-fix.mp4
+
+      - name: Upload chunk 7 fix artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ojsimpson-v2-part-7-fix
+          path: projects/ojsimpson-doc-v2/part-7-fix.mp4
+          if-no-files-found: error
+          retention-days: 30

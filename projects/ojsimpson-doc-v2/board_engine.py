@@ -59,7 +59,12 @@ ADAPTATION NOTES (board engine, not a full rewrite — same Ripper engine):
    OF THE CENTURY" / "FOUND NOT GUILTY… THEN FOUND GUILTY"), fade at
    627.91. The L40 thesis paper ("THE COUNTRY NEVER AGREED" / "ON WHICH
    VERDICT WAS THE TRUTH") lands at 615.17 during the zoom-out, visible in
-   the wide shot before the title card.
+   the wide shot before the title card. Tags fade 7s after their own t0
+   and never return (FIX 2026-11-29: the old reveal-return forced all 80
+   tags back at full opacity over the wide board and title card), so the
+   reveal and title card show the dressed board with no tag text on it —
+   the last tag t0 is 596.79, so the last tag is gone by 604.29, before
+   the reveal at 607.51.
 
 FORBIDDEN: no warning/disclaimer card, no sepia tint, no colour photos,
 no gore/bodies/blood, no sexual detail, no fabricated photograph of a real
@@ -127,7 +132,7 @@ PAPER_RGB = (239, 230, 207)  # #EFE6CF
 INK_RGB = (26, 23, 18)       # #1A1712
 WW, WH = 10700, 6000
 R = 2.0  # card pixels per world unit
-REVEAL_T = 607.51  # network reveal: every tag returns (L40 start)
+REVEAL_T = 607.51  # network reveal (L40 start); tags fade 7s after their own t0 and never return
 
 def font(p, s): return ImageFont.truetype(p, int(s))
 def clamp(x, a=0, b=1): return max(a, min(b, x))
@@ -543,7 +548,8 @@ def cam(t):
     return K[-1][1:]
 
 # tags: world anchor, text, t0, offset(screen px). Type at 22 chars/s, fade at
-# t0+7, all return at REVEAL_T. Every t0 is an exact word start in words.json
+# t0+7 and never return — no tag is visible at the reveal or title card.
+# Every t0 is an exact word start in words.json
 # (line starts, trigger words, or the nearest word start after an X completes).
 TAGS = [
         ((2225, 533.5), 'O.J. SIMPSON', 0.54, (190, 250)),
@@ -735,7 +741,6 @@ def draw_overlays(img, t, C):
     for anchor, txt, t0, off in TAGS:
         if t < t0: continue
         life = 1 - ss((t-t0-7)/.5)
-        if t > REVEAL_T: life = max(life, ss((t-REVEAL_T)/.6))
         if life <= 0: continue
         LA = int(235*life)
         n = min(len(txt), int((t-t0)*13)); s = txt[:n]

@@ -48,6 +48,10 @@ Checks:
     centre is closest to the screen centre, sampled every 0.5s)
 28. Place/person mapping: every named place/person is pictured by a photo
     that is the primary on screen within 12s of its mention (camera-time)
+29. Reveal clean (FIX 2026-11-29): no tag visible at/after REVEAL_T
+    (tag life replicated from the engine: life = 1 - ss((t-t0-7)/.5)),
+    no two visible tag boxes overlap there, and no tag box intersects
+    the title-card region at TITLE_T
 """
 import ast, json, math, os, sys
 from PIL import Image, ImageFont
@@ -608,6 +612,67 @@ for _label, _mt, _stems in MAPPING:
         _t += 0.5
     if _seen_pic: print(f"ok:   {_label} pictured (mention {_mt}, photo in {_stems})")
     else: fail(f"{_label} (mention {_mt}) never pictured by {_stems} within 12s")
+
+# ================= 29. reveal clean: no tags at/after REVEAL_T =================
+# FIX (2026-11-29): the old engine forced every tag back to full opacity at
+# REVEAL_T, so all 80 tags piled up unreadably over the wide reveal and the
+# title card. Tags now fade 7s after their own t0 and never return.
+# Replicate the engine tag-life formula life = 1 - ss((t-t0-7)/.5): a tag is
+# visible while life > 0, i.e. t0 <= t < t0+7.5. The last tag t0 is 596.79,
+# so the last tag is gone by 604.29 — before REVEAL_T 607.51.
+def _ss29(x):
+    x = max(0.0, min(1.0, x)); return x*x*(3-2*x)
+def _tag_life29(t, t0):
+    if t < t0: return 0.0
+    return 1 - _ss29((t-t0-7)/.5)
+def _tag_box29(anchor, txt, t0, off, t):
+    C = cam(t)
+    p = to_screen(anchor, C); q = (p[0]+off[0], p[1]+off[1])
+    tw = fm.getbbox(txt + "_")[2]
+    return (q[0]-10, q[1]-4, q[0]+tw+10, q[1]+56)
+# (a) no tag visible at/after the reveal
+_vis29 = []
+_t = REVEAL_T
+while _t <= DUR:
+    for anchor, txt, t0, off in TAGS:
+        if _tag_life29(_t, t0) > 0:
+            _vis29.append((round(_t, 2), txt, t0))
+    _t += 0.25
+if _vis29:
+    for _vt, _vtxt, _vt0 in _vis29[:10]:
+        fail(f"tag {_vtxt!r} (t0={_vt0}) still visible at t={_vt} >= REVEAL_T {REVEAL_T}")
+    if len(_vis29) > 10:
+        fail(f"... and {len(_vis29)-10} more tag-visible samples at/after the reveal")
+else:
+    ok(f"no tags visible at/after the reveal (sampled {REVEAL_T}-{DUR} every 0.25s)")
+# (b) no two visible tag boxes overlap at/after the reveal
+_ov29 = 0
+_t = REVEAL_T
+while _t <= DUR:
+    _boxes29 = []
+    for anchor, txt, t0, off in TAGS:
+        if _tag_life29(_t, t0) > 0:
+            _boxes29.append((txt, _tag_box29(anchor, txt, t0, off, _t)))
+    for _i in range(len(_boxes29)):
+        for _j in range(_i+1, len(_boxes29)):
+            _a, _b = _boxes29[_i][1], _boxes29[_j][1]
+            if min(_a[2], _b[2]) - max(_a[0], _b[0]) > 0 and min(_a[3], _b[3]) - max(_a[1], _b[1]) > 0:
+                _ov29 += 1
+                if _ov29 <= 5:
+                    fail(f"tag boxes overlap at t={round(_t, 2)}: {_boxes29[_i][0]!r} vs {_boxes29[_j][0]!r}")
+    _t += 0.5
+if _ov29 == 0:
+    ok("no two visible tag boxes overlap at/after the reveal")
+# (c) no tag box intersects the title-card region at TITLE_T
+# Title card (engine _screen_overlays_inner): SERIF 96 lines at y 380 and
+# y 500, MONO 40 line at y 660 — region y 360-760, full width.
+_TITLE_BOX29 = (0, 360, W, 760)
+for anchor, txt, t0, off in TAGS:
+    if _tag_life29(TITLE_T, t0) > 0:
+        _bx = _tag_box29(anchor, txt, t0, off, TITLE_T)
+        if min(_bx[2], _TITLE_BOX29[2]) - max(_bx[0], _TITLE_BOX29[0]) > 0 and min(_bx[3], _TITLE_BOX29[3]) - max(_bx[1], _TITLE_BOX29[1]) > 0:
+            fail(f"tag {txt!r} (t0={t0}) box {_bx} intersects the title-card region at TITLE_T {TITLE_T}")
+ok("no tag box intersects the title-card region at TITLE_T") if not [f for f in FAILS if "title-card region" in f] else None
 
 print()
 print(f"RESULT: {len(FAILS)} failures, {len(WARNS)} warnings")
