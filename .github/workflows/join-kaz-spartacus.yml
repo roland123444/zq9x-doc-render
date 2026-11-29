@@ -1,0 +1,110 @@
+name: Join Kaz film + captions (Spartacus)
+
+# Join for the Spartacus Kaz-engine build. Takes the 8 board chunk
+# artifacts from a render-kaz-spartacus-full run, concats them into the
+# board master (no vintage inserts in this film — no insert render or
+# splice steps), muxes the voice (loudnorm -15, NO delay — film time =
+# voice time, no warning/disclaimer cards) and burns
+# spartacus-captions.ass, CRF-30.
+#
+# Frame budget: 20,242 frames = 674.74 s at 30 fps (narration only).
+# Board chunks are silent; voice comes only from voice/voice.wav here,
+# with explicit -map 0:v:0 -map 1:a:0. Join drops any stray audio from
+# the parts (-an on the concat).
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run ID of the render-kaz-spartacus-full run holding the spartacus-part-* artifacts"
+        required: true
+        type: string
+
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          sudo mkdir -p /usr/share/fonts/truetype/noto
+          sudo cp fonts/NotoSans-Bold.ttf /usr/share/fonts/truetype/noto/
+          sudo fc-cache -f
+          ffmpeg -version | head -1
+          fc-list | grep -i "Noto Sans" | head -3
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p .doc-cache/fonts
+          cp fonts/*.ttf .doc-cache/fonts/
+
+      - name: Download part artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: spartacus-part-*
+          path: parts
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Verify parts + concat board master
+        run: |
+          ls -la parts/
+          for i in 0 1 2 3 4 5 6 7; do
+            F=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 parts/spartacus-part-$i/part-$i.mp4)
+            if [ "$i" -le 1 ]; then EXPECTED=2531; else EXPECTED=2530; fi
+            echo "part $i frames: $F (expected $EXPECTED)"
+            test "$F" = "$EXPECTED"
+          done
+          for i in 0 1 2 3 4 5 6 7; do echo "file '$PWD/parts/spartacus-part-$i/part-$i.mp4'"; done > join-list.txt
+          cat join-list.txt
+          ffmpeg -y -f concat -safe 0 -i join-list.txt -an -c copy board-master.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 board-master.mp4)
+          echo "board master frames: $FRAMES (expected 20242)"
+          test "$FRAMES" = "20242"
+
+      - name: Burn captions + mux voice (CRF-30 final)
+        run: |
+          ffmpeg -y -i board-master.mp4 -i projects/spartacus-doc/voice/voice.wav \
+            -vf "ass=projects/spartacus-doc/spartacus-captions.ass" \
+            -map 0:v:0 -map 1:a:0 -filter:a "loudnorm=I=-15:TP=-1.5:LRA=11" \
+            -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart spartacus-documentary-long.mp4
+          ls -la spartacus-documentary-long.mp4
+
+      - name: Verify final
+        run: |
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -show_entries format=duration,size -of default=nw=1 spartacus-documentary-long.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 spartacus-documentary-long.mp4)
+          echo "final frames: $FRAMES (expected 20242)"
+          test "$FRAMES" = "20242"
+          SIZE=$(stat -c%s spartacus-documentary-long.mp4)
+          echo "final size: $SIZE bytes (must be < 100000000)"
+          test "$SIZE" -lt 100000000
+          ffmpeg -i spartacus-documentary-long.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload final
+        uses: actions/upload-artifact@v4
+        with:
+          name: spartacus-final
+          path: spartacus-documentary-long.mp4
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload board master (CRF-18, for caption re-burns)
+        uses: actions/upload-artifact@v4
+        with:
+          name: spartacus-board-master
+          path: board-master.mp4
+          if-no-files-found: error
+          retention-days: 30
