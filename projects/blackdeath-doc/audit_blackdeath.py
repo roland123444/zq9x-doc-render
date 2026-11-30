@@ -10,7 +10,7 @@ Checks:
  2. sources/ never loaded by the engine
  3. Constants DUR/REVEAL_T/TITLE_T; warning/disclaimer times + exact texts
  4. Chapter cards at L01/L11/L17/L26/L32 film starts
- 5. K strictly increasing in [0, DUR], count 179
+ 5. K strictly increasing in [0, DUR], count 180
  6. Counts: 109 cards (56 photos / 53 papers), 39 tags, 55 strings, 0 routes,
     14 circles, 0 X, 4 underlines, 4 chapter cards, 5 stamps
  7. Every tag/card/route/ellipse/underline/stamp t0 is a word start (±0.05 s)
@@ -246,8 +246,8 @@ if got_ch == expect_ch: ok("chapter cards at L01/L11/L21/L31 starts")
 else: fail(f"chapter cards {got_ch} != {expect_ch}")
 
 # ================= 5. camera keys =================
-if len(K) == 179: ok("179 camera keys")
-else: fail(f"{len(K)} camera keys (want 179)")
+if len(K) == 180: ok("180 camera keys")
+else: fail(f"{len(K)} camera keys (want 180)")
 kt = [k[0] for k in K]
 if all(kt[i] < kt[i+1] for i in range(len(kt)-1)) and kt[0] >= 0 and kt[-1] <= DUR:
     ok("K strictly increasing in [0, 617.34]")
