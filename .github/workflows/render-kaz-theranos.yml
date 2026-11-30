@@ -1,0 +1,127 @@
+name: Render Kaz proof (Theranos)
+
+# Proof render for the Theranos Kaz-engine build (#13 of the 50):
+# board frames for a frame range + voice mux (loudnorm -15). Film:
+# 1920x1080, 30 fps, 22,050 frames (735.01 s = narration only — NO
+# warning/disclaimer cards; the video starts straight into the story,
+# per the user rule 2026-11-28). No vintage inserts in this film
+# (every narration line has board cards), so there is no vintage
+# stills step and no vintage stills artifact. No map cards, no KILLED
+# stamps (nobody killed). Assets checked below.
+# Nothing renders locally.
+#
+# Proof dispatch: frames 0-1800 (proof A, first ~60 s of narration, the
+# story opening), or a mid-film range for a targeted check — e.g.
+# 10530-13500 (~351-450 s, L20-L25 Expose cluster: wsj_building
+# punch-in, whistleblower / FDA / voided-tests beats), or the reveal
+# 21526-22050 (~717.55-735.01 s, L40 photo holmes_shieber2 + title at
+# 730.01 + thesis "A STORY NO ONE CHECKED").
+# Voice is NOT delayed (film time = voice time); for a mid-film proof
+# the voice is sought to (start_frame/30) so it stays in sync. Mux
+# duration is computed from the frame range (DUR_S), NOT hard-coded —
+# the Spartacus -t 60 trap (commit e17e2f1).
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_frame:
+        description: First frame (inclusive)
+        required: true
+        default: '0'
+        type: string
+      end_frame:
+        description: End frame (exclusive)
+        required: true
+        default: '1800'
+        type: string
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/theranos-doc
+      SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p "$SUNOFF_FONTS"
+          cp fonts/*.ttf "$SUNOFF_FONTS/"
+          ls -la "$SUNOFF_FONTS"
+
+      - name: Check project assets
+        run: |
+          cd projects/theranos-doc
+          ls -la assets/
+          ls -la voice/
+          test -f assets/holmes_2014.jpg
+          test -f assets/holmes_stage.jpg
+          test -f assets/wsj_building.jpg
+          test -f assets/courtroom.jpg
+          test -f assets/needle.jpg
+          test -f voice/voice.wav
+          test -f voice/words.json
+          test -f voice/sfx_bed.wav
+          test -f theranos-captions.ass
+
+      - name: Render board proof
+        run: |
+          cd projects/theranos-doc
+          python board_engine.py full ${{ inputs.start_frame }} ${{ inputs.end_frame }} proof_board.mp4
+          ls -la proof_board.mp4
+
+      - name: Mux voice + loudnorm -15
+        run: |
+          cd projects/theranos-doc
+          # Film time = voice time (no warning/disclaimer prepend). For a
+          # proof starting at frame 0 the voice runs from 0; for a mid-film
+          # proof the voice must instead start at voice-time start_frame/30
+          # — seek it.
+          # Fractional seconds: integer division truncated Ghosn's 73.33 s
+          # proof to 73 s (2190 vs 2200 frames, run 46288195587) — use awk
+          # floats, like the Jack Ma v3 fix (ec53145).
+          START_S=$(awk "BEGIN{print ${{ inputs.start_frame }}/30}")
+          DUR_S=$(awk "BEGIN{print (${{ inputs.end_frame }} - ${{ inputs.start_frame }})/30}")
+          if [ "${{ inputs.start_frame }}" -gt 0 ]; then
+            VOICE_IN="-ss $START_S -i voice/voice.wav"
+          else
+            VOICE_IN="-i voice/voice.wav"
+          fi
+          ffmpeg -y -i proof_board.mp4 $VOICE_IN \
+            -map 0:v:0 -map 1:a:0 -filter:a "loudnorm=I=-15:TP=-1.5:LRA=11" -t "$DUR_S" \
+            -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart proof_v01.mp4
+          ls -la proof_v01.mp4
+
+      - name: Verify proof
+        run: |
+          cd projects/theranos-doc
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 proof_v01.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 proof_v01.mp4)
+          EXPECTED=$(( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ))
+          echo "proof frames: $FRAMES (expected $EXPECTED)"
+          test "$FRAMES" = "$EXPECTED"
+          ffmpeg -i proof_v01.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload proof artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: theranos-proof
+          path: projects/theranos-doc/proof_v01.mp4
+          if-no-files-found: error
+          retention-days: 30

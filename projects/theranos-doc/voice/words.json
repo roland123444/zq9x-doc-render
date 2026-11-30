@@ -1,0 +1,12477 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.07
+ },
+ {
+  "word": "single",
+  "start": 0.07,
+  "end": 0.49
+ },
+ {
+  "word": "drop",
+  "start": 0.49,
+  "end": 0.77
+ },
+ {
+  "word": "of",
+  "start": 0.77,
+  "end": 0.88
+ },
+ {
+  "word": "blood",
+  "start": 0.88,
+  "end": 1.24
+ },
+ {
+  "word": "from",
+  "start": 1.41,
+  "end": 1.59
+ },
+ {
+  "word": "the",
+  "start": 1.59,
+  "end": 1.67
+ },
+ {
+  "word": "tip",
+  "start": 1.67,
+  "end": 1.87
+ },
+ {
+  "word": "of",
+  "start": 1.87,
+  "end": 1.95
+ },
+ {
+  "word": "a",
+  "start": 1.95,
+  "end": 1.99
+ },
+ {
+  "word": "finger",
+  "start": 1.99,
+  "end": 2.41
+ },
+ {
+  "word": "was",
+  "start": 2.57,
+  "end": 2.72
+ },
+ {
+  "word": "supposed",
+  "start": 2.72,
+  "end": 3.15
+ },
+ {
+  "word": "to",
+  "start": 3.15,
+  "end": 3.23
+ },
+ {
+  "word": "change",
+  "start": 3.23,
+  "end": 3.6
+ },
+ {
+  "word": "medicine",
+  "start": 3.6,
+  "end": 4.04
+ },
+ {
+  "word": "for",
+  "start": 4.04,
+  "end": 4.22
+ },
+ {
+  "word": "ever",
+  "start": 4.22,
+  "end": 4.57
+ },
+ {
+  "word": "and",
+  "start": 4.91,
+  "end": 5.03
+ },
+ {
+  "word": "the",
+  "start": 5.03,
+  "end": 5.09
+ },
+ {
+  "word": "company",
+  "start": 5.09,
+  "end": 5.54
+ },
+ {
+  "word": "that",
+  "start": 5.54,
+  "end": 5.7
+ },
+ {
+  "word": "promised",
+  "start": 5.7,
+  "end": 6.12
+ },
+ {
+  "word": "it",
+  "start": 6.12,
+  "end": 6.2
+ },
+ {
+  "word": "was",
+  "start": 6.2,
+  "end": 6.39
+ },
+ {
+  "word": "worth",
+  "start": 6.39,
+  "end": 6.64
+ },
+ {
+  "word": "nine",
+  "start": 6.64,
+  "end": 7.02
+ },
+ {
+  "word": "billion",
+  "start": 7.02,
+  "end": 7.36
+ },
+ {
+  "word": "dollars",
+  "start": 7.36,
+  "end": 7.92
+ },
+ {
+  "word": "and",
+  "start": 8.28,
+  "end": 8.4
+ },
+ {
+  "word": "its",
+  "start": 8.4,
+  "end": 8.55
+ },
+ {
+  "word": "founder",
+  "start": 8.55,
+  "end": 8.89
+ },
+ {
+  "word": "was",
+  "start": 8.89,
+  "end": 9.07
+ },
+ {
+  "word": "nineteen",
+  "start": 9.07,
+  "end": 9.45
+ },
+ {
+  "word": "years",
+  "start": 9.45,
+  "end": 9.68
+ },
+ {
+  "word": "old",
+  "start": 9.68,
+  "end": 9.92
+ },
+ {
+  "word": "when",
+  "start": 9.92,
+  "end": 10.02
+ },
+ {
+  "word": "she",
+  "start": 10.02,
+  "end": 10.15
+ },
+ {
+  "word": "started",
+  "start": 10.15,
+  "end": 10.52
+ },
+ {
+  "word": "it",
+  "start": 10.52,
+  "end": 10.7
+ },
+ {
+  "word": "and",
+  "start": 11.16,
+  "end": 11.28
+ },
+ {
+  "word": "the",
+  "start": 11.28,
+  "end": 11.34
+ },
+ {
+  "word": "machine",
+  "start": 11.34,
+  "end": 11.75
+ },
+ {
+  "word": "at",
+  "start": 11.75,
+  "end": 11.82
+ },
+ {
+  "word": "the",
+  "start": 11.82,
+  "end": 11.89
+ },
+ {
+  "word": "heart",
+  "start": 11.89,
+  "end": 12.12
+ },
+ {
+  "word": "of",
+  "start": 12.12,
+  "end": 12.21
+ },
+ {
+  "word": "it",
+  "start": 12.21,
+  "end": 12.27
+ },
+ {
+  "word": "all",
+  "start": 12.27,
+  "end": 12.57
+ },
+ {
+  "word": "the",
+  "start": 12.75,
+  "end": 12.82
+ },
+ {
+  "word": "machine",
+  "start": 12.82,
+  "end": 13.21
+ },
+ {
+  "word": "called",
+  "start": 13.21,
+  "end": 13.43
+ },
+ {
+  "word": "the",
+  "start": 13.43,
+  "end": 13.55
+ },
+ {
+  "word": "Edison",
+  "start": 13.55,
+  "end": 14.04
+ },
+ {
+  "word": "did",
+  "start": 14.2,
+  "end": 14.34
+ },
+ {
+  "word": "not",
+  "start": 14.34,
+  "end": 14.57
+ },
+ {
+  "word": "work",
+  "start": 14.57,
+  "end": 14.91
+ },
+ {
+  "word": "and",
+  "start": 15.27,
+  "end": 15.4
+ },
+ {
+  "word": "almost",
+  "start": 15.4,
+  "end": 15.78
+ },
+ {
+  "word": "nobody",
+  "start": 15.78,
+  "end": 16.28
+ },
+ {
+  "word": "ever",
+  "start": 16.28,
+  "end": 16.49
+ },
+ {
+  "word": "stopped",
+  "start": 16.49,
+  "end": 16.78
+ },
+ {
+  "word": "to",
+  "start": 16.78,
+  "end": 16.87
+ },
+ {
+  "word": "check",
+  "start": 16.87,
+  "end": 17.25
+ },
+ {
+  "word": "This",
+  "start": 17.61,
+  "end": 17.79
+ },
+ {
+  "word": "is",
+  "start": 17.79,
+  "end": 17.93
+ },
+ {
+  "word": "the",
+  "start": 17.93,
+  "end": 18.03
+ },
+ {
+  "word": "story",
+  "start": 18.03,
+  "end": 18.47
+ },
+ {
+  "word": "of",
+  "start": 18.47,
+  "end": 18.55
+ },
+ {
+  "word": "Theranos",
+  "start": 18.55,
+  "end": 19.33
+ },
+ {
+  "word": "and",
+  "start": 19.48,
+  "end": 19.6
+ },
+ {
+  "word": "of",
+  "start": 19.6,
+  "end": 19.66
+ },
+ {
+  "word": "Elizabeth",
+  "start": 19.66,
+  "end": 20.1
+ },
+ {
+  "word": "Holmes",
+  "start": 20.1,
+  "end": 20.57
+ },
+ {
+  "word": "the",
+  "start": 20.89,
+  "end": 20.96
+ },
+ {
+  "word": "Stanford",
+  "start": 20.96,
+  "end": 21.43
+ },
+ {
+  "word": "dropout",
+  "start": 21.43,
+  "end": 21.91
+ },
+ {
+  "word": "in",
+  "start": 21.91,
+  "end": 21.99
+ },
+ {
+  "word": "the",
+  "start": 21.99,
+  "end": 22.06
+ },
+ {
+  "word": "black",
+  "start": 22.06,
+  "end": 22.38
+ },
+ {
+  "word": "turtleneck",
+  "start": 22.38,
+  "end": 22.91
+ },
+ {
+  "word": "who",
+  "start": 22.91,
+  "end": 23.01
+ },
+ {
+  "word": "told",
+  "start": 23.01,
+  "end": 23.27
+ },
+ {
+  "word": "the",
+  "start": 23.27,
+  "end": 23.33
+ },
+ {
+  "word": "world",
+  "start": 23.33,
+  "end": 23.64
+ },
+ {
+  "word": "that",
+  "start": 23.64,
+  "end": 23.78
+ },
+ {
+  "word": "one",
+  "start": 23.78,
+  "end": 24.02
+ },
+ {
+  "word": "drop",
+  "start": 24.02,
+  "end": 24.29
+ },
+ {
+  "word": "of",
+  "start": 24.29,
+  "end": 24.35
+ },
+ {
+  "word": "blood",
+  "start": 24.35,
+  "end": 24.66
+ },
+ {
+  "word": "could",
+  "start": 24.66,
+  "end": 24.82
+ },
+ {
+  "word": "run",
+  "start": 24.82,
+  "end": 25.06
+ },
+ {
+  "word": "two",
+  "start": 25.06,
+  "end": 25.28
+ },
+ {
+  "word": "hundred",
+  "start": 25.28,
+  "end": 25.58
+ },
+ {
+  "word": "tests",
+  "start": 25.58,
+  "end": 26.08
+ },
+ {
+  "word": "and",
+  "start": 26.53,
+  "end": 26.65
+ },
+ {
+  "word": "of",
+  "start": 26.65,
+  "end": 26.72
+ },
+ {
+  "word": "how",
+  "start": 26.72,
+  "end": 26.91
+ },
+ {
+  "word": "the",
+  "start": 26.91,
+  "end": 27.0
+ },
+ {
+  "word": "richest",
+  "start": 27.0,
+  "end": 27.48
+ },
+ {
+  "word": "and",
+  "start": 27.48,
+  "end": 27.57
+ },
+ {
+  "word": "most",
+  "start": 27.57,
+  "end": 27.75
+ },
+ {
+  "word": "powerful",
+  "start": 27.75,
+  "end": 28.23
+ },
+ {
+  "word": "people",
+  "start": 28.23,
+  "end": 28.6
+ },
+ {
+  "word": "in",
+  "start": 28.6,
+  "end": 28.67
+ },
+ {
+  "word": "America",
+  "start": 28.67,
+  "end": 29.08
+ },
+ {
+  "word": "believed",
+  "start": 29.08,
+  "end": 29.54
+ },
+ {
+  "word": "her",
+  "start": 29.54,
+  "end": 29.74
+ },
+ {
+  "word": "and",
+  "start": 30.11,
+  "end": 30.22
+ },
+ {
+  "word": "of",
+  "start": 30.22,
+  "end": 30.29
+ },
+ {
+  "word": "how",
+  "start": 30.29,
+  "end": 30.51
+ },
+ {
+  "word": "a",
+  "start": 30.51,
+  "end": 30.54
+ },
+ {
+  "word": "newspaper",
+  "start": 30.54,
+  "end": 31.24
+ },
+ {
+  "word": "a",
+  "start": 31.44,
+  "end": 31.49
+ },
+ {
+  "word": "few",
+  "start": 31.49,
+  "end": 31.72
+ },
+ {
+  "word": "whistleblowers",
+  "start": 31.72,
+  "end": 32.45
+ },
+ {
+  "word": "and",
+  "start": 32.62,
+  "end": 32.72
+ },
+ {
+  "word": "a",
+  "start": 32.72,
+  "end": 32.75
+ },
+ {
+  "word": "government",
+  "start": 32.75,
+  "end": 33.15
+ },
+ {
+  "word": "inspector",
+  "start": 33.15,
+  "end": 33.69
+ },
+ {
+  "word": "brought",
+  "start": 33.69,
+  "end": 33.97
+ },
+ {
+  "word": "the",
+  "start": 33.97,
+  "end": 34.04
+ },
+ {
+  "word": "whole",
+  "start": 34.04,
+  "end": 34.25
+ },
+ {
+  "word": "thing",
+  "start": 34.25,
+  "end": 34.5
+ },
+ {
+  "word": "down",
+  "start": 34.5,
+  "end": 34.88
+ },
+ {
+  "word": "Elizabeth",
+  "start": 35.22,
+  "end": 35.64
+ },
+ {
+  "word": "Holmes",
+  "start": 35.64,
+  "end": 36.06
+ },
+ {
+  "word": "was",
+  "start": 36.06,
+  "end": 36.24
+ },
+ {
+  "word": "born",
+  "start": 36.24,
+  "end": 36.53
+ },
+ {
+  "word": "on",
+  "start": 36.53,
+  "end": 36.64
+ },
+ {
+  "word": "the",
+  "start": 36.64,
+  "end": 36.71
+ },
+ {
+  "word": "third",
+  "start": 36.71,
+  "end": 36.98
+ },
+ {
+  "word": "of",
+  "start": 36.98,
+  "end": 37.08
+ },
+ {
+  "word": "February",
+  "start": 37.08,
+  "end": 37.48
+ },
+ {
+  "word": "nineteen",
+  "start": 37.65,
+  "end": 38.04
+ },
+ {
+  "word": "eighty-four",
+  "start": 38.04,
+  "end": 38.54
+ },
+ {
+  "word": "in",
+  "start": 38.72,
+  "end": 38.81
+ },
+ {
+  "word": "Washington",
+  "start": 38.81,
+  "end": 39.5
+ },
+ {
+  "word": "and",
+  "start": 39.81,
+  "end": 39.93
+ },
+ {
+  "word": "she",
+  "start": 39.93,
+  "end": 40.05
+ },
+ {
+  "word": "grew",
+  "start": 40.05,
+  "end": 40.28
+ },
+ {
+  "word": "up",
+  "start": 40.28,
+  "end": 40.42
+ },
+ {
+  "word": "in",
+  "start": 40.42,
+  "end": 40.51
+ },
+ {
+  "word": "Houston",
+  "start": 40.51,
+  "end": 41.0
+ },
+ {
+  "word": "Texas",
+  "start": 41.18,
+  "end": 41.73
+ },
+ {
+  "word": "the",
+  "start": 42.08,
+  "end": 42.16
+ },
+ {
+  "word": "daughter",
+  "start": 42.16,
+  "end": 42.53
+ },
+ {
+  "word": "of",
+  "start": 42.53,
+  "end": 42.61
+ },
+ {
+  "word": "a",
+  "start": 42.61,
+  "end": 42.65
+ },
+ {
+  "word": "man",
+  "start": 42.65,
+  "end": 42.95
+ },
+ {
+  "word": "who",
+  "start": 42.95,
+  "end": 43.06
+ },
+ {
+  "word": "worked",
+  "start": 43.06,
+  "end": 43.39
+ },
+ {
+  "word": "for",
+  "start": 43.39,
+  "end": 43.47
+ },
+ {
+  "word": "the",
+  "start": 43.47,
+  "end": 43.55
+ },
+ {
+  "word": "government",
+  "start": 43.55,
+  "end": 44.09
+ },
+ {
+  "word": "and",
+  "start": 44.09,
+  "end": 44.2
+ },
+ {
+  "word": "later",
+  "start": 44.2,
+  "end": 44.46
+ },
+ {
+  "word": "for",
+  "start": 44.46,
+  "end": 44.6
+ },
+ {
+  "word": "the",
+  "start": 44.6,
+  "end": 44.75
+ },
+ {
+  "word": "energy",
+  "start": 44.75,
+  "end": 45.09
+ },
+ {
+  "word": "company",
+  "start": 45.09,
+  "end": 45.54
+ },
+ {
+  "word": "Enron",
+  "start": 45.54,
+  "end": 46.08
+ },
+ {
+  "word": "and",
+  "start": 46.53,
+  "end": 46.63
+ },
+ {
+  "word": "she",
+  "start": 46.63,
+  "end": 46.74
+ },
+ {
+  "word": "was",
+  "start": 46.74,
+  "end": 46.99
+ },
+ {
+  "word": "by",
+  "start": 47.17,
+  "end": 47.31
+ },
+ {
+  "word": "every",
+  "start": 47.31,
+  "end": 47.68
+ },
+ {
+  "word": "account",
+  "start": 47.68,
+  "end": 48.13
+ },
+ {
+  "word": "a",
+  "start": 48.31,
+  "end": 48.38
+ },
+ {
+  "word": "determined",
+  "start": 48.38,
+  "end": 48.9
+ },
+ {
+  "word": "child",
+  "start": 48.9,
+  "end": 49.33
+ },
+ {
+  "word": "with",
+  "start": 49.5,
+  "end": 49.69
+ },
+ {
+  "word": "a",
+  "start": 49.69,
+  "end": 49.72
+ },
+ {
+  "word": "fierce",
+  "start": 49.72,
+  "end": 50.08
+ },
+ {
+  "word": "appetite",
+  "start": 50.08,
+  "end": 50.62
+ },
+ {
+  "word": "for",
+  "start": 50.62,
+  "end": 50.74
+ },
+ {
+  "word": "being",
+  "start": 50.74,
+  "end": 50.97
+ },
+ {
+  "word": "first",
+  "start": 50.97,
+  "end": 51.43
+ },
+ {
+  "word": "She",
+  "start": 51.77,
+  "end": 51.94
+ },
+ {
+  "word": "wrote",
+  "start": 51.94,
+  "end": 52.28
+ },
+ {
+  "word": "in",
+  "start": 52.53,
+  "end": 52.61
+ },
+ {
+  "word": "a",
+  "start": 52.61,
+  "end": 52.64
+ },
+ {
+  "word": "letter",
+  "start": 52.64,
+  "end": 52.93
+ },
+ {
+  "word": "to",
+  "start": 52.93,
+  "end": 53.04
+ },
+ {
+  "word": "her",
+  "start": 53.04,
+  "end": 53.16
+ },
+ {
+  "word": "father",
+  "start": 53.16,
+  "end": 53.6
+ },
+ {
+  "word": "when",
+  "start": 53.6,
+  "end": 53.73
+ },
+ {
+  "word": "she",
+  "start": 53.73,
+  "end": 53.85
+ },
+ {
+  "word": "was",
+  "start": 53.85,
+  "end": 54.01
+ },
+ {
+  "word": "nine",
+  "start": 54.01,
+  "end": 54.31
+ },
+ {
+  "word": "years",
+  "start": 54.31,
+  "end": 54.55
+ },
+ {
+  "word": "old",
+  "start": 54.55,
+  "end": 54.85
+ },
+ {
+  "word": "that",
+  "start": 55.15,
+  "end": 55.26
+ },
+ {
+  "word": "what",
+  "start": 55.26,
+  "end": 55.42
+ },
+ {
+  "word": "she",
+  "start": 55.42,
+  "end": 55.58
+ },
+ {
+  "word": "really",
+  "start": 55.58,
+  "end": 55.89
+ },
+ {
+  "word": "wanted",
+  "start": 55.89,
+  "end": 56.24
+ },
+ {
+  "word": "out",
+  "start": 56.24,
+  "end": 56.35
+ },
+ {
+  "word": "of",
+  "start": 56.35,
+  "end": 56.45
+ },
+ {
+  "word": "life",
+  "start": 56.45,
+  "end": 56.75
+ },
+ {
+  "word": "was",
+  "start": 56.75,
+  "end": 56.93
+ },
+ {
+  "word": "to",
+  "start": 56.93,
+  "end": 57.03
+ },
+ {
+  "word": "discover",
+  "start": 57.03,
+  "end": 57.48
+ },
+ {
+  "word": "something",
+  "start": 57.48,
+  "end": 57.87
+ },
+ {
+  "word": "new",
+  "start": 57.87,
+  "end": 58.13
+ },
+ {
+  "word": "something",
+  "start": 58.53,
+  "end": 58.95
+ },
+ {
+  "word": "that",
+  "start": 58.95,
+  "end": 59.06
+ },
+ {
+  "word": "mankind",
+  "start": 59.06,
+  "end": 59.73
+ },
+ {
+  "word": "did",
+  "start": 59.73,
+  "end": 59.89
+ },
+ {
+  "word": "not",
+  "start": 59.89,
+  "end": 60.09
+ },
+ {
+  "word": "know",
+  "start": 60.09,
+  "end": 60.32
+ },
+ {
+  "word": "was",
+  "start": 60.32,
+  "end": 60.51
+ },
+ {
+  "word": "possible",
+  "start": 60.51,
+  "end": 60.96
+ },
+ {
+  "word": "to",
+  "start": 60.96,
+  "end": 61.07
+ },
+ {
+  "word": "do",
+  "start": 61.07,
+  "end": 61.39
+ },
+ {
+  "word": "and",
+  "start": 61.8,
+  "end": 61.92
+ },
+ {
+  "word": "that",
+  "start": 61.92,
+  "end": 62.05
+ },
+ {
+  "word": "hunger",
+  "start": 62.05,
+  "end": 62.42
+ },
+ {
+  "word": "for",
+  "start": 62.42,
+  "end": 62.6
+ },
+ {
+  "word": "a",
+  "start": 62.6,
+  "end": 62.63
+ },
+ {
+  "word": "single",
+  "start": 62.63,
+  "end": 63.1
+ },
+ {
+  "word": "idea",
+  "start": 63.1,
+  "end": 63.53
+ },
+ {
+  "word": "that",
+  "start": 63.53,
+  "end": 63.69
+ },
+ {
+  "word": "would",
+  "start": 63.69,
+  "end": 63.8
+ },
+ {
+  "word": "change",
+  "start": 63.8,
+  "end": 64.17
+ },
+ {
+  "word": "the",
+  "start": 64.17,
+  "end": 64.25
+ },
+ {
+  "word": "world",
+  "start": 64.25,
+  "end": 64.6
+ },
+ {
+  "word": "would",
+  "start": 64.6,
+  "end": 64.75
+ },
+ {
+  "word": "drive",
+  "start": 64.75,
+  "end": 65.16
+ },
+ {
+  "word": "everything",
+  "start": 65.16,
+  "end": 65.68
+ },
+ {
+  "word": "that",
+  "start": 65.68,
+  "end": 65.81
+ },
+ {
+  "word": "came",
+  "start": 65.81,
+  "end": 66.08
+ },
+ {
+  "word": "after",
+  "start": 66.08,
+  "end": 66.52
+ },
+ {
+  "word": "She",
+  "start": 66.87,
+  "end": 66.99
+ },
+ {
+  "word": "told",
+  "start": 66.99,
+  "end": 67.3
+ },
+ {
+  "word": "interviewers",
+  "start": 67.3,
+  "end": 67.83
+ },
+ {
+  "word": "that",
+  "start": 67.83,
+  "end": 67.94
+ },
+ {
+  "word": "she",
+  "start": 67.94,
+  "end": 68.04
+ },
+ {
+  "word": "was",
+  "start": 68.04,
+  "end": 68.19
+ },
+ {
+  "word": "terrified",
+  "start": 68.19,
+  "end": 68.73
+ },
+ {
+  "word": "of",
+  "start": 68.73,
+  "end": 68.81
+ },
+ {
+  "word": "needles",
+  "start": 68.81,
+  "end": 69.2
+ },
+ {
+  "word": "as",
+  "start": 69.2,
+  "end": 69.32
+ },
+ {
+  "word": "a",
+  "start": 69.32,
+  "end": 69.36
+ },
+ {
+  "word": "child",
+  "start": 69.36,
+  "end": 69.88
+ },
+ {
+  "word": "and",
+  "start": 70.17,
+  "end": 70.3
+ },
+ {
+  "word": "that",
+  "start": 70.3,
+  "end": 70.44
+ },
+ {
+  "word": "fear",
+  "start": 70.44,
+  "end": 70.72
+ },
+ {
+  "word": "stayed",
+  "start": 70.72,
+  "end": 71.03
+ },
+ {
+  "word": "with",
+  "start": 71.03,
+  "end": 71.16
+ },
+ {
+  "word": "her",
+  "start": 71.16,
+  "end": 71.35
+ },
+ {
+  "word": "and",
+  "start": 71.57,
+  "end": 71.69
+ },
+ {
+  "word": "it",
+  "start": 71.69,
+  "end": 71.78
+ },
+ {
+  "word": "became",
+  "start": 71.78,
+  "end": 72.14
+ },
+ {
+  "word": "the",
+  "start": 72.14,
+  "end": 72.21
+ },
+ {
+  "word": "seed",
+  "start": 72.21,
+  "end": 72.49
+ },
+ {
+  "word": "of",
+  "start": 72.49,
+  "end": 72.57
+ },
+ {
+  "word": "the",
+  "start": 72.57,
+  "end": 72.71
+ },
+ {
+  "word": "idea",
+  "start": 72.71,
+  "end": 73.18
+ },
+ {
+  "word": "that",
+  "start": 73.18,
+  "end": 73.32
+ },
+ {
+  "word": "would",
+  "start": 73.32,
+  "end": 73.43
+ },
+ {
+  "word": "make",
+  "start": 73.43,
+  "end": 73.64
+ },
+ {
+  "word": "her",
+  "start": 73.64,
+  "end": 73.73
+ },
+ {
+  "word": "famous",
+  "start": 73.73,
+  "end": 74.31
+ },
+ {
+  "word": "because",
+  "start": 74.7,
+  "end": 74.95
+ },
+ {
+  "word": "if",
+  "start": 74.95,
+  "end": 75.04
+ },
+ {
+  "word": "a",
+  "start": 75.04,
+  "end": 75.08
+ },
+ {
+  "word": "blood",
+  "start": 75.08,
+  "end": 75.39
+ },
+ {
+  "word": "test",
+  "start": 75.39,
+  "end": 75.73
+ },
+ {
+  "word": "needed",
+  "start": 75.73,
+  "end": 76.02
+ },
+ {
+  "word": "only",
+  "start": 76.02,
+  "end": 76.38
+ },
+ {
+  "word": "a",
+  "start": 76.38,
+  "end": 76.43
+ },
+ {
+  "word": "prick",
+  "start": 76.43,
+  "end": 76.67
+ },
+ {
+  "word": "of",
+  "start": 76.67,
+  "end": 76.75
+ },
+ {
+  "word": "the",
+  "start": 76.75,
+  "end": 76.83
+ },
+ {
+  "word": "finger",
+  "start": 76.83,
+  "end": 77.26
+ },
+ {
+  "word": "and",
+  "start": 77.43,
+  "end": 77.56
+ },
+ {
+  "word": "only",
+  "start": 77.56,
+  "end": 77.91
+ },
+ {
+  "word": "a",
+  "start": 77.91,
+  "end": 77.96
+ },
+ {
+  "word": "drop",
+  "start": 77.96,
+  "end": 78.24
+ },
+ {
+  "word": "of",
+  "start": 78.24,
+  "end": 78.33
+ },
+ {
+  "word": "blood",
+  "start": 78.33,
+  "end": 78.74
+ },
+ {
+  "word": "then",
+  "start": 79.08,
+  "end": 79.26
+ },
+ {
+  "word": "nobody",
+  "start": 79.26,
+  "end": 79.64
+ },
+ {
+  "word": "would",
+  "start": 79.64,
+  "end": 79.81
+ },
+ {
+  "word": "fear",
+  "start": 79.81,
+  "end": 80.06
+ },
+ {
+  "word": "the",
+  "start": 80.06,
+  "end": 80.16
+ },
+ {
+  "word": "needle",
+  "start": 80.16,
+  "end": 80.49
+ },
+ {
+  "word": "again",
+  "start": 80.49,
+  "end": 80.85
+ },
+ {
+  "word": "and",
+  "start": 81.17,
+  "end": 81.31
+ },
+ {
+  "word": "testing",
+  "start": 81.31,
+  "end": 81.68
+ },
+ {
+  "word": "could",
+  "start": 81.68,
+  "end": 81.79
+ },
+ {
+  "word": "be",
+  "start": 81.79,
+  "end": 81.88
+ },
+ {
+  "word": "done",
+  "start": 81.88,
+  "end": 82.11
+ },
+ {
+  "word": "anywhere",
+  "start": 82.11,
+  "end": 82.59
+ },
+ {
+  "word": "in",
+  "start": 82.78,
+  "end": 82.86
+ },
+ {
+  "word": "a",
+  "start": 82.86,
+  "end": 82.9
+ },
+ {
+  "word": "pharmacy",
+  "start": 82.9,
+  "end": 83.49
+ },
+ {
+  "word": "at",
+  "start": 83.67,
+  "end": 83.8
+ },
+ {
+  "word": "home",
+  "start": 83.8,
+  "end": 84.15
+ },
+ {
+  "word": "In",
+  "start": 84.51,
+  "end": 84.62
+ },
+ {
+  "word": "two",
+  "start": 84.62,
+  "end": 84.79
+ },
+ {
+  "word": "thousand",
+  "start": 84.79,
+  "end": 85.17
+ },
+ {
+  "word": "and",
+  "start": 85.17,
+  "end": 85.31
+ },
+ {
+  "word": "two",
+  "start": 85.31,
+  "end": 85.59
+ },
+ {
+  "word": "she",
+  "start": 85.59,
+  "end": 85.71
+ },
+ {
+  "word": "went",
+  "start": 85.71,
+  "end": 85.88
+ },
+ {
+  "word": "to",
+  "start": 85.88,
+  "end": 85.94
+ },
+ {
+  "word": "Stanford",
+  "start": 85.94,
+  "end": 86.4
+ },
+ {
+  "word": "University",
+  "start": 86.4,
+  "end": 87.02
+ },
+ {
+  "word": "to",
+  "start": 87.02,
+  "end": 87.13
+ },
+ {
+  "word": "study",
+  "start": 87.13,
+  "end": 87.44
+ },
+ {
+  "word": "chemical",
+  "start": 87.44,
+  "end": 87.93
+ },
+ {
+  "word": "engineering",
+  "start": 87.93,
+  "end": 88.52
+ },
+ {
+  "word": "and",
+  "start": 88.91,
+  "end": 89.0
+ },
+ {
+  "word": "within",
+  "start": 89.0,
+  "end": 89.2
+ },
+ {
+  "word": "a",
+  "start": 89.2,
+  "end": 89.24
+ },
+ {
+  "word": "year",
+  "start": 89.24,
+  "end": 89.51
+ },
+ {
+  "word": "she",
+  "start": 89.51,
+  "end": 89.65
+ },
+ {
+  "word": "had",
+  "start": 89.65,
+  "end": 89.75
+ },
+ {
+  "word": "filed",
+  "start": 89.75,
+  "end": 90.12
+ },
+ {
+  "word": "a",
+  "start": 90.12,
+  "end": 90.17
+ },
+ {
+  "word": "patent",
+  "start": 90.17,
+  "end": 90.52
+ },
+ {
+  "word": "for",
+  "start": 90.52,
+  "end": 90.72
+ },
+ {
+  "word": "a",
+  "start": 90.72,
+  "end": 90.75
+ },
+ {
+  "word": "wearable",
+  "start": 90.75,
+  "end": 91.21
+ },
+ {
+  "word": "patch",
+  "start": 91.21,
+  "end": 91.61
+ },
+ {
+  "word": "that",
+  "start": 91.61,
+  "end": 91.71
+ },
+ {
+  "word": "could",
+  "start": 91.71,
+  "end": 91.85
+ },
+ {
+  "word": "test",
+  "start": 91.85,
+  "end": 92.1
+ },
+ {
+  "word": "the",
+  "start": 92.1,
+  "end": 92.17
+ },
+ {
+  "word": "blood",
+  "start": 92.17,
+  "end": 92.51
+ },
+ {
+  "word": "and",
+  "start": 92.51,
+  "end": 92.62
+ },
+ {
+  "word": "deliver",
+  "start": 92.62,
+  "end": 92.93
+ },
+ {
+  "word": "medicine",
+  "start": 92.93,
+  "end": 93.4
+ },
+ {
+  "word": "at",
+  "start": 93.4,
+  "end": 93.48
+ },
+ {
+  "word": "the",
+  "start": 93.48,
+  "end": 93.54
+ },
+ {
+  "word": "same",
+  "start": 93.54,
+  "end": 93.86
+ },
+ {
+  "word": "time",
+  "start": 93.86,
+  "end": 94.3
+ },
+ {
+  "word": "and",
+  "start": 94.75,
+  "end": 94.87
+ },
+ {
+  "word": "one",
+  "start": 94.87,
+  "end": 95.01
+ },
+ {
+  "word": "of",
+  "start": 95.01,
+  "end": 95.08
+ },
+ {
+  "word": "her",
+  "start": 95.08,
+  "end": 95.18
+ },
+ {
+  "word": "professors",
+  "start": 95.18,
+  "end": 95.9
+ },
+ {
+  "word": "Channing",
+  "start": 96.05,
+  "end": 96.45
+ },
+ {
+  "word": "Robertson",
+  "start": 96.45,
+  "end": 97.03
+ },
+ {
+  "word": "became",
+  "start": 97.29,
+  "end": 97.64
+ },
+ {
+  "word": "her",
+  "start": 97.64,
+  "end": 97.74
+ },
+ {
+  "word": "mentor",
+  "start": 97.74,
+  "end": 98.3
+ },
+ {
+  "word": "and",
+  "start": 98.66,
+  "end": 98.79
+ },
+ {
+  "word": "he",
+  "start": 98.79,
+  "end": 98.86
+ },
+ {
+  "word": "later",
+  "start": 98.86,
+  "end": 99.09
+ },
+ {
+  "word": "called",
+  "start": 99.09,
+  "end": 99.4
+ },
+ {
+  "word": "her",
+  "start": 99.4,
+  "end": 99.49
+ },
+ {
+  "word": "the",
+  "start": 99.49,
+  "end": 99.57
+ },
+ {
+  "word": "most",
+  "start": 99.57,
+  "end": 99.84
+ },
+ {
+  "word": "driven",
+  "start": 99.84,
+  "end": 100.18
+ },
+ {
+  "word": "student",
+  "start": 100.18,
+  "end": 100.56
+ },
+ {
+  "word": "he",
+  "start": 100.56,
+  "end": 100.65
+ },
+ {
+  "word": "had",
+  "start": 100.65,
+  "end": 100.77
+ },
+ {
+  "word": "ever",
+  "start": 100.77,
+  "end": 100.96
+ },
+ {
+  "word": "taught",
+  "start": 100.96,
+  "end": 101.37
+ },
+ {
+  "word": "In",
+  "start": 101.71,
+  "end": 101.79
+ },
+ {
+  "word": "March",
+  "start": 101.79,
+  "end": 102.1
+ },
+ {
+  "word": "of",
+  "start": 102.1,
+  "end": 102.18
+ },
+ {
+  "word": "two",
+  "start": 102.18,
+  "end": 102.37
+ },
+ {
+  "word": "thousand",
+  "start": 102.37,
+  "end": 102.75
+ },
+ {
+  "word": "and",
+  "start": 102.75,
+  "end": 102.85
+ },
+ {
+  "word": "four",
+  "start": 102.85,
+  "end": 103.21
+ },
+ {
+  "word": "in",
+  "start": 103.39,
+  "end": 103.47
+ },
+ {
+  "word": "her",
+  "start": 103.47,
+  "end": 103.58
+ },
+ {
+  "word": "second",
+  "start": 103.58,
+  "end": 103.93
+ },
+ {
+  "word": "year",
+  "start": 103.93,
+  "end": 104.08
+ },
+ {
+  "word": "she",
+  "start": 104.25,
+  "end": 104.39
+ },
+ {
+  "word": "left",
+  "start": 104.39,
+  "end": 104.61
+ },
+ {
+  "word": "Stanford",
+  "start": 104.61,
+  "end": 105.18
+ },
+ {
+  "word": "and",
+  "start": 105.49,
+  "end": 105.61
+ },
+ {
+  "word": "she",
+  "start": 105.61,
+  "end": 105.73
+ },
+ {
+  "word": "put",
+  "start": 105.73,
+  "end": 105.91
+ },
+ {
+  "word": "all",
+  "start": 105.91,
+  "end": 106.14
+ },
+ {
+  "word": "of",
+  "start": 106.14,
+  "end": 106.2
+ },
+ {
+  "word": "her",
+  "start": 106.2,
+  "end": 106.35
+ },
+ {
+  "word": "energy",
+  "start": 106.35,
+  "end": 106.72
+ },
+ {
+  "word": "into",
+  "start": 106.72,
+  "end": 106.87
+ },
+ {
+  "word": "the",
+  "start": 106.87,
+  "end": 106.95
+ },
+ {
+  "word": "company",
+  "start": 106.95,
+  "end": 107.37
+ },
+ {
+  "word": "she",
+  "start": 107.37,
+  "end": 107.5
+ },
+ {
+  "word": "had",
+  "start": 107.5,
+  "end": 107.6
+ },
+ {
+  "word": "started",
+  "start": 107.6,
+  "end": 107.93
+ },
+ {
+  "word": "the",
+  "start": 107.93,
+  "end": 108.0
+ },
+ {
+  "word": "year",
+  "start": 108.0,
+  "end": 108.22
+ },
+ {
+  "word": "before",
+  "start": 108.22,
+  "end": 108.65
+ },
+ {
+  "word": "first",
+  "start": 108.82,
+  "end": 109.14
+ },
+ {
+  "word": "called",
+  "start": 109.14,
+  "end": 109.36
+ },
+ {
+  "word": "Real-Time",
+  "start": 109.36,
+  "end": 109.87
+ },
+ {
+  "word": "Cures",
+  "start": 109.87,
+  "end": 110.32
+ },
+ {
+  "word": "and",
+  "start": 110.71,
+  "end": 110.83
+ },
+ {
+  "word": "soon",
+  "start": 110.83,
+  "end": 111.09
+ },
+ {
+  "word": "renamed",
+  "start": 111.09,
+  "end": 111.46
+ },
+ {
+  "word": "Theranos",
+  "start": 111.46,
+  "end": 112.24
+ },
+ {
+  "word": "a",
+  "start": 112.41,
+  "end": 112.45
+ },
+ {
+  "word": "word",
+  "start": 112.45,
+  "end": 112.74
+ },
+ {
+  "word": "made",
+  "start": 112.74,
+  "end": 113.0
+ },
+ {
+  "word": "from",
+  "start": 113.0,
+  "end": 113.2
+ },
+ {
+  "word": "therapy",
+  "start": 113.2,
+  "end": 113.64
+ },
+ {
+  "word": "and",
+  "start": 113.64,
+  "end": 113.74
+ },
+ {
+  "word": "diagnosis",
+  "start": 113.74,
+  "end": 114.55
+ },
+ {
+  "word": "and",
+  "start": 114.93,
+  "end": 115.03
+ },
+ {
+  "word": "she",
+  "start": 115.03,
+  "end": 115.15
+ },
+ {
+  "word": "told",
+  "start": 115.15,
+  "end": 115.41
+ },
+ {
+  "word": "investors",
+  "start": 115.41,
+  "end": 115.94
+ },
+ {
+  "word": "she",
+  "start": 115.94,
+  "end": 116.06
+ },
+ {
+  "word": "would",
+  "start": 116.06,
+  "end": 116.19
+ },
+ {
+  "word": "rebuild",
+  "start": 116.19,
+  "end": 116.57
+ },
+ {
+  "word": "the",
+  "start": 116.57,
+  "end": 116.63
+ },
+ {
+  "word": "laboratory",
+  "start": 116.63,
+  "end": 117.25
+ },
+ {
+  "word": "itself",
+  "start": 117.25,
+  "end": 117.7
+ },
+ {
+  "word": "and",
+  "start": 117.94,
+  "end": 118.06
+ },
+ {
+  "word": "make",
+  "start": 118.06,
+  "end": 118.23
+ },
+ {
+  "word": "blood",
+  "start": 118.23,
+  "end": 118.55
+ },
+ {
+  "word": "testing",
+  "start": 118.55,
+  "end": 118.93
+ },
+ {
+  "word": "fast",
+  "start": 118.93,
+  "end": 119.38
+ },
+ {
+  "word": "cheap",
+  "start": 119.58,
+  "end": 119.89
+ },
+ {
+  "word": "and",
+  "start": 120.06,
+  "end": 120.19
+ },
+ {
+  "word": "painless",
+  "start": 120.19,
+  "end": 120.73
+ },
+ {
+  "word": "The",
+  "start": 121.1,
+  "end": 121.17
+ },
+ {
+  "word": "promise",
+  "start": 121.17,
+  "end": 121.6
+ },
+ {
+  "word": "was",
+  "start": 121.6,
+  "end": 121.72
+ },
+ {
+  "word": "simple",
+  "start": 121.72,
+  "end": 122.12
+ },
+ {
+  "word": "and",
+  "start": 122.41,
+  "end": 122.53
+ },
+ {
+  "word": "it",
+  "start": 122.53,
+  "end": 122.59
+ },
+ {
+  "word": "was",
+  "start": 122.59,
+  "end": 122.77
+ },
+ {
+  "word": "beautiful",
+  "start": 122.77,
+  "end": 123.29
+ },
+ {
+  "word": "because",
+  "start": 123.47,
+  "end": 123.74
+ },
+ {
+  "word": "the",
+  "start": 123.74,
+  "end": 123.88
+ },
+ {
+  "word": "Edison",
+  "start": 123.88,
+  "end": 124.42
+ },
+ {
+  "word": "a",
+  "start": 124.63,
+  "end": 124.67
+ },
+ {
+  "word": "machine",
+  "start": 124.67,
+  "end": 125.12
+ },
+ {
+  "word": "about",
+  "start": 125.12,
+  "end": 125.32
+ },
+ {
+  "word": "the",
+  "start": 125.32,
+  "end": 125.39
+ },
+ {
+  "word": "size",
+  "start": 125.39,
+  "end": 125.73
+ },
+ {
+  "word": "of",
+  "start": 125.73,
+  "end": 125.79
+ },
+ {
+  "word": "a",
+  "start": 125.79,
+  "end": 125.83
+ },
+ {
+  "word": "bread",
+  "start": 125.83,
+  "end": 126.11
+ },
+ {
+  "word": "maker",
+  "start": 126.11,
+  "end": 126.5
+ },
+ {
+  "word": "would",
+  "start": 126.68,
+  "end": 126.83
+ },
+ {
+  "word": "take",
+  "start": 126.83,
+  "end": 127.05
+ },
+ {
+  "word": "a",
+  "start": 127.05,
+  "end": 127.09
+ },
+ {
+  "word": "single",
+  "start": 127.09,
+  "end": 127.54
+ },
+ {
+  "word": "drop",
+  "start": 127.54,
+  "end": 127.83
+ },
+ {
+  "word": "of",
+  "start": 127.83,
+  "end": 127.93
+ },
+ {
+  "word": "blood",
+  "start": 127.93,
+  "end": 128.24
+ },
+ {
+  "word": "from",
+  "start": 128.24,
+  "end": 128.4
+ },
+ {
+  "word": "a",
+  "start": 128.4,
+  "end": 128.44
+ },
+ {
+  "word": "finger",
+  "start": 128.44,
+  "end": 128.74
+ },
+ {
+  "word": "prick",
+  "start": 128.74,
+  "end": 129.06
+ },
+ {
+  "word": "collected",
+  "start": 129.43,
+  "end": 129.88
+ },
+ {
+  "word": "in",
+  "start": 129.88,
+  "end": 129.97
+ },
+ {
+  "word": "a",
+  "start": 129.97,
+  "end": 130.02
+ },
+ {
+  "word": "tiny",
+  "start": 130.02,
+  "end": 130.36
+ },
+ {
+  "word": "vial",
+  "start": 130.36,
+  "end": 130.78
+ },
+ {
+  "word": "and",
+  "start": 130.96,
+  "end": 131.07
+ },
+ {
+  "word": "run",
+  "start": 131.07,
+  "end": 131.31
+ },
+ {
+  "word": "two",
+  "start": 131.31,
+  "end": 131.54
+ },
+ {
+  "word": "hundred",
+  "start": 131.54,
+  "end": 131.85
+ },
+ {
+  "word": "different",
+  "start": 131.85,
+  "end": 132.14
+ },
+ {
+  "word": "tests",
+  "start": 132.14,
+  "end": 132.48
+ },
+ {
+  "word": "on",
+  "start": 132.48,
+  "end": 132.62
+ },
+ {
+  "word": "it",
+  "start": 132.62,
+  "end": 132.73
+ },
+ {
+  "word": "in",
+  "start": 132.73,
+  "end": 132.83
+ },
+ {
+  "word": "a",
+  "start": 132.83,
+  "end": 132.86
+ },
+ {
+  "word": "matter",
+  "start": 132.86,
+  "end": 133.22
+ },
+ {
+  "word": "of",
+  "start": 133.22,
+  "end": 133.3
+ },
+ {
+  "word": "minutes",
+  "start": 133.3,
+  "end": 133.74
+ },
+ {
+  "word": "for",
+  "start": 134.13,
+  "end": 134.27
+ },
+ {
+  "word": "a",
+  "start": 134.27,
+  "end": 134.3
+ },
+ {
+  "word": "fraction",
+  "start": 134.3,
+  "end": 134.73
+ },
+ {
+  "word": "of",
+  "start": 134.73,
+  "end": 134.82
+ },
+ {
+  "word": "the",
+  "start": 134.82,
+  "end": 134.89
+ },
+ {
+  "word": "price",
+  "start": 134.89,
+  "end": 135.24
+ },
+ {
+  "word": "of",
+  "start": 135.24,
+  "end": 135.38
+ },
+ {
+  "word": "an",
+  "start": 135.38,
+  "end": 135.48
+ },
+ {
+  "word": "ordinary",
+  "start": 135.48,
+  "end": 136.03
+ },
+ {
+  "word": "laboratory",
+  "start": 136.03,
+  "end": 136.76
+ },
+ {
+  "word": "and",
+  "start": 137.01,
+  "end": 137.13
+ },
+ {
+  "word": "the",
+  "start": 137.13,
+  "end": 137.19
+ },
+ {
+  "word": "results",
+  "start": 137.19,
+  "end": 137.66
+ },
+ {
+  "word": "would",
+  "start": 137.66,
+  "end": 137.79
+ },
+ {
+  "word": "come",
+  "start": 137.79,
+  "end": 138.05
+ },
+ {
+  "word": "back",
+  "start": 138.05,
+  "end": 138.29
+ },
+ {
+  "word": "the",
+  "start": 138.29,
+  "end": 138.37
+ },
+ {
+  "word": "same",
+  "start": 138.37,
+  "end": 138.67
+ },
+ {
+  "word": "day",
+  "start": 138.67,
+  "end": 138.99
+ },
+ {
+  "word": "The",
+  "start": 139.34,
+  "end": 139.41
+ },
+ {
+  "word": "first",
+  "start": 139.41,
+  "end": 139.71
+ },
+ {
+  "word": "version",
+  "start": 139.71,
+  "end": 140.01
+ },
+ {
+  "word": "of",
+  "start": 140.01,
+  "end": 140.08
+ },
+ {
+  "word": "the",
+  "start": 140.08,
+  "end": 140.15
+ },
+ {
+  "word": "machine",
+  "start": 140.15,
+  "end": 140.61
+ },
+ {
+  "word": "built",
+  "start": 140.78,
+  "end": 141.0
+ },
+ {
+  "word": "in",
+  "start": 141.0,
+  "end": 141.1
+ },
+ {
+  "word": "two",
+  "start": 141.1,
+  "end": 141.3
+ },
+ {
+  "word": "thousand",
+  "start": 141.3,
+  "end": 141.68
+ },
+ {
+  "word": "and",
+  "start": 141.68,
+  "end": 141.78
+ },
+ {
+  "word": "five",
+  "start": 141.78,
+  "end": 142.2
+ },
+ {
+  "word": "did",
+  "start": 142.36,
+  "end": 142.5
+ },
+ {
+  "word": "not",
+  "start": 142.5,
+  "end": 142.68
+ },
+ {
+  "word": "convince",
+  "start": 142.68,
+  "end": 143.04
+ },
+ {
+  "word": "the",
+  "start": 143.04,
+  "end": 143.12
+ },
+ {
+  "word": "scientists",
+  "start": 143.12,
+  "end": 143.69
+ },
+ {
+  "word": "who",
+  "start": 143.69,
+  "end": 143.8
+ },
+ {
+  "word": "saw",
+  "start": 143.8,
+  "end": 144.09
+ },
+ {
+  "word": "it",
+  "start": 144.09,
+  "end": 144.22
+ },
+ {
+  "word": "so",
+  "start": 144.47,
+  "end": 144.61
+ },
+ {
+  "word": "the",
+  "start": 144.61,
+  "end": 144.68
+ },
+ {
+  "word": "company",
+  "start": 144.68,
+  "end": 145.0
+ },
+ {
+  "word": "built",
+  "start": 145.0,
+  "end": 145.24
+ },
+ {
+  "word": "another",
+  "start": 145.24,
+  "end": 145.65
+ },
+ {
+  "word": "and",
+  "start": 145.9,
+  "end": 146.02
+ },
+ {
+  "word": "by",
+  "start": 146.02,
+  "end": 146.16
+ },
+ {
+  "word": "two",
+  "start": 146.16,
+  "end": 146.4
+ },
+ {
+  "word": "thousand",
+  "start": 146.4,
+  "end": 146.78
+ },
+ {
+  "word": "and",
+  "start": 146.78,
+  "end": 146.88
+ },
+ {
+  "word": "seven",
+  "start": 146.88,
+  "end": 147.25
+ },
+ {
+  "word": "that",
+  "start": 147.25,
+  "end": 147.37
+ },
+ {
+  "word": "machine",
+  "start": 147.37,
+  "end": 147.68
+ },
+ {
+  "word": "had",
+  "start": 147.68,
+  "end": 147.83
+ },
+ {
+  "word": "a",
+  "start": 147.83,
+  "end": 147.87
+ },
+ {
+  "word": "name",
+  "start": 147.87,
+  "end": 148.17
+ },
+ {
+  "word": "the",
+  "start": 148.34,
+  "end": 148.47
+ },
+ {
+  "word": "Edison",
+  "start": 148.47,
+  "end": 148.96
+ },
+ {
+  "word": "and",
+  "start": 149.29,
+  "end": 149.42
+ },
+ {
+  "word": "by",
+  "start": 149.42,
+  "end": 149.56
+ },
+ {
+  "word": "two",
+  "start": 149.56,
+  "end": 149.79
+ },
+ {
+  "word": "thousand",
+  "start": 149.79,
+  "end": 150.18
+ },
+ {
+  "word": "and",
+  "start": 150.18,
+  "end": 150.27
+ },
+ {
+  "word": "eleven",
+  "start": 150.27,
+  "end": 150.67
+ },
+ {
+  "word": "there",
+  "start": 150.67,
+  "end": 150.77
+ },
+ {
+  "word": "was",
+  "start": 150.77,
+  "end": 150.89
+ },
+ {
+  "word": "a",
+  "start": 150.89,
+  "end": 150.93
+ },
+ {
+  "word": "newer",
+  "start": 150.93,
+  "end": 151.16
+ },
+ {
+  "word": "machine",
+  "start": 151.16,
+  "end": 151.61
+ },
+ {
+  "word": "the",
+  "start": 151.78,
+  "end": 151.85
+ },
+ {
+  "word": "MiniLab",
+  "start": 151.85,
+  "end": 152.4
+ },
+ {
+  "word": "which",
+  "start": 152.65,
+  "end": 152.81
+ },
+ {
+  "word": "the",
+  "start": 152.81,
+  "end": 152.88
+ },
+ {
+  "word": "company",
+  "start": 152.88,
+  "end": 153.22
+ },
+ {
+  "word": "said",
+  "start": 153.22,
+  "end": 153.43
+ },
+ {
+  "word": "could",
+  "start": 153.43,
+  "end": 153.57
+ },
+ {
+  "word": "do",
+  "start": 153.57,
+  "end": 153.7
+ },
+ {
+  "word": "the",
+  "start": 153.7,
+  "end": 153.77
+ },
+ {
+  "word": "same",
+  "start": 153.77,
+  "end": 154.05
+ },
+ {
+  "word": "two",
+  "start": 154.05,
+  "end": 154.27
+ },
+ {
+  "word": "hundred",
+  "start": 154.27,
+  "end": 154.57
+ },
+ {
+  "word": "tests",
+  "start": 154.57,
+  "end": 155.03
+ },
+ {
+  "word": "and",
+  "start": 155.42,
+  "end": 155.54
+ },
+ {
+  "word": "each",
+  "start": 155.54,
+  "end": 155.78
+ },
+ {
+  "word": "new",
+  "start": 155.78,
+  "end": 155.92
+ },
+ {
+  "word": "machine",
+  "start": 155.92,
+  "end": 156.24
+ },
+ {
+  "word": "was",
+  "start": 156.24,
+  "end": 156.38
+ },
+ {
+  "word": "shown",
+  "start": 156.38,
+  "end": 156.61
+ },
+ {
+  "word": "to",
+  "start": 156.61,
+  "end": 156.76
+ },
+ {
+  "word": "investors",
+  "start": 156.76,
+  "end": 157.32
+ },
+ {
+  "word": "as",
+  "start": 157.32,
+  "end": 157.45
+ },
+ {
+  "word": "proof",
+  "start": 157.45,
+  "end": 157.81
+ },
+ {
+  "word": "that",
+  "start": 157.81,
+  "end": 157.97
+ },
+ {
+  "word": "the",
+  "start": 157.97,
+  "end": 158.04
+ },
+ {
+  "word": "last",
+  "start": 158.04,
+  "end": 158.36
+ },
+ {
+  "word": "one",
+  "start": 158.36,
+  "end": 158.48
+ },
+ {
+  "word": "worked",
+  "start": 158.48,
+  "end": 158.86
+ },
+ {
+  "word": "The",
+  "start": 159.23,
+  "end": 159.3
+ },
+ {
+  "word": "money",
+  "start": 159.3,
+  "end": 159.56
+ },
+ {
+  "word": "followed",
+  "start": 159.56,
+  "end": 159.97
+ },
+ {
+  "word": "the",
+  "start": 159.97,
+  "end": 160.04
+ },
+ {
+  "word": "promise",
+  "start": 160.04,
+  "end": 160.57
+ },
+ {
+  "word": "because",
+  "start": 160.83,
+  "end": 161.08
+ },
+ {
+  "word": "by",
+  "start": 161.08,
+  "end": 161.24
+ },
+ {
+  "word": "two",
+  "start": 161.24,
+  "end": 161.51
+ },
+ {
+  "word": "thousand",
+  "start": 161.51,
+  "end": 161.92
+ },
+ {
+  "word": "and",
+  "start": 161.92,
+  "end": 162.01
+ },
+ {
+  "word": "fourteen",
+  "start": 162.01,
+  "end": 162.54
+ },
+ {
+  "word": "Theranos",
+  "start": 162.54,
+  "end": 163.2
+ },
+ {
+  "word": "had",
+  "start": 163.2,
+  "end": 163.32
+ },
+ {
+  "word": "raised",
+  "start": 163.32,
+  "end": 163.63
+ },
+ {
+  "word": "more",
+  "start": 163.63,
+  "end": 163.81
+ },
+ {
+  "word": "than",
+  "start": 163.81,
+  "end": 163.95
+ },
+ {
+  "word": "seven",
+  "start": 163.95,
+  "end": 164.27
+ },
+ {
+  "word": "hundred",
+  "start": 164.27,
+  "end": 164.58
+ },
+ {
+  "word": "million",
+  "start": 164.58,
+  "end": 164.93
+ },
+ {
+  "word": "dollars",
+  "start": 164.93,
+  "end": 165.36
+ },
+ {
+  "word": "from",
+  "start": 165.36,
+  "end": 165.51
+ },
+ {
+  "word": "private",
+  "start": 165.51,
+  "end": 165.87
+ },
+ {
+  "word": "investors",
+  "start": 165.87,
+  "end": 166.51
+ },
+ {
+  "word": "and",
+  "start": 166.93,
+  "end": 167.05
+ },
+ {
+  "word": "a",
+  "start": 167.05,
+  "end": 167.08
+ },
+ {
+  "word": "funding",
+  "start": 167.08,
+  "end": 167.44
+ },
+ {
+  "word": "round",
+  "start": 167.44,
+  "end": 167.66
+ },
+ {
+  "word": "that",
+  "start": 167.66,
+  "end": 167.81
+ },
+ {
+  "word": "year",
+  "start": 167.81,
+  "end": 168.09
+ },
+ {
+  "word": "valued",
+  "start": 168.09,
+  "end": 168.5
+ },
+ {
+  "word": "the",
+  "start": 168.5,
+  "end": 168.56
+ },
+ {
+  "word": "company",
+  "start": 168.56,
+  "end": 169.01
+ },
+ {
+  "word": "at",
+  "start": 169.01,
+  "end": 169.11
+ },
+ {
+  "word": "nine",
+  "start": 169.11,
+  "end": 169.49
+ },
+ {
+  "word": "billion",
+  "start": 169.49,
+  "end": 169.81
+ },
+ {
+  "word": "dollars",
+  "start": 169.81,
+  "end": 170.32
+ },
+ {
+  "word": "and",
+  "start": 170.73,
+  "end": 170.85
+ },
+ {
+  "word": "Forbes",
+  "start": 170.85,
+  "end": 171.21
+ },
+ {
+  "word": "magazine",
+  "start": 171.21,
+  "end": 171.69
+ },
+ {
+  "word": "put",
+  "start": 171.69,
+  "end": 171.86
+ },
+ {
+  "word": "Holmes",
+  "start": 171.86,
+  "end": 172.15
+ },
+ {
+  "word": "herself",
+  "start": 172.15,
+  "end": 172.5
+ },
+ {
+  "word": "at",
+  "start": 172.5,
+  "end": 172.56
+ },
+ {
+  "word": "a",
+  "start": 172.56,
+  "end": 172.59
+ },
+ {
+  "word": "fortune",
+  "start": 172.59,
+  "end": 172.99
+ },
+ {
+  "word": "of",
+  "start": 172.99,
+  "end": 173.11
+ },
+ {
+  "word": "four",
+  "start": 173.11,
+  "end": 173.38
+ },
+ {
+  "word": "and",
+  "start": 173.38,
+  "end": 173.47
+ },
+ {
+  "word": "a",
+  "start": 173.47,
+  "end": 173.5
+ },
+ {
+  "word": "half",
+  "start": 173.5,
+  "end": 173.77
+ },
+ {
+  "word": "billion",
+  "start": 173.77,
+  "end": 174.08
+ },
+ {
+  "word": "dollars",
+  "start": 174.08,
+  "end": 174.6
+ },
+ {
+  "word": "and",
+  "start": 174.98,
+  "end": 175.1
+ },
+ {
+  "word": "called",
+  "start": 175.1,
+  "end": 175.38
+ },
+ {
+  "word": "her",
+  "start": 175.38,
+  "end": 175.46
+ },
+ {
+  "word": "the",
+  "start": 175.46,
+  "end": 175.56
+ },
+ {
+  "word": "youngest",
+  "start": 175.56,
+  "end": 176.01
+ },
+ {
+  "word": "self-made",
+  "start": 176.01,
+  "end": 176.52
+ },
+ {
+  "word": "female",
+  "start": 176.52,
+  "end": 176.95
+ },
+ {
+  "word": "billionaire",
+  "start": 176.95,
+  "end": 177.51
+ },
+ {
+  "word": "in",
+  "start": 177.51,
+  "end": 177.61
+ },
+ {
+  "word": "the",
+  "start": 177.61,
+  "end": 177.68
+ },
+ {
+  "word": "world",
+  "start": 177.68,
+  "end": 178.06
+ },
+ {
+  "word": "The",
+  "start": 178.44,
+  "end": 178.51
+ },
+ {
+  "word": "board",
+  "start": 178.51,
+  "end": 178.74
+ },
+ {
+  "word": "of",
+  "start": 178.74,
+  "end": 178.8
+ },
+ {
+  "word": "the",
+  "start": 178.8,
+  "end": 178.88
+ },
+ {
+  "word": "company",
+  "start": 178.88,
+  "end": 179.32
+ },
+ {
+  "word": "was",
+  "start": 179.32,
+  "end": 179.49
+ },
+ {
+  "word": "a",
+  "start": 179.49,
+  "end": 179.53
+ },
+ {
+  "word": "roll",
+  "start": 179.53,
+  "end": 179.83
+ },
+ {
+  "word": "call",
+  "start": 179.83,
+  "end": 180.11
+ },
+ {
+  "word": "of",
+  "start": 180.11,
+  "end": 180.19
+ },
+ {
+  "word": "American",
+  "start": 180.19,
+  "end": 180.61
+ },
+ {
+  "word": "power",
+  "start": 180.61,
+  "end": 181.04
+ },
+ {
+  "word": "because",
+  "start": 181.28,
+  "end": 181.52
+ },
+ {
+  "word": "it",
+  "start": 181.52,
+  "end": 181.59
+ },
+ {
+  "word": "included",
+  "start": 181.59,
+  "end": 181.99
+ },
+ {
+  "word": "George",
+  "start": 181.99,
+  "end": 182.31
+ },
+ {
+  "word": "Shultz",
+  "start": 182.31,
+  "end": 182.77
+ },
+ {
+  "word": "a",
+  "start": 182.94,
+  "end": 182.99
+ },
+ {
+  "word": "former",
+  "start": 182.99,
+  "end": 183.34
+ },
+ {
+  "word": "secretary",
+  "start": 183.34,
+  "end": 183.76
+ },
+ {
+  "word": "of",
+  "start": 183.76,
+  "end": 183.84
+ },
+ {
+  "word": "state",
+  "start": 183.84,
+  "end": 184.16
+ },
+ {
+  "word": "and",
+  "start": 184.33,
+  "end": 184.44
+ },
+ {
+  "word": "Henry",
+  "start": 184.44,
+  "end": 184.7
+ },
+ {
+  "word": "Kissinger",
+  "start": 184.7,
+  "end": 185.13
+ },
+ {
+  "word": "and",
+  "start": 185.3,
+  "end": 185.43
+ },
+ {
+  "word": "James",
+  "start": 185.43,
+  "end": 185.78
+ },
+ {
+  "word": "Mattis",
+  "start": 185.78,
+  "end": 186.23
+ },
+ {
+  "word": "a",
+  "start": 186.53,
+  "end": 186.57
+ },
+ {
+  "word": "four",
+  "start": 186.57,
+  "end": 186.85
+ },
+ {
+  "word": "star",
+  "start": 186.85,
+  "end": 187.19
+ },
+ {
+  "word": "general",
+  "start": 187.19,
+  "end": 187.6
+ },
+ {
+  "word": "and",
+  "start": 187.77,
+  "end": 187.9
+ },
+ {
+  "word": "William",
+  "start": 187.9,
+  "end": 188.22
+ },
+ {
+  "word": "Perry",
+  "start": 188.22,
+  "end": 188.62
+ },
+ {
+  "word": "a",
+  "start": 188.85,
+  "end": 188.89
+ },
+ {
+  "word": "former",
+  "start": 188.89,
+  "end": 189.24
+ },
+ {
+  "word": "secretary",
+  "start": 189.24,
+  "end": 189.68
+ },
+ {
+  "word": "of",
+  "start": 189.68,
+  "end": 189.75
+ },
+ {
+  "word": "defence",
+  "start": 189.75,
+  "end": 190.21
+ },
+ {
+  "word": "and",
+  "start": 190.39,
+  "end": 190.5
+ },
+ {
+  "word": "Sam",
+  "start": 190.5,
+  "end": 190.79
+ },
+ {
+  "word": "Nunn",
+  "start": 190.79,
+  "end": 191.07
+ },
+ {
+  "word": "a",
+  "start": 191.24,
+  "end": 191.3
+ },
+ {
+  "word": "former",
+  "start": 191.3,
+  "end": 191.64
+ },
+ {
+  "word": "senator",
+  "start": 191.64,
+  "end": 192.08
+ },
+ {
+  "word": "and",
+  "start": 192.25,
+  "end": 192.34
+ },
+ {
+  "word": "the",
+  "start": 192.34,
+  "end": 192.4
+ },
+ {
+  "word": "lawyer",
+  "start": 192.4,
+  "end": 192.71
+ },
+ {
+  "word": "David",
+  "start": 192.71,
+  "end": 193.08
+ },
+ {
+  "word": "Boies",
+  "start": 193.08,
+  "end": 193.56
+ },
+ {
+  "word": "and",
+  "start": 193.93,
+  "end": 194.05
+ },
+ {
+  "word": "almost",
+  "start": 194.05,
+  "end": 194.4
+ },
+ {
+  "word": "none",
+  "start": 194.4,
+  "end": 194.57
+ },
+ {
+  "word": "of",
+  "start": 194.57,
+  "end": 194.65
+ },
+ {
+  "word": "them",
+  "start": 194.65,
+  "end": 194.79
+ },
+ {
+  "word": "had",
+  "start": 194.79,
+  "end": 194.9
+ },
+ {
+  "word": "ever",
+  "start": 194.9,
+  "end": 195.14
+ },
+ {
+  "word": "run",
+  "start": 195.14,
+  "end": 195.31
+ },
+ {
+  "word": "a",
+  "start": 195.31,
+  "end": 195.34
+ },
+ {
+  "word": "laboratory",
+  "start": 195.34,
+  "end": 196.11
+ },
+ {
+  "word": "yet",
+  "start": 196.25,
+  "end": 196.35
+ },
+ {
+  "word": "their",
+  "start": 196.35,
+  "end": 196.47
+ },
+ {
+  "word": "names",
+  "start": 196.47,
+  "end": 196.81
+ },
+ {
+  "word": "alone",
+  "start": 196.81,
+  "end": 197.14
+ },
+ {
+  "word": "were",
+  "start": 197.14,
+  "end": 197.33
+ },
+ {
+  "word": "enough",
+  "start": 197.33,
+  "end": 197.58
+ },
+ {
+  "word": "to",
+  "start": 197.58,
+  "end": 197.69
+ },
+ {
+  "word": "silence",
+  "start": 197.69,
+  "end": 198.21
+ },
+ {
+  "word": "doubt",
+  "start": 198.21,
+  "end": 198.55
+ },
+ {
+  "word": "In",
+  "start": 198.93,
+  "end": 199.04
+ },
+ {
+  "word": "January",
+  "start": 199.04,
+  "end": 199.5
+ },
+ {
+  "word": "of",
+  "start": 199.5,
+  "end": 199.57
+ },
+ {
+  "word": "two",
+  "start": 199.57,
+  "end": 199.74
+ },
+ {
+  "word": "thousand",
+  "start": 199.74,
+  "end": 200.13
+ },
+ {
+  "word": "and",
+  "start": 200.13,
+  "end": 200.24
+ },
+ {
+  "word": "ten",
+  "start": 200.24,
+  "end": 200.52
+ },
+ {
+  "word": "the",
+  "start": 200.52,
+  "end": 200.59
+ },
+ {
+  "word": "company",
+  "start": 200.59,
+  "end": 200.96
+ },
+ {
+  "word": "approached",
+  "start": 200.96,
+  "end": 201.34
+ },
+ {
+  "word": "Walgreens",
+  "start": 201.34,
+  "end": 202.1
+ },
+ {
+  "word": "the",
+  "start": 202.28,
+  "end": 202.37
+ },
+ {
+  "word": "pharmacy",
+  "start": 202.37,
+  "end": 202.81
+ },
+ {
+  "word": "chain",
+  "start": 202.81,
+  "end": 203.22
+ },
+ {
+  "word": "with",
+  "start": 203.41,
+  "end": 203.5
+ },
+ {
+  "word": "the",
+  "start": 203.5,
+  "end": 203.57
+ },
+ {
+  "word": "promise",
+  "start": 203.57,
+  "end": 203.97
+ },
+ {
+  "word": "of",
+  "start": 203.97,
+  "end": 204.05
+ },
+ {
+  "word": "a",
+  "start": 204.05,
+  "end": 204.08
+ },
+ {
+  "word": "revolution",
+  "start": 204.08,
+  "end": 204.62
+ },
+ {
+  "word": "in",
+  "start": 204.62,
+  "end": 204.74
+ },
+ {
+  "word": "blood",
+  "start": 204.74,
+  "end": 205.01
+ },
+ {
+  "word": "testing",
+  "start": 205.01,
+  "end": 205.46
+ },
+ {
+  "word": "and",
+  "start": 205.81,
+  "end": 205.92
+ },
+ {
+  "word": "Walgreens",
+  "start": 205.92,
+  "end": 206.52
+ },
+ {
+  "word": "signed",
+  "start": 206.52,
+  "end": 206.77
+ },
+ {
+  "word": "its",
+  "start": 206.77,
+  "end": 206.89
+ },
+ {
+  "word": "first",
+  "start": 206.89,
+  "end": 207.13
+ },
+ {
+  "word": "deal",
+  "start": 207.13,
+  "end": 207.32
+ },
+ {
+  "word": "that",
+  "start": 207.32,
+  "end": 207.47
+ },
+ {
+  "word": "July",
+  "start": 207.47,
+  "end": 207.97
+ },
+ {
+  "word": "and",
+  "start": 208.45,
+  "end": 208.55
+ },
+ {
+  "word": "in",
+  "start": 208.55,
+  "end": 208.62
+ },
+ {
+  "word": "September",
+  "start": 208.62,
+  "end": 209.1
+ },
+ {
+  "word": "of",
+  "start": 209.1,
+  "end": 209.16
+ },
+ {
+  "word": "two",
+  "start": 209.16,
+  "end": 209.33
+ },
+ {
+  "word": "thousand",
+  "start": 209.33,
+  "end": 209.72
+ },
+ {
+  "word": "and",
+  "start": 209.72,
+  "end": 209.85
+ },
+ {
+  "word": "thirteen",
+  "start": 209.85,
+  "end": 210.22
+ },
+ {
+  "word": "the",
+  "start": 210.22,
+  "end": 210.29
+ },
+ {
+  "word": "first",
+  "start": 210.29,
+  "end": 210.67
+ },
+ {
+  "word": "Theranos",
+  "start": 210.67,
+  "end": 211.3
+ },
+ {
+  "word": "Wellness",
+  "start": 211.3,
+  "end": 211.67
+ },
+ {
+  "word": "Centre",
+  "start": 211.67,
+  "end": 212.03
+ },
+ {
+  "word": "opened",
+  "start": 212.03,
+  "end": 212.37
+ },
+ {
+  "word": "inside",
+  "start": 212.37,
+  "end": 212.77
+ },
+ {
+  "word": "a",
+  "start": 212.77,
+  "end": 212.8
+ },
+ {
+  "word": "Walgreens",
+  "start": 212.8,
+  "end": 213.38
+ },
+ {
+  "word": "store",
+  "start": 213.38,
+  "end": 213.71
+ },
+ {
+  "word": "in",
+  "start": 213.71,
+  "end": 213.83
+ },
+ {
+  "word": "Palo",
+  "start": 213.83,
+  "end": 214.21
+ },
+ {
+  "word": "Alto",
+  "start": 214.21,
+  "end": 214.66
+ },
+ {
+  "word": "and",
+  "start": 215.02,
+  "end": 215.13
+ },
+ {
+  "word": "within",
+  "start": 215.13,
+  "end": 215.32
+ },
+ {
+  "word": "a",
+  "start": 215.32,
+  "end": 215.36
+ },
+ {
+  "word": "few",
+  "start": 215.36,
+  "end": 215.58
+ },
+ {
+  "word": "years",
+  "start": 215.58,
+  "end": 215.88
+ },
+ {
+  "word": "there",
+  "start": 215.88,
+  "end": 216.01
+ },
+ {
+  "word": "were",
+  "start": 216.01,
+  "end": 216.12
+ },
+ {
+  "word": "forty",
+  "start": 216.12,
+  "end": 216.54
+ },
+ {
+  "word": "most",
+  "start": 216.72,
+  "end": 217.05
+ },
+ {
+  "word": "of",
+  "start": 217.05,
+  "end": 217.13
+ },
+ {
+  "word": "them",
+  "start": 217.13,
+  "end": 217.28
+ },
+ {
+  "word": "in",
+  "start": 217.28,
+  "end": 217.41
+ },
+ {
+  "word": "Arizona",
+  "start": 217.41,
+  "end": 217.89
+ },
+ {
+  "word": "Safeway",
+  "start": 218.33,
+  "end": 218.77
+ },
+ {
+  "word": "the",
+  "start": 218.94,
+  "end": 219.03
+ },
+ {
+  "word": "supermarket",
+  "start": 219.03,
+  "end": 219.6
+ },
+ {
+  "word": "chain",
+  "start": 219.6,
+  "end": 219.91
+ },
+ {
+  "word": "had",
+  "start": 220.08,
+  "end": 220.2
+ },
+ {
+  "word": "signed",
+  "start": 220.2,
+  "end": 220.46
+ },
+ {
+  "word": "its",
+  "start": 220.46,
+  "end": 220.59
+ },
+ {
+  "word": "own",
+  "start": 220.59,
+  "end": 220.78
+ },
+ {
+  "word": "deal",
+  "start": 220.78,
+  "end": 221.03
+ },
+ {
+  "word": "in",
+  "start": 221.03,
+  "end": 221.17
+ },
+ {
+  "word": "two",
+  "start": 221.17,
+  "end": 221.41
+ },
+ {
+  "word": "thousand",
+  "start": 221.41,
+  "end": 221.81
+ },
+ {
+  "word": "and",
+  "start": 221.81,
+  "end": 221.93
+ },
+ {
+  "word": "ten",
+  "start": 221.93,
+  "end": 222.28
+ },
+ {
+  "word": "reported",
+  "start": 222.6,
+  "end": 223.03
+ },
+ {
+  "word": "at",
+  "start": 223.03,
+  "end": 223.16
+ },
+ {
+  "word": "three",
+  "start": 223.16,
+  "end": 223.39
+ },
+ {
+  "word": "hundred",
+  "start": 223.39,
+  "end": 223.67
+ },
+ {
+  "word": "and",
+  "start": 223.67,
+  "end": 223.77
+ },
+ {
+  "word": "fifty",
+  "start": 223.77,
+  "end": 224.05
+ },
+ {
+  "word": "million",
+  "start": 224.05,
+  "end": 224.38
+ },
+ {
+  "word": "dollars",
+  "start": 224.38,
+  "end": 224.9
+ },
+ {
+  "word": "and",
+  "start": 225.3,
+  "end": 225.42
+ },
+ {
+  "word": "it",
+  "start": 225.42,
+  "end": 225.51
+ },
+ {
+  "word": "built",
+  "start": 225.51,
+  "end": 225.75
+ },
+ {
+  "word": "clinics",
+  "start": 225.75,
+  "end": 226.11
+ },
+ {
+  "word": "inside",
+  "start": 226.11,
+  "end": 226.54
+ },
+ {
+  "word": "its",
+  "start": 226.54,
+  "end": 226.65
+ },
+ {
+  "word": "stores",
+  "start": 226.65,
+  "end": 226.99
+ },
+ {
+  "word": "to",
+  "start": 226.99,
+  "end": 227.09
+ },
+ {
+  "word": "hold",
+  "start": 227.09,
+  "end": 227.37
+ },
+ {
+  "word": "the",
+  "start": 227.37,
+  "end": 227.44
+ },
+ {
+  "word": "new",
+  "start": 227.44,
+  "end": 227.58
+ },
+ {
+  "word": "machines",
+  "start": 227.58,
+  "end": 228.19
+ },
+ {
+  "word": "and",
+  "start": 228.55,
+  "end": 228.69
+ },
+ {
+  "word": "those",
+  "start": 228.69,
+  "end": 228.93
+ },
+ {
+  "word": "clinics",
+  "start": 228.93,
+  "end": 229.29
+ },
+ {
+  "word": "never",
+  "start": 229.29,
+  "end": 229.62
+ },
+ {
+  "word": "opened",
+  "start": 229.62,
+  "end": 229.89
+ },
+ {
+  "word": "to",
+  "start": 229.89,
+  "end": 229.96
+ },
+ {
+  "word": "patients",
+  "start": 229.96,
+  "end": 230.43
+ },
+ {
+  "word": "at",
+  "start": 230.43,
+  "end": 230.51
+ },
+ {
+  "word": "all",
+  "start": 230.51,
+  "end": 230.89
+ },
+ {
+  "word": "according",
+  "start": 231.11,
+  "end": 231.5
+ },
+ {
+  "word": "to",
+  "start": 231.5,
+  "end": 231.59
+ },
+ {
+  "word": "later",
+  "start": 231.59,
+  "end": 231.84
+ },
+ {
+  "word": "reporting",
+  "start": 231.84,
+  "end": 232.35
+ },
+ {
+  "word": "and",
+  "start": 232.59,
+  "end": 232.73
+ },
+ {
+  "word": "the",
+  "start": 232.73,
+  "end": 232.79
+ },
+ {
+  "word": "deal",
+  "start": 232.79,
+  "end": 233.04
+ },
+ {
+  "word": "quietly",
+  "start": 233.04,
+  "end": 233.48
+ },
+ {
+  "word": "faded",
+  "start": 233.48,
+  "end": 233.88
+ },
+ {
+  "word": "while",
+  "start": 233.88,
+  "end": 234.07
+ },
+ {
+  "word": "the",
+  "start": 234.07,
+  "end": 234.13
+ },
+ {
+  "word": "Walgreens",
+  "start": 234.13,
+  "end": 234.77
+ },
+ {
+  "word": "partnership",
+  "start": 234.77,
+  "end": 235.4
+ },
+ {
+  "word": "became",
+  "start": 235.4,
+  "end": 235.75
+ },
+ {
+  "word": "the",
+  "start": 235.75,
+  "end": 235.81
+ },
+ {
+  "word": "public",
+  "start": 235.81,
+  "end": 236.2
+ },
+ {
+  "word": "face",
+  "start": 236.2,
+  "end": 236.53
+ },
+ {
+  "word": "of",
+  "start": 236.53,
+  "end": 236.61
+ },
+ {
+  "word": "the",
+  "start": 236.61,
+  "end": 236.68
+ },
+ {
+  "word": "company",
+  "start": 236.68,
+  "end": 237.2
+ },
+ {
+  "word": "To",
+  "start": 237.58,
+  "end": 237.69
+ },
+ {
+  "word": "win",
+  "start": 237.69,
+  "end": 237.86
+ },
+ {
+  "word": "over",
+  "start": 237.86,
+  "end": 238.06
+ },
+ {
+  "word": "investors",
+  "start": 238.06,
+  "end": 238.69
+ },
+ {
+  "word": "the",
+  "start": 238.93,
+  "end": 239.02
+ },
+ {
+  "word": "company",
+  "start": 239.02,
+  "end": 239.43
+ },
+ {
+  "word": "showed",
+  "start": 239.43,
+  "end": 239.75
+ },
+ {
+  "word": "them",
+  "start": 239.75,
+  "end": 239.86
+ },
+ {
+  "word": "reports",
+  "start": 239.86,
+  "end": 240.41
+ },
+ {
+  "word": "that",
+  "start": 240.41,
+  "end": 240.56
+ },
+ {
+  "word": "carried",
+  "start": 240.56,
+  "end": 240.88
+ },
+ {
+  "word": "the",
+  "start": 240.88,
+  "end": 240.94
+ },
+ {
+  "word": "logos",
+  "start": 240.94,
+  "end": 241.42
+ },
+ {
+  "word": "of",
+  "start": 241.42,
+  "end": 241.5
+ },
+ {
+  "word": "drug",
+  "start": 241.5,
+  "end": 241.78
+ },
+ {
+  "word": "companies",
+  "start": 241.78,
+  "end": 242.3
+ },
+ {
+  "word": "including",
+  "start": 242.47,
+  "end": 242.94
+ },
+ {
+  "word": "Pfizer",
+  "start": 242.94,
+  "end": 243.5
+ },
+ {
+  "word": "and",
+  "start": 243.91,
+  "end": 244.03
+ },
+ {
+  "word": "the",
+  "start": 244.03,
+  "end": 244.09
+ },
+ {
+  "word": "Securities",
+  "start": 244.09,
+  "end": 244.8
+ },
+ {
+  "word": "and",
+  "start": 244.8,
+  "end": 244.89
+ },
+ {
+  "word": "Exchange",
+  "start": 244.89,
+  "end": 245.35
+ },
+ {
+  "word": "Commission",
+  "start": 245.35,
+  "end": 245.72
+ },
+ {
+  "word": "later",
+  "start": 245.72,
+  "end": 245.99
+ },
+ {
+  "word": "charged",
+  "start": 245.99,
+  "end": 246.52
+ },
+ {
+  "word": "that",
+  "start": 246.52,
+  "end": 246.67
+ },
+ {
+  "word": "those",
+  "start": 246.67,
+  "end": 246.94
+ },
+ {
+  "word": "logos",
+  "start": 246.94,
+  "end": 247.39
+ },
+ {
+  "word": "implied",
+  "start": 247.39,
+  "end": 247.83
+ },
+ {
+  "word": "endorsements",
+  "start": 247.83,
+  "end": 248.49
+ },
+ {
+  "word": "that",
+  "start": 248.49,
+  "end": 248.62
+ },
+ {
+  "word": "had",
+  "start": 248.62,
+  "end": 248.74
+ },
+ {
+  "word": "never",
+  "start": 248.74,
+  "end": 249.01
+ },
+ {
+  "word": "been",
+  "start": 249.01,
+  "end": 249.22
+ },
+ {
+  "word": "given",
+  "start": 249.22,
+  "end": 249.63
+ },
+ {
+  "word": "and",
+  "start": 250.11,
+  "end": 250.23
+ },
+ {
+  "word": "that",
+  "start": 250.23,
+  "end": 250.37
+ },
+ {
+  "word": "Theranos",
+  "start": 250.37,
+  "end": 251.04
+ },
+ {
+  "word": "itself",
+  "start": 251.04,
+  "end": 251.46
+ },
+ {
+  "word": "had",
+  "start": 251.46,
+  "end": 251.59
+ },
+ {
+  "word": "put",
+  "start": 251.59,
+  "end": 251.73
+ },
+ {
+  "word": "the",
+  "start": 251.73,
+  "end": 251.8
+ },
+ {
+  "word": "reports",
+  "start": 251.8,
+  "end": 252.27
+ },
+ {
+  "word": "together",
+  "start": 252.27,
+  "end": 252.75
+ },
+ {
+  "word": "and",
+  "start": 253.08,
+  "end": 253.21
+ },
+ {
+  "word": "not",
+  "start": 253.21,
+  "end": 253.4
+ },
+ {
+  "word": "the",
+  "start": 253.4,
+  "end": 253.47
+ },
+ {
+  "word": "companies",
+  "start": 253.47,
+  "end": 254.03
+ },
+ {
+  "word": "whose",
+  "start": 254.03,
+  "end": 254.23
+ },
+ {
+  "word": "names",
+  "start": 254.23,
+  "end": 254.58
+ },
+ {
+  "word": "appeared",
+  "start": 254.58,
+  "end": 254.92
+ },
+ {
+  "word": "on",
+  "start": 254.92,
+  "end": 255.11
+ },
+ {
+  "word": "them",
+  "start": 255.11,
+  "end": 255.31
+ },
+ {
+  "word": "The",
+  "start": 255.68,
+  "end": 255.75
+ },
+ {
+  "word": "Commission",
+  "start": 255.75,
+  "end": 256.14
+ },
+ {
+  "word": "would",
+  "start": 256.14,
+  "end": 256.25
+ },
+ {
+  "word": "also",
+  "start": 256.25,
+  "end": 256.58
+ },
+ {
+  "word": "charge",
+  "start": 256.58,
+  "end": 256.99
+ },
+ {
+  "word": "that",
+  "start": 256.99,
+  "end": 257.1
+ },
+ {
+  "word": "Holmes",
+  "start": 257.1,
+  "end": 257.42
+ },
+ {
+  "word": "had",
+  "start": 257.42,
+  "end": 257.53
+ },
+ {
+  "word": "told",
+  "start": 257.53,
+  "end": 257.73
+ },
+ {
+  "word": "investors",
+  "start": 257.73,
+  "end": 258.3
+ },
+ {
+  "word": "the",
+  "start": 258.3,
+  "end": 258.38
+ },
+ {
+  "word": "company",
+  "start": 258.38,
+  "end": 258.72
+ },
+ {
+  "word": "would",
+  "start": 258.72,
+  "end": 258.87
+ },
+ {
+  "word": "take",
+  "start": 258.87,
+  "end": 259.12
+ },
+ {
+  "word": "in",
+  "start": 259.12,
+  "end": 259.18
+ },
+ {
+  "word": "more",
+  "start": 259.18,
+  "end": 259.38
+ },
+ {
+  "word": "than",
+  "start": 259.38,
+  "end": 259.49
+ },
+ {
+  "word": "one",
+  "start": 259.49,
+  "end": 259.64
+ },
+ {
+  "word": "hundred",
+  "start": 259.64,
+  "end": 259.95
+ },
+ {
+  "word": "million",
+  "start": 259.95,
+  "end": 260.31
+ },
+ {
+  "word": "dollars",
+  "start": 260.31,
+  "end": 260.74
+ },
+ {
+  "word": "in",
+  "start": 260.74,
+  "end": 260.84
+ },
+ {
+  "word": "revenue",
+  "start": 260.84,
+  "end": 261.24
+ },
+ {
+  "word": "in",
+  "start": 261.24,
+  "end": 261.35
+ },
+ {
+  "word": "two",
+  "start": 261.35,
+  "end": 261.58
+ },
+ {
+  "word": "thousand",
+  "start": 261.58,
+  "end": 261.99
+ },
+ {
+  "word": "and",
+  "start": 261.99,
+  "end": 262.08
+ },
+ {
+  "word": "fourteen",
+  "start": 262.08,
+  "end": 262.62
+ },
+ {
+  "word": "when",
+  "start": 263.07,
+  "end": 263.17
+ },
+ {
+  "word": "the",
+  "start": 263.17,
+  "end": 263.24
+ },
+ {
+  "word": "real",
+  "start": 263.24,
+  "end": 263.49
+ },
+ {
+  "word": "figure",
+  "start": 263.49,
+  "end": 263.86
+ },
+ {
+  "word": "was",
+  "start": 263.86,
+  "end": 264.03
+ },
+ {
+  "word": "about",
+  "start": 264.03,
+  "end": 264.24
+ },
+ {
+  "word": "one",
+  "start": 264.24,
+  "end": 264.39
+ },
+ {
+  "word": "hundred",
+  "start": 264.39,
+  "end": 264.67
+ },
+ {
+  "word": "thousand",
+  "start": 264.67,
+  "end": 265.04
+ },
+ {
+  "word": "dollars",
+  "start": 265.04,
+  "end": 265.54
+ },
+ {
+  "word": "a",
+  "start": 265.9,
+  "end": 265.94
+ },
+ {
+  "word": "thousand",
+  "start": 265.94,
+  "end": 266.38
+ },
+ {
+  "word": "times",
+  "start": 266.38,
+  "end": 266.72
+ },
+ {
+  "word": "less",
+  "start": 266.72,
+  "end": 267.11
+ },
+ {
+  "word": "and",
+  "start": 267.55,
+  "end": 267.65
+ },
+ {
+  "word": "that",
+  "start": 267.65,
+  "end": 267.75
+ },
+ {
+  "word": "she",
+  "start": 267.75,
+  "end": 267.86
+ },
+ {
+  "word": "had",
+  "start": 267.86,
+  "end": 267.98
+ },
+ {
+  "word": "told",
+  "start": 267.98,
+  "end": 268.18
+ },
+ {
+  "word": "them",
+  "start": 268.18,
+  "end": 268.3
+ },
+ {
+  "word": "the",
+  "start": 268.3,
+  "end": 268.36
+ },
+ {
+  "word": "machines",
+  "start": 268.36,
+  "end": 268.86
+ },
+ {
+  "word": "were",
+  "start": 268.86,
+  "end": 269.0
+ },
+ {
+  "word": "already",
+  "start": 269.0,
+  "end": 269.4
+ },
+ {
+  "word": "earning",
+  "start": 269.4,
+  "end": 269.64
+ },
+ {
+  "word": "money",
+  "start": 269.64,
+  "end": 269.88
+ },
+ {
+  "word": "from",
+  "start": 269.88,
+  "end": 270.07
+ },
+ {
+  "word": "drug",
+  "start": 270.07,
+  "end": 270.34
+ },
+ {
+  "word": "companies",
+  "start": 270.34,
+  "end": 270.95
+ },
+ {
+  "word": "and",
+  "start": 270.95,
+  "end": 271.08
+ },
+ {
+  "word": "the",
+  "start": 271.08,
+  "end": 271.14
+ },
+ {
+  "word": "military",
+  "start": 271.14,
+  "end": 271.74
+ },
+ {
+  "word": "when",
+  "start": 271.92,
+  "end": 272.04
+ },
+ {
+  "word": "those",
+  "start": 272.04,
+  "end": 272.29
+ },
+ {
+  "word": "claims",
+  "start": 272.29,
+  "end": 272.75
+ },
+ {
+  "word": "the",
+  "start": 272.93,
+  "end": 273.02
+ },
+ {
+  "word": "Commission",
+  "start": 273.02,
+  "end": 273.42
+ },
+ {
+  "word": "said",
+  "start": 273.42,
+  "end": 273.67
+ },
+ {
+  "word": "were",
+  "start": 273.85,
+  "end": 273.95
+ },
+ {
+  "word": "false",
+  "start": 273.95,
+  "end": 274.4
+ },
+ {
+  "word": "By",
+  "start": 274.77,
+  "end": 274.89
+ },
+ {
+  "word": "the",
+  "start": 274.89,
+  "end": 275.02
+ },
+ {
+  "word": "end",
+  "start": 275.02,
+  "end": 275.13
+ },
+ {
+  "word": "of",
+  "start": 275.13,
+  "end": 275.2
+ },
+ {
+  "word": "two",
+  "start": 275.2,
+  "end": 275.37
+ },
+ {
+  "word": "thousand",
+  "start": 275.37,
+  "end": 275.75
+ },
+ {
+  "word": "and",
+  "start": 275.75,
+  "end": 275.85
+ },
+ {
+  "word": "fourteen",
+  "start": 275.85,
+  "end": 276.44
+ },
+ {
+  "word": "according",
+  "start": 276.66,
+  "end": 277.05
+ },
+ {
+  "word": "to",
+  "start": 277.05,
+  "end": 277.19
+ },
+ {
+  "word": "a",
+  "start": 277.19,
+  "end": 277.22
+ },
+ {
+  "word": "former",
+  "start": 277.22,
+  "end": 277.62
+ },
+ {
+  "word": "employee",
+  "start": 277.62,
+  "end": 278.1
+ },
+ {
+  "word": "who",
+  "start": 278.1,
+  "end": 278.22
+ },
+ {
+  "word": "spoke",
+  "start": 278.22,
+  "end": 278.5
+ },
+ {
+  "word": "to",
+  "start": 278.5,
+  "end": 278.59
+ },
+ {
+  "word": "the",
+  "start": 278.59,
+  "end": 278.67
+ },
+ {
+  "word": "Wall",
+  "start": 278.67,
+  "end": 278.91
+ },
+ {
+  "word": "Street",
+  "start": 278.91,
+  "end": 279.21
+ },
+ {
+  "word": "Journal",
+  "start": 279.21,
+  "end": 279.57
+ },
+ {
+  "word": "the",
+  "start": 279.95,
+  "end": 280.08
+ },
+ {
+  "word": "Edison",
+  "start": 280.08,
+  "end": 280.49
+ },
+ {
+  "word": "was",
+  "start": 280.49,
+  "end": 280.67
+ },
+ {
+  "word": "running",
+  "start": 280.67,
+  "end": 280.97
+ },
+ {
+  "word": "only",
+  "start": 280.97,
+  "end": 281.34
+ },
+ {
+  "word": "about",
+  "start": 281.34,
+  "end": 281.59
+ },
+ {
+  "word": "fifteen",
+  "start": 281.59,
+  "end": 282.03
+ },
+ {
+  "word": "of",
+  "start": 282.03,
+  "end": 282.1
+ },
+ {
+  "word": "the",
+  "start": 282.1,
+  "end": 282.17
+ },
+ {
+  "word": "more",
+  "start": 282.17,
+  "end": 282.37
+ },
+ {
+  "word": "than",
+  "start": 282.37,
+  "end": 282.52
+ },
+ {
+  "word": "two",
+  "start": 282.52,
+  "end": 282.76
+ },
+ {
+  "word": "hundred",
+  "start": 282.76,
+  "end": 282.99
+ },
+ {
+  "word": "and",
+  "start": 282.99,
+  "end": 283.08
+ },
+ {
+  "word": "forty",
+  "start": 283.08,
+  "end": 283.37
+ },
+ {
+  "word": "tests",
+  "start": 283.37,
+  "end": 283.79
+ },
+ {
+  "word": "that",
+  "start": 283.79,
+  "end": 283.95
+ },
+ {
+  "word": "Theranos",
+  "start": 283.95,
+  "end": 284.67
+ },
+ {
+  "word": "offered",
+  "start": 284.67,
+  "end": 284.96
+ },
+ {
+  "word": "to",
+  "start": 284.96,
+  "end": 285.05
+ },
+ {
+  "word": "patients",
+  "start": 285.05,
+  "end": 285.64
+ },
+ {
+  "word": "and",
+  "start": 286.14,
+  "end": 286.26
+ },
+ {
+  "word": "the",
+  "start": 286.26,
+  "end": 286.32
+ },
+ {
+  "word": "rest",
+  "start": 286.32,
+  "end": 286.65
+ },
+ {
+  "word": "were",
+  "start": 286.65,
+  "end": 286.73
+ },
+ {
+  "word": "run",
+  "start": 286.73,
+  "end": 287.0
+ },
+ {
+  "word": "on",
+  "start": 287.0,
+  "end": 287.16
+ },
+ {
+  "word": "ordinary",
+  "start": 287.16,
+  "end": 287.72
+ },
+ {
+  "word": "commercial",
+  "start": 287.72,
+  "end": 288.16
+ },
+ {
+  "word": "machines",
+  "start": 288.16,
+  "end": 288.78
+ },
+ {
+  "word": "bought",
+  "start": 289.01,
+  "end": 289.22
+ },
+ {
+  "word": "from",
+  "start": 289.22,
+  "end": 289.38
+ },
+ {
+  "word": "Siemens",
+  "start": 289.38,
+  "end": 289.93
+ },
+ {
+  "word": "and",
+  "start": 289.93,
+  "end": 290.06
+ },
+ {
+  "word": "others",
+  "start": 290.06,
+  "end": 290.44
+ },
+ {
+  "word": "the",
+  "start": 290.76,
+  "end": 290.86
+ },
+ {
+  "word": "same",
+  "start": 290.86,
+  "end": 291.17
+ },
+ {
+  "word": "machines",
+  "start": 291.17,
+  "end": 291.62
+ },
+ {
+  "word": "any",
+  "start": 291.62,
+  "end": 291.76
+ },
+ {
+  "word": "hospital",
+  "start": 291.76,
+  "end": 292.23
+ },
+ {
+  "word": "laboratory",
+  "start": 292.23,
+  "end": 292.81
+ },
+ {
+  "word": "would",
+  "start": 292.81,
+  "end": 292.97
+ },
+ {
+  "word": "own",
+  "start": 292.97,
+  "end": 293.28
+ },
+ {
+  "word": "The",
+  "start": 293.64,
+  "end": 293.72
+ },
+ {
+  "word": "finger",
+  "start": 293.72,
+  "end": 294.03
+ },
+ {
+  "word": "prick",
+  "start": 294.03,
+  "end": 294.27
+ },
+ {
+  "word": "samples",
+  "start": 294.27,
+  "end": 294.74
+ },
+ {
+  "word": "were",
+  "start": 294.74,
+  "end": 294.86
+ },
+ {
+  "word": "too",
+  "start": 294.86,
+  "end": 295.1
+ },
+ {
+  "word": "small",
+  "start": 295.1,
+  "end": 295.52
+ },
+ {
+  "word": "for",
+  "start": 295.52,
+  "end": 295.67
+ },
+ {
+  "word": "those",
+  "start": 295.67,
+  "end": 295.9
+ },
+ {
+  "word": "commercial",
+  "start": 295.9,
+  "end": 296.34
+ },
+ {
+  "word": "machines",
+  "start": 296.34,
+  "end": 296.95
+ },
+ {
+  "word": "which",
+  "start": 297.22,
+  "end": 297.39
+ },
+ {
+  "word": "were",
+  "start": 297.39,
+  "end": 297.47
+ },
+ {
+  "word": "built",
+  "start": 297.47,
+  "end": 297.74
+ },
+ {
+  "word": "for",
+  "start": 297.74,
+  "end": 297.9
+ },
+ {
+  "word": "full",
+  "start": 297.9,
+  "end": 298.23
+ },
+ {
+  "word": "tubes",
+  "start": 298.23,
+  "end": 298.54
+ },
+ {
+  "word": "of",
+  "start": 298.54,
+  "end": 298.61
+ },
+ {
+  "word": "blood",
+  "start": 298.61,
+  "end": 298.95
+ },
+ {
+  "word": "so",
+  "start": 299.4,
+  "end": 299.53
+ },
+ {
+  "word": "the",
+  "start": 299.53,
+  "end": 299.6
+ },
+ {
+  "word": "samples",
+  "start": 299.6,
+  "end": 300.08
+ },
+ {
+  "word": "were",
+  "start": 300.08,
+  "end": 300.18
+ },
+ {
+  "word": "diluted",
+  "start": 300.18,
+  "end": 300.69
+ },
+ {
+  "word": "to",
+  "start": 300.69,
+  "end": 300.78
+ },
+ {
+  "word": "make",
+  "start": 300.78,
+  "end": 300.99
+ },
+ {
+  "word": "them",
+  "start": 300.99,
+  "end": 301.12
+ },
+ {
+  "word": "larger",
+  "start": 301.12,
+  "end": 301.69
+ },
+ {
+  "word": "according",
+  "start": 301.87,
+  "end": 302.27
+ },
+ {
+  "word": "to",
+  "start": 302.27,
+  "end": 302.37
+ },
+ {
+  "word": "former",
+  "start": 302.37,
+  "end": 302.76
+ },
+ {
+  "word": "employees",
+  "start": 302.76,
+  "end": 303.31
+ },
+ {
+  "word": "who",
+  "start": 303.31,
+  "end": 303.42
+ },
+ {
+  "word": "spoke",
+  "start": 303.42,
+  "end": 303.71
+ },
+ {
+  "word": "to",
+  "start": 303.71,
+  "end": 303.82
+ },
+ {
+  "word": "the",
+  "start": 303.82,
+  "end": 303.9
+ },
+ {
+  "word": "Journal",
+  "start": 303.9,
+  "end": 304.37
+ },
+ {
+  "word": "and",
+  "start": 304.78,
+  "end": 304.91
+ },
+ {
+  "word": "dilution",
+  "start": 304.91,
+  "end": 305.46
+ },
+ {
+  "word": "made",
+  "start": 305.46,
+  "end": 305.68
+ },
+ {
+  "word": "the",
+  "start": 305.68,
+  "end": 305.75
+ },
+ {
+  "word": "results",
+  "start": 305.75,
+  "end": 306.19
+ },
+ {
+  "word": "less",
+  "start": 306.19,
+  "end": 306.43
+ },
+ {
+  "word": "reliable",
+  "start": 306.43,
+  "end": 307.08
+ },
+ {
+  "word": "and",
+  "start": 307.36,
+  "end": 307.48
+ },
+ {
+  "word": "the",
+  "start": 307.48,
+  "end": 307.54
+ },
+ {
+  "word": "machines",
+  "start": 307.54,
+  "end": 308.0
+ },
+ {
+  "word": "that",
+  "start": 308.0,
+  "end": 308.1
+ },
+ {
+  "word": "were",
+  "start": 308.1,
+  "end": 308.19
+ },
+ {
+  "word": "supposed",
+  "start": 308.19,
+  "end": 308.63
+ },
+ {
+  "word": "to",
+  "start": 308.63,
+  "end": 308.69
+ },
+ {
+  "word": "replace",
+  "start": 308.69,
+  "end": 309.15
+ },
+ {
+  "word": "the",
+  "start": 309.15,
+  "end": 309.23
+ },
+ {
+  "word": "laboratory",
+  "start": 309.23,
+  "end": 309.87
+ },
+ {
+  "word": "quietly",
+  "start": 309.87,
+  "end": 310.46
+ },
+ {
+  "word": "depended",
+  "start": 310.46,
+  "end": 310.92
+ },
+ {
+  "word": "on",
+  "start": 310.92,
+  "end": 311.05
+ },
+ {
+  "word": "it",
+  "start": 311.05,
+  "end": 311.13
+ },
+ {
+  "word": "after",
+  "start": 311.13,
+  "end": 311.47
+ },
+ {
+  "word": "all",
+  "start": 311.47,
+  "end": 311.72
+ },
+ {
+  "word": "Inside",
+  "start": 312.1,
+  "end": 312.47
+ },
+ {
+  "word": "the",
+  "start": 312.47,
+  "end": 312.54
+ },
+ {
+  "word": "company",
+  "start": 312.54,
+  "end": 313.01
+ },
+ {
+  "word": "the",
+  "start": 313.19,
+  "end": 313.28
+ },
+ {
+  "word": "laboratory",
+  "start": 313.28,
+  "end": 313.92
+ },
+ {
+  "word": "director",
+  "start": 313.92,
+  "end": 314.38
+ },
+ {
+  "word": "Doctor",
+  "start": 314.56,
+  "end": 314.95
+ },
+ {
+  "word": "Adam",
+  "start": 314.95,
+  "end": 315.26
+ },
+ {
+  "word": "Rosendorff",
+  "start": 315.26,
+  "end": 316.14
+ },
+ {
+  "word": "raised",
+  "start": 316.38,
+  "end": 316.67
+ },
+ {
+  "word": "concerns",
+  "start": 316.67,
+  "end": 317.22
+ },
+ {
+  "word": "about",
+  "start": 317.22,
+  "end": 317.39
+ },
+ {
+  "word": "the",
+  "start": 317.39,
+  "end": 317.52
+ },
+ {
+  "word": "accuracy",
+  "start": 317.52,
+  "end": 317.99
+ },
+ {
+  "word": "of",
+  "start": 317.99,
+  "end": 318.06
+ },
+ {
+  "word": "the",
+  "start": 318.06,
+  "end": 318.14
+ },
+ {
+  "word": "tests",
+  "start": 318.14,
+  "end": 318.65
+ },
+ {
+  "word": "and",
+  "start": 319.1,
+  "end": 319.2
+ },
+ {
+  "word": "he",
+  "start": 319.2,
+  "end": 319.28
+ },
+ {
+  "word": "told",
+  "start": 319.28,
+  "end": 319.55
+ },
+ {
+  "word": "colleagues",
+  "start": 319.55,
+  "end": 320.14
+ },
+ {
+  "word": "that",
+  "start": 320.14,
+  "end": 320.27
+ },
+ {
+  "word": "the",
+  "start": 320.27,
+  "end": 320.42
+ },
+ {
+  "word": "Edison",
+  "start": 320.42,
+  "end": 320.82
+ },
+ {
+  "word": "gave",
+  "start": 320.82,
+  "end": 321.1
+ },
+ {
+  "word": "results",
+  "start": 321.1,
+  "end": 321.55
+ },
+ {
+  "word": "that",
+  "start": 321.55,
+  "end": 321.67
+ },
+ {
+  "word": "could",
+  "start": 321.67,
+  "end": 321.83
+ },
+ {
+  "word": "not",
+  "start": 321.83,
+  "end": 322.02
+ },
+ {
+  "word": "be",
+  "start": 322.02,
+  "end": 322.11
+ },
+ {
+  "word": "trusted",
+  "start": 322.11,
+  "end": 322.62
+ },
+ {
+  "word": "and",
+  "start": 322.96,
+  "end": 323.08
+ },
+ {
+  "word": "he",
+  "start": 323.08,
+  "end": 323.18
+ },
+ {
+  "word": "resigned",
+  "start": 323.18,
+  "end": 323.69
+ },
+ {
+  "word": "in",
+  "start": 323.69,
+  "end": 323.76
+ },
+ {
+  "word": "November",
+  "start": 323.76,
+  "end": 324.25
+ },
+ {
+  "word": "of",
+  "start": 324.25,
+  "end": 324.33
+ },
+ {
+  "word": "two",
+  "start": 324.33,
+  "end": 324.58
+ },
+ {
+  "word": "thousand",
+  "start": 324.58,
+  "end": 324.99
+ },
+ {
+  "word": "and",
+  "start": 324.99,
+  "end": 325.09
+ },
+ {
+  "word": "fourteen",
+  "start": 325.09,
+  "end": 325.64
+ },
+ {
+  "word": "and",
+  "start": 325.97,
+  "end": 326.08
+ },
+ {
+  "word": "his",
+  "start": 326.08,
+  "end": 326.21
+ },
+ {
+  "word": "warnings",
+  "start": 326.21,
+  "end": 326.7
+ },
+ {
+  "word": "like",
+  "start": 326.87,
+  "end": 327.06
+ },
+ {
+  "word": "those",
+  "start": 327.06,
+  "end": 327.33
+ },
+ {
+  "word": "of",
+  "start": 327.33,
+  "end": 327.43
+ },
+ {
+  "word": "other",
+  "start": 327.43,
+  "end": 327.65
+ },
+ {
+  "word": "scientists",
+  "start": 327.65,
+  "end": 328.22
+ },
+ {
+  "word": "before",
+  "start": 328.22,
+  "end": 328.6
+ },
+ {
+  "word": "him",
+  "start": 328.6,
+  "end": 328.83
+ },
+ {
+  "word": "were",
+  "start": 329.05,
+  "end": 329.14
+ },
+ {
+  "word": "not",
+  "start": 329.14,
+  "end": 329.39
+ },
+ {
+  "word": "acted",
+  "start": 329.39,
+  "end": 329.77
+ },
+ {
+  "word": "on",
+  "start": 329.77,
+  "end": 330.06
+ },
+ {
+  "word": "and",
+  "start": 330.23,
+  "end": 330.35
+ },
+ {
+  "word": "the",
+  "start": 330.35,
+  "end": 330.41
+ },
+ {
+  "word": "tests",
+  "start": 330.41,
+  "end": 330.75
+ },
+ {
+  "word": "went",
+  "start": 330.75,
+  "end": 330.92
+ },
+ {
+  "word": "on",
+  "start": 330.92,
+  "end": 331.21
+ },
+ {
+  "word": "The",
+  "start": 331.59,
+  "end": 331.65
+ },
+ {
+  "word": "Food",
+  "start": 331.65,
+  "end": 331.97
+ },
+ {
+  "word": "and",
+  "start": 331.97,
+  "end": 332.09
+ },
+ {
+  "word": "Drug",
+  "start": 332.09,
+  "end": 332.33
+ },
+ {
+  "word": "Administration",
+  "start": 332.33,
+  "end": 333.04
+ },
+ {
+  "word": "had",
+  "start": 333.04,
+  "end": 333.19
+ },
+ {
+  "word": "cleared",
+  "start": 333.19,
+  "end": 333.51
+ },
+ {
+  "word": "only",
+  "start": 333.51,
+  "end": 333.83
+ },
+ {
+  "word": "one",
+  "start": 333.83,
+  "end": 334.09
+ },
+ {
+  "word": "finger",
+  "start": 334.09,
+  "end": 334.42
+ },
+ {
+  "word": "prick",
+  "start": 334.42,
+  "end": 334.65
+ },
+ {
+  "word": "test",
+  "start": 334.65,
+  "end": 335.0
+ },
+ {
+  "word": "from",
+  "start": 335.0,
+  "end": 335.15
+ },
+ {
+  "word": "the",
+  "start": 335.15,
+  "end": 335.21
+ },
+ {
+  "word": "company",
+  "start": 335.21,
+  "end": 335.75
+ },
+ {
+  "word": "a",
+  "start": 336.09,
+  "end": 336.14
+ },
+ {
+  "word": "single",
+  "start": 336.14,
+  "end": 336.51
+ },
+ {
+  "word": "test",
+  "start": 336.51,
+  "end": 336.87
+ },
+ {
+  "word": "for",
+  "start": 336.87,
+  "end": 336.96
+ },
+ {
+  "word": "the",
+  "start": 336.96,
+  "end": 337.05
+ },
+ {
+  "word": "herpes",
+  "start": 337.05,
+  "end": 337.48
+ },
+ {
+  "word": "virus",
+  "start": 337.48,
+  "end": 338.01
+ },
+ {
+  "word": "cleared",
+  "start": 338.21,
+  "end": 338.5
+ },
+ {
+  "word": "in",
+  "start": 338.5,
+  "end": 338.6
+ },
+ {
+  "word": "July",
+  "start": 338.6,
+  "end": 338.99
+ },
+ {
+  "word": "of",
+  "start": 338.99,
+  "end": 339.08
+ },
+ {
+  "word": "two",
+  "start": 339.08,
+  "end": 339.31
+ },
+ {
+  "word": "thousand",
+  "start": 339.31,
+  "end": 339.72
+ },
+ {
+  "word": "and",
+  "start": 339.72,
+  "end": 339.82
+ },
+ {
+  "word": "fifteen",
+  "start": 339.82,
+  "end": 340.34
+ },
+ {
+  "word": "and",
+  "start": 340.73,
+  "end": 340.86
+ },
+ {
+  "word": "that",
+  "start": 340.86,
+  "end": 341.01
+ },
+ {
+  "word": "was",
+  "start": 341.01,
+  "end": 341.16
+ },
+ {
+  "word": "the",
+  "start": 341.16,
+  "end": 341.28
+ },
+ {
+  "word": "only",
+  "start": 341.28,
+  "end": 341.63
+ },
+ {
+  "word": "part",
+  "start": 341.63,
+  "end": 341.87
+ },
+ {
+  "word": "of",
+  "start": 341.87,
+  "end": 341.95
+ },
+ {
+  "word": "the",
+  "start": 341.95,
+  "end": 342.02
+ },
+ {
+  "word": "system",
+  "start": 342.02,
+  "end": 342.46
+ },
+ {
+  "word": "the",
+  "start": 342.46,
+  "end": 342.53
+ },
+ {
+  "word": "regulator",
+  "start": 342.53,
+  "end": 343.07
+ },
+ {
+  "word": "had",
+  "start": 343.07,
+  "end": 343.28
+ },
+ {
+  "word": "ever",
+  "start": 343.28,
+  "end": 343.54
+ },
+ {
+  "word": "approved",
+  "start": 343.54,
+  "end": 344.07
+ },
+ {
+  "word": "and",
+  "start": 344.43,
+  "end": 344.55
+ },
+ {
+  "word": "the",
+  "start": 344.55,
+  "end": 344.61
+ },
+ {
+  "word": "rest",
+  "start": 344.61,
+  "end": 344.91
+ },
+ {
+  "word": "of",
+  "start": 344.91,
+  "end": 344.97
+ },
+ {
+  "word": "the",
+  "start": 344.97,
+  "end": 345.05
+ },
+ {
+  "word": "two",
+  "start": 345.05,
+  "end": 345.26
+ },
+ {
+  "word": "hundred",
+  "start": 345.26,
+  "end": 345.53
+ },
+ {
+  "word": "tests",
+  "start": 345.53,
+  "end": 345.88
+ },
+ {
+  "word": "were",
+  "start": 345.88,
+  "end": 345.99
+ },
+ {
+  "word": "run",
+  "start": 345.99,
+  "end": 346.29
+ },
+ {
+  "word": "as",
+  "start": 346.29,
+  "end": 346.42
+ },
+ {
+  "word": "laboratory",
+  "start": 346.42,
+  "end": 347.09
+ },
+ {
+  "word": "developed",
+  "start": 347.09,
+  "end": 347.52
+ },
+ {
+  "word": "tests",
+  "start": 347.52,
+  "end": 348.0
+ },
+ {
+  "word": "which",
+  "start": 348.34,
+  "end": 348.52
+ },
+ {
+  "word": "the",
+  "start": 348.52,
+  "end": 348.59
+ },
+ {
+  "word": "company",
+  "start": 348.59,
+  "end": 348.98
+ },
+ {
+  "word": "never",
+  "start": 348.98,
+  "end": 349.26
+ },
+ {
+  "word": "had",
+  "start": 349.26,
+  "end": 349.45
+ },
+ {
+  "word": "to",
+  "start": 349.45,
+  "end": 349.53
+ },
+ {
+  "word": "put",
+  "start": 349.53,
+  "end": 349.75
+ },
+ {
+  "word": "before",
+  "start": 349.75,
+  "end": 350.01
+ },
+ {
+  "word": "the",
+  "start": 350.01,
+  "end": 350.09
+ },
+ {
+  "word": "regulator",
+  "start": 350.09,
+  "end": 350.72
+ },
+ {
+  "word": "Then",
+  "start": 351.1,
+  "end": 351.28
+ },
+ {
+  "word": "on",
+  "start": 351.45,
+  "end": 351.58
+ },
+ {
+  "word": "the",
+  "start": 351.58,
+  "end": 351.64
+ },
+ {
+  "word": "fifteenth",
+  "start": 351.64,
+  "end": 352.02
+ },
+ {
+  "word": "of",
+  "start": 352.02,
+  "end": 352.11
+ },
+ {
+  "word": "October",
+  "start": 352.11,
+  "end": 352.61
+ },
+ {
+  "word": "two",
+  "start": 352.79,
+  "end": 352.96
+ },
+ {
+  "word": "thousand",
+  "start": 352.96,
+  "end": 353.34
+ },
+ {
+  "word": "and",
+  "start": 353.34,
+  "end": 353.44
+ },
+ {
+  "word": "fifteen",
+  "start": 353.44,
+  "end": 353.96
+ },
+ {
+  "word": "the",
+  "start": 354.2,
+  "end": 354.26
+ },
+ {
+  "word": "Wall",
+  "start": 354.26,
+  "end": 354.51
+ },
+ {
+  "word": "Street",
+  "start": 354.51,
+  "end": 354.81
+ },
+ {
+  "word": "Journal",
+  "start": 354.81,
+  "end": 355.13
+ },
+ {
+  "word": "published",
+  "start": 355.13,
+  "end": 355.57
+ },
+ {
+  "word": "the",
+  "start": 355.57,
+  "end": 355.64
+ },
+ {
+  "word": "first",
+  "start": 355.64,
+  "end": 355.99
+ },
+ {
+  "word": "article",
+  "start": 355.99,
+  "end": 356.4
+ },
+ {
+  "word": "by",
+  "start": 356.4,
+  "end": 356.56
+ },
+ {
+  "word": "its",
+  "start": 356.56,
+  "end": 356.69
+ },
+ {
+  "word": "reporter",
+  "start": 356.69,
+  "end": 357.11
+ },
+ {
+  "word": "John",
+  "start": 357.11,
+  "end": 357.49
+ },
+ {
+  "word": "Carreyrou",
+  "start": 357.49,
+  "end": 358.11
+ },
+ {
+  "word": "and",
+  "start": 358.54,
+  "end": 358.65
+ },
+ {
+  "word": "it",
+  "start": 358.65,
+  "end": 358.72
+ },
+ {
+  "word": "said",
+  "start": 358.72,
+  "end": 358.95
+ },
+ {
+  "word": "that",
+  "start": 358.95,
+  "end": 359.1
+ },
+ {
+  "word": "the",
+  "start": 359.1,
+  "end": 359.25
+ },
+ {
+  "word": "Edison",
+  "start": 359.25,
+  "end": 359.65
+ },
+ {
+  "word": "gave",
+  "start": 359.65,
+  "end": 359.91
+ },
+ {
+  "word": "inaccurate",
+  "start": 359.91,
+  "end": 360.38
+ },
+ {
+  "word": "results",
+  "start": 360.38,
+  "end": 360.88
+ },
+ {
+  "word": "and",
+  "start": 361.21,
+  "end": 361.33
+ },
+ {
+  "word": "that",
+  "start": 361.33,
+  "end": 361.45
+ },
+ {
+  "word": "most",
+  "start": 361.45,
+  "end": 361.78
+ },
+ {
+  "word": "of",
+  "start": 361.78,
+  "end": 361.84
+ },
+ {
+  "word": "the",
+  "start": 361.84,
+  "end": 361.93
+ },
+ {
+  "word": "tests",
+  "start": 361.93,
+  "end": 362.26
+ },
+ {
+  "word": "were",
+  "start": 362.26,
+  "end": 362.36
+ },
+ {
+  "word": "run",
+  "start": 362.36,
+  "end": 362.64
+ },
+ {
+  "word": "on",
+  "start": 362.64,
+  "end": 362.76
+ },
+ {
+  "word": "traditional",
+  "start": 362.76,
+  "end": 363.19
+ },
+ {
+  "word": "machines",
+  "start": 363.19,
+  "end": 363.8
+ },
+ {
+  "word": "and",
+  "start": 364.06,
+  "end": 364.18
+ },
+ {
+  "word": "that",
+  "start": 364.18,
+  "end": 364.3
+ },
+ {
+  "word": "the",
+  "start": 364.3,
+  "end": 364.36
+ },
+ {
+  "word": "company",
+  "start": 364.36,
+  "end": 364.79
+ },
+ {
+  "word": "had",
+  "start": 364.79,
+  "end": 364.94
+ },
+ {
+  "word": "misled",
+  "start": 364.94,
+  "end": 365.38
+ },
+ {
+  "word": "doctors",
+  "start": 365.38,
+  "end": 365.9
+ },
+ {
+  "word": "and",
+  "start": 365.9,
+  "end": 366.01
+ },
+ {
+  "word": "patients",
+  "start": 366.01,
+  "end": 366.59
+ },
+ {
+  "word": "and",
+  "start": 366.93,
+  "end": 367.06
+ },
+ {
+  "word": "Theranos",
+  "start": 367.06,
+  "end": 367.69
+ },
+ {
+  "word": "called",
+  "start": 367.69,
+  "end": 367.93
+ },
+ {
+  "word": "the",
+  "start": 367.93,
+  "end": 367.99
+ },
+ {
+  "word": "reporting",
+  "start": 367.99,
+  "end": 368.5
+ },
+ {
+  "word": "baseless",
+  "start": 368.5,
+  "end": 369.03
+ },
+ {
+  "word": "and",
+  "start": 369.22,
+  "end": 369.35
+ },
+ {
+  "word": "the",
+  "start": 369.35,
+  "end": 369.41
+ },
+ {
+  "word": "story",
+  "start": 369.41,
+  "end": 369.79
+ },
+ {
+  "word": "did",
+  "start": 369.79,
+  "end": 369.94
+ },
+ {
+  "word": "not",
+  "start": 369.94,
+  "end": 370.12
+ },
+ {
+  "word": "go",
+  "start": 370.12,
+  "end": 370.3
+ },
+ {
+  "word": "away",
+  "start": 370.3,
+  "end": 370.62
+ },
+ {
+  "word": "Carreyrou",
+  "start": 371.01,
+  "end": 371.56
+ },
+ {
+  "word": "had",
+  "start": 371.56,
+  "end": 371.7
+ },
+ {
+  "word": "been",
+  "start": 371.7,
+  "end": 371.82
+ },
+ {
+  "word": "helped",
+  "start": 371.82,
+  "end": 372.16
+ },
+ {
+  "word": "by",
+  "start": 372.16,
+  "end": 372.31
+ },
+ {
+  "word": "people",
+  "start": 372.31,
+  "end": 372.71
+ },
+ {
+  "word": "inside",
+  "start": 372.71,
+  "end": 373.06
+ },
+ {
+  "word": "the",
+  "start": 373.06,
+  "end": 373.13
+ },
+ {
+  "word": "company",
+  "start": 373.13,
+  "end": 373.64
+ },
+ {
+  "word": "and",
+  "start": 373.81,
+  "end": 373.91
+ },
+ {
+  "word": "the",
+  "start": 373.91,
+  "end": 373.97
+ },
+ {
+  "word": "first",
+  "start": 373.97,
+  "end": 374.34
+ },
+ {
+  "word": "was",
+  "start": 374.34,
+  "end": 374.52
+ },
+ {
+  "word": "Tyler",
+  "start": 374.52,
+  "end": 374.87
+ },
+ {
+  "word": "Shultz",
+  "start": 374.87,
+  "end": 375.35
+ },
+ {
+  "word": "a",
+  "start": 375.64,
+  "end": 375.7
+ },
+ {
+  "word": "young",
+  "start": 375.7,
+  "end": 375.96
+ },
+ {
+  "word": "engineer",
+  "start": 375.96,
+  "end": 376.51
+ },
+ {
+  "word": "and",
+  "start": 376.51,
+  "end": 376.61
+ },
+ {
+  "word": "the",
+  "start": 376.61,
+  "end": 376.68
+ },
+ {
+  "word": "grandson",
+  "start": 376.68,
+  "end": 377.16
+ },
+ {
+  "word": "of",
+  "start": 377.16,
+  "end": 377.24
+ },
+ {
+  "word": "George",
+  "start": 377.24,
+  "end": 377.56
+ },
+ {
+  "word": "Shultz",
+  "start": 377.56,
+  "end": 377.99
+ },
+ {
+  "word": "the",
+  "start": 378.17,
+  "end": 378.25
+ },
+ {
+  "word": "board",
+  "start": 378.25,
+  "end": 378.54
+ },
+ {
+  "word": "member",
+  "start": 378.54,
+  "end": 378.97
+ },
+ {
+  "word": "and",
+  "start": 379.15,
+  "end": 379.25
+ },
+ {
+  "word": "the",
+  "start": 379.25,
+  "end": 379.31
+ },
+ {
+  "word": "second",
+  "start": 379.31,
+  "end": 379.72
+ },
+ {
+  "word": "was",
+  "start": 379.72,
+  "end": 379.94
+ },
+ {
+  "word": "Erika",
+  "start": 379.94,
+  "end": 380.26
+ },
+ {
+  "word": "Cheung",
+  "start": 380.26,
+  "end": 380.66
+ },
+ {
+  "word": "another",
+  "start": 380.98,
+  "end": 381.29
+ },
+ {
+  "word": "young",
+  "start": 381.29,
+  "end": 381.52
+ },
+ {
+  "word": "scientist",
+  "start": 381.52,
+  "end": 382.06
+ },
+ {
+  "word": "from",
+  "start": 382.06,
+  "end": 382.19
+ },
+ {
+  "word": "the",
+  "start": 382.19,
+  "end": 382.25
+ },
+ {
+  "word": "laboratory",
+  "start": 382.25,
+  "end": 382.97
+ },
+ {
+  "word": "and",
+  "start": 383.13,
+  "end": 383.27
+ },
+ {
+  "word": "both",
+  "start": 383.27,
+  "end": 383.52
+ },
+ {
+  "word": "had",
+  "start": 383.52,
+  "end": 383.65
+ },
+ {
+  "word": "seen",
+  "start": 383.65,
+  "end": 383.87
+ },
+ {
+  "word": "the",
+  "start": 383.87,
+  "end": 383.95
+ },
+ {
+  "word": "tests",
+  "start": 383.95,
+  "end": 384.33
+ },
+ {
+  "word": "fail",
+  "start": 384.33,
+  "end": 384.66
+ },
+ {
+  "word": "and",
+  "start": 384.84,
+  "end": 385.0
+ },
+ {
+  "word": "both",
+  "start": 385.0,
+  "end": 385.25
+ },
+ {
+  "word": "had",
+  "start": 385.25,
+  "end": 385.35
+ },
+ {
+  "word": "decided",
+  "start": 385.35,
+  "end": 385.83
+ },
+ {
+  "word": "the",
+  "start": 385.83,
+  "end": 385.9
+ },
+ {
+  "word": "public",
+  "start": 385.9,
+  "end": 386.28
+ },
+ {
+  "word": "had",
+  "start": 386.28,
+  "end": 386.44
+ },
+ {
+  "word": "to",
+  "start": 386.44,
+  "end": 386.53
+ },
+ {
+  "word": "know",
+  "start": 386.53,
+  "end": 386.84
+ },
+ {
+  "word": "Holmes",
+  "start": 387.22,
+  "end": 387.59
+ },
+ {
+  "word": "answered",
+  "start": 387.59,
+  "end": 387.94
+ },
+ {
+  "word": "the",
+  "start": 387.94,
+  "end": 388.0
+ },
+ {
+  "word": "reporting",
+  "start": 388.0,
+  "end": 388.48
+ },
+ {
+  "word": "with",
+  "start": 388.48,
+  "end": 388.62
+ },
+ {
+  "word": "lawyers",
+  "start": 388.62,
+  "end": 389.09
+ },
+ {
+  "word": "and",
+  "start": 389.26,
+  "end": 389.38
+ },
+ {
+  "word": "with",
+  "start": 389.38,
+  "end": 389.5
+ },
+ {
+  "word": "the",
+  "start": 389.5,
+  "end": 389.57
+ },
+ {
+  "word": "law",
+  "start": 389.57,
+  "end": 389.82
+ },
+ {
+  "word": "firm",
+  "start": 389.82,
+  "end": 390.11
+ },
+ {
+  "word": "of",
+  "start": 390.11,
+  "end": 390.17
+ },
+ {
+  "word": "David",
+  "start": 390.17,
+  "end": 390.54
+ },
+ {
+  "word": "Boies",
+  "start": 390.54,
+  "end": 391.02
+ },
+ {
+  "word": "and",
+  "start": 391.17,
+  "end": 391.31
+ },
+ {
+  "word": "with",
+  "start": 391.31,
+  "end": 391.48
+ },
+ {
+  "word": "threats",
+  "start": 391.48,
+  "end": 391.76
+ },
+ {
+  "word": "of",
+  "start": 391.76,
+  "end": 391.86
+ },
+ {
+  "word": "lawsuits",
+  "start": 391.86,
+  "end": 392.28
+ },
+ {
+  "word": "against",
+  "start": 392.28,
+  "end": 392.58
+ },
+ {
+  "word": "the",
+  "start": 392.58,
+  "end": 392.65
+ },
+ {
+  "word": "newspaper",
+  "start": 392.65,
+  "end": 393.26
+ },
+ {
+  "word": "and",
+  "start": 393.26,
+  "end": 393.36
+ },
+ {
+  "word": "against",
+  "start": 393.36,
+  "end": 393.68
+ },
+ {
+  "word": "the",
+  "start": 393.68,
+  "end": 393.76
+ },
+ {
+  "word": "whistleblowers",
+  "start": 393.76,
+  "end": 394.51
+ },
+ {
+  "word": "and",
+  "start": 394.94,
+  "end": 395.07
+ },
+ {
+  "word": "private",
+  "start": 395.07,
+  "end": 395.44
+ },
+ {
+  "word": "investigators",
+  "start": 395.44,
+  "end": 396.19
+ },
+ {
+  "word": "were",
+  "start": 396.19,
+  "end": 396.28
+ },
+ {
+  "word": "hired",
+  "start": 396.28,
+  "end": 396.64
+ },
+ {
+  "word": "to",
+  "start": 396.64,
+  "end": 396.73
+ },
+ {
+  "word": "follow",
+  "start": 396.73,
+  "end": 397.1
+ },
+ {
+  "word": "the",
+  "start": 397.1,
+  "end": 397.19
+ },
+ {
+  "word": "people",
+  "start": 397.19,
+  "end": 397.55
+ },
+ {
+  "word": "who",
+  "start": 397.55,
+  "end": 397.65
+ },
+ {
+  "word": "had",
+  "start": 397.65,
+  "end": 397.75
+ },
+ {
+  "word": "spoken",
+  "start": 397.75,
+  "end": 398.29
+ },
+ {
+  "word": "according",
+  "start": 398.61,
+  "end": 399.02
+ },
+ {
+  "word": "to",
+  "start": 399.02,
+  "end": 399.11
+ },
+ {
+  "word": "the",
+  "start": 399.11,
+  "end": 399.24
+ },
+ {
+  "word": "account",
+  "start": 399.24,
+  "end": 399.6
+ },
+ {
+  "word": "in",
+  "start": 399.6,
+  "end": 399.68
+ },
+ {
+  "word": "the",
+  "start": 399.68,
+  "end": 399.75
+ },
+ {
+  "word": "book",
+  "start": 399.75,
+  "end": 399.98
+ },
+ {
+  "word": "Bad",
+  "start": 399.98,
+  "end": 400.25
+ },
+ {
+  "word": "Blood",
+  "start": 400.25,
+  "end": 400.63
+ },
+ {
+  "word": "by",
+  "start": 400.8,
+  "end": 400.95
+ },
+ {
+  "word": "Carreyrou",
+  "start": 400.95,
+  "end": 401.6
+ },
+ {
+  "word": "and",
+  "start": 402.02,
+  "end": 402.14
+ },
+ {
+  "word": "the",
+  "start": 402.14,
+  "end": 402.2
+ },
+ {
+  "word": "company",
+  "start": 402.2,
+  "end": 402.6
+ },
+ {
+  "word": "spent",
+  "start": 402.6,
+  "end": 402.88
+ },
+ {
+  "word": "millions",
+  "start": 402.88,
+  "end": 403.32
+ },
+ {
+  "word": "trying",
+  "start": 403.32,
+  "end": 403.58
+ },
+ {
+  "word": "to",
+  "start": 403.58,
+  "end": 403.64
+ },
+ {
+  "word": "stop",
+  "start": 403.64,
+  "end": 403.99
+ },
+ {
+  "word": "the",
+  "start": 403.99,
+  "end": 404.08
+ },
+ {
+  "word": "story",
+  "start": 404.08,
+  "end": 404.55
+ },
+ {
+  "word": "and",
+  "start": 404.74,
+  "end": 404.86
+ },
+ {
+  "word": "the",
+  "start": 404.86,
+  "end": 404.92
+ },
+ {
+  "word": "story",
+  "start": 404.92,
+  "end": 405.32
+ },
+ {
+  "word": "kept",
+  "start": 405.32,
+  "end": 405.6
+ },
+ {
+  "word": "growing",
+  "start": 405.6,
+  "end": 405.98
+ },
+ {
+  "word": "Tyler",
+  "start": 406.36,
+  "end": 406.66
+ },
+ {
+  "word": "Shultz",
+  "start": 406.66,
+  "end": 407.0
+ },
+ {
+  "word": "was",
+  "start": 407.0,
+  "end": 407.13
+ },
+ {
+  "word": "put",
+  "start": 407.13,
+  "end": 407.34
+ },
+ {
+  "word": "under",
+  "start": 407.34,
+  "end": 407.59
+ },
+ {
+  "word": "extraordinary",
+  "start": 407.59,
+  "end": 408.34
+ },
+ {
+  "word": "pressure",
+  "start": 408.34,
+  "end": 408.77
+ },
+ {
+  "word": "because",
+  "start": 408.97,
+  "end": 409.22
+ },
+ {
+  "word": "his",
+  "start": 409.22,
+  "end": 409.38
+ },
+ {
+  "word": "own",
+  "start": 409.38,
+  "end": 409.59
+ },
+ {
+  "word": "grandfather",
+  "start": 409.59,
+  "end": 410.16
+ },
+ {
+  "word": "was",
+  "start": 410.16,
+  "end": 410.35
+ },
+ {
+  "word": "on",
+  "start": 410.35,
+  "end": 410.47
+ },
+ {
+  "word": "the",
+  "start": 410.47,
+  "end": 410.54
+ },
+ {
+  "word": "board",
+  "start": 410.54,
+  "end": 410.9
+ },
+ {
+  "word": "and",
+  "start": 411.28,
+  "end": 411.38
+ },
+ {
+  "word": "the",
+  "start": 411.38,
+  "end": 411.48
+ },
+ {
+  "word": "old",
+  "start": 411.48,
+  "end": 411.71
+ },
+ {
+  "word": "man",
+  "start": 411.71,
+  "end": 412.06
+ },
+ {
+  "word": "according",
+  "start": 412.24,
+  "end": 412.64
+ },
+ {
+  "word": "to",
+  "start": 412.64,
+  "end": 412.73
+ },
+ {
+  "word": "later",
+  "start": 412.73,
+  "end": 412.99
+ },
+ {
+  "word": "reporting",
+  "start": 412.99,
+  "end": 413.48
+ },
+ {
+  "word": "sided",
+  "start": 413.65,
+  "end": 414.07
+ },
+ {
+  "word": "with",
+  "start": 414.07,
+  "end": 414.19
+ },
+ {
+  "word": "Holmes",
+  "start": 414.19,
+  "end": 414.54
+ },
+ {
+  "word": "at",
+  "start": 414.54,
+  "end": 414.62
+ },
+ {
+  "word": "first",
+  "start": 414.62,
+  "end": 415.03
+ },
+ {
+  "word": "and",
+  "start": 415.28,
+  "end": 415.4
+ },
+ {
+  "word": "the",
+  "start": 415.4,
+  "end": 415.46
+ },
+ {
+  "word": "family",
+  "start": 415.46,
+  "end": 415.86
+ },
+ {
+  "word": "was",
+  "start": 415.86,
+  "end": 416.05
+ },
+ {
+  "word": "divided",
+  "start": 416.05,
+  "end": 416.64
+ },
+ {
+  "word": "and",
+  "start": 416.82,
+  "end": 416.97
+ },
+ {
+  "word": "Tyler",
+  "start": 416.97,
+  "end": 417.29
+ },
+ {
+  "word": "Shultz",
+  "start": 417.29,
+  "end": 417.66
+ },
+ {
+  "word": "who",
+  "start": 417.83,
+  "end": 417.93
+ },
+ {
+  "word": "was",
+  "start": 417.93,
+  "end": 418.06
+ },
+ {
+  "word": "twenty-six",
+  "start": 418.06,
+  "end": 418.6
+ },
+ {
+  "word": "years",
+  "start": 418.6,
+  "end": 418.8
+ },
+ {
+  "word": "old",
+  "start": 418.8,
+  "end": 419.06
+ },
+ {
+  "word": "was",
+  "start": 419.24,
+  "end": 419.39
+ },
+ {
+  "word": "warned",
+  "start": 419.39,
+  "end": 419.73
+ },
+ {
+  "word": "that",
+  "start": 419.73,
+  "end": 419.83
+ },
+ {
+  "word": "he",
+  "start": 419.83,
+  "end": 419.91
+ },
+ {
+  "word": "would",
+  "start": 419.91,
+  "end": 420.02
+ },
+ {
+  "word": "be",
+  "start": 420.02,
+  "end": 420.12
+ },
+ {
+  "word": "ruined",
+  "start": 420.12,
+  "end": 420.52
+ },
+ {
+  "word": "and",
+  "start": 420.93,
+  "end": 421.04
+ },
+ {
+  "word": "he",
+  "start": 421.04,
+  "end": 421.12
+ },
+ {
+  "word": "kept",
+  "start": 421.12,
+  "end": 421.41
+ },
+ {
+  "word": "talking",
+  "start": 421.41,
+  "end": 421.78
+ },
+ {
+  "word": "anyway",
+  "start": 421.78,
+  "end": 422.24
+ },
+ {
+  "word": "and",
+  "start": 422.42,
+  "end": 422.55
+ },
+ {
+  "word": "his",
+  "start": 422.55,
+  "end": 422.72
+ },
+ {
+  "word": "evidence",
+  "start": 422.72,
+  "end": 423.16
+ },
+ {
+  "word": "became",
+  "start": 423.16,
+  "end": 423.55
+ },
+ {
+  "word": "central",
+  "start": 423.55,
+  "end": 424.01
+ },
+ {
+  "word": "to",
+  "start": 424.01,
+  "end": 424.12
+ },
+ {
+  "word": "the",
+  "start": 424.12,
+  "end": 424.19
+ },
+ {
+  "word": "case",
+  "start": 424.19,
+  "end": 424.58
+ },
+ {
+  "word": "In",
+  "start": 424.96,
+  "end": 425.06
+ },
+ {
+  "word": "January",
+  "start": 425.06,
+  "end": 425.54
+ },
+ {
+  "word": "of",
+  "start": 425.54,
+  "end": 425.62
+ },
+ {
+  "word": "two",
+  "start": 425.62,
+  "end": 425.79
+ },
+ {
+  "word": "thousand",
+  "start": 425.79,
+  "end": 426.17
+ },
+ {
+  "word": "and",
+  "start": 426.17,
+  "end": 426.27
+ },
+ {
+  "word": "sixteen",
+  "start": 426.27,
+  "end": 426.8
+ },
+ {
+  "word": "the",
+  "start": 427.01,
+  "end": 427.08
+ },
+ {
+  "word": "Centres",
+  "start": 427.08,
+  "end": 427.54
+ },
+ {
+  "word": "for",
+  "start": 427.54,
+  "end": 427.65
+ },
+ {
+  "word": "Medicare",
+  "start": 427.65,
+  "end": 428.19
+ },
+ {
+  "word": "and",
+  "start": 428.19,
+  "end": 428.29
+ },
+ {
+  "word": "Medicaid",
+  "start": 428.29,
+  "end": 428.77
+ },
+ {
+  "word": "Services",
+  "start": 428.77,
+  "end": 429.43
+ },
+ {
+  "word": "the",
+  "start": 429.64,
+  "end": 429.73
+ },
+ {
+  "word": "federal",
+  "start": 429.73,
+  "end": 430.11
+ },
+ {
+  "word": "regulator",
+  "start": 430.11,
+  "end": 430.65
+ },
+ {
+  "word": "that",
+  "start": 430.65,
+  "end": 430.79
+ },
+ {
+  "word": "licenses",
+  "start": 430.79,
+  "end": 431.32
+ },
+ {
+  "word": "laboratories",
+  "start": 431.32,
+  "end": 432.12
+ },
+ {
+  "word": "wrote",
+  "start": 432.43,
+  "end": 432.62
+ },
+ {
+  "word": "to",
+  "start": 432.62,
+  "end": 432.72
+ },
+ {
+  "word": "the",
+  "start": 432.72,
+  "end": 432.8
+ },
+ {
+  "word": "company",
+  "start": 432.8,
+  "end": 433.24
+ },
+ {
+  "word": "after",
+  "start": 433.24,
+  "end": 433.53
+ },
+ {
+  "word": "inspecting",
+  "start": 433.53,
+  "end": 434.04
+ },
+ {
+  "word": "its",
+  "start": 434.04,
+  "end": 434.17
+ },
+ {
+  "word": "laboratory",
+  "start": 434.17,
+  "end": 434.76
+ },
+ {
+  "word": "in",
+  "start": 434.76,
+  "end": 434.86
+ },
+ {
+  "word": "Newark",
+  "start": 434.86,
+  "end": 435.22
+ },
+ {
+  "word": "California",
+  "start": 435.39,
+  "end": 436.13
+ },
+ {
+  "word": "and",
+  "start": 436.57,
+  "end": 436.68
+ },
+ {
+  "word": "it",
+  "start": 436.68,
+  "end": 436.75
+ },
+ {
+  "word": "said",
+  "start": 436.75,
+  "end": 436.98
+ },
+ {
+  "word": "that",
+  "start": 436.98,
+  "end": 437.12
+ },
+ {
+  "word": "the",
+  "start": 437.12,
+  "end": 437.18
+ },
+ {
+  "word": "laboratory's",
+  "start": 437.18,
+  "end": 437.88
+ },
+ {
+  "word": "practices",
+  "start": 437.88,
+  "end": 438.45
+ },
+ {
+  "word": "posed",
+  "start": 438.45,
+  "end": 438.8
+ },
+ {
+  "word": "immediate",
+  "start": 438.8,
+  "end": 439.24
+ },
+ {
+  "word": "jeopardy",
+  "start": 439.24,
+  "end": 439.67
+ },
+ {
+  "word": "to",
+  "start": 439.67,
+  "end": 439.78
+ },
+ {
+  "word": "patient",
+  "start": 439.78,
+  "end": 440.21
+ },
+ {
+  "word": "health",
+  "start": 440.21,
+  "end": 440.44
+ },
+ {
+  "word": "and",
+  "start": 440.44,
+  "end": 440.55
+ },
+ {
+  "word": "safety",
+  "start": 440.55,
+  "end": 441.08
+ },
+ {
+  "word": "and",
+  "start": 441.5,
+  "end": 441.6
+ },
+ {
+  "word": "it",
+  "start": 441.6,
+  "end": 441.66
+ },
+ {
+  "word": "listed",
+  "start": 441.66,
+  "end": 441.98
+ },
+ {
+  "word": "failures",
+  "start": 441.98,
+  "end": 442.44
+ },
+ {
+  "word": "in",
+  "start": 442.44,
+  "end": 442.55
+ },
+ {
+  "word": "quality",
+  "start": 442.55,
+  "end": 442.96
+ },
+ {
+  "word": "control",
+  "start": 442.96,
+  "end": 443.47
+ },
+ {
+  "word": "in",
+  "start": 443.65,
+  "end": 443.78
+ },
+ {
+  "word": "staffing",
+  "start": 443.78,
+  "end": 444.33
+ },
+ {
+  "word": "and",
+  "start": 444.51,
+  "end": 444.64
+ },
+ {
+  "word": "in",
+  "start": 444.64,
+  "end": 444.74
+ },
+ {
+  "word": "handling",
+  "start": 444.74,
+  "end": 445.24
+ },
+ {
+  "word": "blood",
+  "start": 445.24,
+  "end": 445.48
+ },
+ {
+  "word": "samples",
+  "start": 445.48,
+  "end": 446.01
+ },
+ {
+  "word": "In",
+  "start": 446.38,
+  "end": 446.48
+ },
+ {
+  "word": "May",
+  "start": 446.48,
+  "end": 446.69
+ },
+ {
+  "word": "of",
+  "start": 446.69,
+  "end": 446.78
+ },
+ {
+  "word": "two",
+  "start": 446.78,
+  "end": 446.96
+ },
+ {
+  "word": "thousand",
+  "start": 446.96,
+  "end": 447.35
+ },
+ {
+  "word": "and",
+  "start": 447.35,
+  "end": 447.45
+ },
+ {
+  "word": "sixteen",
+  "start": 447.45,
+  "end": 447.95
+ },
+ {
+  "word": "Theranos",
+  "start": 448.22,
+  "end": 448.86
+ },
+ {
+  "word": "told",
+  "start": 448.86,
+  "end": 449.08
+ },
+ {
+  "word": "the",
+  "start": 449.08,
+  "end": 449.15
+ },
+ {
+  "word": "regulator",
+  "start": 449.15,
+  "end": 449.71
+ },
+ {
+  "word": "that",
+  "start": 449.71,
+  "end": 449.85
+ },
+ {
+  "word": "it",
+  "start": 449.85,
+  "end": 449.92
+ },
+ {
+  "word": "had",
+  "start": 449.92,
+  "end": 450.03
+ },
+ {
+  "word": "voided",
+  "start": 450.03,
+  "end": 450.43
+ },
+ {
+  "word": "all",
+  "start": 450.43,
+  "end": 450.69
+ },
+ {
+  "word": "of",
+  "start": 450.69,
+  "end": 450.75
+ },
+ {
+  "word": "the",
+  "start": 450.75,
+  "end": 450.82
+ },
+ {
+  "word": "test",
+  "start": 450.82,
+  "end": 451.12
+ },
+ {
+  "word": "results",
+  "start": 451.12,
+  "end": 451.52
+ },
+ {
+  "word": "produced",
+  "start": 451.52,
+  "end": 451.96
+ },
+ {
+  "word": "by",
+  "start": 451.96,
+  "end": 452.09
+ },
+ {
+  "word": "the",
+  "start": 452.09,
+  "end": 452.24
+ },
+ {
+  "word": "Edison",
+  "start": 452.24,
+  "end": 452.68
+ },
+ {
+  "word": "in",
+  "start": 452.68,
+  "end": 452.82
+ },
+ {
+  "word": "two",
+  "start": 452.82,
+  "end": 453.07
+ },
+ {
+  "word": "thousand",
+  "start": 453.07,
+  "end": 453.48
+ },
+ {
+  "word": "and",
+  "start": 453.48,
+  "end": 453.57
+ },
+ {
+  "word": "fourteen",
+  "start": 453.57,
+  "end": 454.13
+ },
+ {
+  "word": "and",
+  "start": 454.13,
+  "end": 454.31
+ },
+ {
+  "word": "two",
+  "start": 454.31,
+  "end": 454.5
+ },
+ {
+  "word": "thousand",
+  "start": 454.5,
+  "end": 454.9
+ },
+ {
+  "word": "and",
+  "start": 454.9,
+  "end": 455.0
+ },
+ {
+  "word": "fifteen",
+  "start": 455.0,
+  "end": 455.51
+ },
+ {
+  "word": "and",
+  "start": 456.01,
+  "end": 456.15
+ },
+ {
+  "word": "that",
+  "start": 456.15,
+  "end": 456.24
+ },
+ {
+  "word": "it",
+  "start": 456.24,
+  "end": 456.3
+ },
+ {
+  "word": "was",
+  "start": 456.3,
+  "end": 456.43
+ },
+ {
+  "word": "sending",
+  "start": 456.43,
+  "end": 456.79
+ },
+ {
+  "word": "corrected",
+  "start": 456.79,
+  "end": 457.28
+ },
+ {
+  "word": "reports",
+  "start": 457.28,
+  "end": 457.72
+ },
+ {
+  "word": "to",
+  "start": 457.72,
+  "end": 457.82
+ },
+ {
+  "word": "doctors",
+  "start": 457.82,
+  "end": 458.47
+ },
+ {
+  "word": "and",
+  "start": 458.89,
+  "end": 459.01
+ },
+ {
+  "word": "the",
+  "start": 459.01,
+  "end": 459.07
+ },
+ {
+  "word": "tests",
+  "start": 459.07,
+  "end": 459.4
+ },
+ {
+  "word": "patients",
+  "start": 459.4,
+  "end": 459.85
+ },
+ {
+  "word": "had",
+  "start": 459.85,
+  "end": 459.98
+ },
+ {
+  "word": "been",
+  "start": 459.98,
+  "end": 460.15
+ },
+ {
+  "word": "given",
+  "start": 460.15,
+  "end": 460.55
+ },
+ {
+  "word": "and",
+  "start": 460.71,
+  "end": 460.87
+ },
+ {
+  "word": "doctors",
+  "start": 460.87,
+  "end": 461.29
+ },
+ {
+  "word": "had",
+  "start": 461.29,
+  "end": 461.39
+ },
+ {
+  "word": "acted",
+  "start": 461.39,
+  "end": 461.76
+ },
+ {
+  "word": "on",
+  "start": 461.76,
+  "end": 462.02
+ },
+ {
+  "word": "were",
+  "start": 462.2,
+  "end": 462.31
+ },
+ {
+  "word": "being",
+  "start": 462.31,
+  "end": 462.52
+ },
+ {
+  "word": "taken",
+  "start": 462.52,
+  "end": 462.86
+ },
+ {
+  "word": "back",
+  "start": 462.86,
+  "end": 463.2
+ },
+ {
+  "word": "one",
+  "start": 463.38,
+  "end": 463.61
+ },
+ {
+  "word": "by",
+  "start": 463.61,
+  "end": 463.77
+ },
+ {
+  "word": "one",
+  "start": 463.77,
+  "end": 464.1
+ },
+ {
+  "word": "In",
+  "start": 464.46,
+  "end": 464.56
+ },
+ {
+  "word": "Arizona",
+  "start": 464.56,
+  "end": 465.14
+ },
+ {
+  "word": "where",
+  "start": 465.3,
+  "end": 465.4
+ },
+ {
+  "word": "the",
+  "start": 465.4,
+  "end": 465.47
+ },
+ {
+  "word": "Walgreens",
+  "start": 465.47,
+  "end": 466.07
+ },
+ {
+  "word": "centres",
+  "start": 466.07,
+  "end": 466.45
+ },
+ {
+  "word": "had",
+  "start": 466.45,
+  "end": 466.56
+ },
+ {
+  "word": "done",
+  "start": 466.56,
+  "end": 466.76
+ },
+ {
+  "word": "most",
+  "start": 466.76,
+  "end": 467.08
+ },
+ {
+  "word": "of",
+  "start": 467.08,
+  "end": 467.15
+ },
+ {
+  "word": "their",
+  "start": 467.15,
+  "end": 467.27
+ },
+ {
+  "word": "business",
+  "start": 467.27,
+  "end": 467.8
+ },
+ {
+  "word": "the",
+  "start": 468.15,
+  "end": 468.22
+ },
+ {
+  "word": "company",
+  "start": 468.22,
+  "end": 468.61
+ },
+ {
+  "word": "had",
+  "start": 468.61,
+  "end": 468.74
+ },
+ {
+  "word": "sold",
+  "start": 468.74,
+  "end": 469.05
+ },
+ {
+  "word": "around",
+  "start": 469.05,
+  "end": 469.33
+ },
+ {
+  "word": "one",
+  "start": 469.33,
+  "end": 469.48
+ },
+ {
+  "word": "and",
+  "start": 469.48,
+  "end": 469.57
+ },
+ {
+  "word": "a",
+  "start": 469.57,
+  "end": 469.6
+ },
+ {
+  "word": "half",
+  "start": 469.6,
+  "end": 469.87
+ },
+ {
+  "word": "million",
+  "start": 469.87,
+  "end": 470.24
+ },
+ {
+  "word": "blood",
+  "start": 470.24,
+  "end": 470.51
+ },
+ {
+  "word": "tests",
+  "start": 470.51,
+  "end": 471.11
+ },
+ {
+  "word": "to",
+  "start": 471.11,
+  "end": 471.22
+ },
+ {
+  "word": "about",
+  "start": 471.22,
+  "end": 471.41
+ },
+ {
+  "word": "one",
+  "start": 471.41,
+  "end": 471.62
+ },
+ {
+  "word": "hundred",
+  "start": 471.62,
+  "end": 472.02
+ },
+ {
+  "word": "and",
+  "start": 472.02,
+  "end": 472.12
+ },
+ {
+  "word": "seventy-five",
+  "start": 472.12,
+  "end": 472.77
+ },
+ {
+  "word": "thousand",
+  "start": 472.77,
+  "end": 473.16
+ },
+ {
+  "word": "people",
+  "start": 473.16,
+  "end": 473.54
+ },
+ {
+  "word": "between",
+  "start": 473.54,
+  "end": 473.87
+ },
+ {
+  "word": "two",
+  "start": 473.87,
+  "end": 474.03
+ },
+ {
+  "word": "thousand",
+  "start": 474.03,
+  "end": 474.42
+ },
+ {
+  "word": "and",
+  "start": 474.42,
+  "end": 474.55
+ },
+ {
+  "word": "thirteen",
+  "start": 474.55,
+  "end": 475.01
+ },
+ {
+  "word": "and",
+  "start": 475.01,
+  "end": 475.13
+ },
+ {
+  "word": "two",
+  "start": 475.13,
+  "end": 475.27
+ },
+ {
+  "word": "thousand",
+  "start": 475.27,
+  "end": 475.66
+ },
+ {
+  "word": "and",
+  "start": 475.66,
+  "end": 475.77
+ },
+ {
+  "word": "sixteen",
+  "start": 475.77,
+  "end": 476.25
+ },
+ {
+  "word": "and",
+  "start": 476.74,
+  "end": 476.85
+ },
+ {
+  "word": "about",
+  "start": 476.85,
+  "end": 477.06
+ },
+ {
+  "word": "ten",
+  "start": 477.06,
+  "end": 477.3
+ },
+ {
+  "word": "percent",
+  "start": 477.3,
+  "end": 477.65
+ },
+ {
+  "word": "were",
+  "start": 477.65,
+  "end": 477.73
+ },
+ {
+  "word": "voided",
+  "start": 477.73,
+  "end": 478.15
+ },
+ {
+  "word": "or",
+  "start": 478.15,
+  "end": 478.34
+ },
+ {
+  "word": "corrected",
+  "start": 478.34,
+  "end": 478.92
+ },
+ {
+  "word": "and",
+  "start": 479.38,
+  "end": 479.5
+ },
+ {
+  "word": "the",
+  "start": 479.5,
+  "end": 479.56
+ },
+ {
+  "word": "state",
+  "start": 479.56,
+  "end": 479.86
+ },
+ {
+  "word": "later",
+  "start": 479.86,
+  "end": 480.11
+ },
+ {
+  "word": "made",
+  "start": 480.11,
+  "end": 480.3
+ },
+ {
+  "word": "the",
+  "start": 480.3,
+  "end": 480.37
+ },
+ {
+  "word": "company",
+  "start": 480.37,
+  "end": 480.72
+ },
+ {
+  "word": "refund",
+  "start": 480.72,
+  "end": 481.17
+ },
+ {
+  "word": "four",
+  "start": 481.17,
+  "end": 481.53
+ },
+ {
+  "word": "point",
+  "start": 481.53,
+  "end": 481.84
+ },
+ {
+  "word": "six",
+  "start": 481.84,
+  "end": 482.1
+ },
+ {
+  "word": "five",
+  "start": 482.1,
+  "end": 482.36
+ },
+ {
+  "word": "million",
+  "start": 482.36,
+  "end": 482.71
+ },
+ {
+  "word": "dollars",
+  "start": 482.71,
+  "end": 483.14
+ },
+ {
+  "word": "to",
+  "start": 483.14,
+  "end": 483.25
+ },
+ {
+  "word": "the",
+  "start": 483.25,
+  "end": 483.32
+ },
+ {
+  "word": "people",
+  "start": 483.32,
+  "end": 483.68
+ },
+ {
+  "word": "of",
+  "start": 483.68,
+  "end": 483.78
+ },
+ {
+  "word": "Arizona",
+  "start": 483.78,
+  "end": 484.3
+ },
+ {
+  "word": "Walgreens",
+  "start": 484.69,
+  "end": 485.31
+ },
+ {
+  "word": "ended",
+  "start": 485.31,
+  "end": 485.54
+ },
+ {
+  "word": "the",
+  "start": 485.54,
+  "end": 485.61
+ },
+ {
+  "word": "relationship",
+  "start": 485.61,
+  "end": 486.32
+ },
+ {
+  "word": "in",
+  "start": 486.32,
+  "end": 486.44
+ },
+ {
+  "word": "June",
+  "start": 486.44,
+  "end": 486.69
+ },
+ {
+  "word": "of",
+  "start": 486.69,
+  "end": 486.77
+ },
+ {
+  "word": "two",
+  "start": 486.77,
+  "end": 487.0
+ },
+ {
+  "word": "thousand",
+  "start": 487.0,
+  "end": 487.41
+ },
+ {
+  "word": "and",
+  "start": 487.41,
+  "end": 487.51
+ },
+ {
+  "word": "sixteen",
+  "start": 487.51,
+  "end": 488.05
+ },
+ {
+  "word": "closing",
+  "start": 488.36,
+  "end": 488.75
+ },
+ {
+  "word": "all",
+  "start": 488.75,
+  "end": 488.99
+ },
+ {
+  "word": "forty",
+  "start": 488.99,
+  "end": 489.32
+ },
+ {
+  "word": "centres",
+  "start": 489.32,
+  "end": 489.78
+ },
+ {
+  "word": "in",
+  "start": 489.78,
+  "end": 489.87
+ },
+ {
+  "word": "Arizona",
+  "start": 489.87,
+  "end": 490.46
+ },
+ {
+  "word": "and",
+  "start": 490.89,
+  "end": 490.99
+ },
+ {
+  "word": "in",
+  "start": 490.99,
+  "end": 491.06
+ },
+ {
+  "word": "November",
+  "start": 491.06,
+  "end": 491.54
+ },
+ {
+  "word": "of",
+  "start": 491.54,
+  "end": 491.63
+ },
+ {
+  "word": "that",
+  "start": 491.63,
+  "end": 491.8
+ },
+ {
+  "word": "year",
+  "start": 491.8,
+  "end": 492.03
+ },
+ {
+  "word": "the",
+  "start": 492.03,
+  "end": 492.12
+ },
+ {
+  "word": "pharmacy",
+  "start": 492.12,
+  "end": 492.61
+ },
+ {
+  "word": "chain",
+  "start": 492.61,
+  "end": 492.97
+ },
+ {
+  "word": "sued",
+  "start": 492.97,
+  "end": 493.22
+ },
+ {
+  "word": "Theranos",
+  "start": 493.22,
+  "end": 493.86
+ },
+ {
+  "word": "for",
+  "start": 493.86,
+  "end": 493.97
+ },
+ {
+  "word": "one",
+  "start": 493.97,
+  "end": 494.17
+ },
+ {
+  "word": "hundred",
+  "start": 494.17,
+  "end": 494.54
+ },
+ {
+  "word": "and",
+  "start": 494.54,
+  "end": 494.64
+ },
+ {
+  "word": "forty",
+  "start": 494.64,
+  "end": 494.94
+ },
+ {
+  "word": "million",
+  "start": 494.94,
+  "end": 495.3
+ },
+ {
+  "word": "dollars",
+  "start": 495.3,
+  "end": 495.83
+ },
+ {
+  "word": "saying",
+  "start": 496.2,
+  "end": 496.52
+ },
+ {
+  "word": "the",
+  "start": 496.52,
+  "end": 496.58
+ },
+ {
+  "word": "company",
+  "start": 496.58,
+  "end": 496.97
+ },
+ {
+  "word": "had",
+  "start": 496.97,
+  "end": 497.11
+ },
+ {
+  "word": "failed",
+  "start": 497.11,
+  "end": 497.49
+ },
+ {
+  "word": "on",
+  "start": 497.49,
+  "end": 497.61
+ },
+ {
+  "word": "every",
+  "start": 497.61,
+  "end": 497.89
+ },
+ {
+  "word": "level",
+  "start": 497.89,
+  "end": 498.31
+ },
+ {
+  "word": "and",
+  "start": 498.64,
+  "end": 498.74
+ },
+ {
+  "word": "the",
+  "start": 498.74,
+  "end": 498.8
+ },
+ {
+  "word": "case",
+  "start": 498.8,
+  "end": 499.12
+ },
+ {
+  "word": "was",
+  "start": 499.12,
+  "end": 499.24
+ },
+ {
+  "word": "settled",
+  "start": 499.24,
+  "end": 499.62
+ },
+ {
+  "word": "in",
+  "start": 499.62,
+  "end": 499.77
+ },
+ {
+  "word": "two",
+  "start": 499.77,
+  "end": 500.0
+ },
+ {
+  "word": "thousand",
+  "start": 500.0,
+  "end": 500.47
+ },
+ {
+  "word": "and",
+  "start": 500.47,
+  "end": 500.58
+ },
+ {
+  "word": "seventeen",
+  "start": 500.58,
+  "end": 501.19
+ },
+ {
+  "word": "for",
+  "start": 501.19,
+  "end": 501.35
+ },
+ {
+  "word": "an",
+  "start": 501.35,
+  "end": 501.41
+ },
+ {
+  "word": "amount",
+  "start": 501.41,
+  "end": 501.72
+ },
+ {
+  "word": "never",
+  "start": 501.72,
+  "end": 502.03
+ },
+ {
+  "word": "disclosed",
+  "start": 502.03,
+  "end": 502.76
+ },
+ {
+  "word": "In",
+  "start": 503.09,
+  "end": 503.19
+ },
+ {
+  "word": "July",
+  "start": 503.19,
+  "end": 503.59
+ },
+ {
+  "word": "of",
+  "start": 503.59,
+  "end": 503.68
+ },
+ {
+  "word": "two",
+  "start": 503.68,
+  "end": 503.93
+ },
+ {
+  "word": "thousand",
+  "start": 503.93,
+  "end": 504.35
+ },
+ {
+  "word": "and",
+  "start": 504.35,
+  "end": 504.46
+ },
+ {
+  "word": "sixteen",
+  "start": 504.46,
+  "end": 505.03
+ },
+ {
+  "word": "the",
+  "start": 505.24,
+  "end": 505.32
+ },
+ {
+  "word": "regulator",
+  "start": 505.32,
+  "end": 505.81
+ },
+ {
+  "word": "revoked",
+  "start": 505.81,
+  "end": 506.25
+ },
+ {
+  "word": "the",
+  "start": 506.25,
+  "end": 506.34
+ },
+ {
+  "word": "company's",
+  "start": 506.34,
+  "end": 506.84
+ },
+ {
+  "word": "laboratory",
+  "start": 506.84,
+  "end": 507.45
+ },
+ {
+  "word": "certificate",
+  "start": 507.45,
+  "end": 508.08
+ },
+ {
+  "word": "and",
+  "start": 508.55,
+  "end": 508.67
+ },
+ {
+  "word": "it",
+  "start": 508.67,
+  "end": 508.76
+ },
+ {
+  "word": "banned",
+  "start": 508.76,
+  "end": 509.05
+ },
+ {
+  "word": "Holmes",
+  "start": 509.05,
+  "end": 509.41
+ },
+ {
+  "word": "from",
+  "start": 509.41,
+  "end": 509.59
+ },
+ {
+  "word": "owning",
+  "start": 509.59,
+  "end": 510.04
+ },
+ {
+  "word": "operating",
+  "start": 510.21,
+  "end": 510.85
+ },
+ {
+  "word": "or",
+  "start": 511.11,
+  "end": 511.21
+ },
+ {
+  "word": "directing",
+  "start": 511.21,
+  "end": 511.74
+ },
+ {
+  "word": "a",
+  "start": 511.74,
+  "end": 511.77
+ },
+ {
+  "word": "clinical",
+  "start": 511.77,
+  "end": 512.27
+ },
+ {
+  "word": "laboratory",
+  "start": 512.27,
+  "end": 512.87
+ },
+ {
+  "word": "for",
+  "start": 512.87,
+  "end": 513.03
+ },
+ {
+  "word": "two",
+  "start": 513.03,
+  "end": 513.28
+ },
+ {
+  "word": "years",
+  "start": 513.28,
+  "end": 513.68
+ },
+ {
+  "word": "and",
+  "start": 514.1,
+  "end": 514.22
+ },
+ {
+  "word": "the",
+  "start": 514.22,
+  "end": 514.28
+ },
+ {
+  "word": "company",
+  "start": 514.28,
+  "end": 514.72
+ },
+ {
+  "word": "that",
+  "start": 514.72,
+  "end": 514.83
+ },
+ {
+  "word": "had",
+  "start": 514.83,
+  "end": 514.96
+ },
+ {
+  "word": "promised",
+  "start": 514.96,
+  "end": 515.36
+ },
+ {
+  "word": "a",
+  "start": 515.36,
+  "end": 515.4
+ },
+ {
+  "word": "laboratory",
+  "start": 515.4,
+  "end": 516.05
+ },
+ {
+  "word": "in",
+  "start": 516.05,
+  "end": 516.14
+ },
+ {
+  "word": "every",
+  "start": 516.14,
+  "end": 516.46
+ },
+ {
+  "word": "pharmacy",
+  "start": 516.46,
+  "end": 517.08
+ },
+ {
+  "word": "was",
+  "start": 517.08,
+  "end": 517.29
+ },
+ {
+  "word": "told",
+  "start": 517.29,
+  "end": 517.62
+ },
+ {
+  "word": "it",
+  "start": 517.62,
+  "end": 517.69
+ },
+ {
+  "word": "could",
+  "start": 517.69,
+  "end": 517.82
+ },
+ {
+  "word": "not",
+  "start": 517.82,
+  "end": 518.05
+ },
+ {
+  "word": "run",
+  "start": 518.05,
+  "end": 518.23
+ },
+ {
+  "word": "a",
+  "start": 518.23,
+  "end": 518.26
+ },
+ {
+  "word": "laboratory",
+  "start": 518.26,
+  "end": 518.92
+ },
+ {
+  "word": "at",
+  "start": 518.92,
+  "end": 519.02
+ },
+ {
+  "word": "all",
+  "start": 519.02,
+  "end": 519.32
+ },
+ {
+  "word": "In",
+  "start": 519.67,
+  "end": 519.75
+ },
+ {
+  "word": "March",
+  "start": 519.75,
+  "end": 520.03
+ },
+ {
+  "word": "of",
+  "start": 520.03,
+  "end": 520.1
+ },
+ {
+  "word": "two",
+  "start": 520.1,
+  "end": 520.27
+ },
+ {
+  "word": "thousand",
+  "start": 520.27,
+  "end": 520.66
+ },
+ {
+  "word": "and",
+  "start": 520.66,
+  "end": 520.76
+ },
+ {
+  "word": "eighteen",
+  "start": 520.76,
+  "end": 521.21
+ },
+ {
+  "word": "the",
+  "start": 521.36,
+  "end": 521.43
+ },
+ {
+  "word": "Securities",
+  "start": 521.43,
+  "end": 521.94
+ },
+ {
+  "word": "and",
+  "start": 521.94,
+  "end": 522.03
+ },
+ {
+  "word": "Exchange",
+  "start": 522.03,
+  "end": 522.48
+ },
+ {
+  "word": "Commission",
+  "start": 522.48,
+  "end": 522.85
+ },
+ {
+  "word": "charged",
+  "start": 522.85,
+  "end": 523.28
+ },
+ {
+  "word": "Holmes",
+  "start": 523.28,
+  "end": 523.64
+ },
+ {
+  "word": "and",
+  "start": 523.64,
+  "end": 523.73
+ },
+ {
+  "word": "her",
+  "start": 523.73,
+  "end": 523.83
+ },
+ {
+  "word": "deputy",
+  "start": 523.83,
+  "end": 524.26
+ },
+ {
+  "word": "Ramesh",
+  "start": 524.44,
+  "end": 524.82
+ },
+ {
+  "word": "Balwani",
+  "start": 524.82,
+  "end": 525.49
+ },
+ {
+  "word": "with",
+  "start": 525.89,
+  "end": 526.02
+ },
+ {
+  "word": "fraud",
+  "start": 526.02,
+  "end": 526.4
+ },
+ {
+  "word": "saying",
+  "start": 526.58,
+  "end": 526.86
+ },
+ {
+  "word": "they",
+  "start": 526.86,
+  "end": 526.94
+ },
+ {
+  "word": "had",
+  "start": 526.94,
+  "end": 527.06
+ },
+ {
+  "word": "raised",
+  "start": 527.06,
+  "end": 527.36
+ },
+ {
+  "word": "more",
+  "start": 527.36,
+  "end": 527.52
+ },
+ {
+  "word": "than",
+  "start": 527.52,
+  "end": 527.66
+ },
+ {
+  "word": "seven",
+  "start": 527.66,
+  "end": 527.96
+ },
+ {
+  "word": "hundred",
+  "start": 527.96,
+  "end": 528.21
+ },
+ {
+  "word": "million",
+  "start": 528.21,
+  "end": 528.55
+ },
+ {
+  "word": "dollars",
+  "start": 528.55,
+  "end": 528.94
+ },
+ {
+  "word": "on",
+  "start": 528.94,
+  "end": 529.04
+ },
+ {
+  "word": "false",
+  "start": 529.04,
+  "end": 529.33
+ },
+ {
+  "word": "claims",
+  "start": 529.33,
+  "end": 529.82
+ },
+ {
+  "word": "and",
+  "start": 530.19,
+  "end": 530.31
+ },
+ {
+  "word": "Holmes",
+  "start": 530.31,
+  "end": 530.63
+ },
+ {
+  "word": "settled",
+  "start": 530.63,
+  "end": 530.88
+ },
+ {
+  "word": "the",
+  "start": 530.88,
+  "end": 530.95
+ },
+ {
+  "word": "case",
+  "start": 530.95,
+  "end": 531.36
+ },
+ {
+  "word": "paying",
+  "start": 531.59,
+  "end": 531.85
+ },
+ {
+  "word": "a",
+  "start": 531.85,
+  "end": 531.89
+ },
+ {
+  "word": "fine",
+  "start": 531.89,
+  "end": 532.23
+ },
+ {
+  "word": "of",
+  "start": 532.23,
+  "end": 532.33
+ },
+ {
+  "word": "five",
+  "start": 532.33,
+  "end": 532.6
+ },
+ {
+  "word": "hundred",
+  "start": 532.6,
+  "end": 532.86
+ },
+ {
+  "word": "thousand",
+  "start": 532.86,
+  "end": 533.22
+ },
+ {
+  "word": "dollars",
+  "start": 533.22,
+  "end": 533.76
+ },
+ {
+  "word": "giving",
+  "start": 533.92,
+  "end": 534.13
+ },
+ {
+  "word": "up",
+  "start": 534.13,
+  "end": 534.23
+ },
+ {
+  "word": "control",
+  "start": 534.23,
+  "end": 534.64
+ },
+ {
+  "word": "of",
+  "start": 534.64,
+  "end": 534.7
+ },
+ {
+  "word": "the",
+  "start": 534.7,
+  "end": 534.77
+ },
+ {
+  "word": "company",
+  "start": 534.77,
+  "end": 535.3
+ },
+ {
+  "word": "and",
+  "start": 535.49,
+  "end": 535.6
+ },
+ {
+  "word": "accepting",
+  "start": 535.6,
+  "end": 536.09
+ },
+ {
+  "word": "a",
+  "start": 536.09,
+  "end": 536.13
+ },
+ {
+  "word": "ten",
+  "start": 536.13,
+  "end": 536.41
+ },
+ {
+  "word": "year",
+  "start": 536.41,
+  "end": 536.59
+ },
+ {
+  "word": "ban",
+  "start": 536.59,
+  "end": 536.92
+ },
+ {
+  "word": "from",
+  "start": 536.92,
+  "end": 537.09
+ },
+ {
+  "word": "leading",
+  "start": 537.09,
+  "end": 537.4
+ },
+ {
+  "word": "a",
+  "start": 537.4,
+  "end": 537.44
+ },
+ {
+  "word": "public",
+  "start": 537.44,
+  "end": 537.82
+ },
+ {
+  "word": "company",
+  "start": 537.82,
+  "end": 538.24
+ },
+ {
+  "word": "Three",
+  "start": 538.62,
+  "end": 538.84
+ },
+ {
+  "word": "months",
+  "start": 538.84,
+  "end": 539.09
+ },
+ {
+  "word": "later",
+  "start": 539.09,
+  "end": 539.42
+ },
+ {
+  "word": "in",
+  "start": 539.61,
+  "end": 539.75
+ },
+ {
+  "word": "June",
+  "start": 539.75,
+  "end": 540.01
+ },
+ {
+  "word": "of",
+  "start": 540.01,
+  "end": 540.09
+ },
+ {
+  "word": "two",
+  "start": 540.09,
+  "end": 540.31
+ },
+ {
+  "word": "thousand",
+  "start": 540.31,
+  "end": 540.71
+ },
+ {
+  "word": "and",
+  "start": 540.71,
+  "end": 540.8
+ },
+ {
+  "word": "eighteen",
+  "start": 540.8,
+  "end": 541.25
+ },
+ {
+  "word": "Holmes",
+  "start": 541.52,
+  "end": 541.92
+ },
+ {
+  "word": "and",
+  "start": 541.92,
+  "end": 542.04
+ },
+ {
+  "word": "Balwani",
+  "start": 542.04,
+  "end": 542.65
+ },
+ {
+  "word": "were",
+  "start": 542.65,
+  "end": 542.85
+ },
+ {
+  "word": "indicted",
+  "start": 542.85,
+  "end": 543.33
+ },
+ {
+  "word": "by",
+  "start": 543.33,
+  "end": 543.5
+ },
+ {
+  "word": "a",
+  "start": 543.5,
+  "end": 543.55
+ },
+ {
+  "word": "federal",
+  "start": 543.55,
+  "end": 543.91
+ },
+ {
+  "word": "grand",
+  "start": 543.91,
+  "end": 544.22
+ },
+ {
+  "word": "jury",
+  "start": 544.22,
+  "end": 544.67
+ },
+ {
+  "word": "on",
+  "start": 545.07,
+  "end": 545.21
+ },
+ {
+  "word": "two",
+  "start": 545.21,
+  "end": 545.47
+ },
+ {
+  "word": "counts",
+  "start": 545.47,
+  "end": 545.78
+ },
+ {
+  "word": "of",
+  "start": 545.78,
+  "end": 545.85
+ },
+ {
+  "word": "conspiracy",
+  "start": 545.85,
+  "end": 546.55
+ },
+ {
+  "word": "and",
+  "start": 546.55,
+  "end": 546.66
+ },
+ {
+  "word": "nine",
+  "start": 546.66,
+  "end": 546.94
+ },
+ {
+  "word": "counts",
+  "start": 546.94,
+  "end": 547.25
+ },
+ {
+  "word": "of",
+  "start": 547.25,
+  "end": 547.36
+ },
+ {
+  "word": "wire",
+  "start": 547.36,
+  "end": 547.63
+ },
+ {
+  "word": "fraud",
+  "start": 547.63,
+  "end": 548.06
+ },
+ {
+  "word": "and",
+  "start": 548.51,
+  "end": 548.64
+ },
+ {
+  "word": "the",
+  "start": 548.64,
+  "end": 548.7
+ },
+ {
+  "word": "criminal",
+  "start": 548.7,
+  "end": 549.09
+ },
+ {
+  "word": "case",
+  "start": 549.09,
+  "end": 549.43
+ },
+ {
+  "word": "was",
+  "start": 549.43,
+  "end": 549.63
+ },
+ {
+  "word": "now",
+  "start": 549.63,
+  "end": 549.96
+ },
+ {
+  "word": "in",
+  "start": 549.96,
+  "end": 550.07
+ },
+ {
+  "word": "the",
+  "start": 550.07,
+  "end": 550.13
+ },
+ {
+  "word": "hands",
+  "start": 550.13,
+  "end": 550.45
+ },
+ {
+  "word": "of",
+  "start": 550.45,
+  "end": 550.52
+ },
+ {
+  "word": "a",
+  "start": 550.52,
+  "end": 550.56
+ },
+ {
+  "word": "court",
+  "start": 550.56,
+  "end": 550.93
+ },
+ {
+  "word": "in",
+  "start": 550.93,
+  "end": 551.05
+ },
+ {
+  "word": "San",
+  "start": 551.05,
+  "end": 551.25
+ },
+ {
+  "word": "Jose",
+  "start": 551.25,
+  "end": 551.69
+ },
+ {
+  "word": "California",
+  "start": 551.87,
+  "end": 552.64
+ },
+ {
+  "word": "and",
+  "start": 553.02,
+  "end": 553.14
+ },
+ {
+  "word": "the",
+  "start": 553.14,
+  "end": 553.2
+ },
+ {
+  "word": "two",
+  "start": 553.2,
+  "end": 553.42
+ },
+ {
+  "word": "of",
+  "start": 553.42,
+  "end": 553.51
+ },
+ {
+  "word": "them",
+  "start": 553.51,
+  "end": 553.63
+ },
+ {
+  "word": "would",
+  "start": 553.63,
+  "end": 553.73
+ },
+ {
+  "word": "be",
+  "start": 553.73,
+  "end": 553.81
+ },
+ {
+  "word": "tried",
+  "start": 553.81,
+  "end": 554.15
+ },
+ {
+  "word": "separately",
+  "start": 554.15,
+  "end": 554.69
+ },
+ {
+  "word": "The",
+  "start": 555.07,
+  "end": 555.14
+ },
+ {
+  "word": "trial",
+  "start": 555.14,
+  "end": 555.51
+ },
+ {
+  "word": "of",
+  "start": 555.51,
+  "end": 555.59
+ },
+ {
+  "word": "Holmes",
+  "start": 555.59,
+  "end": 555.96
+ },
+ {
+  "word": "began",
+  "start": 555.96,
+  "end": 556.31
+ },
+ {
+  "word": "in",
+  "start": 556.31,
+  "end": 556.43
+ },
+ {
+  "word": "August",
+  "start": 556.43,
+  "end": 556.82
+ },
+ {
+  "word": "of",
+  "start": 556.82,
+  "end": 556.9
+ },
+ {
+  "word": "two",
+  "start": 556.9,
+  "end": 557.13
+ },
+ {
+  "word": "thousand",
+  "start": 557.13,
+  "end": 557.57
+ },
+ {
+  "word": "and",
+  "start": 557.57,
+  "end": 557.68
+ },
+ {
+  "word": "twenty-one",
+  "start": 557.68,
+  "end": 558.24
+ },
+ {
+  "word": "and",
+  "start": 558.45,
+  "end": 558.55
+ },
+ {
+  "word": "it",
+  "start": 558.55,
+  "end": 558.61
+ },
+ {
+  "word": "lasted",
+  "start": 558.61,
+  "end": 559.0
+ },
+ {
+  "word": "four",
+  "start": 559.0,
+  "end": 559.24
+ },
+ {
+  "word": "months",
+  "start": 559.24,
+  "end": 559.62
+ },
+ {
+  "word": "and",
+  "start": 559.79,
+  "end": 559.91
+ },
+ {
+  "word": "Holmes",
+  "start": 559.91,
+  "end": 560.2
+ },
+ {
+  "word": "herself",
+  "start": 560.2,
+  "end": 560.53
+ },
+ {
+  "word": "took",
+  "start": 560.53,
+  "end": 560.74
+ },
+ {
+  "word": "the",
+  "start": 560.74,
+  "end": 560.82
+ },
+ {
+  "word": "stand",
+  "start": 560.82,
+  "end": 561.25
+ },
+ {
+  "word": "and",
+  "start": 561.65,
+  "end": 561.76
+ },
+ {
+  "word": "she",
+  "start": 561.76,
+  "end": 561.88
+ },
+ {
+  "word": "told",
+  "start": 561.88,
+  "end": 562.08
+ },
+ {
+  "word": "the",
+  "start": 562.08,
+  "end": 562.15
+ },
+ {
+  "word": "jury",
+  "start": 562.15,
+  "end": 562.53
+ },
+ {
+  "word": "that",
+  "start": 562.53,
+  "end": 562.69
+ },
+ {
+  "word": "Balwani",
+  "start": 562.69,
+  "end": 563.33
+ },
+ {
+  "word": "who",
+  "start": 563.51,
+  "end": 563.65
+ },
+ {
+  "word": "had",
+  "start": 563.65,
+  "end": 563.76
+ },
+ {
+  "word": "been",
+  "start": 563.76,
+  "end": 563.88
+ },
+ {
+  "word": "her",
+  "start": 563.88,
+  "end": 563.99
+ },
+ {
+  "word": "partner",
+  "start": 563.99,
+  "end": 564.47
+ },
+ {
+  "word": "as",
+  "start": 564.47,
+  "end": 564.61
+ },
+ {
+  "word": "well",
+  "start": 564.61,
+  "end": 564.81
+ },
+ {
+  "word": "as",
+  "start": 564.81,
+  "end": 564.91
+ },
+ {
+  "word": "her",
+  "start": 564.91,
+  "end": 565.0
+ },
+ {
+  "word": "deputy",
+  "start": 565.0,
+  "end": 565.44
+ },
+ {
+  "word": "had",
+  "start": 565.62,
+  "end": 565.77
+ },
+ {
+  "word": "controlled",
+  "start": 565.77,
+  "end": 566.33
+ },
+ {
+  "word": "and",
+  "start": 566.33,
+  "end": 566.42
+ },
+ {
+  "word": "abused",
+  "start": 566.42,
+  "end": 566.81
+ },
+ {
+  "word": "her",
+  "start": 566.81,
+  "end": 566.97
+ },
+ {
+  "word": "and",
+  "start": 567.13,
+  "end": 567.29
+ },
+ {
+  "word": "Balwani",
+  "start": 567.29,
+  "end": 567.84
+ },
+ {
+  "word": "denied",
+  "start": 567.84,
+  "end": 568.2
+ },
+ {
+  "word": "it",
+  "start": 568.2,
+  "end": 568.33
+ },
+ {
+  "word": "and",
+  "start": 568.74,
+  "end": 568.86
+ },
+ {
+  "word": "the",
+  "start": 568.86,
+  "end": 568.92
+ },
+ {
+  "word": "jury",
+  "start": 568.92,
+  "end": 569.3
+ },
+ {
+  "word": "had",
+  "start": 569.3,
+  "end": 569.47
+ },
+ {
+  "word": "to",
+  "start": 569.47,
+  "end": 569.55
+ },
+ {
+  "word": "decide",
+  "start": 569.55,
+  "end": 569.98
+ },
+ {
+  "word": "whether",
+  "start": 569.98,
+  "end": 570.21
+ },
+ {
+  "word": "she",
+  "start": 570.21,
+  "end": 570.34
+ },
+ {
+  "word": "was",
+  "start": 570.34,
+  "end": 570.48
+ },
+ {
+  "word": "a",
+  "start": 570.48,
+  "end": 570.52
+ },
+ {
+  "word": "fraud",
+  "start": 570.52,
+  "end": 571.04
+ },
+ {
+  "word": "or",
+  "start": 571.3,
+  "end": 571.45
+ },
+ {
+  "word": "a",
+  "start": 571.45,
+  "end": 571.48
+ },
+ {
+  "word": "founder",
+  "start": 571.48,
+  "end": 571.9
+ },
+ {
+  "word": "who",
+  "start": 571.9,
+  "end": 572.03
+ },
+ {
+  "word": "had",
+  "start": 572.03,
+  "end": 572.15
+ },
+ {
+  "word": "believed",
+  "start": 572.15,
+  "end": 572.55
+ },
+ {
+  "word": "her",
+  "start": 572.55,
+  "end": 572.72
+ },
+ {
+  "word": "own",
+  "start": 572.72,
+  "end": 572.91
+ },
+ {
+  "word": "story",
+  "start": 572.91,
+  "end": 573.4
+ },
+ {
+  "word": "On",
+  "start": 573.78,
+  "end": 573.86
+ },
+ {
+  "word": "the",
+  "start": 573.86,
+  "end": 573.92
+ },
+ {
+  "word": "third",
+  "start": 573.92,
+  "end": 574.15
+ },
+ {
+  "word": "of",
+  "start": 574.15,
+  "end": 574.22
+ },
+ {
+  "word": "January",
+  "start": 574.22,
+  "end": 574.71
+ },
+ {
+  "word": "two",
+  "start": 574.89,
+  "end": 575.07
+ },
+ {
+  "word": "thousand",
+  "start": 575.07,
+  "end": 575.48
+ },
+ {
+  "word": "and",
+  "start": 575.48,
+  "end": 575.59
+ },
+ {
+  "word": "twenty-two",
+  "start": 575.59,
+  "end": 576.11
+ },
+ {
+  "word": "the",
+  "start": 576.33,
+  "end": 576.43
+ },
+ {
+  "word": "jury",
+  "start": 576.43,
+  "end": 576.78
+ },
+ {
+  "word": "found",
+  "start": 576.78,
+  "end": 577.05
+ },
+ {
+  "word": "Holmes",
+  "start": 577.05,
+  "end": 577.4
+ },
+ {
+  "word": "guilty",
+  "start": 577.4,
+  "end": 577.76
+ },
+ {
+  "word": "on",
+  "start": 577.76,
+  "end": 577.9
+ },
+ {
+  "word": "four",
+  "start": 577.9,
+  "end": 578.18
+ },
+ {
+  "word": "counts",
+  "start": 578.18,
+  "end": 578.48
+ },
+ {
+  "word": "of",
+  "start": 578.48,
+  "end": 578.55
+ },
+ {
+  "word": "fraud",
+  "start": 578.55,
+  "end": 578.9
+ },
+ {
+  "word": "against",
+  "start": 578.9,
+  "end": 579.18
+ },
+ {
+  "word": "investors",
+  "start": 579.18,
+  "end": 579.8
+ },
+ {
+  "word": "and",
+  "start": 580.19,
+  "end": 580.3
+ },
+ {
+  "word": "it",
+  "start": 580.3,
+  "end": 580.37
+ },
+ {
+  "word": "found",
+  "start": 580.37,
+  "end": 580.63
+ },
+ {
+  "word": "her",
+  "start": 580.63,
+  "end": 580.72
+ },
+ {
+  "word": "not",
+  "start": 580.72,
+  "end": 580.95
+ },
+ {
+  "word": "guilty",
+  "start": 580.95,
+  "end": 581.3
+ },
+ {
+  "word": "on",
+  "start": 581.3,
+  "end": 581.42
+ },
+ {
+  "word": "four",
+  "start": 581.42,
+  "end": 581.68
+ },
+ {
+  "word": "counts",
+  "start": 581.68,
+  "end": 582.05
+ },
+ {
+  "word": "relating",
+  "start": 582.05,
+  "end": 582.41
+ },
+ {
+  "word": "to",
+  "start": 582.41,
+  "end": 582.5
+ },
+ {
+  "word": "patients",
+  "start": 582.5,
+  "end": 583.09
+ },
+ {
+  "word": "and",
+  "start": 583.53,
+  "end": 583.63
+ },
+ {
+  "word": "it",
+  "start": 583.63,
+  "end": 583.69
+ },
+ {
+  "word": "could",
+  "start": 583.69,
+  "end": 583.81
+ },
+ {
+  "word": "not",
+  "start": 583.81,
+  "end": 584.0
+ },
+ {
+  "word": "agree",
+  "start": 584.0,
+  "end": 584.29
+ },
+ {
+  "word": "on",
+  "start": 584.29,
+  "end": 584.44
+ },
+ {
+  "word": "three",
+  "start": 584.44,
+  "end": 584.7
+ },
+ {
+  "word": "further",
+  "start": 584.7,
+  "end": 585.01
+ },
+ {
+  "word": "counts",
+  "start": 585.01,
+  "end": 585.48
+ },
+ {
+  "word": "and",
+  "start": 585.71,
+  "end": 585.83
+ },
+ {
+  "word": "the",
+  "start": 585.83,
+  "end": 585.89
+ },
+ {
+  "word": "verdict",
+  "start": 585.89,
+  "end": 586.25
+ },
+ {
+  "word": "drew",
+  "start": 586.25,
+  "end": 586.44
+ },
+ {
+  "word": "a",
+  "start": 586.44,
+  "end": 586.47
+ },
+ {
+  "word": "line",
+  "start": 586.47,
+  "end": 586.9
+ },
+ {
+  "word": "because",
+  "start": 587.14,
+  "end": 587.4
+ },
+ {
+  "word": "the",
+  "start": 587.4,
+  "end": 587.5
+ },
+ {
+  "word": "jury",
+  "start": 587.5,
+  "end": 587.86
+ },
+ {
+  "word": "had",
+  "start": 587.86,
+  "end": 587.99
+ },
+ {
+  "word": "convicted",
+  "start": 587.99,
+  "end": 588.44
+ },
+ {
+  "word": "her",
+  "start": 588.44,
+  "end": 588.62
+ },
+ {
+  "word": "of",
+  "start": 588.62,
+  "end": 588.7
+ },
+ {
+  "word": "deceiving",
+  "start": 588.7,
+  "end": 589.18
+ },
+ {
+  "word": "the",
+  "start": 589.18,
+  "end": 589.25
+ },
+ {
+  "word": "people",
+  "start": 589.25,
+  "end": 589.61
+ },
+ {
+  "word": "who",
+  "start": 589.61,
+  "end": 589.72
+ },
+ {
+  "word": "gave",
+  "start": 589.72,
+  "end": 589.96
+ },
+ {
+  "word": "her",
+  "start": 589.96,
+  "end": 590.06
+ },
+ {
+  "word": "money",
+  "start": 590.06,
+  "end": 590.44
+ },
+ {
+  "word": "and",
+  "start": 590.79,
+  "end": 590.91
+ },
+ {
+  "word": "not",
+  "start": 590.91,
+  "end": 591.11
+ },
+ {
+  "word": "the",
+  "start": 591.11,
+  "end": 591.18
+ },
+ {
+  "word": "patients",
+  "start": 591.18,
+  "end": 591.67
+ },
+ {
+  "word": "who",
+  "start": 591.67,
+  "end": 591.77
+ },
+ {
+  "word": "gave",
+  "start": 591.77,
+  "end": 592.02
+ },
+ {
+  "word": "her",
+  "start": 592.02,
+  "end": 592.12
+ },
+ {
+  "word": "blood",
+  "start": 592.12,
+  "end": 592.48
+ },
+ {
+  "word": "Balwani",
+  "start": 592.85,
+  "end": 593.43
+ },
+ {
+  "word": "was",
+  "start": 593.43,
+  "end": 593.59
+ },
+ {
+  "word": "tried",
+  "start": 593.59,
+  "end": 593.89
+ },
+ {
+  "word": "next",
+  "start": 593.89,
+  "end": 594.3
+ },
+ {
+  "word": "and",
+  "start": 594.63,
+  "end": 594.75
+ },
+ {
+  "word": "on",
+  "start": 594.75,
+  "end": 594.85
+ },
+ {
+  "word": "the",
+  "start": 594.85,
+  "end": 594.91
+ },
+ {
+  "word": "seventh",
+  "start": 594.91,
+  "end": 595.3
+ },
+ {
+  "word": "of",
+  "start": 595.3,
+  "end": 595.36
+ },
+ {
+  "word": "July",
+  "start": 595.36,
+  "end": 595.78
+ },
+ {
+  "word": "two",
+  "start": 595.97,
+  "end": 596.17
+ },
+ {
+  "word": "thousand",
+  "start": 596.17,
+  "end": 596.57
+ },
+ {
+  "word": "and",
+  "start": 596.57,
+  "end": 596.69
+ },
+ {
+  "word": "twenty-two",
+  "start": 596.69,
+  "end": 597.23
+ },
+ {
+  "word": "a",
+  "start": 597.42,
+  "end": 597.49
+ },
+ {
+  "word": "jury",
+  "start": 597.49,
+  "end": 597.89
+ },
+ {
+  "word": "in",
+  "start": 597.89,
+  "end": 597.97
+ },
+ {
+  "word": "the",
+  "start": 597.97,
+  "end": 598.04
+ },
+ {
+  "word": "same",
+  "start": 598.04,
+  "end": 598.37
+ },
+ {
+  "word": "courthouse",
+  "start": 598.37,
+  "end": 598.91
+ },
+ {
+  "word": "found",
+  "start": 598.91,
+  "end": 599.12
+ },
+ {
+  "word": "him",
+  "start": 599.12,
+  "end": 599.27
+ },
+ {
+  "word": "guilty",
+  "start": 599.27,
+  "end": 599.69
+ },
+ {
+  "word": "on",
+  "start": 599.69,
+  "end": 599.83
+ },
+ {
+  "word": "all",
+  "start": 599.83,
+  "end": 600.08
+ },
+ {
+  "word": "twelve",
+  "start": 600.08,
+  "end": 600.4
+ },
+ {
+  "word": "counts",
+  "start": 600.4,
+  "end": 600.72
+ },
+ {
+  "word": "against",
+  "start": 600.72,
+  "end": 601.08
+ },
+ {
+  "word": "him",
+  "start": 601.08,
+  "end": 601.3
+ },
+ {
+  "word": "two",
+  "start": 601.71,
+  "end": 601.88
+ },
+ {
+  "word": "counts",
+  "start": 601.88,
+  "end": 602.2
+ },
+ {
+  "word": "of",
+  "start": 602.2,
+  "end": 602.26
+ },
+ {
+  "word": "conspiracy",
+  "start": 602.26,
+  "end": 603.08
+ },
+ {
+  "word": "six",
+  "start": 603.28,
+  "end": 603.57
+ },
+ {
+  "word": "of",
+  "start": 603.57,
+  "end": 603.65
+ },
+ {
+  "word": "defrauding",
+  "start": 603.65,
+  "end": 604.1
+ },
+ {
+  "word": "investors",
+  "start": 604.1,
+  "end": 604.69
+ },
+ {
+  "word": "and",
+  "start": 604.86,
+  "end": 604.97
+ },
+ {
+  "word": "four",
+  "start": 604.97,
+  "end": 605.3
+ },
+ {
+  "word": "of",
+  "start": 605.3,
+  "end": 605.36
+ },
+ {
+  "word": "defrauding",
+  "start": 605.36,
+  "end": 605.86
+ },
+ {
+  "word": "patients",
+  "start": 605.86,
+  "end": 606.42
+ },
+ {
+  "word": "and",
+  "start": 606.78,
+  "end": 606.9
+ },
+ {
+  "word": "he",
+  "start": 606.9,
+  "end": 606.98
+ },
+ {
+  "word": "was",
+  "start": 606.98,
+  "end": 607.11
+ },
+ {
+  "word": "the",
+  "start": 607.11,
+  "end": 607.23
+ },
+ {
+  "word": "only",
+  "start": 607.23,
+  "end": 607.57
+ },
+ {
+  "word": "one",
+  "start": 607.57,
+  "end": 607.75
+ },
+ {
+  "word": "of",
+  "start": 607.75,
+  "end": 607.81
+ },
+ {
+  "word": "the",
+  "start": 607.81,
+  "end": 607.89
+ },
+ {
+  "word": "two",
+  "start": 607.89,
+  "end": 608.17
+ },
+ {
+  "word": "convicted",
+  "start": 608.17,
+  "end": 608.7
+ },
+ {
+  "word": "on",
+  "start": 608.7,
+  "end": 608.84
+ },
+ {
+  "word": "the",
+  "start": 608.84,
+  "end": 608.91
+ },
+ {
+  "word": "patient",
+  "start": 608.91,
+  "end": 609.33
+ },
+ {
+  "word": "counts",
+  "start": 609.33,
+  "end": 609.74
+ },
+ {
+  "word": "On",
+  "start": 610.12,
+  "end": 610.2
+ },
+ {
+  "word": "the",
+  "start": 610.2,
+  "end": 610.29
+ },
+ {
+  "word": "eighteenth",
+  "start": 610.29,
+  "end": 610.64
+ },
+ {
+  "word": "of",
+  "start": 610.64,
+  "end": 610.71
+ },
+ {
+  "word": "November",
+  "start": 610.71,
+  "end": 611.26
+ },
+ {
+  "word": "two",
+  "start": 611.49,
+  "end": 611.66
+ },
+ {
+  "word": "thousand",
+  "start": 611.66,
+  "end": 612.07
+ },
+ {
+  "word": "and",
+  "start": 612.07,
+  "end": 612.17
+ },
+ {
+  "word": "twenty-two",
+  "start": 612.17,
+  "end": 612.67
+ },
+ {
+  "word": "Judge",
+  "start": 612.98,
+  "end": 613.26
+ },
+ {
+  "word": "Edward",
+  "start": 613.26,
+  "end": 613.56
+ },
+ {
+  "word": "Davila",
+  "start": 613.56,
+  "end": 613.99
+ },
+ {
+  "word": "sentenced",
+  "start": 613.99,
+  "end": 614.51
+ },
+ {
+  "word": "Holmes",
+  "start": 614.51,
+  "end": 614.84
+ },
+ {
+  "word": "to",
+  "start": 614.84,
+  "end": 614.97
+ },
+ {
+  "word": "eleven",
+  "start": 614.97,
+  "end": 615.34
+ },
+ {
+  "word": "years",
+  "start": 615.34,
+  "end": 615.67
+ },
+ {
+  "word": "and",
+  "start": 615.67,
+  "end": 615.79
+ },
+ {
+  "word": "three",
+  "start": 615.79,
+  "end": 616.0
+ },
+ {
+  "word": "months",
+  "start": 616.0,
+  "end": 616.29
+ },
+ {
+  "word": "in",
+  "start": 616.29,
+  "end": 616.4
+ },
+ {
+  "word": "prison",
+  "start": 616.4,
+  "end": 616.83
+ },
+ {
+  "word": "and",
+  "start": 617.25,
+  "end": 617.37
+ },
+ {
+  "word": "ordered",
+  "start": 617.37,
+  "end": 617.67
+ },
+ {
+  "word": "her",
+  "start": 617.67,
+  "end": 617.89
+ },
+ {
+  "word": "and",
+  "start": 617.89,
+  "end": 618.0
+ },
+ {
+  "word": "Balwani",
+  "start": 618.0,
+  "end": 618.65
+ },
+ {
+  "word": "to",
+  "start": 618.65,
+  "end": 618.77
+ },
+ {
+  "word": "pay",
+  "start": 618.77,
+  "end": 618.97
+ },
+ {
+  "word": "four",
+  "start": 618.97,
+  "end": 619.27
+ },
+ {
+  "word": "hundred",
+  "start": 619.27,
+  "end": 619.62
+ },
+ {
+  "word": "and",
+  "start": 619.62,
+  "end": 619.72
+ },
+ {
+  "word": "fifty-two",
+  "start": 619.72,
+  "end": 620.17
+ },
+ {
+  "word": "million",
+  "start": 620.17,
+  "end": 620.48
+ },
+ {
+  "word": "dollars",
+  "start": 620.48,
+  "end": 620.93
+ },
+ {
+  "word": "in",
+  "start": 620.93,
+  "end": 621.01
+ },
+ {
+  "word": "restitution",
+  "start": 621.01,
+  "end": 621.73
+ },
+ {
+  "word": "and",
+  "start": 622.24,
+  "end": 622.34
+ },
+ {
+  "word": "on",
+  "start": 622.34,
+  "end": 622.4
+ },
+ {
+  "word": "the",
+  "start": 622.4,
+  "end": 622.46
+ },
+ {
+  "word": "seventh",
+  "start": 622.46,
+  "end": 622.82
+ },
+ {
+  "word": "of",
+  "start": 622.82,
+  "end": 622.89
+ },
+ {
+  "word": "December",
+  "start": 622.89,
+  "end": 623.4
+ },
+ {
+  "word": "two",
+  "start": 623.64,
+  "end": 623.81
+ },
+ {
+  "word": "thousand",
+  "start": 623.81,
+  "end": 624.22
+ },
+ {
+  "word": "and",
+  "start": 624.22,
+  "end": 624.32
+ },
+ {
+  "word": "twenty-two",
+  "start": 624.32,
+  "end": 624.83
+ },
+ {
+  "word": "Balwani",
+  "start": 625.14,
+  "end": 625.84
+ },
+ {
+  "word": "was",
+  "start": 625.84,
+  "end": 625.99
+ },
+ {
+  "word": "sentenced",
+  "start": 625.99,
+  "end": 626.44
+ },
+ {
+  "word": "to",
+  "start": 626.44,
+  "end": 626.53
+ },
+ {
+  "word": "twelve",
+  "start": 626.53,
+  "end": 626.88
+ },
+ {
+  "word": "years",
+  "start": 626.88,
+  "end": 627.27
+ },
+ {
+  "word": "and",
+  "start": 627.27,
+  "end": 627.36
+ },
+ {
+  "word": "eleven",
+  "start": 627.36,
+  "end": 627.68
+ },
+ {
+  "word": "months",
+  "start": 627.68,
+  "end": 627.97
+ },
+ {
+  "word": "in",
+  "start": 627.97,
+  "end": 628.07
+ },
+ {
+  "word": "prison",
+  "start": 628.07,
+  "end": 628.47
+ },
+ {
+  "word": "In",
+  "start": 628.83,
+  "end": 628.93
+ },
+ {
+  "word": "September",
+  "start": 628.93,
+  "end": 629.48
+ },
+ {
+  "word": "of",
+  "start": 629.48,
+  "end": 629.56
+ },
+ {
+  "word": "two",
+  "start": 629.56,
+  "end": 629.78
+ },
+ {
+  "word": "thousand",
+  "start": 629.78,
+  "end": 630.2
+ },
+ {
+  "word": "and",
+  "start": 630.2,
+  "end": 630.33
+ },
+ {
+  "word": "eighteen",
+  "start": 630.33,
+  "end": 630.79
+ },
+ {
+  "word": "before",
+  "start": 630.97,
+  "end": 631.27
+ },
+ {
+  "word": "any",
+  "start": 631.27,
+  "end": 631.43
+ },
+ {
+  "word": "of",
+  "start": 631.43,
+  "end": 631.49
+ },
+ {
+  "word": "the",
+  "start": 631.49,
+  "end": 631.57
+ },
+ {
+  "word": "trials",
+  "start": 631.57,
+  "end": 632.03
+ },
+ {
+  "word": "began",
+  "start": 632.03,
+  "end": 632.48
+ },
+ {
+  "word": "the",
+  "start": 632.66,
+  "end": 632.76
+ },
+ {
+  "word": "company",
+  "start": 632.76,
+  "end": 633.2
+ },
+ {
+  "word": "itself",
+  "start": 633.2,
+  "end": 633.59
+ },
+ {
+  "word": "had",
+  "start": 633.59,
+  "end": 633.72
+ },
+ {
+  "word": "been",
+  "start": 633.72,
+  "end": 633.88
+ },
+ {
+  "word": "dissolved",
+  "start": 633.88,
+  "end": 634.52
+ },
+ {
+  "word": "and",
+  "start": 634.95,
+  "end": 635.05
+ },
+ {
+  "word": "the",
+  "start": 635.05,
+  "end": 635.17
+ },
+ {
+  "word": "offices",
+  "start": 635.17,
+  "end": 635.71
+ },
+ {
+  "word": "in",
+  "start": 635.71,
+  "end": 635.84
+ },
+ {
+  "word": "Palo",
+  "start": 635.84,
+  "end": 636.23
+ },
+ {
+  "word": "Alto",
+  "start": 636.23,
+  "end": 636.58
+ },
+ {
+  "word": "were",
+  "start": 636.58,
+  "end": 636.71
+ },
+ {
+  "word": "closed",
+  "start": 636.71,
+  "end": 637.25
+ },
+ {
+  "word": "and",
+  "start": 637.53,
+  "end": 637.65
+ },
+ {
+  "word": "the",
+  "start": 637.65,
+  "end": 637.71
+ },
+ {
+  "word": "machines",
+  "start": 637.71,
+  "end": 638.19
+ },
+ {
+  "word": "were",
+  "start": 638.19,
+  "end": 638.27
+ },
+ {
+  "word": "put",
+  "start": 638.27,
+  "end": 638.43
+ },
+ {
+  "word": "away",
+  "start": 638.43,
+  "end": 638.85
+ },
+ {
+  "word": "and",
+  "start": 639.24,
+  "end": 639.35
+ },
+ {
+  "word": "the",
+  "start": 639.35,
+  "end": 639.41
+ },
+ {
+  "word": "nine",
+  "start": 639.41,
+  "end": 639.79
+ },
+ {
+  "word": "billion",
+  "start": 639.79,
+  "end": 640.11
+ },
+ {
+  "word": "dollars",
+  "start": 640.11,
+  "end": 640.55
+ },
+ {
+  "word": "was",
+  "start": 640.55,
+  "end": 640.72
+ },
+ {
+  "word": "gone",
+  "start": 640.72,
+  "end": 641.12
+ },
+ {
+  "word": "and",
+  "start": 641.3,
+  "end": 641.43
+ },
+ {
+  "word": "the",
+  "start": 641.43,
+  "end": 641.52
+ },
+ {
+  "word": "investors",
+  "start": 641.52,
+  "end": 642.08
+ },
+ {
+  "word": "who",
+  "start": 642.08,
+  "end": 642.17
+ },
+ {
+  "word": "had",
+  "start": 642.17,
+  "end": 642.3
+ },
+ {
+  "word": "believed",
+  "start": 642.3,
+  "end": 642.7
+ },
+ {
+  "word": "in",
+  "start": 642.7,
+  "end": 642.78
+ },
+ {
+  "word": "the",
+  "start": 642.78,
+  "end": 642.86
+ },
+ {
+  "word": "drop",
+  "start": 642.86,
+  "end": 643.15
+ },
+ {
+  "word": "of",
+  "start": 643.15,
+  "end": 643.25
+ },
+ {
+  "word": "blood",
+  "start": 643.25,
+  "end": 643.62
+ },
+ {
+  "word": "were",
+  "start": 643.62,
+  "end": 643.76
+ },
+ {
+  "word": "left",
+  "start": 643.76,
+  "end": 644.03
+ },
+ {
+  "word": "with",
+  "start": 644.03,
+  "end": 644.15
+ },
+ {
+  "word": "shares",
+  "start": 644.15,
+  "end": 644.5
+ },
+ {
+  "word": "of",
+  "start": 644.5,
+  "end": 644.56
+ },
+ {
+  "word": "a",
+  "start": 644.56,
+  "end": 644.6
+ },
+ {
+  "word": "company",
+  "start": 644.6,
+  "end": 645.1
+ },
+ {
+  "word": "that",
+  "start": 645.1,
+  "end": 645.27
+ },
+ {
+  "word": "no",
+  "start": 645.27,
+  "end": 645.47
+ },
+ {
+  "word": "longer",
+  "start": 645.47,
+  "end": 645.88
+ },
+ {
+  "word": "existed",
+  "start": 645.88,
+  "end": 646.45
+ },
+ {
+  "word": "Holmes",
+  "start": 646.82,
+  "end": 647.14
+ },
+ {
+  "word": "reported",
+  "start": 647.14,
+  "end": 647.62
+ },
+ {
+  "word": "to",
+  "start": 647.62,
+  "end": 647.78
+ },
+ {
+  "word": "a",
+  "start": 647.78,
+  "end": 647.81
+ },
+ {
+  "word": "federal",
+  "start": 647.81,
+  "end": 648.14
+ },
+ {
+  "word": "prison",
+  "start": 648.14,
+  "end": 648.49
+ },
+ {
+  "word": "camp",
+  "start": 648.49,
+  "end": 648.78
+ },
+ {
+  "word": "in",
+  "start": 648.78,
+  "end": 648.92
+ },
+ {
+  "word": "Texas",
+  "start": 648.92,
+  "end": 649.4
+ },
+ {
+  "word": "on",
+  "start": 649.4,
+  "end": 649.52
+ },
+ {
+  "word": "the",
+  "start": 649.52,
+  "end": 649.59
+ },
+ {
+  "word": "thirtieth",
+  "start": 649.59,
+  "end": 650.03
+ },
+ {
+  "word": "of",
+  "start": 650.03,
+  "end": 650.11
+ },
+ {
+  "word": "May",
+  "start": 650.11,
+  "end": 650.45
+ },
+ {
+  "word": "two",
+  "start": 650.61,
+  "end": 650.77
+ },
+ {
+  "word": "thousand",
+  "start": 650.77,
+  "end": 651.18
+ },
+ {
+  "word": "and",
+  "start": 651.18,
+  "end": 651.28
+ },
+ {
+  "word": "twenty-three",
+  "start": 651.28,
+  "end": 651.84
+ },
+ {
+  "word": "and",
+  "start": 652.22,
+  "end": 652.33
+ },
+ {
+  "word": "the",
+  "start": 652.33,
+  "end": 652.39
+ },
+ {
+  "word": "woman",
+  "start": 652.39,
+  "end": 652.67
+ },
+ {
+  "word": "who",
+  "start": 652.67,
+  "end": 652.79
+ },
+ {
+  "word": "had",
+  "start": 652.79,
+  "end": 652.89
+ },
+ {
+  "word": "once",
+  "start": 652.89,
+  "end": 653.16
+ },
+ {
+  "word": "been",
+  "start": 653.16,
+  "end": 653.3
+ },
+ {
+  "word": "the",
+  "start": 653.3,
+  "end": 653.38
+ },
+ {
+  "word": "youngest",
+  "start": 653.38,
+  "end": 653.82
+ },
+ {
+  "word": "self-made",
+  "start": 653.82,
+  "end": 654.32
+ },
+ {
+  "word": "female",
+  "start": 654.32,
+  "end": 654.78
+ },
+ {
+  "word": "billionaire",
+  "start": 654.78,
+  "end": 655.3
+ },
+ {
+  "word": "in",
+  "start": 655.3,
+  "end": 655.37
+ },
+ {
+  "word": "the",
+  "start": 655.37,
+  "end": 655.43
+ },
+ {
+  "word": "world",
+  "start": 655.43,
+  "end": 655.76
+ },
+ {
+  "word": "was",
+  "start": 655.76,
+  "end": 655.96
+ },
+ {
+  "word": "now",
+  "start": 655.96,
+  "end": 656.23
+ },
+ {
+  "word": "a",
+  "start": 656.23,
+  "end": 656.26
+ },
+ {
+  "word": "prisoner",
+  "start": 656.26,
+  "end": 656.8
+ },
+ {
+  "word": "and",
+  "start": 657.16,
+  "end": 657.28
+ },
+ {
+  "word": "her",
+  "start": 657.28,
+  "end": 657.36
+ },
+ {
+  "word": "lawyers",
+  "start": 657.36,
+  "end": 657.82
+ },
+ {
+  "word": "filed",
+  "start": 657.82,
+  "end": 658.21
+ },
+ {
+  "word": "an",
+  "start": 658.21,
+  "end": 658.29
+ },
+ {
+  "word": "appeal",
+  "start": 658.29,
+  "end": 658.78
+ },
+ {
+  "word": "and",
+  "start": 659.11,
+  "end": 659.23
+ },
+ {
+  "word": "in",
+  "start": 659.23,
+  "end": 659.32
+ },
+ {
+  "word": "February",
+  "start": 659.32,
+  "end": 659.85
+ },
+ {
+  "word": "of",
+  "start": 659.85,
+  "end": 659.94
+ },
+ {
+  "word": "two",
+  "start": 659.94,
+  "end": 660.16
+ },
+ {
+  "word": "thousand",
+  "start": 660.16,
+  "end": 660.6
+ },
+ {
+  "word": "and",
+  "start": 660.6,
+  "end": 660.71
+ },
+ {
+  "word": "twenty-five",
+  "start": 660.71,
+  "end": 661.36
+ },
+ {
+  "word": "the",
+  "start": 661.58,
+  "end": 661.67
+ },
+ {
+  "word": "court",
+  "start": 661.67,
+  "end": 662.01
+ },
+ {
+  "word": "upheld",
+  "start": 662.01,
+  "end": 662.4
+ },
+ {
+  "word": "her",
+  "start": 662.4,
+  "end": 662.5
+ },
+ {
+  "word": "conviction",
+  "start": 662.5,
+  "end": 663.11
+ },
+ {
+  "word": "What",
+  "start": 663.46,
+  "end": 663.56
+ },
+ {
+  "word": "the",
+  "start": 663.56,
+  "end": 663.63
+ },
+ {
+  "word": "record",
+  "start": 663.63,
+  "end": 663.97
+ },
+ {
+  "word": "shows",
+  "start": 663.97,
+  "end": 664.23
+ },
+ {
+  "word": "about",
+  "start": 664.23,
+  "end": 664.41
+ },
+ {
+  "word": "the",
+  "start": 664.41,
+  "end": 664.48
+ },
+ {
+  "word": "patients",
+  "start": 664.48,
+  "end": 664.94
+ },
+ {
+  "word": "is",
+  "start": 664.94,
+  "end": 665.08
+ },
+ {
+  "word": "plain",
+  "start": 665.08,
+  "end": 665.53
+ },
+ {
+  "word": "and",
+  "start": 665.82,
+  "end": 665.94
+ },
+ {
+  "word": "it",
+  "start": 665.94,
+  "end": 666.01
+ },
+ {
+  "word": "needs",
+  "start": 666.01,
+  "end": 666.25
+ },
+ {
+  "word": "no",
+  "start": 666.25,
+  "end": 666.5
+ },
+ {
+  "word": "invented",
+  "start": 666.5,
+  "end": 666.95
+ },
+ {
+  "word": "story",
+  "start": 666.95,
+  "end": 667.48
+ },
+ {
+  "word": "because",
+  "start": 667.67,
+  "end": 667.91
+ },
+ {
+  "word": "the",
+  "start": 667.91,
+  "end": 667.97
+ },
+ {
+  "word": "voided",
+  "start": 667.97,
+  "end": 668.35
+ },
+ {
+  "word": "tests",
+  "start": 668.35,
+  "end": 668.69
+ },
+ {
+  "word": "were",
+  "start": 668.69,
+  "end": 668.8
+ },
+ {
+  "word": "real",
+  "start": 668.8,
+  "end": 669.06
+ },
+ {
+  "word": "tests",
+  "start": 669.06,
+  "end": 669.52
+ },
+ {
+  "word": "given",
+  "start": 669.79,
+  "end": 670.02
+ },
+ {
+  "word": "to",
+  "start": 670.02,
+  "end": 670.1
+ },
+ {
+  "word": "real",
+  "start": 670.1,
+  "end": 670.39
+ },
+ {
+  "word": "people",
+  "start": 670.39,
+  "end": 670.8
+ },
+ {
+  "word": "and",
+  "start": 671.15,
+  "end": 671.27
+ },
+ {
+  "word": "the",
+  "start": 671.27,
+  "end": 671.33
+ },
+ {
+  "word": "results",
+  "start": 671.33,
+  "end": 671.78
+ },
+ {
+  "word": "that",
+  "start": 671.78,
+  "end": 671.89
+ },
+ {
+  "word": "were",
+  "start": 671.89,
+  "end": 671.97
+ },
+ {
+  "word": "corrected",
+  "start": 671.97,
+  "end": 672.48
+ },
+ {
+  "word": "were",
+  "start": 672.48,
+  "end": 672.61
+ },
+ {
+  "word": "results",
+  "start": 672.61,
+  "end": 673.07
+ },
+ {
+  "word": "that",
+  "start": 673.07,
+  "end": 673.23
+ },
+ {
+  "word": "doctors",
+  "start": 673.23,
+  "end": 673.71
+ },
+ {
+  "word": "had",
+  "start": 673.71,
+  "end": 673.81
+ },
+ {
+  "word": "already",
+  "start": 673.81,
+  "end": 674.18
+ },
+ {
+  "word": "received",
+  "start": 674.18,
+  "end": 674.78
+ },
+ {
+  "word": "and",
+  "start": 675.12,
+  "end": 675.24
+ },
+ {
+  "word": "the",
+  "start": 675.24,
+  "end": 675.3
+ },
+ {
+  "word": "regulator's",
+  "start": 675.3,
+  "end": 675.9
+ },
+ {
+  "word": "own",
+  "start": 675.9,
+  "end": 676.09
+ },
+ {
+  "word": "words",
+  "start": 676.09,
+  "end": 676.42
+ },
+ {
+  "word": "were",
+  "start": 676.42,
+  "end": 676.51
+ },
+ {
+  "word": "that",
+  "start": 676.51,
+  "end": 676.68
+ },
+ {
+  "word": "the",
+  "start": 676.68,
+  "end": 676.75
+ },
+ {
+  "word": "laboratory",
+  "start": 676.75,
+  "end": 677.39
+ },
+ {
+  "word": "posed",
+  "start": 677.39,
+  "end": 677.78
+ },
+ {
+  "word": "an",
+  "start": 677.78,
+  "end": 677.86
+ },
+ {
+  "word": "immediate",
+  "start": 677.86,
+  "end": 678.29
+ },
+ {
+  "word": "jeopardy",
+  "start": 678.29,
+  "end": 678.75
+ },
+ {
+  "word": "to",
+  "start": 678.75,
+  "end": 678.86
+ },
+ {
+  "word": "patient",
+  "start": 678.86,
+  "end": 679.29
+ },
+ {
+  "word": "health",
+  "start": 679.29,
+  "end": 679.57
+ },
+ {
+  "word": "and",
+  "start": 679.57,
+  "end": 679.68
+ },
+ {
+  "word": "safety",
+  "start": 679.68,
+  "end": 680.21
+ },
+ {
+  "word": "and",
+  "start": 680.62,
+  "end": 680.74
+ },
+ {
+  "word": "that",
+  "start": 680.74,
+  "end": 680.93
+ },
+ {
+  "word": "is",
+  "start": 680.93,
+  "end": 681.06
+ },
+ {
+  "word": "the",
+  "start": 681.06,
+  "end": 681.15
+ },
+ {
+  "word": "harm",
+  "start": 681.15,
+  "end": 681.54
+ },
+ {
+  "word": "that",
+  "start": 681.54,
+  "end": 681.71
+ },
+ {
+  "word": "the",
+  "start": 681.71,
+  "end": 681.78
+ },
+ {
+  "word": "documents",
+  "start": 681.78,
+  "end": 682.37
+ },
+ {
+  "word": "prove",
+  "start": 682.37,
+  "end": 682.78
+ },
+ {
+  "word": "The",
+  "start": 683.13,
+  "end": 683.2
+ },
+ {
+  "word": "lesson",
+  "start": 683.2,
+  "end": 683.57
+ },
+ {
+  "word": "is",
+  "start": 683.57,
+  "end": 683.72
+ },
+ {
+  "word": "not",
+  "start": 683.72,
+  "end": 683.97
+ },
+ {
+  "word": "that",
+  "start": 683.97,
+  "end": 684.1
+ },
+ {
+  "word": "the",
+  "start": 684.1,
+  "end": 684.17
+ },
+ {
+  "word": "science",
+  "start": 684.17,
+  "end": 684.6
+ },
+ {
+  "word": "was",
+  "start": 684.6,
+  "end": 684.76
+ },
+ {
+  "word": "too",
+  "start": 684.76,
+  "end": 684.98
+ },
+ {
+  "word": "hard",
+  "start": 684.98,
+  "end": 685.35
+ },
+ {
+  "word": "because",
+  "start": 685.54,
+  "end": 685.8
+ },
+ {
+  "word": "the",
+  "start": 685.8,
+  "end": 685.9
+ },
+ {
+  "word": "science",
+  "start": 685.9,
+  "end": 686.33
+ },
+ {
+  "word": "of",
+  "start": 686.33,
+  "end": 686.4
+ },
+ {
+  "word": "blood",
+  "start": 686.4,
+  "end": 686.69
+ },
+ {
+  "word": "testing",
+  "start": 686.69,
+  "end": 687.11
+ },
+ {
+  "word": "was",
+  "start": 687.11,
+  "end": 687.27
+ },
+ {
+  "word": "already",
+  "start": 687.27,
+  "end": 687.65
+ },
+ {
+  "word": "well",
+  "start": 687.65,
+  "end": 687.92
+ },
+ {
+  "word": "understood",
+  "start": 687.92,
+  "end": 688.45
+ },
+ {
+  "word": "and",
+  "start": 688.83,
+  "end": 688.95
+ },
+ {
+  "word": "the",
+  "start": 688.95,
+  "end": 689.01
+ },
+ {
+  "word": "lesson",
+  "start": 689.01,
+  "end": 689.37
+ },
+ {
+  "word": "is",
+  "start": 689.37,
+  "end": 689.51
+ },
+ {
+  "word": "that",
+  "start": 689.51,
+  "end": 689.68
+ },
+ {
+  "word": "Silicon",
+  "start": 689.68,
+  "end": 690.13
+ },
+ {
+  "word": "Valley's",
+  "start": 690.13,
+  "end": 690.55
+ },
+ {
+  "word": "favourite",
+  "start": 690.55,
+  "end": 690.99
+ },
+ {
+  "word": "rule",
+  "start": 690.99,
+  "end": 691.26
+ },
+ {
+  "word": "to",
+  "start": 691.44,
+  "end": 691.55
+ },
+ {
+  "word": "fake",
+  "start": 691.55,
+  "end": 691.85
+ },
+ {
+  "word": "it",
+  "start": 691.85,
+  "end": 691.92
+ },
+ {
+  "word": "until",
+  "start": 691.92,
+  "end": 692.11
+ },
+ {
+  "word": "you",
+  "start": 692.11,
+  "end": 692.24
+ },
+ {
+  "word": "make",
+  "start": 692.24,
+  "end": 692.52
+ },
+ {
+  "word": "it",
+  "start": 692.52,
+  "end": 692.7
+ },
+ {
+  "word": "is",
+  "start": 693.01,
+  "end": 693.13
+ },
+ {
+  "word": "a",
+  "start": 693.13,
+  "end": 693.16
+ },
+ {
+  "word": "rule",
+  "start": 693.16,
+  "end": 693.48
+ },
+ {
+  "word": "for",
+  "start": 693.48,
+  "end": 693.65
+ },
+ {
+  "word": "software",
+  "start": 693.65,
+  "end": 694.25
+ },
+ {
+  "word": "and",
+  "start": 694.43,
+  "end": 694.55
+ },
+ {
+  "word": "not",
+  "start": 694.55,
+  "end": 694.76
+ },
+ {
+  "word": "for",
+  "start": 694.76,
+  "end": 694.88
+ },
+ {
+  "word": "medicine",
+  "start": 694.88,
+  "end": 695.43
+ },
+ {
+  "word": "and",
+  "start": 695.76,
+  "end": 695.88
+ },
+ {
+  "word": "when",
+  "start": 695.88,
+  "end": 696.0
+ },
+ {
+  "word": "the",
+  "start": 696.0,
+  "end": 696.07
+ },
+ {
+  "word": "product",
+  "start": 696.07,
+  "end": 696.48
+ },
+ {
+  "word": "is",
+  "start": 696.48,
+  "end": 696.58
+ },
+ {
+  "word": "a",
+  "start": 696.58,
+  "end": 696.63
+ },
+ {
+  "word": "test",
+  "start": 696.63,
+  "end": 696.97
+ },
+ {
+  "word": "that",
+  "start": 696.97,
+  "end": 697.11
+ },
+ {
+  "word": "tells",
+  "start": 697.11,
+  "end": 697.37
+ },
+ {
+  "word": "a",
+  "start": 697.37,
+  "end": 697.42
+ },
+ {
+  "word": "person",
+  "start": 697.42,
+  "end": 697.84
+ },
+ {
+  "word": "whether",
+  "start": 697.84,
+  "end": 698.12
+ },
+ {
+  "word": "they",
+  "start": 698.12,
+  "end": 698.3
+ },
+ {
+  "word": "are",
+  "start": 698.3,
+  "end": 698.4
+ },
+ {
+  "word": "sick",
+  "start": 698.4,
+  "end": 698.81
+ },
+ {
+  "word": "pretending",
+  "start": 699.03,
+  "end": 699.55
+ },
+ {
+  "word": "is",
+  "start": 699.55,
+  "end": 699.7
+ },
+ {
+  "word": "never",
+  "start": 699.7,
+  "end": 699.97
+ },
+ {
+  "word": "harmless",
+  "start": 699.97,
+  "end": 700.54
+ },
+ {
+  "word": "The",
+  "start": 700.91,
+  "end": 701.03
+ },
+ {
+  "word": "investors",
+  "start": 701.03,
+  "end": 701.59
+ },
+ {
+  "word": "failed",
+  "start": 701.59,
+  "end": 701.85
+ },
+ {
+  "word": "to",
+  "start": 701.85,
+  "end": 701.95
+ },
+ {
+  "word": "check",
+  "start": 701.95,
+  "end": 702.34
+ },
+ {
+  "word": "and",
+  "start": 702.55,
+  "end": 702.67
+ },
+ {
+  "word": "the",
+  "start": 702.67,
+  "end": 702.73
+ },
+ {
+  "word": "board",
+  "start": 702.73,
+  "end": 703.02
+ },
+ {
+  "word": "failed",
+  "start": 703.02,
+  "end": 703.32
+ },
+ {
+  "word": "to",
+  "start": 703.32,
+  "end": 703.4
+ },
+ {
+  "word": "ask",
+  "start": 703.4,
+  "end": 703.87
+ },
+ {
+  "word": "and",
+  "start": 704.08,
+  "end": 704.19
+ },
+ {
+  "word": "the",
+  "start": 704.19,
+  "end": 704.25
+ },
+ {
+  "word": "pharmacy",
+  "start": 704.25,
+  "end": 704.74
+ },
+ {
+  "word": "chain",
+  "start": 704.74,
+  "end": 705.07
+ },
+ {
+  "word": "failed",
+  "start": 705.07,
+  "end": 705.4
+ },
+ {
+  "word": "to",
+  "start": 705.4,
+  "end": 705.48
+ },
+ {
+  "word": "verify",
+  "start": 705.48,
+  "end": 706.06
+ },
+ {
+  "word": "and",
+  "start": 706.45,
+  "end": 706.55
+ },
+ {
+  "word": "the",
+  "start": 706.55,
+  "end": 706.61
+ },
+ {
+  "word": "regulators",
+  "start": 706.61,
+  "end": 707.24
+ },
+ {
+  "word": "were",
+  "start": 707.24,
+  "end": 707.35
+ },
+ {
+  "word": "slow",
+  "start": 707.35,
+  "end": 707.83
+ },
+ {
+  "word": "and",
+  "start": 708.08,
+  "end": 708.2
+ },
+ {
+  "word": "the",
+  "start": 708.2,
+  "end": 708.26
+ },
+ {
+  "word": "press",
+  "start": 708.26,
+  "end": 708.57
+ },
+ {
+  "word": "was",
+  "start": 708.57,
+  "end": 708.73
+ },
+ {
+  "word": "the",
+  "start": 708.73,
+  "end": 708.85
+ },
+ {
+  "word": "only",
+  "start": 708.85,
+  "end": 709.21
+ },
+ {
+  "word": "institution",
+  "start": 709.21,
+  "end": 709.89
+ },
+ {
+  "word": "that",
+  "start": 709.89,
+  "end": 710.03
+ },
+ {
+  "word": "did",
+  "start": 710.03,
+  "end": 710.17
+ },
+ {
+  "word": "its",
+  "start": 710.17,
+  "end": 710.34
+ },
+ {
+  "word": "job",
+  "start": 710.34,
+  "end": 710.78
+ },
+ {
+  "word": "and",
+  "start": 711.15,
+  "end": 711.27
+ },
+ {
+  "word": "the",
+  "start": 711.27,
+  "end": 711.33
+ },
+ {
+  "word": "story",
+  "start": 711.33,
+  "end": 711.78
+ },
+ {
+  "word": "of",
+  "start": 711.78,
+  "end": 711.87
+ },
+ {
+  "word": "Theranos",
+  "start": 711.87,
+  "end": 712.56
+ },
+ {
+  "word": "is",
+  "start": 712.56,
+  "end": 712.69
+ },
+ {
+  "word": "what",
+  "start": 712.69,
+  "end": 712.86
+ },
+ {
+  "word": "happens",
+  "start": 712.86,
+  "end": 713.29
+ },
+ {
+  "word": "when",
+  "start": 713.29,
+  "end": 713.43
+ },
+ {
+  "word": "everyone",
+  "start": 713.43,
+  "end": 713.9
+ },
+ {
+  "word": "in",
+  "start": 713.9,
+  "end": 713.99
+ },
+ {
+  "word": "the",
+  "start": 713.99,
+  "end": 714.05
+ },
+ {
+  "word": "room",
+  "start": 714.05,
+  "end": 714.33
+ },
+ {
+  "word": "wants",
+  "start": 714.33,
+  "end": 714.55
+ },
+ {
+  "word": "to",
+  "start": 714.55,
+  "end": 714.64
+ },
+ {
+  "word": "believe",
+  "start": 714.64,
+  "end": 715.08
+ },
+ {
+  "word": "and",
+  "start": 715.37,
+  "end": 715.5
+ },
+ {
+  "word": "nobody",
+  "start": 715.5,
+  "end": 715.91
+ },
+ {
+  "word": "does",
+  "start": 715.91,
+  "end": 716.14
+ },
+ {
+  "word": "the",
+  "start": 716.14,
+  "end": 716.23
+ },
+ {
+  "word": "work",
+  "start": 716.23,
+  "end": 716.49
+ },
+ {
+  "word": "of",
+  "start": 716.49,
+  "end": 716.57
+ },
+ {
+  "word": "disbelief",
+  "start": 716.57,
+  "end": 717.2
+ },
+ {
+  "word": "A",
+  "start": 717.55,
+  "end": 717.6
+ },
+ {
+  "word": "single",
+  "start": 717.6,
+  "end": 717.99
+ },
+ {
+  "word": "drop",
+  "start": 717.99,
+  "end": 718.27
+ },
+ {
+  "word": "of",
+  "start": 718.27,
+  "end": 718.37
+ },
+ {
+  "word": "blood",
+  "start": 718.37,
+  "end": 718.65
+ },
+ {
+  "word": "was",
+  "start": 718.65,
+  "end": 718.78
+ },
+ {
+  "word": "supposed",
+  "start": 718.78,
+  "end": 719.17
+ },
+ {
+  "word": "to",
+  "start": 719.17,
+  "end": 719.25
+ },
+ {
+  "word": "change",
+  "start": 719.25,
+  "end": 719.6
+ },
+ {
+  "word": "medicine",
+  "start": 719.6,
+  "end": 719.99
+ },
+ {
+  "word": "for",
+  "start": 719.99,
+  "end": 720.17
+ },
+ {
+  "word": "ever",
+  "start": 720.17,
+  "end": 720.47
+ },
+ {
+  "word": "and",
+  "start": 720.74,
+  "end": 720.86
+ },
+ {
+  "word": "it",
+  "start": 720.86,
+  "end": 720.94
+ },
+ {
+  "word": "became",
+  "start": 720.94,
+  "end": 721.28
+ },
+ {
+  "word": "a",
+  "start": 721.28,
+  "end": 721.31
+ },
+ {
+  "word": "nine",
+  "start": 721.31,
+  "end": 721.72
+ },
+ {
+  "word": "billion",
+  "start": 721.72,
+  "end": 722.01
+ },
+ {
+  "word": "dollar",
+  "start": 722.01,
+  "end": 722.28
+ },
+ {
+  "word": "lie",
+  "start": 722.28,
+  "end": 722.64
+ },
+ {
+  "word": "and",
+  "start": 722.8,
+  "end": 722.9
+ },
+ {
+  "word": "the",
+  "start": 722.9,
+  "end": 722.96
+ },
+ {
+  "word": "machines",
+  "start": 722.96,
+  "end": 723.38
+ },
+ {
+  "word": "are",
+  "start": 723.38,
+  "end": 723.45
+ },
+ {
+  "word": "gone",
+  "start": 723.45,
+  "end": 723.92
+ },
+ {
+  "word": "and",
+  "start": 724.12,
+  "end": 724.23
+ },
+ {
+  "word": "the",
+  "start": 724.23,
+  "end": 724.29
+ },
+ {
+  "word": "company",
+  "start": 724.29,
+  "end": 724.69
+ },
+ {
+  "word": "is",
+  "start": 724.69,
+  "end": 724.85
+ },
+ {
+  "word": "gone",
+  "start": 724.85,
+  "end": 725.22
+ },
+ {
+  "word": "and",
+  "start": 725.39,
+  "end": 725.53
+ },
+ {
+  "word": "the",
+  "start": 725.53,
+  "end": 725.59
+ },
+ {
+  "word": "money",
+  "start": 725.59,
+  "end": 725.91
+ },
+ {
+  "word": "is",
+  "start": 725.91,
+  "end": 726.05
+ },
+ {
+  "word": "gone",
+  "start": 726.05,
+  "end": 726.46
+ },
+ {
+  "word": "and",
+  "start": 726.92,
+  "end": 727.03
+ },
+ {
+  "word": "the",
+  "start": 727.03,
+  "end": 727.09
+ },
+ {
+  "word": "woman",
+  "start": 727.09,
+  "end": 727.37
+ },
+ {
+  "word": "who",
+  "start": 727.37,
+  "end": 727.5
+ },
+ {
+  "word": "promised",
+  "start": 727.5,
+  "end": 727.94
+ },
+ {
+  "word": "it",
+  "start": 727.94,
+  "end": 728.05
+ },
+ {
+  "word": "all",
+  "start": 728.05,
+  "end": 728.34
+ },
+ {
+  "word": "is",
+  "start": 728.34,
+  "end": 728.48
+ },
+ {
+  "word": "in",
+  "start": 728.48,
+  "end": 728.59
+ },
+ {
+  "word": "prison",
+  "start": 728.59,
+  "end": 729.04
+ },
+ {
+  "word": "and",
+  "start": 729.2,
+  "end": 729.32
+ },
+ {
+  "word": "the",
+  "start": 729.32,
+  "end": 729.42
+ },
+ {
+  "word": "only",
+  "start": 729.42,
+  "end": 729.75
+ },
+ {
+  "word": "thing",
+  "start": 729.75,
+  "end": 730.0
+ },
+ {
+  "word": "left",
+  "start": 730.0,
+  "end": 730.27
+ },
+ {
+  "word": "of",
+  "start": 730.27,
+  "end": 730.34
+ },
+ {
+  "word": "Theranos",
+  "start": 730.34,
+  "end": 731.03
+ },
+ {
+  "word": "is",
+  "start": 731.03,
+  "end": 731.17
+ },
+ {
+  "word": "the",
+  "start": 731.17,
+  "end": 731.25
+ },
+ {
+  "word": "warning",
+  "start": 731.25,
+  "end": 731.77
+ },
+ {
+  "word": "that",
+  "start": 732.15,
+  "end": 732.25
+ },
+ {
+  "word": "a",
+  "start": 732.25,
+  "end": 732.28
+ },
+ {
+  "word": "story",
+  "start": 732.28,
+  "end": 732.66
+ },
+ {
+  "word": "too",
+  "start": 732.66,
+  "end": 732.88
+ },
+ {
+  "word": "good",
+  "start": 732.88,
+  "end": 733.1
+ },
+ {
+  "word": "to",
+  "start": 733.1,
+  "end": 733.19
+ },
+ {
+  "word": "check",
+  "start": 733.19,
+  "end": 733.51
+ },
+ {
+  "word": "is",
+  "start": 733.51,
+  "end": 733.64
+ },
+ {
+  "word": "a",
+  "start": 733.64,
+  "end": 733.67
+ },
+ {
+  "word": "story",
+  "start": 733.67,
+  "end": 734.05
+ },
+ {
+  "word": "no",
+  "start": 734.05,
+  "end": 734.25
+ },
+ {
+  "word": "one",
+  "start": 734.25,
+  "end": 734.41
+ },
+ {
+  "word": "has",
+  "start": 734.41,
+  "end": 734.57
+ },
+ {
+  "word": "checked",
+  "start": 734.57,
+  "end": 735.01
+ }
+]

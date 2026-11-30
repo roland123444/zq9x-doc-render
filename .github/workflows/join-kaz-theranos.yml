@@ -1,0 +1,131 @@
+name: Join Kaz film + captions (Theranos)
+
+# Join for the Theranos Kaz-engine build (#13). Takes the 8 board
+# chunk artifacts from a render-kaz-theranos-full run, concats them into
+# the board master (no vintage inserts in this film — no insert render
+# or splice steps), muxes the voice (loudnorm -15, NO delay — film time
+# = voice time, no warning/disclaimer cards) and burns
+# theranos-captions.ass, CRF-34 per the Phase 2 brief (the user's
+# rule: compress to under 150 MB, quality matters; CRF-34 also keeps
+# the file under the 100 MB mass-production cap: CRF-30 came out
+# 111.7 MB on the Ghosn film (712.26 s); Theranos is 735.01 s with a
+# dense 49-photo board, so CRF-30 would risk failing the <100 MB check
+# below. CRF-34 is the same deviation as Ghosn v6.1, Enron, Cannae, Taylor).
+#
+# Frame budget: 22,050 frames = 735.01 s at 30 fps (narration only).
+# Chunks: 7 x 2756 + 2758 (chunk 7).
+# Board chunks are silent; voice comes only from voice/voice.wav here,
+# with explicit -map 0:v:0 -map 1:a:0. Join drops any stray audio from
+# the parts (-an on the concat). Gate (k) SFX: the typewriter clicks +
+# rope-draw scratches (voice/sfx_bed.wav, SFX-only, no music bed) are
+# mixed UNDER the voice with amix, then loudnormed to -15 together —
+# the SFX is quiet, the voice stays the lead.
+# SFX-bed silence check: this workflow only PRINTS the bed's
+# volumedetect (mean/max) — it does NOT use the awk '{print $2}'
+# extraction that killed the Jack Ma v4.1/v4.2 joins (that awk pulled
+# "@" out of volumedetect output and could never pass; fixed in Jack
+# Ma v4.2 commit 0c26271 by sed extraction). No awk '{print $2}' on
+# volumedetect output anywhere in this file.
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run ID of the render-kaz-theranos-full run holding the theranos-part-* artifacts"
+        required: true
+        type: string
+
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          sudo mkdir -p /usr/share/fonts/truetype/noto
+          sudo cp fonts/NotoSans-Bold.ttf /usr/share/fonts/truetype/noto/
+          sudo fc-cache -f
+          ffmpeg -version | head -1
+          fc-list | grep -i "Noto Sans" | head -3
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p .doc-cache/fonts
+          cp fonts/*.ttf .doc-cache/fonts/
+
+      - name: Download part artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: theranos-part-*
+          path: parts
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Verify parts + concat board master
+        run: |
+          ls -la parts/
+          for i in 0 1 2 3 4 5 6 7; do
+            F=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 parts/theranos-part-$i/part-$i.mp4)
+            EXPECTED=2756
+            if [ "$i" -eq 7 ]; then EXPECTED=2758; fi
+            echo "part $i frames: $F (expected $EXPECTED)"
+            test "$F" = "$EXPECTED"
+          done
+          for i in 0 1 2 3 4 5 6 7; do echo "file '$PWD/parts/theranos-part-$i/part-$i.mp4'"; done > join-list.txt
+          cat join-list.txt
+          ffmpeg -y -f concat -safe 0 -i join-list.txt -an -c copy board-master.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 board-master.mp4)
+          echo "board master frames: $FRAMES (expected 22050)"
+          test "$FRAMES" = "22050"
+
+      - name: Burn captions + mux voice + SFX bed (CRF-34 final)
+        run: |
+          echo "SFX bed check (gate k): voice/sfx_bed.wav must exist, 735.01s, non-silent at tag/rope/thud times"
+          ls -la projects/theranos-doc/voice/sfx_bed.wav
+          ffprobe -v error -show_entries format=duration -of csv=p=0 projects/theranos-doc/voice/sfx_bed.wav
+          ffmpeg -i projects/theranos-doc/voice/sfx_bed.wav -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+          ffmpeg -y -i board-master.mp4 -i projects/theranos-doc/voice/voice.wav -i projects/theranos-doc/voice/sfx_bed.wav \
+            -vf "ass=projects/theranos-doc/theranos-captions.ass" \
+            -filter_complex "[1:a][2:a]amix=inputs=2:duration=first:dropout_transition=0, loudnorm=I=-15:TP=-1.5:LRA=11[aout]" \
+            -map 0:v:0 -map "[aout]" \
+            -c:v libx264 -preset veryfast -crf 34 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart theranos-documentary-long.mp4
+          ls -la theranos-documentary-long.mp4
+
+      - name: Verify final
+        run: |
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -show_entries format=duration,size -of default=nw=1 theranos-documentary-long.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 theranos-documentary-long.mp4)
+          echo "final frames: $FRAMES (expected 22050)"
+          test "$FRAMES" = "22050"
+          SIZE=$(stat -c%s theranos-documentary-long.mp4)
+          echo "final size: $SIZE bytes (must be < 100000000)"
+          test "$SIZE" -lt 100000000
+          ffmpeg -i theranos-documentary-long.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload final
+        uses: actions/upload-artifact@v4
+        with:
+          name: theranos-final
+          path: theranos-documentary-long.mp4
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload board master (CRF-18, for caption re-burns)
+        uses: actions/upload-artifact@v4
+        with:
+          name: theranos-board-master
+          path: board-master.mp4
+          if-no-files-found: error
+          retention-days: 30
