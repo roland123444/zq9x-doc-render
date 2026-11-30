@@ -584,7 +584,7 @@ CHAPTER_CARDS = [(0.0, 3.0, "THE PASS", "THE HOT GATES · 480 BC"),
                  (284.45, 287.45, "THE LAST STAND", "THE FINAL DAY"),
                  (394.06, 397.06, "THE AFTERMATH", "THE AFTERMATH · 479 BC")]
 THESIS_T0, THESIS_T1 = 0.0, 0.0
-YEAR_CARDS = [('490 BC', 28.08, 3.2), ('480 BC', 410.25, 3.2), ('479 BC', 430.58, 3.2), ('1955', 558.9, 3.2), ('1997', 576.94, 3.2), ('2006', 589.4, 3.2)]
+YEAR_CARDS = [('490 BC', 28.08, 3.2, 'TR'), ('480 BC', 410.25, 3.2, 'TR'), ('479 BC', 430.58, 3.2, 'TC'), ('1955', 558.9, 3.2, 'BC'), ('1997', 576.94, 3.2, 'TR'), ('2006', 589.4, 3.2, 'TC')]
 TITLE_T = 631.92
 
 def screen_overlays(img, t):
@@ -603,24 +603,29 @@ def screen_overlays(img, t):
             text_center(d, 420, title, font(SERIF, 92), (242, 238, 228, al))
             text_center(d, 560, sub, font(MONO, 30), (208, 49, 45, al))
             out = cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR).astype(np.float32)
-    for (ys, yt0, ydur) in YEAR_CARDS:
+    for (ys, yt0, ydur, ypos) in YEAR_CARDS:
         if yt0 <= t < yt0 + ydur:
             a = ss((t-yt0)/.4) * (1-ss((t-(yt0+ydur-0.4))/.4))
-            # Year always at the TOP (y=120, 170 pt): the 230 pt centred
-            # year overlapped the typewriter tag below the photo when the
-            # camera was wide (proof f1099: "1954" hid "BORN IN BRAZIL"
-            # mid-typing). Tags live below the photos (screen y >= ~350);
-            # the top band is always clear of them and of the chapter
-            # card (title at y=420).
+            # (v6) per-card position (gate h, Theranos 1ac0632 precedent):
+            # 'TC' top-centre (default), 'TR' top-right, 'BC'
+            # bottom-centre (yy=850). Geometry (geo_year_cards.py,
+            # 490 BC verified in proof pixels): 490 BC TC dims 'WHO HELD
+            # THE WORLD' @29.68 + '490 BC' @30.78 (camera pushes in
+            # through the window); 480 BC TC dims 'AT SALAMIS' @410.85
+            # (proof finding); 1955 TC dims 'THE SEA DREW BACK' and TR
+            # clips the 'THE STATUE · 1955' tag @561.6; 1997 TC dims
+            # 'RAISED IN'; 479 BC BC clips the 'PLATAEA · 479 BC' tag.
+            # BC clears the caption band (745-825) by 10px (panel top 830).
             ysize = 170
-            yy = 120
+            yy = 850 if ypos == 'BC' else 120
             pil = Image.fromarray(cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(pil, "RGBA")
             al = int(255*a)
             f = font(SERIF, ysize)
             w = f.getbbox(ys)[2]
-            d.rectangle([((W-w)/2-40, yy-20), ((W+w)/2+40, yy+ysize+40)], fill=(10, 10, 10, int(160*a)))
-            d.text(((W-w)/2, yy), ys, font=f, fill=(242, 238, 228, al))
-            d.line([((W-w)/2, yy+ysize+20), ((W+w)/2, yy+ysize+20)], fill=RED+(al,), width=6)
+            _x0 = W - w - 60 if ypos == 'TR' else (W - w) / 2
+            d.rectangle([(_x0-40, yy-20), (_x0+w+40, yy+ysize+40)], fill=(10, 10, 10, int(160*a)))
+            d.text((_x0, yy), ys, font=f, fill=(242, 238, 228, al))
+            d.line([(_x0, yy+ysize+20), (_x0+w, yy+ysize+20)], fill=RED+(al,), width=6)
             out = cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR).astype(np.float32)
             break
     if t >= TITLE_T:
