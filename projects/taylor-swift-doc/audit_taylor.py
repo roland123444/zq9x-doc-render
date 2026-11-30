@@ -10,7 +10,7 @@ Checks:
  2. sources/ never loaded by the engine
  3. Constants DUR/REVEAL_T/TITLE_T; warning/disclaimer times + exact texts
  4. Chapter cards at L01/L11/L17/L26/L32 film starts
- 5. K strictly increasing in [0, DUR], count 232
+ 5. K strictly increasing in [0, DUR], count 228
  6. Counts: 118 cards (53 photos / 65 papers), 39 tags, 52 strings, 0 routes,
     12 circles, 0 X, 4 underlines, 5 chapter cards, 0 stamps
  7. Every tag/card/route/ellipse/underline/stamp t0 is a word start (±0.05 s)
@@ -246,8 +246,8 @@ if got_ch == expect_ch: ok("chapter cards at L01/L11/L15/L19/L35 starts")
 else: fail(f"chapter cards {got_ch} != {expect_ch}")
 
 # ================= 5. camera keys =================
-if len(K) == 232: ok("232 camera keys")
-else: fail(f"{len(K)} camera keys (want 232)")
+if len(K) == 228: ok("228 camera keys")
+else: fail(f"{len(K)} camera keys (want 228)")
 kt = [k[0] for k in K]
 if all(kt[i] < kt[i+1] for i in range(len(kt)-1)) and kt[0] >= 0 and kt[-1] <= DUR:
     ok("K strictly increasing in [0, 692.81]")
@@ -982,13 +982,16 @@ else:
     fail("38-title-dim: title dim is not 225 alpha (ropes may show through the title)")
 
 # 39. Title band rope-free (Taylor fix C): the title sits on an OPAQUE
-# panel (fill alpha 255) spanning the title text block, drawn after the
-# 225-alpha dim and before the title text — so no rope can ever read
-# through the red title letters, whatever its route. Verify in the
-# board-engine source: the panel rectangle exists, spans the full title
-# text block (y 260-780, full width), and is drawn after the dim and
-# before the first title text_center call (code order = draw order).
-_panel39 = "d.rectangle([0, 260, W, 780], fill=(8, 8, 8, int(255*a)))"
+# panel (fill alpha 255, NOT ramped with the text fade) spanning the
+# title text block, drawn after the 225-alpha dim and before the title
+# text — so no rope can ever read through the red title letters,
+# whatever its route, INCLUDING during the 1.2 s fade-in (v3: the
+# panel used to ramp with the text, so ropes read through the faint
+# letters at 688.2). Verify in the board-engine source: the panel
+# rectangle exists, spans the full title text block (y 260-780, full
+# width), and is drawn after the dim and before the first title
+# text_center call (code order = draw order).
+_panel39 = "d.rectangle([0, 260, W, 780], fill=(8, 8, 8, 255))"
 _dim39 = "d.rectangle([0, 0, W, H], fill=(0, 0, 0, int(225*a)))"
 if _panel39 in src:
     _pi39 = src.index(_panel39)
