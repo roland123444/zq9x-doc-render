@@ -1,0 +1,524 @@
+[
+ {
+  "author": "Fkerasar",
+  "file": "coastline.jpg",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Thermopylae_ancient_coastline_large.jpg",
+  "stem": "coastline",
+  "title": "View of the Thermopylae pass at the area of the Phocian Wall",
+  "use": "The pass \u2014 the Phocian Wall area, where the ancient coastline lay at the modern road"
+ },
+ {
+  "author": "Ribouldingue",
+  "file": "monument.jpg",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leonidas-Denkmal_Thermopylen.jpg",
+  "stem": "monument",
+  "title": "Leonidas monument, Thermopylae",
+  "use": "The 1955 bronze Leonidas monument at the pass, with Eurotas and Taygetus at its sides"
+ },
+ {
+  "author": "Ren\u00e9 Puaux",
+  "file": "kolonos.jpg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Les_Thermopyles-_Vue_du_tertre_de_L%C3%A9onidas.jpg",
+  "stem": "kolonos",
+  "title": "Les Thermopyles \u2014 vue du tertre de L\u00e9onidas",
+  "use": "View from the mound of Leonidas (Kolonos) over the pass, early 20th century photograph"
+ },
+ {
+  "author": "Rafal Slubowski, N. Pantelis",
+  "file": "epitaph.jpg",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Thermopiles_memorial_epitaph.jpg",
+  "stem": "epitaph",
+  "title": "Memorial epitaph of the 300 Spartans who died at Thermopylae",
+  "use": "The Simonides epitaph stone on Kolonos \u2014 'Go tell the Spartans, stranger passing by...'"
+ },
+ {
+  "author": "Dmpexr",
+  "file": "thespians.jpg",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Thespians_monument.jpg",
+  "stem": "thespians",
+  "title": "Monument for the 700 Thespians",
+  "use": "The 1997 monument to the 700 Thespians who stayed and died"
+ },
+ {
+  "author": "Pimpinellus",
+  "file": "leonidas_head.jpg",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leonidas_Statue_01.jpg",
+  "stem": "leonidas_head",
+  "title": "Marble statue said to be Leonidas, plaster cast of the early classical original in the Archaeological Museum of Sparta",
+  "use": "The marble 'Leonidas' \u2014 UNCERTAIN later attribution, never a portrait from life"
+ },
+ {
+  "author": "xlibber",
+  "file": "helmet.jpg",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spartan_Helmet_(8132276653).jpg",
+  "stem": "helmet",
+  "title": "Spartan helmet",
+  "use": "A Corinthian bronze helmet \u2014 the hoplite's kit"
+ },
+ {
+  "author": "Unknown author",
+  "file": "hoplite_vase.jpg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Hoplite_from_a_vase_found_in_Caere.jpg",
+  "stem": "hoplite_vase",
+  "title": "Hoplite from a vase found in Caere",
+  "use": "A Greek hoplite with spear and great round shield, red-figure vase painting"
+ },
+ {
+  "author": "A.Davey",
+  "file": "hoplite_scyth.jpg",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hoplite_circa_500_BCE_and_Scythian_soldier_of_the_Achaemenid_army_circa_480_BCE_enhanced.jpg",
+  "stem": "hoplite_scyth",
+  "title": "Hoplite circa 500 BCE and Scythian soldier of the Achaemenid army circa 480 BCE",
+  "use": "Greek hoplite beside a Persian soldier \u2014 the two armies face to face"
+ },
+ {
+  "author": "Jona Lendering (livius.org)",
+  "file": "xerxes.jpg",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Relief_of_Xerxes_at_Doorway_of_his_Palace,_Persepolis,_Iran.jpg",
+  "stem": "xerxes",
+  "title": "Relief of the Persian king Xerxes (485\u2013465 BC) in the doorway of his palace at Persepolis",
+  "use": "Xerxes at Persepolis, with the parasol-bearer \u2014 the king who invaded Greece"
+ },
+ {
+  "author": "dynamosquito",
+  "file": "archers.jpg",
+  "licence": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Frieze_of_Archers_AOD_488,_Louvre_2008.jpg",
+  "stem": "archers",
+  "title": "Frieze of Archers, Louvre \u2014 two melophores (Immortal Persian guards) from the Apadana at Susa",
+  "use": "The Immortals \u2014 glazed-brick guards from Darius's palace at Susa, now in the Louvre"
+ },
+ {
+  "author": "Marco Prins",
+  "file": "seal.jpg",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Achaemenid_king_killing_a_Greek_hoplite.jpg",
+  "stem": "seal",
+  "title": "Achaemenid king killing a Greek hoplite",
+  "use": "Achaemenid cylinder-seal impression \u2014 a POSSIBLE depiction of Xerxes killing Leonidas; the identification is only a suggestion, never stated as fact"
+ },
+ {
+  "author": "Jacques-Louis David",
+  "file": "david.jpg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Leonidas_at_Thermopylae_-_WGA6095.jpg",
+  "stem": "david",
+  "title": "Leonidas at Thermopylae, 1814, by Jacques-Louis David",
+  "use": "David's 1814 imagining of Leonidas before the battle \u2014 a painting, never a contemporary image"
+ },
+ {
+  "author": "Jona Lendering",
+  "file": "salamis.jpg",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Strait_of_Salamis.jpg",
+  "stem": "salamis",
+  "title": "Strait of Salamis",
+  "use": "The strait of Salamis from the air \u2014 where the Persian fleet was broken"
+ },
+ {
+  "author": "Department of History, United States Military Academy",
+  "file": "salamis_map.jpg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Salamis_battle_order.jpg",
+  "stem": "salamis_map",
+  "title": "Battle of Salamis battle order",
+  "use": "The battle order at Salamis \u2014 the trap in the strait"
+ },
+ {
+  "author": "George E. Koronaios",
+  "file": "trireme.jpg",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_trireme_Olympias_on_23_February_2019.jpg",
+  "stem": "trireme",
+  "title": "The reconstructed ancient Athenian trireme Olympias",
+  "use": "The trireme Olympias, a modern reconstruction \u2014 the warship of Salamis and Artemisium"
+ },
+ {
+  "author": "Nicholas Catsimpoolas (Underwood & Underwood stereocard)",
+  "file": "plataea.jpg",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Looking_across_the_battlefield_of_Plataea_N.W._to_modern_Plataea_and_Kithaeron,_Greece_-_DPLA_-_218f3e44c3189089d7890e696f77c84c.jpg",
+  "stem": "plataea",
+  "title": "Looking across the battlefield of Plataea N.W. to modern Plataea and Kithaeron, Greece",
+  "use": "The plain of Plataea, where Mardonius was killed in 479 BC \u2014 early stereocard view"
+ },
+ {
+  "author": "Therese Clutario",
+  "file": "arrowheads.jpg",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Iron_arrowheads_and_spearheads_from_Thermopyles.jpg",
+  "stem": "arrowheads",
+  "title": "Iron arrowheads and spearheads from Thermopylae",
+  "use": "Iron arrowheads and spearheads found on Kolonos hill, where the last defenders fell to arrows"
+ },
+ {
+  "author": "Calistemon",
+  "file": "hotspring.jpg",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hot_spring_at_Thermopylae,_September_2022_01.jpg",
+  "stem": "hotspring",
+  "title": "A hot spring at Thermopylae, Greece",
+  "use": "A hot spring at Thermopylae, north of the Leonidas memorial \u2014 the Hot Gates themselves"
+ },
+ {
+  "author": "Eric Gaba",
+  "file": "campaign_map.png",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Thermopylae_%26_Artemisium_campaign_map.png",
+  "stem": "campaign_map",
+  "title": "Campaign map for the Battles of Thermopylae and Artemisium (480 BC), based on the description of Herodotus",
+  "use": "THE MAP CARD \u2014 Thermopylae and Artemisium, the Persian and Allied advances; see pin note in ASSETS.md"
+ },
+ {
+  "stem": "pass_dodwell",
+  "title": "Edward Dodwell. A Classical and Topographical Tour through Greece, during the Years 1801, 1805, and 1806, vol. \u0399\u0399, London, Rodwell and Martin, 1819.",
+  "use": "Edward Dodwell. A Classical and Topographical Tour through Greece, during the Years 1801, 1805, and 1806, vol. \u0399\u0399, London, Rodwell and Martin, 1819.",
+  "file": "pass_dodwell.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pass_of_Thermopylae_-_Dodwell_Edward_-_1819.jpg",
+  "author": "Edward Dodwell",
+  "licence": "Public domain"
+ },
+ {
+  "stem": "pass_1890s",
+  "title": "Title from item.; Number on item: 693.; Number on item: V27912.; Date supplied by cataloger.",
+  "use": "Title from item.; Number on item: 693.; Number on item: V27912.; Date supplied by cataloger.",
+  "file": "pass_1890s.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pass_of_Thermopylae_from_hillocks_east_of_pass,_Greece_-_DPLA_-_8a56a145ad2544f649982f138aacae80_(page_1).jpg",
+  "author": "Catsimpoolas, Nicholas",
+  "licence": "Public domain"
+ },
+ {
+  "stem": "pass_wnw",
+  "title": "Title from item.; Number on item: (90)-9353.; Number on item: U-85621.; Back of item is blank.; Date from item.",
+  "use": "Title from item.; Number on item: (90)-9353.; Number on item: U-85621.; Back of item is blank.; Date from item.",
+  "file": "pass_wnw.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pass_of_Thermopylae_(W.N.W.)_where_Leonidas_held_back_Persia's_host_-_Greece_-_DPLA_-_405a53f72b90a5c947ff0075e69e5d05.jpg",
+  "author": "Catsimpoolas, Nicholas",
+  "licence": "Public domain"
+ },
+ {
+  "stem": "sparta_ruins",
+  "title": "Ruins in ancient Sparta.",
+  "use": "Ruins in ancient Sparta.",
+  "file": "sparta_ruins.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ancient_Sparta_ruins_(1).jpg",
+  "author": "Peulle",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "sparta_theatre",
+  "title": "The ancient theatre of Sparta is situated at the southern slope of the Acropolis Hill. The existence of a theatre at the city of Sparta since the 5th century B.",
+  "use": "The ancient theatre of Sparta is situated at the southern slope of the Acropolis Hill. The existence of a theatre at the city of Sparta since the 5th century B.",
+  "file": "sparta_theatre.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_ruins_of_the_ancient_Theatre_of_Sparta_on_May_15,_2019.jpg",
+  "author": "George E. Koronaios",
+  "licence": "CC0"
+ },
+ {
+  "stem": "taygetus",
+  "title": "View of Mount Taygetus from the ruins of the ancient theatre of Sparta. Laconia, Greece.",
+  "use": "View of Mount Taygetus from the ruins of the ancient theatre of Sparta. Laconia, Greece.",
+  "file": "taygetus.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Taygetus_from_the_ruins_of_the_ancient_theatre_of_Sparta_on_15_May_2019.jpg",
+  "author": "George E. Koronaios",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "taygetus_mystras",
+  "title": "View of Mount Taygetus from the top of Mystras. Laconia, Greece.",
+  "use": "View of Mount Taygetus from the top of Mystras. Laconia, Greece.",
+  "file": "taygetus_mystras.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Taygetus_from_the_top_of_the_Castle_of_Mystras_on_15_May_2019.jpg",
+  "author": "George E. Koronaios",
+  "licence": "CC0"
+ },
+ {
+  "stem": "delphi_theatre",
+  "title": "At the Theatre of Delphi (Sanctuary of Apollo) on October 4, 2020",
+  "use": "At the Theatre of Delphi (Sanctuary of Apollo) on October 4, 2020",
+  "file": "delphi_theatre.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:At_the_Theatre_of_Delphi_(Sanctuary_of_Apollo)_on_October_4,_2020.jpg",
+  "author": "George E. Koronaios",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "delphi_way",
+  "title": "View of the Sacred Way at the Sanctuary of Apollo (Delphi) from the Treasury of the Sicyonians on April 4, 2002",
+  "use": "View of the Sacred Way at the Sanctuary of Apollo (Delphi) from the Treasury of the Sicyonians on April 4, 2002",
+  "file": "delphi_way.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Delphi_view_of_the_Sacred_Way_at_the_Sanctuary_of_Apollo_in_2002.jpg",
+  "author": "Pierre Andr\u00e9 Leclercq",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "delphi_pronaia",
+  "title": "Athina Pronaia Sanctuary at Delphi, Greece",
+  "use": "Athina Pronaia Sanctuary at Delphi, Greece",
+  "file": "delphi_pronaia.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Athina_Pronaia_Sanctuary_at_Delphi.jpg",
+  "author": "Luarvick",
+  "licence": "CC BY-SA 3.0"
+ },
+ {
+  "stem": "marathon_tumulus",
+  "title": "The tumulus (tomb) of the Athenians on the plain of Marathon. Marathon, Attica, Greece.",
+  "use": "The tumulus (tomb) of the Athenians on the plain of Marathon. Marathon, Attica, Greece.",
+  "file": "marathon_tumulus.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_tumulus_(tomb)_of_the_Athenians_at_Marathon.jpg",
+  "author": "George E. Koronaios",
+  "licence": "CC0"
+ },
+ {
+  "stem": "marathon_plataeans",
+  "title": "The tumulus (tomb, burial mound) of the Plataeans on the plain of Marathon where they fought and died side by side with the Athenians in the Battle of Marathon ",
+  "use": "The tumulus (tomb, burial mound) of the Plataeans on the plain of Marathon where they fought and died side by side with the Athenians in the Battle of Marathon ",
+  "file": "marathon_plataeans.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_burial_mound_of_the_Plataeans_in_Marathon_on_January_15,_2019.jpg",
+  "author": "George E. Koronaios",
+  "licence": "CC0"
+ },
+ {
+  "stem": "hellespont",
+  "title": "Turkish m/v \"Orman Bayraktar\" in Dardanelles strait (abeam Chanakkale).",
+  "use": "Turkish m/v \"Orman Bayraktar\" in Dardanelles strait (abeam Chanakkale).",
+  "file": "hellespont.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MV_Orman_Bayraktar_in_Dardanelles_Str.jpg",
+  "author": "\u0413\u0440\u0438\u0449\u0443\u043a \u042e\u041d",
+  "licence": "CC BY-SA 3.0"
+ },
+ {
+  "stem": "artemisium",
+  "title": "Cape Artemisium in northern Euboea, Greece. The small island of Pontikonisi stays to the left.",
+  "use": "Cape Artemisium in northern Euboea, Greece. The small island of Pontikonisi stays to the left.",
+  "file": "artemisium.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Artemisium_IMG_2899.jpg",
+  "author": "Deyan Vasilev ( Dido3 )",
+  "licence": "CC BY-SA 3.0"
+ },
+ {
+  "stem": "artemisium_beach",
+  "title": "Beach at Cape Artemisium on Euboea with Magnesia in the distance.",
+  "use": "Beach at Cape Artemisium on Euboea with Magnesia in the distance.",
+  "file": "artemisium_beach.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Beach_at_Cape_Artemisium_on_Euboea.jpg",
+  "author": "Marco Prins",
+  "licence": "CC0"
+ },
+ {
+  "stem": "themistocles",
+  "title": "Bust of Themistocles, Tambouria",
+  "use": "Bust of Themistocles, Tambouria",
+  "file": "themistocles.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bust_of_Themistocles,_Tambouria.jpg",
+  "author": "JBradyK",
+  "licence": "CC BY-SA 3.0"
+ },
+ {
+  "stem": "herodotus",
+  "title": "Bust of Herodotus in Palazzo Massimo (Rome)",
+  "use": "Bust of Herodotus in Palazzo Massimo (Rome)",
+  "file": "herodotus.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bust_of_Herodotus_in_Palazzo_Massimo_(Rome).JPG",
+  "author": "Livioandronico2013",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "darius",
+  "title": "Relief of Darius (native-name: (\ud800\udfad\ud800\udfa0\ud800\udfbc\ud800\udfb9\ud800\udfba\ud800\udfa2\ud800\udfc1) D\u0101rayavau\u0161) in Persepolis",
+  "use": "Relief of Darius (native-name: (\ud800\udfad\ud800\udfa0\ud800\udfbc\ud800\udfb9\ud800\udfba\ud800\udfa2\ud800\udfc1) D\u0101rayavau\u0161) in Persepolis",
+  "file": "darius.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Darius_In_Parse.JPG",
+  "author": "Derfash Kaviani (\u062f\u0631\u0641\u0634 \u06a9\u0627\u0648\u06cc\u0627\u0646\u06cc)",
+  "licence": "CC BY-SA 3.0"
+ },
+ {
+  "stem": "persepolis",
+  "title": "This is a photo of a monument in Iran identified by the ID",
+  "use": "This is a photo of a monument in Iran identified by the ID",
+  "file": "persepolis.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pers\u00e9polis,_Ir\u00e1n,_2016-09-24,_DD_53.jpg",
+  "author": "Diego Delso",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "halicarnassus",
+  "title": "The ruins of the Mausoleum at Halicarnassus in Caria (now Bodrum in Turkey), constructed for King Mausolus during the mid-4th century BC.",
+  "use": "The ruins of the Mausoleum at Halicarnassus in Caria (now Bodrum in Turkey), constructed for King Mausolus during the mid-4th century BC.",
+  "file": "halicarnassus.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_ruins_of_the_Mausoleum_at_Halicarnassus.jpg",
+  "author": "FollowingHadrian",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "mycale",
+  "title": "Samos - Mycale Greece",
+  "use": "Samos - Mycale Greece",
+  "file": "mycale.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mykali.jpg",
+  "author": "Niksal84",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "thebes",
+  "title": "The Cadmea, or Cadmeia (Greek: \u039a\u03b1\u03b4\u03bc\u03b5\u03af\u03b1), was the citadel of ancient Thebes, Greece, which was named after Cadmus, the legendary founder of Thebes. The area is t",
+  "use": "The Cadmea, or Cadmeia (Greek: \u039a\u03b1\u03b4\u03bc\u03b5\u03af\u03b1), was the citadel of ancient Thebes, Greece, which was named after Cadmus, the legendary founder of Thebes. The area is t",
+  "file": "thebes.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cadmea,_Thebes_1.jpg",
+  "author": "Mirjanamimi",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "corinth",
+  "title": "The Temple of Apollo and the Acrocorinth on January 10, 2020.",
+  "use": "The Temple of Apollo and the Acrocorinth on January 10, 2020.",
+  "file": "corinth.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Apollo_and_the_Acrocorinth_on_January_10,_2020.jpg",
+  "author": "George E. Koronaios",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "arcadia",
+  "title": "Typical housing with some agriculture in the plateau of Mantineia, a section of the very large  Plateau (a karst basin/depression, in 670 m). Relatively frequen",
+  "use": "Typical housing with some agriculture in the plateau of Mantineia, a section of the very large  Plateau (a karst basin/depression, in 670 m). Relatively frequen",
+  "file": "arcadia.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mantinea_Arcadia_Peloponnese_Greece.jpg",
+  "author": "ulrichstill",
+  "licence": "CC BY-SA 3.0 de"
+ },
+ {
+  "stem": "athens",
+  "title": "View from Philopappos Hill in Athens (Attica, Greece) \u2014 Acropolis of Athens",
+  "use": "View from Philopappos Hill in Athens (Attica, Greece) \u2014 Acropolis of Athens",
+  "file": "athens.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg",
+  "author": "A.Savin",
+  "licence": "CC BY-SA 3.0"
+ },
+ {
+  "stem": "trachis",
+  "title": "The site of ancient Heraclea in Trachis, as seen from the road leading from Gorgopotamos towards modern Iraklia. At centre is the akropolis, as identified by B\u00e9",
+  "use": "The site of ancient Heraclea in Trachis, as seen from the road leading from Gorgopotamos towards modern Iraklia. At centre is the akropolis, as identified by B\u00e9",
+  "file": "trachis.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Heraclea_in_Trachis.jpg",
+  "author": "Robin R\u00f6nnlund",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "corinthian_helmet",
+  "title": "This piece of armor is an element of the hoplite's panoply, which also included a breastplate, greaves, shield, spear, and sword. The nose-guard and cheekpieces",
+  "use": "This piece of armor is an element of the hoplite's panoply, which also included a breastplate, greaves, shield, spear, and sword. The nose-guard and cheekpieces",
+  "file": "corinthian_helmet.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Greek_-_Corinthian_Helmet_-_Walters_542304.jpg",
+  "author": "Anonymous (Greece)Unknown author",
+  "licence": "Public domain"
+ },
+ {
+  "stem": "aspis",
+  "title": "Aspis koil\u00e8 (\u00e9galement appel\u00e9 hoplon) grec de la cit\u00e9 de Sparte. Reconnaissable au \u03bb (lambda) majuscule de Lac\u00e9d\u00e9mone, autre nom de la ville de Sparte. Photogra",
+  "use": "Aspis koil\u00e8 (\u00e9galement appel\u00e9 hoplon) grec de la cit\u00e9 de Sparte. Reconnaissable au \u03bb (lambda) majuscule de Lac\u00e9d\u00e9mone, autre nom de la ville de Sparte. Photogra",
+  "file": "aspis.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aspis_koil\u00e8_Sparte_Arverniales_2011.JPG",
+  "author": "Elliott Sadourny",
+  "licence": "CC BY-SA 3.0"
+ },
+ {
+  "stem": "eurotas",
+  "title": "The River Eurotas (Evrotas) in Sparta and in the background Mount Taygetus. Laconia, Greece.",
+  "use": "The River Eurotas (Evrotas) in Sparta and in the background Mount Taygetus. Laconia, Greece.",
+  "file": "eurotas.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_River_Eurotas_in_Sparta_on_15_May_2019.jpg",
+  "author": "George E. Koronaios",
+  "licence": "CC0"
+ },
+ {
+  "stem": "boeotia",
+  "title": "A fountain (and nothing else...) in the ruins of Ptoan Apollo temple, just above the village of Akraifno, Boeotia, Greece.",
+  "use": "A fountain (and nothing else...) in the ruins of Ptoan Apollo temple, just above the village of Akraifno, Boeotia, Greece.",
+  "file": "boeotia.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Apollo_Ptoon,_a_fountain,_and_nothing_else,_Boeotia,_central_Greece.jpg",
+  "author": "Jebulon",
+  "licence": "CC0"
+ },
+ {
+  "stem": "sparta_museum",
+  "title": "Statue of a hoplite, known as \u201cLeonidas\u201d, 480-470 B.C. Sparta, Acropolis, Sanctuary of Athena Chalkioikos. Accession number: 3365. Archaeological Museum of Spar",
+  "use": "Statue of a hoplite, known as \u201cLeonidas\u201d, 480-470 B.C. Sparta, Acropolis, Sanctuary of Athena Chalkioikos. Accession number: 3365. Archaeological Museum of Spar",
+  "file": "sparta_museum.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Statue_of_a_hoplite,_known_as_\u201cLeonidas.\u201d_5th_cent._B.C.jpg",
+  "author": "George E. Koronaios",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "vase_warriors",
+  "title": "Warriors. Side B from an Attic black-figure amphora, ca. 570\u2013565 BC.",
+  "use": "Warriors. Side B from an Attic black-figure amphora, ca. 570\u2013565 BC.",
+  "file": "vase_warriors.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Amphora_warriors_Louvre_E866.jpg",
+  "author": "Prometheus Painter",
+  "licence": "Public domain"
+ },
+ {
+  "stem": "plataea_wall",
+  "title": "Remains of the fortification wall of Plataea.",
+  "use": "Remains of the fortification wall of Plataea.",
+  "file": "plataea_wall.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:The_battlefield_of_Plataea_and_the_remains_of_the_fortification_wall_of_the_city_on_April_10,_2019.jpg",
+  "author": "George E. Koronaios",
+  "licence": "CC0"
+ },
+ {
+  "stem": "thracian_warriors",
+  "title": "Limestone wall relief depicts two warriors carrying shields and spears. Their distinctive costume identifies them as members of an entourage from the Land of Sk",
+  "use": "Limestone wall relief depicts two warriors carrying shields and spears. Their distinctive costume identifies them as members of an entourage from the Land of Sk",
+  "file": "thracian_warriors.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Relief_of_Thracian_warriors,_reign_of_Darius_I,_6th-5th_century_BCE._from_Persepolis,_Iran,_Pergamon_Museum.jpg",
+  "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "stem": "persian_guards",
+  "title": "Low-relief of Persian guards, on the stair of Darius' palace in Persepolis, Iran",
+  "use": "Low-relief of Persian guards, on the stair of Darius' palace in Persepolis, Iran",
+  "file": "persian_guards.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Persepolis-Darius_palace-stairs_relief.jpg",
+  "author": "Philippe Chavin (Simorg)",
+  "licence": "CC BY-SA 3.0"
+ },
+ {
+  "stem": "alabastron",
+  "title": "Greek, Corinthian; Alabastron; Vases; Two friezes of hoplites to right.",
+  "use": "Greek, Corinthian; Alabastron; Vases; Two friezes of hoplites to right.",
+  "file": "alabastron.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Terracotta_alabastron_(perfume_vase)_MET_DP119906.jpg",
+  "author": "Creator:Late Warrior Frieze Group",
+  "licence": "CC0"
+ },
+ {
+  "stem": "pass_plan",
+  "title": "Zoomable full resolution image available at davidrumsey.com.This image 2684.006 is a part of image group 2684.000.Uncolored plan of the Thermopylae Pass in Anci",
+  "use": "Zoomable full resolution image available at davidrumsey.com.This image 2684.006 is a part of image group 2684.000.Uncolored plan of the Thermopylae Pass in Anci",
+  "file": "pass_plan.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Plan_of_the_Pass_of_Thermopylae_-_Adapted_to_the_time_of_the_invasion_of_Greece_by_Xerxes,_for_the_travels_of_Anacharsis._By_(IA_dr_plan-of-the-pass-of-thermopylae-adapted-to-the-time-of-the-invasion-of-gr-2684006).jpg",
+  "author": "Barbie du Bocage, Jean Denis\nCook, T.\nWhite, L.",
+  "licence": "Public domain"
+ },
+ {
+  "stem": "herodotus_ms",
+  "title": "Herodotus, Histories. With marginalia by humanist Lorenzo Valla. Vatican library, Vat. gr. 122, fol. 41r und 122r.",
+  "use": "Herodotus, Histories. With marginalia by humanist Lorenzo Valla. Vatican library, Vat. gr. 122, fol. 41r und 122r.",
+  "file": "herodotus_ms.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Herodotus,_Histories,_with_marginalia_by_Lorenzo_Valla,_Vat._gr._122,_fol._41r_und_122r.jpg",
+  "author": "Herodotus",
+  "licence": "Public domain"
+ }
+]
