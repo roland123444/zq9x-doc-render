@@ -605,7 +605,7 @@ CHAPTER_CARDS = [(0.0, 3.0, "THE HOOK", "ONE DROP OF BLOOD"),
                  (351.10, 354.10, "THE EXPOSÉ", "THE WALL STREET JOURNAL · OCTOBER 2015"),
                  (555.07, 558.07, "THE TRIALS", "SAN JOSE · 2021–2022")]
 THESIS_T0, THESIS_T1 = 0.0, 0.0
-YEAR_CARDS = [('1984', 37.65, 3.2), ('2002', 84.62, 3.2), ('2004', 102.18, 3.2), ('2005', 141.1, 3.2), ('2007', 146.16, 3.2), ('2011', 149.56, 3.2), ('2014', 161.24, 3.2), ('2010', 199.57, 3.2), ('2013', 209.16, 3.2), ('2010', 221.17, 3.2), ('2014', 261.35, 3.2), ('2014', 275.2, 3.2), ('2014', 324.33, 3.2), ('2015', 339.08, 3.2), ('2015', 352.79, 3.2), ('2016', 425.62, 3.2), ('2016', 446.78, 3.2), ('2014', 452.82, 1.34), ('2015', 454.31, 3.2), ('2013', 473.87, 1.11), ('2016', 475.13, 3.2), ('2016', 486.77, 3.2), ('2017', 499.77, 3.2), ('2016', 503.68, 3.2), ('2018', 520.1, 3.2), ('2018', 540.09, 3.2), ('2021', 556.9, 3.2), ('2022', 574.89, 3.2), ('2022', 595.97, 3.2), ('2022', 611.49, 3.2), ('2022', 623.64, 3.2), ('2018', 629.56, 3.2), ('2023', 650.61, 3.2), ('2025', 659.94, 3.2)]
+YEAR_CARDS = [('1984', 37.65, 1.16, 'TR'), ('2002', 84.62, 1.32, 'TC'), ('2004', 102.18, 2.43, 'TC'), ('2005', 141.1, 3.2, 'TC'), ('2007', 146.16, 3.2, 'TC'), ('2011', 149.56, 3.2, 'TC'), ('2014', 161.24, 0.77, 'TC'), ('2010', 199.57, 1.77, 'TC'), ('2013', 209.16, 3.2, 'TC'), ('2010', 221.17, 3.2, 'TC'), ('2014', 261.35, 3.2, 'TC'), ('2014', 275.2, 3.2, 'TR'), ('2014', 324.33, 3.2, 'TC'), ('2015', 339.08, 3.2, 'BC'), ('2015', 352.79, 2.02, 'TR'), ('2016', 425.62, 3.2, 'TR'), ('2016', 446.78, 3.2, 'TC'), ('2014', 452.82, 1.34, 'TC'), ('2015', 454.31, 3.2, 'TC'), ('2013', 473.87, 1.11, 'TC'), ('2016', 475.13, 3.2, 'TC'), ('2016', 486.77, 3.2, 'TR'), ('2017', 499.77, 3.2, 'TC'), ('2016', 503.68, 2.13, 'TC'), ('2018', 520.1, 2.38, 'TC'), ('2018', 540.09, 1.95, 'TC'), ('2021', 556.9, 3.2, 'TC'), ('2022', 574.89, 2.51, 'TC'), ('2022', 595.97, 3.2, 'TC'), ('2022', 611.49, 3.2, 'TR'), ('2022', 623.64, 3.2, 'TR'), ('2018', 629.56, 3.2, 'TR'), ('2023', 650.61, 3.2, 'TC'), ('2025', 659.94, 3.2, 'TC')]
 TITLE_T = 730.01
 
 def screen_overlays(img, t):
@@ -615,16 +615,16 @@ def screen_overlays(img, t):
     # on a black bar, red rule underneath, alpha ramp in/out .4 s.
     # Title at 730.01.
     out = img
-    for (c0, c1, title, sub) in CHAPTER_CARDS:
+    for (c0, c1, title, sub, cy) in CHAPTER_CARDS:
         if c0 <= t < c1:
             a = ss((t-c0)/.6) * (1-ss((t-(c1-.6))/.6))
             pil = Image.fromarray(cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(pil, "RGBA")
             d.rectangle([0, 0, W, H], fill=(0, 0, 0, int(115*a)))
             al = int(255*a)
-            text_center(d, 420, title, font(SERIF, 92), (242, 238, 228, al))
-            text_center(d, 560, sub, font(MONO, 30), (208, 49, 45, al))
+            text_center(d, cy, title, font(SERIF, 92), (242, 238, 228, al))
+            text_center(d, cy+140, sub, font(MONO, 30), (208, 49, 45, al))
             out = cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR).astype(np.float32)
-    for (ys, yt0, ydur) in YEAR_CARDS:
+    for (ys, yt0, ydur, ypos) in YEAR_CARDS:
         if yt0 <= t < yt0 + ydur:
             a = ss((t-yt0)/.4) * (1-ss((t-(yt0+ydur-0.4))/.4))
             # Year always at the TOP (y=120, 170 pt): the 230 pt centred
@@ -634,14 +634,19 @@ def screen_overlays(img, t):
             # the top band is always clear of them and of the chapter
             # card (title at y=420).
             ysize = 170
-            yy = 120
+            # (v2) per-card position (gate h): 'TC' top-centre (default),
+            # 'TR' top-right, 'BC' bottom-centre (yy=850). Top-centre
+            # collides with the camera's top-of-frame content (proof A +
+            # mid); TR is clear for all 34 year cards by geometry.
+            yy = 850 if ypos == 'BC' else 120
             pil = Image.fromarray(cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(pil, "RGBA")
             al = int(255*a)
             f = font(SERIF, ysize)
             w = f.getbbox(ys)[2]
-            d.rectangle([((W-w)/2-40, yy-20), ((W+w)/2+40, yy+ysize+40)], fill=(10, 10, 10, int(160*a)))
-            d.text(((W-w)/2, yy), ys, font=f, fill=(242, 238, 228, al))
-            d.line([((W-w)/2, yy+ysize+20), ((W+w)/2, yy+ysize+20)], fill=RED+(al,), width=6)
+            _x0 = W - w - 60 if ypos == 'TR' else (W - w) / 2
+            d.rectangle([(_x0-40, yy-20), (_x0+w+40, yy+ysize+40)], fill=(10, 10, 10, int(160*a)))
+            d.text((_x0, yy), ys, font=f, fill=(242, 238, 228, al))
+            d.line([(_x0, yy+ysize+20), (_x0+w, yy+ysize+20)], fill=RED+(al,), width=6)
             out = cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR).astype(np.float32)
             break
     if t >= TITLE_T:
