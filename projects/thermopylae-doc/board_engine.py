@@ -584,7 +584,7 @@ CHAPTER_CARDS = [(0.0, 3.0, "THE PASS", "THE HOT GATES · 480 BC"),
                  (284.45, 287.45, "THE LAST STAND", "THE FINAL DAY"),
                  (394.06, 397.06, "THE AFTERMATH", "THE AFTERMATH · 479 BC")]
 THESIS_T0, THESIS_T1 = 0.0, 0.0
-YEAR_CARDS = [('490 BC', 28.08, 3.2, 'TR'), ('480 BC', 410.25, 3.2, 'TR'), ('479 BC', 430.58, 3.2, 'TC'), ('1955', 558.9, 3.2, 'BC'), ('1997', 576.94, 3.2, 'TR'), ('2006', 589.4, 3.2, 'TC')]
+YEAR_CARDS = [('490 BC', 28.08, 3.2, 'TR'), ('480 BC', 410.25, 3.2, 'TR'), ('479 BC', 430.58, 3.2, 'TC'), ('1955', 558.9, 3.2, 'BC'), ('1997', 576.94, 3.2, 'TR'), ('2006', 589.4, 3.2, 'TR')]
 TITLE_T = 631.92
 
 def screen_overlays(img, t):
@@ -615,6 +615,10 @@ def screen_overlays(img, t):
             # (proof finding); 1955 TC dims 'THE SEA DREW BACK' and TR
             # clips the 'THE STATUE · 1955' tag @561.6; 1997 TC dims
             # 'RAISED IN'; 479 BC BC clips the 'PLATAEA · 479 BC' tag.
+            # 2006 TC grazes the 'RAISED IN' paper at t0+0.2 (half-opacity
+            # panel over its top lines as it slides out) -> TR. 479 BC
+            # stays TC: pixel-confirmed clean at 430.58-430.90 (paper text
+            # stays above the panel through the fade-in).
             # BC clears the caption band (745-825) by 10px (panel top 830).
             ysize = 170
             yy = 850 if ypos == 'BC' else 120
