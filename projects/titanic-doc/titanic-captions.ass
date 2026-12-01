@@ -9,6 +9,8 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Cap,Noto Sans,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,100,100,260,1
 Style: CapLow,Noto Sans,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,100,100,100,1
 Style: CapMid,Noto Sans,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,100,100,170,1
+Style: Cap40,Noto Sans,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,100,100,40,1
+Style: Cap295,Noto Sans,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,100,100,295,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -44,7 +46,7 @@ Dialogue: 0,0:00:21.18,0:00:21.97,Cap,,0,0,0,,thing ever made
 Dialogue: 0,0:00:22.37,0:00:22.74,CapLow,,0,0,0,,and how the
 Dialogue: 0,0:00:22.74,0:00:23.79,Cap,,0,0,0,,choices made long
 Dialogue: 0,0:00:23.79,0:00:24.39,Cap,,0,0,0,,before she ever
-Dialogue: 0,0:00:24.39,0:00:25.39,Cap,,0,0,0,,left port the
+Dialogue: 0,0:00:24.39,0:00:25.39,CapLow,,0,0,0,,left port the
 Dialogue: 0,0:00:25.39,0:00:26.61,CapLow,,0,0,0,,speed the warnings
 Dialogue: 0,0:00:26.61,0:00:27.47,CapLow,,0,0,0,,set aside the
 Dialogue: 0,0:00:27.47,0:00:28.83,Cap,,0,0,0,,lifeboats left behind
@@ -96,7 +98,7 @@ Dialogue: 0,0:01:03.57,0:01:04.28,CapLow,,0,0,0,,though only three
 Dialogue: 0,0:01:04.28,0:01:04.83,CapLow,,0,0,0,,of them carried
 Dialogue: 0,0:01:04.83,0:01:06.06,CapLow,,0,0,0,,smoke and sixteen
 Dialogue: 0,0:01:06.06,0:01:07.13,CapLow,,0,0,0,,watertight compartments
-Dialogue: 0,0:01:07.13,0:01:08.16,Cap,,0,0,0,,divided by fifteen
+Dialogue: 0,0:01:07.13,0:01:08.16,CapLow,,0,0,0,,divided by fifteen
 Dialogue: 0,0:01:08.16,0:01:09.52,Cap,,0,0,0,,steel bulkheads The
 Dialogue: 0,0:01:09.52,0:01:10.15,Cap,,0,0,0,,builders said she
 Dialogue: 0,0:01:10.15,0:01:10.90,Cap,,0,0,0,,could stay afloat
@@ -177,12 +179,12 @@ Dialogue: 0,0:02:16.99,0:02:17.55,Cap,,0,0,0,,she sailed from
 Dialogue: 0,0:02:17.55,0:02:18.54,Cap,,0,0,0,,Southampton with more
 Dialogue: 0,0:02:18.54,0:02:19.11,Cap,,0,0,0,,than twenty two
 Dialogue: 0,0:02:19.11,0:02:20.12,Cap,,0,0,0,,hundred people aboard
-Dialogue: 0,0:02:20.43,0:02:21.46,Cap,,0,0,0,,passengers and crew
+Dialogue: 0,0:02:20.43,0:02:21.46,CapLow,,0,0,0,,passengers and crew
 Dialogue: 0,0:02:21.79,0:02:22.39,Cap,,0,0,0,,the richest men
 Dialogue: 0,0:02:22.39,0:02:22.85,Cap,,0,0,0,,in the world
 Dialogue: 0,0:02:22.85,0:02:23.65,Cap,,0,0,0,,in first class
 Dialogue: 0,0:02:23.65,0:02:24.28,Cap,,0,0,0,,and hundreds of
-Dialogue: 0,0:02:24.28,0:02:25.23,Cap,,0,0,0,,emigrants in third
+Dialogue: 0,0:02:24.28,0:02:25.23,Cap40,,0,0,0,,emigrants in third
 Dialogue: 0,0:02:25.56,0:02:25.92,CapLow,,0,0,0,,all of them
 Dialogue: 0,0:02:25.92,0:02:26.49,Cap,,0,0,0,,heading for New
 Dialogue: 0,0:02:26.49,0:02:27.47,Cap,,0,0,0,,York and as
@@ -252,10 +254,10 @@ Dialogue: 0,0:03:18.86,0:03:19.54,CapLow,,0,0,0,,and field ice
 Dialogue: 0,0:03:19.54,0:03:20.19,Cap,,0,0,0,,directly in the
 Dialogue: 0,0:03:20.19,0:03:21.26,Cap,,0,0,0,,Titanic's path
 Dialogue: 0,0:03:21.70,0:03:22.27,Cap,,0,0,0,,and the captain
-Dialogue: 0,0:03:22.27,0:03:23.08,Cap,,0,0,0,,had them posted
+Dialogue: 0,0:03:22.27,0:03:23.08,CapLow,,0,0,0,,had them posted
 Dialogue: 0,0:03:23.08,0:03:23.58,CapLow,,0,0,0,,in the chart
 Dialogue: 0,0:03:23.58,0:03:24.40,CapLow,,0,0,0,,room and altered
-Dialogue: 0,0:03:24.40,0:03:24.95,Cap,,0,0,0,,course a little
+Dialogue: 0,0:03:24.40,0:03:24.95,CapLow,,0,0,0,,course a little
 Dialogue: 0,0:03:24.95,0:03:25.55,Cap,,0,0,0,,to the south
 Dialogue: 0,0:03:25.75,0:03:26.40,Cap,,0,0,0,,and still held
 Dialogue: 0,0:03:26.40,0:03:27.51,Cap,,0,0,0,,her speed One
@@ -310,7 +312,7 @@ Dialogue: 0,0:04:06.97,0:04:07.44,Cap,,0,0,0,,were watching a
 Dialogue: 0,0:04:07.44,0:04:08.37,Cap,,0,0,0,,flat calm sea
 Dialogue: 0,0:04:08.37,0:04:09.06,Cap,,0,0,0,,under a moonless
 Dialogue: 0,0:04:09.06,0:04:09.84,Cap,,0,0,0,,sky with no
-Dialogue: 0,0:04:09.84,0:04:10.56,Cap,,0,0,0,,binoculars
+Dialogue: 0,0:04:09.84,0:04:10.56,CapMid,,0,0,0,,binoculars
 Dialogue: 0,0:04:10.98,0:04:11.98,Cap,,0,0,0,,because the binoculars
 Dialogue: 0,0:04:11.98,0:04:12.47,Cap,,0,0,0,,were locked in
 Dialogue: 0,0:04:12.47,0:04:13.29,Cap,,0,0,0,,a locker and
@@ -321,14 +323,14 @@ Dialogue: 0,0:04:15.07,0:04:15.47,Cap,,0,0,0,,had left the
 Dialogue: 0,0:04:15.47,0:04:16.38,Cap,,0,0,0,,ship at Southampton
 Dialogue: 0,0:04:16.76,0:04:17.45,CapLow,,0,0,0,,A calm sea
 Dialogue: 0,0:04:17.45,0:04:17.98,CapLow,,0,0,0,,is the worst
-Dialogue: 0,0:04:17.98,0:04:18.66,Cap,,0,0,0,,sea for seeing
+Dialogue: 0,0:04:17.98,0:04:18.66,CapLow,,0,0,0,,sea for seeing
 Dialogue: 0,0:04:18.66,0:04:19.64,CapLow,,0,0,0,,ice because there
 Dialogue: 0,0:04:19.64,0:04:20.27,Cap,,0,0,0,,is no white
 Dialogue: 0,0:04:20.27,0:04:21.06,CapLow,,0,0,0,,water breaking at
 Dialogue: 0,0:04:21.06,0:04:21.47,Cap,,0,0,0,,the base of
-Dialogue: 0,0:04:21.47,0:04:22.38,Cap,,0,0,0,,a berg and
+Dialogue: 0,0:04:21.47,0:04:22.38,CapLow,,0,0,0,,a berg and
 Dialogue: 0,0:04:22.38,0:04:23.13,Cap,,0,0,0,,a berg shows
-Dialogue: 0,0:04:23.13,0:04:23.65,CapLow,,0,0,0,,only as a
+Dialogue: 0,0:04:23.13,0:04:23.65,Cap40,,0,0,0,,only as a
 Dialogue: 0,0:04:23.65,0:04:24.53,Cap,,0,0,0,,dark shape against
 Dialogue: 0,0:04:24.53,0:04:25.01,Cap,,0,0,0,,the dark
 Dialogue: 0,0:04:25.45,0:04:25.89,Cap,,0,0,0,,and at twenty
@@ -346,7 +348,7 @@ Dialogue: 0,0:04:34.70,0:04:35.46,Cap,,0,0,0,,watch ordered the
 Dialogue: 0,0:04:35.46,0:04:36.28,Cap,,0,0,0,,helm hard over
 Dialogue: 0,0:04:36.28,0:04:36.83,Cap,,0,0,0,,and the engines
 Dialogue: 0,0:04:36.83,0:04:37.51,Cap,,0,0,0,,stopped and then
-Dialogue: 0,0:04:37.51,0:04:38.67,Cap,,0,0,0,,reversed and for
+Dialogue: 0,0:04:37.51,0:04:38.67,CapLow,,0,0,0,,reversed and for
 Dialogue: 0,0:04:38.67,0:04:39.67,CapLow,,0,0,0,,thirty seven seconds
 Dialogue: 0,0:04:39.67,0:04:40.19,CapLow,,0,0,0,,the great ship
 Dialogue: 0,0:04:40.19,0:04:40.95,CapLow,,0,0,0,,began to turn
@@ -354,20 +356,20 @@ Dialogue: 0,0:04:41.31,0:04:41.70,CapLow,,0,0,0,,but she was
 Dialogue: 0,0:04:41.70,0:04:42.33,CapLow,,0,0,0,,too big and
 Dialogue: 0,0:04:42.33,0:04:43.42,CapLow,,0,0,0,,too fast and
 Dialogue: 0,0:04:43.42,0:04:44.06,CapLow,,0,0,0,,the berg slid
-Dialogue: 0,0:04:44.06,0:04:44.76,CapLow,,0,0,0,,down her starboard
+Dialogue: 0,0:04:44.06,0:04:44.76,CapMid,,0,0,0,,down her starboard
 Dialogue: 0,0:04:44.76,0:04:45.79,CapMid,,0,0,0,,side and whether
 Dialogue: 0,0:04:45.79,0:04:46.78,CapMid,,0,0,0,,reversing the engines
 Dialogue: 0,0:04:46.78,0:04:47.56,Cap,,0,0,0,,slowed the turn
 Dialogue: 0,0:04:47.56,0:04:47.98,Cap,,0,0,0,,and made the
 Dialogue: 0,0:04:47.98,0:04:48.67,Cap,,0,0,0,,blow worse is
-Dialogue: 0,0:04:48.67,0:04:49.30,Cap,,0,0,0,,a question the
-Dialogue: 0,0:04:49.30,0:04:50.29,CapLow,,0,0,0,,inquiries argued over
-Dialogue: 0,0:04:50.29,0:04:51.31,CapLow,,0,0,0,,for weeks It
-Dialogue: 0,0:04:51.31,0:04:51.90,CapLow,,0,0,0,,did not tear
+Dialogue: 0,0:04:48.67,0:04:49.30,CapMid,,0,0,0,,a question the
+Dialogue: 0,0:04:49.30,0:04:50.29,Cap40,,0,0,0,,inquiries argued over
+Dialogue: 0,0:04:50.29,0:04:51.31,Cap40,,0,0,0,,for weeks It
+Dialogue: 0,0:04:51.31,0:04:51.90,Cap40,,0,0,0,,did not tear
 Dialogue: 0,0:04:51.90,0:04:52.61,CapLow,,0,0,0,,a great gash
 Dialogue: 0,0:04:52.61,0:04:53.32,CapLow,,0,0,0,,in her as
 Dialogue: 0,0:04:53.32,0:04:54.07,CapLow,,0,0,0,,the stories later
-Dialogue: 0,0:04:54.07,0:04:55.12,Cap,,0,0,0,,said but scraped
+Dialogue: 0,0:04:54.07,0:04:55.12,Cap40,,0,0,0,,said but scraped
 Dialogue: 0,0:04:55.12,0:04:55.52,Cap,,0,0,0,,a line of
 Dialogue: 0,0:04:55.52,0:04:56.69,Cap,,0,0,0,,small punctures along
 Dialogue: 0,0:04:56.69,0:04:57.49,Cap,,0,0,0,,three hundred feet
@@ -397,10 +399,10 @@ Dialogue: 0,0:05:15.68,0:05:16.76,Cap,,0,0,0,,hour perhaps an
 Dialogue: 0,0:05:16.76,0:05:17.14,Cap,,0,0,0,,hour and a
 Dialogue: 0,0:05:17.14,0:05:17.95,Cap,,0,0,0,,half and that
 Dialogue: 0,0:05:17.95,0:05:18.75,CapLow,,0,0,0,,nothing on earth
-Dialogue: 0,0:05:18.75,0:05:19.38,Cap,,0,0,0,,could save her
-Dialogue: 0,0:05:19.75,0:05:20.44,Cap,,0,0,0,,The captain gave
+Dialogue: 0,0:05:18.75,0:05:19.38,CapLow,,0,0,0,,could save her
+Dialogue: 0,0:05:19.75,0:05:20.44,CapLow,,0,0,0,,The captain gave
 Dialogue: 0,0:05:20.44,0:05:20.96,CapLow,,0,0,0,,the order to
-Dialogue: 0,0:05:20.96,0:05:22.06,Cap,,0,0,0,,uncover the lifeboats
+Dialogue: 0,0:05:20.96,0:05:22.06,CapLow,,0,0,0,,uncover the lifeboats
 Dialogue: 0,0:05:22.06,0:05:22.52,Cap,,0,0,0,,and send out
 Dialogue: 0,0:05:22.52,0:05:23.39,Cap,,0,0,0,,the distress call
 Dialogue: 0,0:05:23.61,0:05:24.30,Cap,,0,0,0,,and the wireless
@@ -424,13 +426,13 @@ Dialogue: 0,0:05:37.61,0:05:38.25,Cap,,0,0,0,,boats and four
 Dialogue: 0,0:05:38.25,0:05:40.01,Cap,,0,0,0,,collapsibles room for
 Dialogue: 0,0:05:40.01,0:05:40.54,Cap,,0,0,0,,one thousand one
 Dialogue: 0,0:05:40.54,0:05:41.20,Cap,,0,0,0,,hundred and seventy
-Dialogue: 0,0:05:41.20,0:05:41.96,Cap,,0,0,0,,eight because the
+Dialogue: 0,0:05:41.20,0:05:41.96,CapLow,,0,0,0,,eight because the
 Dialogue: 0,0:05:41.96,0:05:42.43,Cap,,0,0,0,,law had been
 Dialogue: 0,0:05:42.43,0:05:43.08,Cap,,0,0,0,,written when ships
 Dialogue: 0,0:05:43.08,0:05:44.05,Cap,,0,0,0,,were smaller and
 Dialogue: 0,0:05:44.05,0:05:44.56,Cap,,0,0,0,,the rules had
 Dialogue: 0,0:05:44.56,0:05:45.25,Cap,,0,0,0,,not been changed
-Dialogue: 0,0:05:45.25,0:05:45.95,Cap,,0,0,0,,since eighteen ninety
+Dialogue: 0,0:05:45.25,0:05:45.95,Cap40,,0,0,0,,since eighteen ninety
 Dialogue: 0,0:05:45.95,0:05:46.79,Cap,,0,0,0,,four and the
 Dialogue: 0,0:05:46.79,0:05:47.39,Cap,,0,0,0,,Board of Trade
 Dialogue: 0,0:05:47.39,0:05:48.32,Cap,,0,0,0,,required boats for
@@ -490,8 +492,8 @@ Dialogue: 0,0:06:31.04,0:06:31.51,CapLow,,0,0,0,,the ship went
 Dialogue: 0,0:06:31.51,0:06:32.00,Cap,,0,0,0,,down by the
 Dialogue: 0,0:06:32.00,0:06:32.29,Cap,,0,0,0,,head
 Dialogue: 0,0:06:32.74,0:06:33.17,Cap,,0,0,0,,and at twenty
-Dialogue: 0,0:06:33.17,0:06:34.02,Cap,,0,0,0,,minutes past two
-Dialogue: 0,0:06:34.02,0:06:34.49,Cap,,0,0,0,,in the morning
+Dialogue: 0,0:06:33.17,0:06:34.02,CapLow,,0,0,0,,minutes past two
+Dialogue: 0,0:06:34.02,0:06:34.49,CapLow,,0,0,0,,in the morning
 Dialogue: 0,0:06:34.49,0:06:35.01,Cap,,0,0,0,,she broke in
 Dialogue: 0,0:06:35.01,0:06:35.70,Cap,,0,0,0,,two and the
 Dialogue: 0,0:06:35.70,0:06:36.43,Cap,,0,0,0,,stern rose up
@@ -504,11 +506,11 @@ Dialogue: 0,0:06:39.97,0:06:40.98,Cap,,0,0,0,,eight degrees below
 Dialogue: 0,0:06:40.98,0:06:41.99,CapLow,,0,0,0,,freezing and a
 Dialogue: 0,0:06:41.99,0:06:42.49,CapLow,,0,0,0,,man in that
 Dialogue: 0,0:06:42.49,0:06:43.16,CapLow,,0,0,0,,water lived for
-Dialogue: 0,0:06:43.16,0:06:44.53,CapLow,,0,0,0,,minutes not hours
+Dialogue: 0,0:06:43.16,0:06:44.53,Cap295,,0,0,0,,minutes not hours
 Dialogue: 0,0:06:44.73,0:06:45.34,Cap,,0,0,0,,and the cries
 Dialogue: 0,0:06:45.34,0:06:45.86,Cap,,0,0,0,,of the people
 Dialogue: 0,0:06:45.86,0:06:46.26,Cap,,0,0,0,,in the water
-Dialogue: 0,0:06:46.26,0:06:46.84,CapLow,,0,0,0,,went on for
+Dialogue: 0,0:06:46.26,0:06:46.84,Cap40,,0,0,0,,went on for
 Dialogue: 0,0:06:46.84,0:06:47.58,Cap,,0,0,0,,a long time
 Dialogue: 0,0:06:47.81,0:06:48.16,Cap,,0,0,0,,and then they
 Dialogue: 0,0:06:48.16,0:06:49.42,CapLow,,0,0,0,,stopped one by
@@ -532,11 +534,11 @@ Dialogue: 0,0:07:03.03,0:07:03.53,Cap,,0,0,0,,and his crew
 Dialogue: 0,0:07:03.53,0:07:04.48,Cap,,0,0,0,,pulled seven hundred
 Dialogue: 0,0:07:04.48,0:07:05.28,Cap,,0,0,0,,and five people
 Dialogue: 0,0:07:05.28,0:07:05.48,Cap,,0,0,0,,out of the
-Dialogue: 0,0:07:05.48,0:07:06.70,Cap,,0,0,0,,lifeboats and gave
+Dialogue: 0,0:07:05.48,0:07:06.70,Cap40,,0,0,0,,lifeboats and gave
 Dialogue: 0,0:07:06.70,0:07:07.47,CapLow,,0,0,0,,them blankets and
 Dialogue: 0,0:07:07.47,0:07:08.58,CapLow,,0,0,0,,brandy and gave
-Dialogue: 0,0:07:08.58,0:07:09.04,Cap,,0,0,0,,up their own
-Dialogue: 0,0:07:09.04,0:07:09.67,Cap,,0,0,0,,cabins for the
+Dialogue: 0,0:07:08.58,0:07:09.04,CapLow,,0,0,0,,up their own
+Dialogue: 0,0:07:09.04,0:07:09.67,CapLow,,0,0,0,,cabins for the
 Dialogue: 0,0:07:09.67,0:07:11.07,Cap,,0,0,0,,night Ismay the
 Dialogue: 0,0:07:11.07,0:07:12.02,Cap,,0,0,0,,chairman was among
 Dialogue: 0,0:07:12.02,0:07:13.05,Cap,,0,0,0,,the living saved
@@ -605,10 +607,10 @@ Dialogue: 0,0:08:02.64,0:08:03.48,Cap,,0,0,0,,two years every
 Dialogue: 0,0:08:03.48,0:08:03.98,Cap,,0,0,0,,ship had to
 Dialogue: 0,0:08:03.98,0:08:04.86,Cap,,0,0,0,,carry a lifeboat
 Dialogue: 0,0:08:04.86,0:08:05.51,Cap,,0,0,0,,seat for every
-Dialogue: 0,0:08:05.51,0:08:06.72,CapLow,,0,0,0,,soul aboard and
-Dialogue: 0,0:08:06.72,0:08:07.47,CapLow,,0,0,0,,keep a wireless
+Dialogue: 0,0:08:05.51,0:08:06.72,Cap40,,0,0,0,,soul aboard and
+Dialogue: 0,0:08:06.72,0:08:07.47,CapMid,,0,0,0,,keep a wireless
 Dialogue: 0,0:08:07.47,0:08:08.16,CapLow,,0,0,0,,watch day and
-Dialogue: 0,0:08:08.16,0:08:08.45,Cap,,0,0,0,,night
+Dialogue: 0,0:08:08.16,0:08:08.45,CapLow,,0,0,0,,night
 Dialogue: 0,0:08:08.89,0:08:09.66,Cap,,0,0,0,,and an international
 Dialogue: 0,0:08:09.66,0:08:10.51,Cap,,0,0,0,,patrol was set
 Dialogue: 0,0:08:10.51,0:08:11.10,Cap,,0,0,0,,up to watch
@@ -654,7 +656,7 @@ Dialogue: 0,0:08:44.60,0:08:45.66,Cap,,0,0,0,,two pieces as
 Dialogue: 0,0:08:45.66,0:08:46.35,CapLow,,0,0,0,,the survivors had
 Dialogue: 0,0:08:46.35,0:08:46.96,Cap,,0,0,0,,said and the
 Dialogue: 0,0:08:46.96,0:08:47.93,CapLow,,0,0,0,,inquiries had denied
-Dialogue: 0,0:08:48.31,0:08:49.05,Cap,,0,0,0,,the bow upright
+Dialogue: 0,0:08:48.31,0:08:49.05,CapLow,,0,0,0,,the bow upright
 Dialogue: 0,0:08:49.05,0:08:49.54,Cap,,0,0,0,,in the mud
 Dialogue: 0,0:08:49.54,0:08:50.04,Cap,,0,0,0,,and the stern
 Dialogue: 0,0:08:50.04,0:08:50.34,Cap,,0,0,0,,a wreck a
@@ -685,7 +687,7 @@ Dialogue: 0,0:09:06.81,0:09:07.76,Cap,,0,0,0,,it a teacup
 Dialogue: 0,0:09:08.14,0:09:08.61,Cap,,0,0,0,,and each of
 Dialogue: 0,0:09:08.61,0:09:09.44,Cap,,0,0,0,,them was photographed
 Dialogue: 0,0:09:09.44,0:09:10.03,Cap,,0,0,0,,where it lay
-Dialogue: 0,0:09:10.21,0:09:10.71,Cap,,0,0,0,,and each of
+Dialogue: 0,0:09:10.21,0:09:10.71,CapLow,,0,0,0,,and each of
 Dialogue: 0,0:09:10.71,0:09:11.37,CapLow,,0,0,0,,them belonged to
 Dialogue: 0,0:09:11.37,0:09:11.89,Cap,,0,0,0,,someone who had
 Dialogue: 0,0:09:11.89,0:09:12.55,Cap,,0,0,0,,been alive on
@@ -703,17 +705,17 @@ Dialogue: 0,0:09:19.67,0:09:20.56,Cap,,0,0,0,,and seventeen dead
 Dialogue: 0,0:09:20.94,0:09:21.44,Cap,,0,0,0,,and the British
 Dialogue: 0,0:09:21.44,0:09:22.30,Cap,,0,0,0,,counted one thousand
 Dialogue: 0,0:09:22.30,0:09:22.86,Cap,,0,0,0,,four hundred and
-Dialogue: 0,0:09:22.86,0:09:23.82,Cap,,0,0,0,,ninety and the
+Dialogue: 0,0:09:22.86,0:09:23.82,CapLow,,0,0,0,,ninety and the
 Dialogue: 0,0:09:23.82,0:09:24.42,CapLow,,0,0,0,,difference is a
 Dialogue: 0,0:09:24.42,0:09:25.14,CapLow,,0,0,0,,matter of whose
 Dialogue: 0,0:09:25.14,0:09:25.78,CapLow,,0,0,0,,names were written
 Dialogue: 0,0:09:25.78,0:09:26.83,CapLow,,0,0,0,,down and most
-Dialogue: 0,0:09:26.83,0:09:27.21,Cap,,0,0,0,,of the dead
-Dialogue: 0,0:09:27.21,0:09:27.90,Cap,,0,0,0,,were never found
+Dialogue: 0,0:09:26.83,0:09:27.21,CapLow,,0,0,0,,of the dead
+Dialogue: 0,0:09:27.21,0:09:27.90,CapLow,,0,0,0,,were never found
 Dialogue: 0,0:09:27.90,0:09:28.30,Cap,,0,0,0,,at all
 Dialogue: 0,0:09:28.72,0:09:29.12,CapLow,,0,0,0,,for the sea
 Dialogue: 0,0:09:29.12,0:09:29.84,CapLow,,0,0,0,,gave back only
-Dialogue: 0,0:09:29.84,0:09:30.54,Cap,,0,0,0,,three hundred and
+Dialogue: 0,0:09:29.84,0:09:30.54,CapLow,,0,0,0,,three hundred and
 Dialogue: 0,0:09:30.54,0:09:31.62,Cap,,0,0,0,,thirty seven bodies
 Dialogue: 0,0:09:31.81,0:09:32.35,Cap,,0,0,0,,and the truth
 Dialogue: 0,0:09:32.35,0:09:32.84,Cap,,0,0,0,,is that more
@@ -741,7 +743,7 @@ Dialogue: 0,0:09:49.07,0:09:49.65,Cap,,0,0,0,,ship could be
 Dialogue: 0,0:09:49.65,0:09:51.20,Cap,,0,0,0,,unsinkable The iceberg
 Dialogue: 0,0:09:51.20,0:09:51.75,Cap,,0,0,0,,was only the
 Dialogue: 0,0:09:51.75,0:09:52.42,Cap,,0,0,0,,last link in
-Dialogue: 0,0:09:52.42,0:09:53.37,Cap,,0,0,0,,the chain and
+Dialogue: 0,0:09:52.42,0:09:53.37,CapLow,,0,0,0,,the chain and
 Dialogue: 0,0:09:53.37,0:09:54.09,Cap,,0,0,0,,every link was
 Dialogue: 0,0:09:54.09,0:09:54.94,Cap,,0,0,0,,a human choice
 Dialogue: 0,0:09:55.23,0:09:55.74,Cap,,0,0,0,,the first of
@@ -751,7 +753,7 @@ Dialogue: 0,0:09:56.89,0:09:57.86,CapLow,,0,0,0,,full speed through
 Dialogue: 0,0:09:57.86,0:09:58.50,Cap,,0,0,0,,water known to
 Dialogue: 0,0:09:58.50,0:09:59.74,Cap,,0,0,0,,hold ice and
 Dialogue: 0,0:09:59.74,0:10:00.18,Cap,,0,0,0,,that is why
-Dialogue: 0,0:10:00.18,0:10:00.77,Cap,,0,0,0,,the story is
+Dialogue: 0,0:10:00.18,0:10:00.77,CapLow,,0,0,0,,the story is
 Dialogue: 0,0:10:00.77,0:10:02.05,CapLow,,0,0,0,,still told because
 Dialogue: 0,0:10:02.05,0:10:02.48,Cap,,0,0,0,,it is not
 Dialogue: 0,0:10:02.48,0:10:03.26,Cap,,0,0,0,,a story about
@@ -785,10 +787,10 @@ Dialogue: 0,0:10:23.05,0:10:23.57,Cap,,0,0,0,,and the boats
 Dialogue: 0,0:10:23.57,0:10:23.90,Cap,,0,0,0,,that could have
 Dialogue: 0,0:10:23.90,0:10:24.59,Cap,,0,0,0,,carried them all
 Dialogue: 0,0:10:24.59,0:10:25.28,CapLow,,0,0,0,,were never built
-Dialogue: 0,0:10:25.50,0:10:26.13,Cap,,0,0,0,,because the law
-Dialogue: 0,0:10:26.13,0:10:26.96,Cap,,0,0,0,,did not require
+Dialogue: 0,0:10:25.50,0:10:26.13,CapLow,,0,0,0,,because the law
+Dialogue: 0,0:10:26.13,0:10:26.96,CapLow,,0,0,0,,did not require
 Dialogue: 0,0:10:26.96,0:10:27.64,CapLow,,0,0,0,,them And the
-Dialogue: 0,0:10:27.64,0:10:28.42,Cap,,0,0,0,,picture that stays
+Dialogue: 0,0:10:27.64,0:10:28.42,CapLow,,0,0,0,,picture that stays
 Dialogue: 0,0:10:28.42,0:10:28.79,Cap,,0,0,0,,is not the
 Dialogue: 0,0:10:28.79,0:10:29.23,Cap,,0,0,0,,wreck on the
 Dialogue: 0,0:10:29.23,0:10:30.36,Cap,,0,0,0,,ocean floor but
