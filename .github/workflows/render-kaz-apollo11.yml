@@ -15,9 +15,9 @@ name: Render Kaz proof (Apollo 11)
 #   clip 7 flag planting     [16252,16507)  255f
 # The proof SPLICEs any clip overlapping the proof range into the board
 # (same trim/splice as the join), so a proof over a clip window shows the
-# clip, not the board. Clip audio comes from footage/clips/clip-N.wav
-# (the clip MP4s are video-only), delayed to their film times and mixed
-# under the voice with the SFX bed.
+# clip, not the board. Clip audio is already inside voice.wav (the gaps
+# carry the footage's own voice, peak-normalised to 0.45); the proof
+# muxes voice + SFX bed only — no separate clip-audio track.
 # 1 KILLED stamp, on a PLACE photo only (apollo1_van 176.16, Apollo 1
 # fire). 13 bold year cards. Audit 0 failures / 0 warnings (2026-12-01).
 # Assets checked below. Nothing renders locally.
@@ -144,34 +144,17 @@ jobs:
           python3 /tmp/splice_proof.py ${{ inputs.start_frame }} ${{ inputs.end_frame }}
           ls -la proof_spliced.mp4
 
-      - name: Build clip-audio track (footage's own voice, delayed to film times)
-        run: |
-          cd projects/apollo11-doc
-          # Clip wavs are 48k mono; each is trimmed to its exact film
-          # duration (the wavs run ~0.02s long) and delayed to its film
-          # start (ms). Voice.wav is silent during these windows.
-          ffmpeg -y -v error \
-            -i footage/clips/clip-2.wav -i footage/clips/clip-1.wav \
-            -i footage/clips/clip-3.wav -i footage/clips/clip-4.wav \
-            -i footage/clips/clip-6.wav -i footage/clips/clip-5.wav \
-            -i footage/clips/clip-8.wav -i footage/clips/clip-7.wav \
-            -filter_complex "[0:a]atrim=0:6.333,adelay=287270|287270[a0];[1:a]atrim=0:9.4,adelay=319333|319333[a1];[2:a]atrim=0:8.267,adelay=390433|390433[a2];[3:a]atrim=0:9.467,adelay=426040|426040[a3];[4:a]atrim=0:8.5,adelay=468587|468587[a4];[5:a]atrim=0:8.5,adelay=492717|492717[a5];[6:a]atrim=0:7.5,adelay=506167|506167[a6];[7:a]atrim=0:8.5,adelay=541737|541737[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amix=inputs=8:duration=longest:dropout_transition=0,atrim=0:716.78[aout]" \
-            -map "[aout]" -ar 48000 -ac 1 clip-audio.wav
-          ls -la clip-audio.wav
-          ffprobe -v error -show_entries format=duration -of csv=p=0 clip-audio.wav
-          ffmpeg -i clip-audio.wav -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
-
-      - name: Mux voice + clip audio + SFX bed (loudnorm -15)
+      - name: Mux voice + SFX bed (loudnorm -15)
         run: |
           cd projects/apollo11-doc
           # Film time = voice time (no warning/disclaimer prepend). For a
           # proof starting at frame 0 the audio runs from 0; for a
-          # mid-film proof all three audio inputs are sought to
+          # mid-film proof both audio inputs are sought to
           # start_frame/30 so they stay in sync. Fractional seconds via
-          # awk floats (the Ghosn 73.33s truncation trap). All inputs are
-          # resampled to 48k before amix (voice/SFX are 24k, clip-audio
-          # is 48k); the clip audio is silent outside its windows, so
-          # amix with duration=first keeps the proof length exact.
+          # awk floats (the Ghosn 73.33s truncation trap). voice.wav
+          # already contains the clips' own voice mixed into the gaps
+          # (insert_clip_gaps.py, peak-normalised to 0.45) — do NOT add
+          # a separate clip-audio track (it would double the clip voice).
           START_S=$(awk "BEGIN{print ${{ inputs.start_frame }}/30}")
           DUR_S=$(awk "BEGIN{print (${{ inputs.end_frame }} - ${{ inputs.start_frame }})/30}")
           if [ "${{ inputs.start_frame }}" -gt 0 ]; then
@@ -179,8 +162,8 @@ jobs:
           else
             SEEK=""
           fi
-          ffmpeg -y -i proof_spliced.mp4 $SEEK -i voice/voice.wav $SEEK -i clip-audio.wav $SEEK -i voice/sfx_bed.wav \
-            -filter_complex "[1:a]aresample=48000[v];[2:a]aresample=48000[c];[3:a]aresample=48000[s];[v][c][s]amix=inputs=3:duration=first:dropout_transition=0, loudnorm=I=-15:TP=-1.5:LRA=11[aout]" \
+          ffmpeg -y -i proof_spliced.mp4 $SEEK -i voice/voice.wav $SEEK -i voice/sfx_bed.wav \
+            -filter_complex "[1:a][2:a]amix=inputs=2:duration=first:dropout_transition=0, loudnorm=I=-15:TP=-1.5:LRA=11[aout]" \
             -map 0:v:0 -map "[aout]" -t "$DUR_S" \
             -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
             -movflags +faststart proof_v01.mp4
