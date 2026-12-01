@@ -16,8 +16,9 @@ name: Join Kaz film + captions (Apollo 11)
 # Taylor / Fall of Rome).
 #
 # Frame budget: 21,503 frames = 716.78 s at 30 fps (narration + clip gaps).
-# Board chunks are silent; the clip MP4s are video-only (their audio is in
-# footage/clips/clip-N.wav). Join drops any stray audio from the parts
+# Board chunks are silent; the clip MP4s are video-only (their audio is
+# already inside voice.wav, mixed into the gaps). Join drops any stray
+# audio from the parts
 # (-an on the concat). Gate (k) SFX: the typewriter clicks + rope-draw
 # scratches + 1 stamp thud (voice/sfx_bed.wav, SFX-only, no music bed)
 # are mixed UNDER the voice with amix, then loudnormed to -15 together.
@@ -128,30 +129,15 @@ jobs:
           echo "spliced master frames: $FRAMES (expected 21503)"
           test "$FRAMES" = "21503"
 
-      - name: Build clip-audio track (footage's own voice, delayed to film times)
-        run: |
-          cd projects/apollo11-doc
-          ffmpeg -y -v error \
-            -i footage/clips/clip-2.wav -i footage/clips/clip-1.wav \
-            -i footage/clips/clip-3.wav -i footage/clips/clip-4.wav \
-            -i footage/clips/clip-6.wav -i footage/clips/clip-5.wav \
-            -i footage/clips/clip-8.wav -i footage/clips/clip-7.wav \
-            -filter_complex "[0:a]atrim=0:6.333,adelay=287270|287270[a0];[1:a]atrim=0:9.4,adelay=319333|319333[a1];[2:a]atrim=0:8.267,adelay=390433|390433[a2];[3:a]atrim=0:9.467,adelay=426040|426040[a3];[4:a]atrim=0:8.5,adelay=468587|468587[a4];[5:a]atrim=0:8.5,adelay=492717|492717[a5];[6:a]atrim=0:7.5,adelay=506167|506167[a6];[7:a]atrim=0:8.5,adelay=541737|541737[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amix=inputs=8:duration=longest:dropout_transition=0,atrim=0:716.78[aout]" \
-            -map "[aout]" -ar 48000 -ac 1 clip-audio.wav
-          ls -la clip-audio.wav
-          ffprobe -v error -show_entries format=duration -of csv=p=0 clip-audio.wav
-          ffmpeg -i clip-audio.wav -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
-          cd $GITHUB_WORKSPACE
-
-      - name: Burn captions + mux voice + clip audio + SFX bed (CRF-34 final)
+      - name: Burn captions + mux voice + SFX bed (CRF-34 final)
         run: |
           echo "SFX bed check (gate k): voice/sfx_bed.wav must exist, 716.78s, non-silent at tag/rope/thud times"
           ls -la projects/apollo11-doc/voice/sfx_bed.wav
           ffprobe -v error -show_entries format=duration -of csv=p=0 projects/apollo11-doc/voice/sfx_bed.wav
           ffmpeg -i projects/apollo11-doc/voice/sfx_bed.wav -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
-          ffmpeg -y -i spliced-master.mp4 -i projects/apollo11-doc/voice/voice.wav -i projects/apollo11-doc/clip-audio.wav -i projects/apollo11-doc/voice/sfx_bed.wav \
+          ffmpeg -y -i spliced-master.mp4 -i projects/apollo11-doc/voice/voice.wav -i projects/apollo11-doc/voice/sfx_bed.wav \
             -vf "ass=projects/apollo11-doc/apollo-11-captions.ass" \
-            -filter_complex "[1:a]aresample=48000[v];[2:a]aresample=48000[c];[3:a]aresample=48000[s];[v][c][s]amix=inputs=3:duration=first:dropout_transition=0, loudnorm=I=-15:TP=-1.5:LRA=11[aout]" \
+            -filter_complex "[1:a][2:a]amix=inputs=2:duration=first:dropout_transition=0, loudnorm=I=-15:TP=-1.5:LRA=11[aout]" \
             -map 0:v:0 -map "[aout]" \
             -c:v libx264 -preset veryfast -crf 34 -pix_fmt yuv420p -c:a aac -b:a 192k \
             -movflags +faststart apollo-11-documentary-long.mp4

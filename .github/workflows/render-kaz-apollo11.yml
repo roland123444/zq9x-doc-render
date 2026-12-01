@@ -26,7 +26,7 @@ name: Render Kaz proof (Apollo 11)
 # + L19-20 rope rewire + L13 paper); reveal 21116-21503 (REVEAL_T 703.86
 # = frame 21116, title 711.78, thesis "ONE SMALL STEP FOR A MAN. /
 # ONE GIANT LEAP FOR MANKIND."). Voice is NOT delayed (film time =
-# voice time); for a mid-film proof the voice + clip-audio + SFX bed
+# voice time); for a mid-film proof the voice + SFX bed
 # are sought to (start_frame/30) so they stay in sync. Mux duration is
 # computed from the frame range (DUR_S), NOT hard-coded.
 
