@@ -1,0 +1,205 @@
+name: Render Kaz proof (Apollo 11)
+
+# Proof render for the Apollo 11 Kaz-engine build (top priority, jumped the
+# queue 2026-11-30). Film: 1920x1080, 30 fps, 21,503 frames (716.78 s =
+# narration + 8 NASA clip gaps — NO warning/disclaimer cards; the video
+# starts straight into the story, per the user rule 2026-11-28).
+# 8 NASA public-domain clips (B&W, footage's OWN voice, Liam pauses):
+#   clip 2 press conference  [8618, 8808)   190f
+#   clip 1 Saturn V liftoff  [9580, 9862)   282f
+#   clip 3 go for landing    [11713,11961)  248f
+#   clip 4 Eagle has landed  [12781,13065)  284f
+#   clip 6 one small step    [14058,14313)  255f
+#   clip 5 Aldrin down ladder[14782,15037)  255f
+#   clip 8 magnificent desol.[15185,15410)  225f
+#   clip 7 flag planting     [16252,16507)  255f
+# The proof SPLICEs any clip overlapping the proof range into the board
+# (same trim/splice as the join), so a proof over a clip window shows the
+# clip, not the board. Clip audio comes from footage/clips/clip-N.wav
+# (the clip MP4s are video-only), delayed to their film times and mixed
+# under the voice with the SFX bed.
+# 1 KILLED stamp, on a PLACE photo only (apollo1_van 176.16, Apollo 1
+# fire). 13 bold year cards. Audit 0 failures / 0 warnings (2026-12-01).
+# Assets checked below. Nothing renders locally.
+#
+# Proof dispatch: A 0-1800 (opening); mid-film 8100-10800 (launch clips
+# + L19-20 rope rewire + L13 paper); reveal 21116-21503 (REVEAL_T 703.86
+# = frame 21116, title 711.78, thesis "ONE SMALL STEP FOR A MAN. /
+# ONE GIANT LEAP FOR MANKIND."). Voice is NOT delayed (film time =
+# voice time); for a mid-film proof the voice + clip-audio + SFX bed
+# are sought to (start_frame/30) so they stay in sync. Mux duration is
+# computed from the frame range (DUR_S), NOT hard-coded.
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_frame:
+        description: First frame (inclusive)
+        required: true
+        default: '0'
+        type: string
+      end_frame:
+        description: End frame (exclusive)
+        required: true
+        default: '1800'
+        type: string
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/apollo11-doc
+      SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p "$SUNOFF_FONTS"
+          cp fonts/*.ttf "$SUNOFF_FONTS/"
+          ls -la "$SUNOFF_FONTS"
+
+      - name: Check project assets
+        run: |
+          cd projects/apollo11-doc
+          ls -la assets/ | head -5
+          ls assets/ | wc -l
+          test -f assets/moon_map.jpg
+          test -f assets/aldrin_ladder.jpg
+          test -f assets/apollo1_van.jpg
+          test -f assets/saturn_launch.jpg
+          test -f assets/eagle_lm.jpg
+          test -f assets/splashdown.jpg
+          test -f voice/voice.wav
+          test -f voice/words.json
+          test -f voice/sfx_bed.wav
+          test -f apollo-11-captions.ass
+          for i in 1 2 3 4 5 6 7 8; do
+            test -f footage/clips/clip-$i.mp4
+            test -f footage/clips/clip-$i.wav
+          done
+          echo "assets OK"
+
+      - name: Render board proof
+        run: |
+          cd projects/apollo11-doc
+          python board_engine.py full ${{ inputs.start_frame }} ${{ inputs.end_frame }} proof_board.mp4
+          ls -la proof_board.mp4
+
+      - name: Splice NASA clips into proof range
+        run: |
+          cd projects/apollo11-doc
+          cat > /tmp/splice_proof.py <<'PYEOF'
+          import subprocess, sys
+          S, E = int(sys.argv[1]), int(sys.argv[2])
+          # (film_start_frame, film_end_frame, clip_id)
+          CLIPS = [(8618,8808,2),(9580,9862,1),(11713,11961,3),(12781,13065,4),
+                   (14058,14313,6),(14782,15037,5),(15185,15410,8),(16252,16507,7)]
+          def run(cmd):
+              print(" ".join(cmd))
+              subprocess.run(cmd, check=True)
+          pieces, cur, seg_i = [], S, 0
+          for cs, ce, cid in CLIPS:
+              if ce <= S or cs >= E:
+                  continue
+              os_, oe = max(S, cs), min(E, ce)
+              if os_ > cur:
+                  out = f"pseg{seg_i}.mp4"; seg_i += 1
+                  run(["ffmpeg","-y","-v","error","-i","proof_board.mp4",
+                       "-vf",f"trim=start_frame={cur-S}:end_frame={os_-S},setpts=PTS-STARTPTS",
+                       "-an","-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p",out])
+                  pieces.append(out)
+              out = f"pclip{cid}.mp4"
+              run(["ffmpeg","-y","-v","error","-i",f"footage/clips/clip-{cid}.mp4",
+                   "-vf",f"trim=start_frame={os_-cs}:end_frame={oe-cs},setpts=PTS-STARTPTS",
+                   "-an","-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p",out])
+              pieces.append(out)
+              cur = oe
+          if cur < E:
+              out = f"pseg{seg_i}.mp4"
+              run(["ffmpeg","-y","-v","error","-i","proof_board.mp4",
+                   "-vf",f"trim=start_frame={cur-S}:end_frame={E-S},setpts=PTS-STARTPTS",
+                   "-an","-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p",out])
+              pieces.append(out)
+          with open("proof-splice-list.txt","w") as f:
+              for p in pieces:
+                  f.write(f"file '{p}'\n")
+          print("splice pieces:", pieces)
+          run(["ffmpeg","-y","-f","concat","-safe","0","-i","proof-splice-list.txt","-an","-c","copy","proof_spliced.mp4"])
+          PYEOF
+          python3 /tmp/splice_proof.py ${{ inputs.start_frame }} ${{ inputs.end_frame }}
+          ls -la proof_spliced.mp4
+
+      - name: Build clip-audio track (footage's own voice, delayed to film times)
+        run: |
+          cd projects/apollo11-doc
+          # Clip wavs are 48k mono; each is trimmed to its exact film
+          # duration (the wavs run ~0.02s long) and delayed to its film
+          # start (ms). Voice.wav is silent during these windows.
+          ffmpeg -y -v error \
+            -i footage/clips/clip-2.wav -i footage/clips/clip-1.wav \
+            -i footage/clips/clip-3.wav -i footage/clips/clip-4.wav \
+            -i footage/clips/clip-6.wav -i footage/clips/clip-5.wav \
+            -i footage/clips/clip-8.wav -i footage/clips/clip-7.wav \
+            -filter_complex "[0:a]atrim=0:6.333,adelay=287270|287270[a0];[1:a]atrim=0:9.4,adelay=319333|319333[a1];[2:a]atrim=0:8.267,adelay=390433|390433[a2];[3:a]atrim=0:9.467,adelay=426040|426040[a3];[4:a]atrim=0:8.5,adelay=468587|468587[a4];[5:a]atrim=0:8.5,adelay=492717|492717[a5];[6:a]atrim=0:7.5,adelay=506167|506167[a6];[7:a]atrim=0:8.5,adelay=541737|541737[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amix=inputs=8:duration=longest:dropout_transition=0,atrim=0:716.78[aout]" \
+            -map "[aout]" -ar 48000 -ac 1 clip-audio.wav
+          ls -la clip-audio.wav
+          ffprobe -v error -show_entries format=duration -of csv=p=0 clip-audio.wav
+          ffmpeg -i clip-audio.wav -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Mux voice + clip audio + SFX bed (loudnorm -15)
+        run: |
+          cd projects/apollo11-doc
+          # Film time = voice time (no warning/disclaimer prepend). For a
+          # proof starting at frame 0 the audio runs from 0; for a
+          # mid-film proof all three audio inputs are sought to
+          # start_frame/30 so they stay in sync. Fractional seconds via
+          # awk floats (the Ghosn 73.33s truncation trap). All inputs are
+          # resampled to 48k before amix (voice/SFX are 24k, clip-audio
+          # is 48k); the clip audio is silent outside its windows, so
+          # amix with duration=first keeps the proof length exact.
+          START_S=$(awk "BEGIN{print ${{ inputs.start_frame }}/30}")
+          DUR_S=$(awk "BEGIN{print (${{ inputs.end_frame }} - ${{ inputs.start_frame }})/30}")
+          if [ "${{ inputs.start_frame }}" -gt 0 ]; then
+            SEEK="-ss $START_S"
+          else
+            SEEK=""
+          fi
+          ffmpeg -y -i proof_spliced.mp4 $SEEK -i voice/voice.wav $SEEK -i clip-audio.wav $SEEK -i voice/sfx_bed.wav \
+            -filter_complex "[1:a]aresample=48000[v];[2:a]aresample=48000[c];[3:a]aresample=48000[s];[v][c][s]amix=inputs=3:duration=first:dropout_transition=0, loudnorm=I=-15:TP=-1.5:LRA=11[aout]" \
+            -map 0:v:0 -map "[aout]" -t "$DUR_S" \
+            -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart proof_v01.mp4
+          ls -la proof_v01.mp4
+
+      - name: Verify proof
+        run: |
+          cd projects/apollo11-doc
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 proof_v01.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 proof_v01.mp4)
+          EXPECTED=$(( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ))
+          echo "proof frames: $FRAMES (expected $EXPECTED)"
+          test "$FRAMES" = "$EXPECTED"
+          ffmpeg -i proof_v01.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload proof artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: apollo11-proof
+          path: projects/apollo11-doc/proof_v01.mp4
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,185 @@
+name: Join Kaz film + captions (Apollo 11)
+
+# Join for the Apollo 11 Kaz-engine build (top priority). Takes the 8 board
+# chunk artifacts from a render-kaz-apollo11-full run, concats them into
+# the board master, splices the 8 NASA public-domain clips into their film
+# windows (the board renders all 21,503 frames; the join replaces the clip
+# windows with the clips), muxes the voice (loudnorm -15, NO delay — film
+# time = voice time, no warning/disclaimer cards) + the clips' OWN voice
+# (from footage/clips/clip-N.wav, delayed to their film times; voice.wav
+# is silent during those windows) + the SFX bed, and burns
+# apollo-11-captions.ass, CRF-34 per the Phase 2 brief (the user's rule:
+# compress to under 150 MB, quality matters; CRF-34 also keeps the file
+# under the 100 MB mass-production cap: Fall of Rome is 662.81 s and came
+# out 65.5 MB at CRF-34; Apollo 11 is 716.78 s with a dense 60-photo
+# board, so CRF-34 is the same deviation as Ghosn v6.1 / Enron / Cannae /
+# Taylor / Fall of Rome).
+#
+# Frame budget: 21,503 frames = 716.78 s at 30 fps (narration + clip gaps).
+# Board chunks are silent; the clip MP4s are video-only (their audio is in
+# footage/clips/clip-N.wav). Join drops any stray audio from the parts
+# (-an on the concat). Gate (k) SFX: the typewriter clicks + rope-draw
+# scratches + 1 stamp thud (voice/sfx_bed.wav, SFX-only, no music bed)
+# are mixed UNDER the voice with amix, then loudnormed to -15 together.
+# SFX-bed silence check: this workflow only PRINTS the bed's volumedetect
+# (mean/max) — it does NOT use the awk '{print $2}' extraction that
+# killed the Jack Ma v4.1/v4.2 joins (that awk pulled "@" out of
+# volumedetect output and could never pass; fixed in Jack Ma v4.2 commit
+# 0c26271 by sed extraction). No awk '{print $2}' on volumedetect output
+# anywhere in this file.
+#
+# Clip windows (film frames, from footage/clips_film.json — VERIFIED):
+#   seg0 board [0,8618)      clip 2 press conf [8618,8808)    190f
+#   seg1 board [8808,9580)   clip 1 liftoff    [9580,9862)    282f
+#   seg2 board [9862,11713)  clip 3 go landing [11713,11961)  248f
+#   seg3 board [11961,12781) clip 4 Eagle land [12781,13065)  284f
+#   seg4 board [13065,14058) clip 6 one step   [14058,14313)  255f
+#   seg5 board [14313,14782) clip 5 Aldrin lad [14782,15037)  255f
+#   seg6 board [15037,15185) clip 8 desolation [15185,15410)  225f
+#   seg7 board [15410,16252) clip 7 flag       [16252,16507)  255f
+#   seg8 board [16507,21503)
+# 9 board segments + 8 clips = 17 pieces, 21,503 frames total.
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run ID of the render-kaz-apollo11-full run holding the apollo11-part-* artifacts"
+        required: true
+        type: string
+
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          sudo mkdir -p /usr/share/fonts/truetype/noto
+          sudo cp fonts/NotoSans-Bold.ttf /usr/share/fonts/truetype/noto/
+          sudo fc-cache -f
+          ffmpeg -version | head -1
+          fc-list | grep -i "Noto Sans" | head -3
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p .doc-cache/fonts
+          cp fonts/*.ttf .doc-cache/fonts/
+
+      - name: Download part artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: apollo11-part-*
+          path: parts
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Verify parts + concat board master
+        run: |
+          ls -la parts/
+          for i in 0 1 2 3 4 5 6; do
+            F=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 parts/apollo11-part-$i/part-$i.mp4)
+            echo "part $i frames: $F (expected 2688)"
+            test "$F" = "2688"
+          done
+          F=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 parts/apollo11-part-7/part-7.mp4)
+          echo "part 7 frames: $F (expected 2687)"
+          test "$F" = "2687"
+          for i in 0 1 2 3 4 5 6 7; do echo "file '$PWD/parts/apollo11-part-$i/part-$i.mp4'"; done > join-list.txt
+          cat join-list.txt
+          ffmpeg -y -f concat -safe 0 -i join-list.txt -an -c copy board-master.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 board-master.mp4)
+          echo "board master frames: $FRAMES (expected 21503)"
+          test "$FRAMES" = "21503"
+
+      - name: Splice NASA clips into board master (CRF-18 master)
+        run: |
+          # 9 board segments around the 8 clip windows (frames, verified
+          # against footage/clips_film.json). Clips are used as-is: each
+          # clip-N.mp4 is exactly its film window (video-only, h264
+          # 1920x1080 yuv420p 30fps, matching the CRF-18 segments).
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=0:end_frame=8618,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg0.mp4
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=8808:end_frame=9580,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg1.mp4
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=9862:end_frame=11713,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg2.mp4
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=11961:end_frame=12781,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg3.mp4
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=13065:end_frame=14058,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg4.mp4
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=14313:end_frame=14782,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg5.mp4
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=15037:end_frame=15185,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg6.mp4
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=15410:end_frame=16252,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg7.mp4
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=16507:end_frame=21503,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg8.mp4
+          for f in seg0.mp4 seg1.mp4 seg2.mp4 seg3.mp4 seg4.mp4 seg5.mp4 seg6.mp4 seg7.mp4 seg8.mp4; do
+            ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 $f
+          done
+          printf "file '%s/seg0.mp4'\nfile '%s/projects/apollo11-doc/footage/clips/clip-2.mp4'\nfile '%s/seg1.mp4'\nfile '%s/projects/apollo11-doc/footage/clips/clip-1.mp4'\nfile '%s/seg2.mp4'\nfile '%s/projects/apollo11-doc/footage/clips/clip-3.mp4'\nfile '%s/seg3.mp4'\nfile '%s/projects/apollo11-doc/footage/clips/clip-4.mp4'\nfile '%s/seg4.mp4'\nfile '%s/projects/apollo11-doc/footage/clips/clip-6.mp4'\nfile '%s/seg5.mp4'\nfile '%s/projects/apollo11-doc/footage/clips/clip-5.mp4'\nfile '%s/seg6.mp4'\nfile '%s/projects/apollo11-doc/footage/clips/clip-8.mp4'\nfile '%s/seg7.mp4'\nfile '%s/projects/apollo11-doc/footage/clips/clip-7.mp4'\nfile '%s/seg8.mp4'\n" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" "$PWD" > splice-list.txt
+          cat splice-list.txt
+          ffmpeg -y -f concat -safe 0 -i splice-list.txt -an -c copy spliced-master.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 spliced-master.mp4)
+          echo "spliced master frames: $FRAMES (expected 21503)"
+          test "$FRAMES" = "21503"
+
+      - name: Build clip-audio track (footage's own voice, delayed to film times)
+        run: |
+          cd projects/apollo11-doc
+          ffmpeg -y -v error \
+            -i footage/clips/clip-2.wav -i footage/clips/clip-1.wav \
+            -i footage/clips/clip-3.wav -i footage/clips/clip-4.wav \
+            -i footage/clips/clip-6.wav -i footage/clips/clip-5.wav \
+            -i footage/clips/clip-8.wav -i footage/clips/clip-7.wav \
+            -filter_complex "[0:a]atrim=0:6.333,adelay=287270|287270[a0];[1:a]atrim=0:9.4,adelay=319333|319333[a1];[2:a]atrim=0:8.267,adelay=390433|390433[a2];[3:a]atrim=0:9.467,adelay=426040|426040[a3];[4:a]atrim=0:8.5,adelay=468587|468587[a4];[5:a]atrim=0:8.5,adelay=492717|492717[a5];[6:a]atrim=0:7.5,adelay=506167|506167[a6];[7:a]atrim=0:8.5,adelay=541737|541737[a7];[a0][a1][a2][a3][a4][a5][a6][a7]amix=inputs=8:duration=longest:dropout_transition=0,atrim=0:716.78[aout]" \
+            -map "[aout]" -ar 48000 -ac 1 clip-audio.wav
+          ls -la clip-audio.wav
+          ffprobe -v error -show_entries format=duration -of csv=p=0 clip-audio.wav
+          ffmpeg -i clip-audio.wav -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+          cd $GITHUB_WORKSPACE
+
+      - name: Burn captions + mux voice + clip audio + SFX bed (CRF-34 final)
+        run: |
+          echo "SFX bed check (gate k): voice/sfx_bed.wav must exist, 716.78s, non-silent at tag/rope/thud times"
+          ls -la projects/apollo11-doc/voice/sfx_bed.wav
+          ffprobe -v error -show_entries format=duration -of csv=p=0 projects/apollo11-doc/voice/sfx_bed.wav
+          ffmpeg -i projects/apollo11-doc/voice/sfx_bed.wav -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+          ffmpeg -y -i spliced-master.mp4 -i projects/apollo11-doc/voice/voice.wav -i projects/apollo11-doc/clip-audio.wav -i projects/apollo11-doc/voice/sfx_bed.wav \
+            -vf "ass=projects/apollo11-doc/apollo-11-captions.ass" \
+            -filter_complex "[1:a]aresample=48000[v];[2:a]aresample=48000[c];[3:a]aresample=48000[s];[v][c][s]amix=inputs=3:duration=first:dropout_transition=0, loudnorm=I=-15:TP=-1.5:LRA=11[aout]" \
+            -map 0:v:0 -map "[aout]" \
+            -c:v libx264 -preset veryfast -crf 34 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart apollo-11-documentary-long.mp4
+          ls -la apollo-11-documentary-long.mp4
+
+      - name: Verify final
+        run: |
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -show_entries format=duration,size -of default=nw=1 apollo-11-documentary-long.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 apollo-11-documentary-long.mp4)
+          echo "final frames: $FRAMES (expected 21503)"
+          test "$FRAMES" = "21503"
+          SIZE=$(stat -c%s apollo-11-documentary-long.mp4)
+          echo "final size: $SIZE bytes (must be < 100000000)"
+          test "$SIZE" -lt 100000000
+          ffmpeg -i apollo-11-documentary-long.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload final
+        uses: actions/upload-artifact@v4
+        with:
+          name: apollo11-final
+          path: apollo-11-documentary-long.mp4
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload spliced master (CRF-18, for caption re-burns)
+        uses: actions/upload-artifact@v4
+        with:
+          name: apollo11-spliced-master
+          path: spliced-master.mp4
+          if-no-files-found: error
+          retention-days: 30
