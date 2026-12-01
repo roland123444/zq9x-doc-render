@@ -1,0 +1,1156 @@
+{
+ "nodes": [
+  {
+   "stem": "ruins_bombing",
+   "line": 1,
+   "t0": 0.74,
+   "cx": 500,
+   "cy": 743.0,
+   "ww": 850,
+   "hh": 566,
+   "subject": "ruins"
+  },
+  {
+   "stem": "ruins_city",
+   "line": 1,
+   "t0": 7.61,
+   "cx": 500,
+   "cy": 1401.0,
+   "ww": 430,
+   "hh": 650,
+   "subject": "ruins"
+  },
+  {
+   "stem": "map_stalingrad_1942",
+   "line": 2,
+   "t0": 20.43,
+   "cx": 500,
+   "cy": 2101.0,
+   "ww": 689,
+   "hh": 650,
+   "subject": "map"
+  },
+  {
+   "stem": "hitler_portrait",
+   "line": 3,
+   "t0": 41.28,
+   "cx": 500,
+   "cy": 3421.0,
+   "ww": 555,
+   "hh": 650,
+   "subject": "hitler"
+  },
+  {
+   "stem": "soviet_infantry_march",
+   "line": 3,
+   "t0": 42.98,
+   "cx": 500,
+   "cy": 4032.0,
+   "ww": 850,
+   "hh": 562,
+   "subject": "march"
+  },
+  {
+   "stem": "stalingrad_map_1942",
+   "line": 4,
+   "t0": 53.88,
+   "cx": 500,
+   "cy": 5073.0,
+   "ww": 850,
+   "hh": 610,
+   "subject": "map"
+  },
+  {
+   "stem": "paulus_portrait",
+   "line": 5,
+   "t0": 65.87,
+   "cx": 1450,
+   "cy": 5525.0,
+   "ww": 440,
+   "hh": 650,
+   "subject": "paulus"
+  },
+  {
+   "stem": "stalingrad_mitte_map",
+   "line": 6,
+   "t0": 82.47,
+   "cx": 1450,
+   "cy": 4530.5,
+   "ww": 850,
+   "hh": 619,
+   "subject": "map"
+  },
+  {
+   "stem": "stalin_portrait",
+   "line": 6,
+   "t0": 90.34,
+   "cx": 1450,
+   "cy": 3550.0,
+   "ww": 488,
+   "hh": 650,
+   "subject": "stalin"
+  },
+  {
+   "stem": "german_advance",
+   "line": 7,
+   "t0": 97.61,
+   "cx": 1450,
+   "cy": 2912.0,
+   "ww": 850,
+   "hh": 616,
+   "subject": "advance"
+  },
+  {
+   "stem": "german_gun",
+   "line": 7,
+   "t0": 99.74,
+   "cx": 1450,
+   "cy": 2321.5,
+   "ww": 850,
+   "hh": 537,
+   "subject": "artillery"
+  },
+  {
+   "stem": "refugees",
+   "line": 8,
+   "t0": 114.18,
+   "cx": 1450,
+   "cy": 1305.0,
+   "ww": 850,
+   "hh": 586,
+   "subject": "civilians"
+  },
+  {
+   "stem": "mosru_ruins",
+   "line": 8,
+   "t0": 117.42,
+   "cx": 2400,
+   "cy": 458.0,
+   "ww": 850,
+   "hh": 616,
+   "subject": "ruins"
+  },
+  {
+   "stem": "soviet_ppsh",
+   "line": 9,
+   "t0": 126.84,
+   "cx": 2400,
+   "cy": 1045.0,
+   "ww": 850,
+   "hh": 478,
+   "subject": "streetfight"
+  },
+  {
+   "stem": "chuikov_photo",
+   "line": 9,
+   "t0": 137.13,
+   "cx": 2400,
+   "cy": 1904.5,
+   "ww": 850,
+   "hh": 599,
+   "subject": "chuikov"
+  },
+  {
+   "stem": "chuikov_command",
+   "line": 10,
+   "t0": 142.33,
+   "cx": 2400,
+   "cy": 2660.0,
+   "ww": 850,
+   "hh": 594,
+   "subject": "chuikov"
+  },
+  {
+   "stem": "soviet_attack_house",
+   "line": 10,
+   "t0": 152.13,
+   "cx": 2400,
+   "cy": 3450.5,
+   "ww": 850,
+   "hh": 305,
+   "subject": "streetfight"
+  },
+  {
+   "stem": "street_t34",
+   "line": 11,
+   "t0": 158.7,
+   "cx": 2400,
+   "cy": 4215.0,
+   "ww": 850,
+   "hh": 586,
+   "subject": "tank"
+  },
+  {
+   "stem": "mamayev_hill2",
+   "line": 11,
+   "t0": 161.01,
+   "cx": 2400,
+   "cy": 4877.0,
+   "ww": 850,
+   "hh": 638,
+   "subject": "mamayev"
+  },
+  {
+   "stem": "station_ruins",
+   "line": 12,
+   "t0": 176.83,
+   "cx": 2400,
+   "cy": 5546.5,
+   "ww": 850,
+   "hh": 601,
+   "subject": "station"
+  },
+  {
+   "stem": "rodimtsev_photo",
+   "line": 13,
+   "t0": 194.16,
+   "cx": 3350,
+   "cy": 4905.0,
+   "ww": 613,
+   "hh": 650,
+   "subject": "rodimtsev"
+  },
+  {
+   "stem": "volga_mines",
+   "line": 13,
+   "t0": 195.76,
+   "cx": 3350,
+   "cy": 4267.0,
+   "ww": 850,
+   "hh": 526,
+   "subject": "volga"
+  },
+  {
+   "stem": "street_fight",
+   "line": 14,
+   "t0": 211.27,
+   "cx": 3350,
+   "cy": 3524.0,
+   "ww": 426,
+   "hh": 650,
+   "subject": "streetfight"
+  },
+  {
+   "stem": "grain_elevator",
+   "line": 15,
+   "t0": 233.46,
+   "cx": 3350,
+   "cy": 2345.0,
+   "ww": 850,
+   "hh": 638,
+   "subject": "elevator"
+  },
+  {
+   "stem": "pavlov_house",
+   "line": 16,
+   "t0": 243.46,
+   "cx": 3350,
+   "cy": 1700.5,
+   "ww": 850,
+   "hh": 551,
+   "subject": "pavlov"
+  },
+  {
+   "stem": "red_october",
+   "line": 17,
+   "t0": 257.08,
+   "cx": 4300,
+   "cy": 588.0,
+   "ww": 850,
+   "hh": 576,
+   "subject": "factory"
+  },
+  {
+   "stem": "tractor_factory",
+   "line": 17,
+   "t0": 260.64,
+   "cx": 4300,
+   "cy": 1217.5,
+   "ww": 850,
+   "hh": 567,
+   "subject": "factory"
+  },
+  {
+   "stem": "zaitsev_team",
+   "line": 18,
+   "t0": 270.45,
+   "cx": 4300,
+   "cy": 1798.0,
+   "ww": 850,
+   "hh": 560,
+   "subject": "zaitsev"
+  },
+  {
+   "stem": "zaitsev_portrait",
+   "line": 18,
+   "t0": 273.0,
+   "cx": 4300,
+   "cy": 2700.0,
+   "ww": 681,
+   "hh": 650,
+   "subject": "zaitsev"
+  },
+  {
+   "stem": "stalin_full",
+   "line": 19,
+   "t0": 283.98,
+   "cx": 4300,
+   "cy": 3488.0,
+   "ww": 412,
+   "hh": 650,
+   "subject": "stalin"
+  },
+  {
+   "stem": "zaitsev_volga",
+   "line": 20,
+   "t0": 298.9,
+   "cx": 4300,
+   "cy": 4408.0,
+   "ww": 850,
+   "hh": 624,
+   "subject": "zaitsev"
+  },
+  {
+   "stem": "ruins_redoctober",
+   "line": 21,
+   "t0": 316.67,
+   "cx": 5250,
+   "cy": 5565.5,
+   "ww": 850,
+   "hh": 569,
+   "subject": "ruins"
+  },
+  {
+   "stem": "zhukov_portrait",
+   "line": 22,
+   "t0": 333.84,
+   "cx": 5250,
+   "cy": 4619.5,
+   "ww": 850,
+   "hh": 603,
+   "subject": "zhukov"
+  },
+  {
+   "stem": "vasilevsky4",
+   "line": 22,
+   "t0": 335.04,
+   "cx": 5250,
+   "cy": 3943.0,
+   "ww": 490,
+   "hh": 650,
+   "subject": "vasilevsky"
+  },
+  {
+   "stem": "katyusha",
+   "line": 23,
+   "t0": 348.55,
+   "cx": 5250,
+   "cy": 3005.0,
+   "ww": 850,
+   "hh": 566,
+   "subject": "katyusha"
+  },
+  {
+   "stem": "romanian_soldiers",
+   "line": 23,
+   "t0": 350.16,
+   "cx": 5250,
+   "cy": 2379.0,
+   "ww": 850,
+   "hh": 466,
+   "subject": "romanian"
+  },
+  {
+   "stem": "encirclement_map",
+   "line": 24,
+   "t0": 361.94,
+   "cx": 5250,
+   "cy": 1766.0,
+   "ww": 750,
+   "hh": 650,
+   "subject": "encirclement"
+  },
+  {
+   "stem": "goring_portrait",
+   "line": 25,
+   "t0": 378.13,
+   "cx": 5250,
+   "cy": 791.0,
+   "ww": 468,
+   "hh": 650,
+   "subject": "goring"
+  },
+  {
+   "stem": "ju52",
+   "line": 25,
+   "t0": 379.68,
+   "cx": 6200,
+   "cy": 420.5,
+   "ww": 850,
+   "hh": 541,
+   "subject": "airlift"
+  },
+  {
+   "stem": "manstein_portrait",
+   "line": 26,
+   "t0": 394.97,
+   "cx": 6200,
+   "cy": 1376.0,
+   "ww": 483,
+   "hh": 650,
+   "subject": "manstein"
+  },
+  {
+   "stem": "t34_uranus",
+   "line": 27,
+   "t0": 408.65,
+   "cx": 6200,
+   "cy": 2283.0,
+   "ww": 850,
+   "hh": 444,
+   "subject": "tank"
+  },
+  {
+   "stem": "uranus_map",
+   "line": 28,
+   "t0": 429.26,
+   "cx": 6200,
+   "cy": 3436.5,
+   "ww": 850,
+   "hh": 523,
+   "subject": "uranus"
+  },
+  {
+   "stem": "paulus_mh5646",
+   "line": 29,
+   "t0": 440.33,
+   "cx": 6200,
+   "cy": 4355.5,
+   "ww": 850,
+   "hh": 595,
+   "subject": "paulus"
+  },
+  {
+   "stem": "hitler_hq",
+   "line": 30,
+   "t0": 459.36,
+   "cx": 6200,
+   "cy": 5276.5,
+   "ww": 850,
+   "hh": 587,
+   "subject": "hitler"
+  },
+  {
+   "stem": "univermag_square",
+   "line": 31,
+   "t0": 472.4,
+   "cx": 7150,
+   "cy": 5258.5,
+   "ww": 850,
+   "hh": 563,
+   "subject": "univermag"
+  },
+  {
+   "stem": "paulus_capture",
+   "line": 31,
+   "t0": 475.52,
+   "cx": 7150,
+   "cy": 4632.5,
+   "ww": 850,
+   "hh": 589,
+   "subject": "paulus"
+  },
+  {
+   "stem": "strecker_generals",
+   "line": 32,
+   "t0": 491.87,
+   "cx": 7150,
+   "cy": 3988.0,
+   "ww": 850,
+   "hh": 600,
+   "subject": "strecker"
+  },
+  {
+   "stem": "paulus_surrender",
+   "line": 32,
+   "t0": 493.45,
+   "cx": 7150,
+   "cy": 3007.5,
+   "ww": 850,
+   "hh": 641,
+   "subject": "paulus"
+  },
+  {
+   "stem": "pows_march",
+   "line": 33,
+   "t0": 504.15,
+   "cx": 7150,
+   "cy": 2024.0,
+   "ww": 850,
+   "hh": 606,
+   "subject": "pows"
+  },
+  {
+   "stem": "civilians_monument",
+   "line": 34,
+   "t0": 520.1,
+   "cx": 7150,
+   "cy": 1346.0,
+   "ww": 488,
+   "hh": 650,
+   "subject": "memorial"
+  },
+  {
+   "stem": "eastern_front_map",
+   "line": 35,
+   "t0": 539.99,
+   "cx": 8100,
+   "cy": 475.0,
+   "ww": 848,
+   "hh": 650,
+   "subject": "front"
+  },
+  {
+   "stem": "mamayev_hill",
+   "line": 36,
+   "t0": 552.42,
+   "cx": 8100,
+   "cy": 1479.0,
+   "ww": 850,
+   "hh": 638,
+   "subject": "mamayev"
+  },
+  {
+   "stem": "motherland_okn",
+   "line": 36,
+   "t0": 554.56,
+   "cx": 8100,
+   "cy": 2173.0,
+   "ww": 484,
+   "hh": 650,
+   "subject": "memorial"
+  },
+  {
+   "stem": "pavlov_house_modern",
+   "line": 37,
+   "t0": 567.47,
+   "cx": 8100,
+   "cy": 2867.0,
+   "ww": 850,
+   "hh": 638,
+   "subject": "pavlov"
+  },
+  {
+   "stem": "gerhardt_mill",
+   "line": 37,
+   "t0": 573.24,
+   "cx": 8100,
+   "cy": 3865.0,
+   "ww": 850,
+   "hh": 638,
+   "subject": "mill"
+  },
+  {
+   "stem": "uranus_deception",
+   "line": 38,
+   "t0": 587.63,
+   "cx": 8100,
+   "cy": 4863.0,
+   "ww": 850,
+   "hh": 638,
+   "subject": "uranus"
+  },
+  {
+   "stem": "volga_basins_map",
+   "line": 39,
+   "t0": 595.14,
+   "cx": 9050,
+   "cy": 5525.0,
+   "ww": 682,
+   "hh": 650,
+   "subject": "volga"
+  },
+  {
+   "stem": "volga_river",
+   "line": 40,
+   "t0": 609.04,
+   "cx": 9050,
+   "cy": 4211.0,
+   "ww": 850,
+   "hh": 638,
+   "subject": "volga"
+  }
+ ],
+ "edges": [
+  {
+   "a": "ruins_bombing",
+   "b": "ruins_city",
+   "a_line": 1,
+   "b_line": 1,
+   "t0": 7.61,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 658
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "map_stalingrad_1942",
+   "a_line": 1,
+   "b_line": 2,
+   "t0": 20.43,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1358
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "hitler_portrait",
+   "a_line": 1,
+   "b_line": 3,
+   "t0": 41.28,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2678
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "soviet_infantry_march",
+   "a_line": 1,
+   "b_line": 3,
+   "t0": 42.98,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3289
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "stalingrad_map_1942",
+   "a_line": 1,
+   "b_line": 4,
+   "t0": 53.88,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 4330
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "paulus_portrait",
+   "a_line": 1,
+   "b_line": 5,
+   "t0": 65.87,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 4875
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "stalingrad_mitte_map",
+   "a_line": 1,
+   "b_line": 6,
+   "t0": 82.47,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3905
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "stalin_portrait",
+   "a_line": 1,
+   "b_line": 6,
+   "t0": 90.34,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2963
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "german_advance",
+   "a_line": 1,
+   "b_line": 7,
+   "t0": 97.61,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2368
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "german_gun",
+   "a_line": 1,
+   "b_line": 7,
+   "t0": 99.74,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1842
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "refugees",
+   "a_line": 1,
+   "b_line": 8,
+   "t0": 114.18,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1104
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "mosru_ruins",
+   "a_line": 1,
+   "b_line": 8,
+   "t0": 117.42,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1921
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "soviet_ppsh",
+   "a_line": 1,
+   "b_line": 9,
+   "t0": 126.84,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1924
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "chuikov_photo",
+   "a_line": 1,
+   "b_line": 9,
+   "t0": 137.13,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2227
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "chuikov_command",
+   "a_line": 1,
+   "b_line": 10,
+   "t0": 142.33,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2699
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "soviet_attack_house",
+   "a_line": 1,
+   "b_line": 10,
+   "t0": 152.13,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3308
+  },
+  {
+   "a": "street_t34",
+   "b": "pavlov_house",
+   "a_line": 11,
+   "b_line": 16,
+   "t0": 158.7,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2688
+  },
+  {
+   "a": "mamayev_hill2",
+   "b": "pavlov_house",
+   "a_line": 11,
+   "b_line": 16,
+   "t0": 161.01,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3316
+  },
+  {
+   "a": "station_ruins",
+   "b": "pavlov_house",
+   "a_line": 12,
+   "b_line": 16,
+   "t0": 176.83,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3962
+  },
+  {
+   "a": "rodimtsev_photo",
+   "b": "pavlov_house",
+   "a_line": 13,
+   "b_line": 16,
+   "t0": 194.16,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3204
+  },
+  {
+   "a": "volga_mines",
+   "b": "pavlov_house",
+   "a_line": 13,
+   "b_line": 16,
+   "t0": 195.76,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2566
+  },
+  {
+   "a": "street_fight",
+   "b": "pavlov_house",
+   "a_line": 14,
+   "b_line": 16,
+   "t0": 211.27,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1824
+  },
+  {
+   "a": "grain_elevator",
+   "b": "pavlov_house",
+   "a_line": 15,
+   "b_line": 16,
+   "t0": 233.46,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 644
+  },
+  {
+   "a": "pavlov_house",
+   "b": "red_october",
+   "a_line": 16,
+   "b_line": 17,
+   "t0": 257.08,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1463
+  },
+  {
+   "a": "pavlov_house",
+   "b": "tractor_factory",
+   "a_line": 16,
+   "b_line": 17,
+   "t0": 260.64,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1066
+  },
+  {
+   "a": "pavlov_house",
+   "b": "zaitsev_team",
+   "a_line": 16,
+   "b_line": 18,
+   "t0": 270.45,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 955
+  },
+  {
+   "a": "pavlov_house",
+   "b": "zaitsev_portrait",
+   "a_line": 16,
+   "b_line": 18,
+   "t0": 273.0,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1379
+  },
+  {
+   "a": "pavlov_house",
+   "b": "stalin_full",
+   "a_line": 16,
+   "b_line": 19,
+   "t0": 283.98,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2024
+  },
+  {
+   "a": "pavlov_house",
+   "b": "zaitsev_volga",
+   "a_line": 16,
+   "b_line": 20,
+   "t0": 298.9,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2869
+  },
+  {
+   "a": "ruins_redoctober",
+   "b": "encirclement_map",
+   "a_line": 21,
+   "b_line": 24,
+   "t0": 316.67,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3800
+  },
+  {
+   "a": "zhukov_portrait",
+   "b": "encirclement_map",
+   "a_line": 22,
+   "b_line": 24,
+   "t0": 333.84,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2854
+  },
+  {
+   "a": "vasilevsky4",
+   "b": "encirclement_map",
+   "a_line": 22,
+   "b_line": 24,
+   "t0": 335.04,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2177
+  },
+  {
+   "a": "katyusha",
+   "b": "encirclement_map",
+   "a_line": 23,
+   "b_line": 24,
+   "t0": 348.55,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1239
+  },
+  {
+   "a": "romanian_soldiers",
+   "b": "encirclement_map",
+   "a_line": 23,
+   "b_line": 24,
+   "t0": 350.16,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 613
+  },
+  {
+   "a": "encirclement_map",
+   "b": "goring_portrait",
+   "a_line": 24,
+   "b_line": 25,
+   "t0": 378.13,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 975
+  },
+  {
+   "a": "encirclement_map",
+   "b": "ju52",
+   "a_line": 24,
+   "b_line": 25,
+   "t0": 379.68,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1647
+  },
+  {
+   "a": "encirclement_map",
+   "b": "manstein_portrait",
+   "a_line": 24,
+   "b_line": 26,
+   "t0": 394.97,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1027
+  },
+  {
+   "a": "encirclement_map",
+   "b": "t34_uranus",
+   "a_line": 24,
+   "b_line": 27,
+   "t0": 408.65,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1082
+  },
+  {
+   "a": "encirclement_map",
+   "b": "uranus_map",
+   "a_line": 24,
+   "b_line": 28,
+   "t0": 429.26,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1922
+  },
+  {
+   "a": "encirclement_map",
+   "b": "paulus_mh5646",
+   "a_line": 24,
+   "b_line": 29,
+   "t0": 440.33,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2758
+  },
+  {
+   "a": "encirclement_map",
+   "b": "hitler_hq",
+   "a_line": 24,
+   "b_line": 30,
+   "t0": 459.36,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3637
+  },
+  {
+   "a": "univermag_square",
+   "b": "motherland_okn",
+   "a_line": 31,
+   "b_line": 36,
+   "t0": 472.4,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3228
+  },
+  {
+   "a": "paulus_capture",
+   "b": "motherland_okn",
+   "a_line": 31,
+   "b_line": 36,
+   "t0": 475.52,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2637
+  },
+  {
+   "a": "strecker_generals",
+   "b": "motherland_okn",
+   "a_line": 32,
+   "b_line": 36,
+   "t0": 491.87,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2049
+  },
+  {
+   "a": "paulus_surrender",
+   "b": "motherland_okn",
+   "a_line": 32,
+   "b_line": 36,
+   "t0": 493.45,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1264
+  },
+  {
+   "a": "pows_march",
+   "b": "motherland_okn",
+   "a_line": 33,
+   "b_line": 36,
+   "t0": 504.15,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 962
+  },
+  {
+   "a": "civilians_monument",
+   "b": "motherland_okn",
+   "a_line": 34,
+   "b_line": 36,
+   "t0": 520.1,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1260
+  },
+  {
+   "a": "eastern_front_map",
+   "b": "motherland_okn",
+   "a_line": 35,
+   "b_line": 36,
+   "t0": 539.99,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1698
+  },
+  {
+   "a": "mamayev_hill",
+   "b": "motherland_okn",
+   "a_line": 36,
+   "b_line": 36,
+   "t0": 552.42,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 694
+  },
+  {
+   "a": "motherland_okn",
+   "b": "pavlov_house_modern",
+   "a_line": 36,
+   "b_line": 37,
+   "t0": 567.47,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 694
+  },
+  {
+   "a": "motherland_okn",
+   "b": "gerhardt_mill",
+   "a_line": 36,
+   "b_line": 37,
+   "t0": 573.24,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1692
+  },
+  {
+   "a": "motherland_okn",
+   "b": "uranus_deception",
+   "a_line": 36,
+   "b_line": 38,
+   "t0": 587.63,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2690
+  },
+  {
+   "a": "motherland_okn",
+   "b": "volga_basins_map",
+   "a_line": 36,
+   "b_line": 39,
+   "t0": 595.14,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3484
+  },
+  {
+   "a": "motherland_okn",
+   "b": "volga_river",
+   "a_line": 36,
+   "b_line": 40,
+   "t0": 609.04,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2249
+  },
+  {
+   "a": "ruins_bombing",
+   "b": "pavlov_house",
+   "a_line": 1,
+   "b_line": 16,
+   "t0": 242.46,
+   "du": 1.0,
+   "kind": "rail",
+   "dist": 3007
+  },
+  {
+   "a": "pavlov_house",
+   "b": "encirclement_map",
+   "a_line": 16,
+   "b_line": 24,
+   "t0": 360.94,
+   "du": 1.0,
+   "kind": "rail",
+   "dist": 1901
+  },
+  {
+   "a": "encirclement_map",
+   "b": "motherland_okn",
+   "a_line": 24,
+   "b_line": 36,
+   "t0": 553.56,
+   "du": 1.0,
+   "kind": "rail",
+   "dist": 2879
+  }
+ ]
+}

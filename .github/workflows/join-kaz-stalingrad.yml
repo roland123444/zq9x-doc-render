@@ -1,0 +1,161 @@
+name: Join Kaz film + captions (Stalingrad)
+
+# Join for the Stalingrad Kaz-engine build (#5 of the new "history's
+# biggest" batch, after Titanic). Takes the 8 board chunk artifacts
+# from a render-kaz-stalingrad-full run, concats them into the board
+# master, splices the 1 public-domain footage clip into its film
+# window (the board renders all 18,700 frames; the join replaces the
+# clip window with the clip), muxes the voice (loudnorm -15, NO delay
+# — film time = voice time, no warning/disclaimer cards) + the SFX
+# bed, and burns stalingrad-captions.ass, CRF-34 per the Phase 2 brief
+# (the user's rule: compress to under 150 MB, quality matters; CRF-34
+# also keeps the file under the 100 MB mass-production cap: Fall of
+# Rome is 662.81 s and came out 65.5 MB at CRF-34; Stalingrad is
+# 623.33 s with a dense 58-photo board, so CRF-34 is the same
+# deviation as Ghosn v6.1 / Enron / Cannae / Taylor / Fall of Rome).
+#
+# Frame budget: 18,700 frames = 623.33 s at 30 fps (narration + clip
+# gap). Board chunks are silent; the clip MP4 is video-only (its
+# audio is already inside voice.wav, mixed into the gap by
+# insert_clip_gaps.py, peak-normalised to 0.45 — do NOT add a
+# separate clip-audio track; it would double the clip voice, the
+# Apollo 11 launch v1 defect). Join drops any stray audio from the
+# parts (-an on the concat). Gate (k) SFX: the typewriter clicks +
+# rope-draw scratches + 3 stamp thuds (voice/sfx_bed.wav, SFX-only, no
+# music bed) are mixed UNDER the voice with amix, then loudnormed to
+# -15 together — the SFX is quiet, the voice stays the lead. The bed
+# is MUTED across the clip window 220.26-229.26 s (verified at source:
+# 0 nonzero samples) so only the clip's own voice is heard there.
+# SFX-bed silence check: this workflow only PRINTS the bed's
+# volumedetect (mean/max) — it does NOT use the awk '{print $2}'
+# extraction that killed the Jack Ma v4.1/v4.2 joins (that awk pulled
+# "@" out of volumedetect output and could never pass; fixed in Jack
+# Ma v4.2 commit 0c26271 by sed extraction). No awk '{print $2}' on
+# volumedetect output anywhere in this file.
+#
+# Clip window (film frames, from footage/clips_film.json — VERIFIED):
+#   seg0 board [0,6608)     clip 1 Battle of Russia [6608,6878)  270f
+#   seg1 board [6878,18700)
+# 2 board segments + 1 clip = 3 pieces, 18,700 frames total.
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run ID of the render-kaz-stalingrad-full run holding the stalingrad-part-* artifacts"
+        required: true
+        type: string
+
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          sudo mkdir -p /usr/share/fonts/truetype/noto
+          sudo cp fonts/NotoSans-Bold.ttf /usr/share/fonts/truetype/noto/
+          sudo fc-cache -f
+          ffmpeg -version | head -1
+          fc-list | grep -i "Noto Sans" | head -3
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p .doc-cache/fonts
+          cp fonts/*.ttf .doc-cache/fonts/
+
+      - name: Download part artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: stalingrad-part-*
+          path: parts
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Verify parts + concat board master
+        run: |
+          ls -la parts/
+          for i in 0 1 2 3 4 5 6; do
+            F=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 parts/stalingrad-part-$i/part-$i.mp4)
+            echo "part $i frames: $F (expected 2338)"
+            test "$F" = "2338"
+          done
+          F=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 parts/stalingrad-part-7/part-7.mp4)
+          echo "part 7 frames: $F (expected 2334)"
+          test "$F" = "2334"
+          for i in 0 1 2 3 4 5 6 7; do echo "file '$PWD/parts/stalingrad-part-$i/part-$i.mp4'"; done > join-list.txt
+          cat join-list.txt
+          ffmpeg -y -f concat -safe 0 -i join-list.txt -an -c copy board-master.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 board-master.mp4)
+          echo "board master frames: $FRAMES (expected 18700)"
+          test "$FRAMES" = "18700"
+
+      - name: Splice footage clip into board master (CRF-18 master)
+        run: |
+          # 2 board segments around the 1 clip window (frames, verified
+          # against footage/clips_film.json). The clip is used as-is:
+          # clip-1.mp4 is exactly its film window (video-only, h264
+          # 1920x1080 yuv420p 30fps, B&W, matching the CRF-18 segments).
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=0:end_frame=6608,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg0.mp4
+          ffmpeg -y -v error -i board-master.mp4 -vf "trim=start_frame=6878:end_frame=18700,setpts=PTS-STARTPTS" -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p seg1.mp4
+          for f in seg0.mp4 seg1.mp4; do
+            ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 $f
+          done
+          printf "file '%s/seg0.mp4'\nfile '%s/projects/stalingrad-doc/footage/clip-1.mp4'\nfile '%s/seg1.mp4'\n" "$PWD" "$PWD" "$PWD" > splice-list.txt
+          cat splice-list.txt
+          ffmpeg -y -f concat -safe 0 -i splice-list.txt -an -c copy spliced-master.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 spliced-master.mp4)
+          echo "spliced master frames: $FRAMES (expected 18700)"
+          test "$FRAMES" = "18700"
+
+      - name: Burn captions + mux voice + SFX bed (CRF-34 final)
+        run: |
+          echo "SFX bed check (gate k): voice/sfx_bed.wav must exist, 623.33s, non-silent at tag/rope/thud times, silent across the clip window"
+          ls -la projects/stalingrad-doc/voice/sfx_bed.wav
+          ffprobe -v error -show_entries format=duration -of csv=p=0 projects/stalingrad-doc/voice/sfx_bed.wav
+          ffmpeg -i projects/stalingrad-doc/voice/sfx_bed.wav -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+          ffmpeg -y -i spliced-master.mp4 -i projects/stalingrad-doc/voice/voice.wav -i projects/stalingrad-doc/voice/sfx_bed.wav \
+            -vf "ass=projects/stalingrad-doc/stalingrad-captions.ass" \
+            -filter_complex "[1:a][2:a]amix=inputs=2:duration=first:dropout_transition=0, loudnorm=I=-15:TP=-1.5:LRA=11[aout]" \
+            -map 0:v:0 -map "[aout]" \
+            -c:v libx264 -preset veryfast -crf 34 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart stalingrad-documentary-long.mp4
+          ls -la stalingrad-documentary-long.mp4
+
+      - name: Verify final
+        run: |
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -show_entries format=duration,size -of default=nw=1 stalingrad-documentary-long.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 stalingrad-documentary-long.mp4)
+          echo "final frames: $FRAMES (expected 18700)"
+          test "$FRAMES" = "18700"
+          SIZE=$(stat -c%s stalingrad-documentary-long.mp4)
+          echo "final size: $SIZE bytes (must be < 100000000)"
+          test "$SIZE" -lt 100000000
+          ffmpeg -i stalingrad-documentary-long.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload final
+        uses: actions/upload-artifact@v4
+        with:
+          name: stalingrad-final
+          path: stalingrad-documentary-long.mp4
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload spliced master (CRF-18, for caption re-burns)
+        uses: actions/upload-artifact@v4
+        with:
+          name: stalingrad-spliced-master
+          path: spliced-master.mp4
+          if-no-files-found: error
+          retention-days: 30

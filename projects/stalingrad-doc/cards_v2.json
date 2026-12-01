@@ -1,0 +1,1444 @@
+[
+ {
+  "line": 1,
+  "kind": "paper",
+  "content": [
+   [
+    "23 AUGUST 1942",
+    27
+   ],
+   [
+    "THE SKY TURNED BLACK",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 0.74,
+  "cx": 500,
+  "cy": 280.0
+ },
+ {
+  "line": 1,
+  "kind": "photo",
+  "content": "ruins_bombing",
+  "ww": 850,
+  "hh": 566,
+  "rot": -2,
+  "t0": 0.74,
+  "cx": 500,
+  "cy": 743.0
+ },
+ {
+  "line": 1,
+  "kind": "photo",
+  "content": "ruins_city",
+  "ww": 430,
+  "hh": 650,
+  "rot": -2,
+  "t0": 7.61,
+  "cx": 500,
+  "cy": 1401.0
+ },
+ {
+  "line": 2,
+  "kind": "photo",
+  "content": "map_stalingrad_1942",
+  "ww": 689,
+  "hh": 650,
+  "rot": 2,
+  "t0": 20.43,
+  "cx": 500,
+  "cy": 2101.0
+ },
+ {
+  "line": 2,
+  "kind": "paper",
+  "content": [
+   [
+    "THE OIL OF",
+    27
+   ],
+   [
+    "THE CAUCASUS",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 21.99,
+  "cx": 500,
+  "cy": 2606.0
+ },
+ {
+  "line": 3,
+  "kind": "paper",
+  "content": [
+   [
+    "JUNE 1941",
+    31
+   ],
+   [
+    "GERMANY INVADES",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 35.7,
+  "cx": 500,
+  "cy": 2916.0
+ },
+ {
+  "line": 3,
+  "kind": "photo",
+  "content": "hitler_portrait",
+  "ww": 555,
+  "hh": 650,
+  "rot": -2,
+  "t0": 41.28,
+  "cx": 500,
+  "cy": 3421.0
+ },
+ {
+  "line": 3,
+  "kind": "photo",
+  "content": "soviet_infantry_march",
+  "ww": 850,
+  "hh": 562,
+  "rot": -2,
+  "t0": 42.98,
+  "cx": 500,
+  "cy": 4032.0
+ },
+ {
+  "line": 4,
+  "kind": "paper",
+  "content": [
+   [
+    "CASE BLUE",
+    31
+   ],
+   [
+    "DRIVE TO THE VOLGA",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 51.6,
+  "cx": 500,
+  "cy": 4628.0
+ },
+ {
+  "line": 4,
+  "kind": "photo",
+  "content": "stalingrad_map_1942",
+  "ww": 850,
+  "hh": 610,
+  "rot": 2,
+  "t0": 53.88,
+  "cx": 500,
+  "cy": 5073.0
+ },
+ {
+  "line": 5,
+  "kind": "photo",
+  "content": "paulus_portrait",
+  "ww": 440,
+  "hh": 650,
+  "rot": -2,
+  "t0": 65.87,
+  "cx": 1450,
+  "cy": 5525.0
+ },
+ {
+  "line": 5,
+  "kind": "paper",
+  "content": [
+   [
+    "250,000 MEN",
+    27
+   ],
+   [
+    "500 TANKS",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 78.38,
+  "cx": 1450,
+  "cy": 5020.0
+ },
+ {
+  "line": 6,
+  "kind": "photo",
+  "content": "stalingrad_mitte_map",
+  "ww": 850,
+  "hh": 619,
+  "rot": 2,
+  "t0": 82.47,
+  "cx": 1450,
+  "cy": 4530.5
+ },
+ {
+  "line": 6,
+  "kind": "paper",
+  "content": [
+   [
+    "HALF A MILLION",
+    24
+   ],
+   [
+    "THIRTY MILES",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 82.88,
+  "cx": 1450,
+  "cy": 4041.0
+ },
+ {
+  "line": 6,
+  "kind": "photo",
+  "content": "stalin_portrait",
+  "ww": 488,
+  "hh": 650,
+  "rot": 2,
+  "t0": 90.34,
+  "cx": 1450,
+  "cy": 3550.0
+ },
+ {
+  "line": 7,
+  "kind": "photo",
+  "content": "german_advance",
+  "ww": 850,
+  "hh": 616,
+  "rot": -2,
+  "t0": 97.61,
+  "cx": 1450,
+  "cy": 2912.0
+ },
+ {
+  "line": 7,
+  "kind": "photo",
+  "content": "german_gun",
+  "ww": 850,
+  "hh": 537,
+  "rot": -2,
+  "t0": 99.74,
+  "cx": 1450,
+  "cy": 2321.5
+ },
+ {
+  "line": 7,
+  "kind": "paper",
+  "content": [
+   [
+    "23 AUGUST",
+    31
+   ],
+   [
+    "HUNDREDS OF BOMBERS",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 101.94,
+  "cx": 1450,
+  "cy": 1778.0
+ },
+ {
+  "line": 8,
+  "kind": "photo",
+  "content": "refugees",
+  "ww": 850,
+  "hh": 586,
+  "rot": 2,
+  "t0": 114.18,
+  "cx": 1450,
+  "cy": 1305.0
+ },
+ {
+  "line": 8,
+  "kind": "paper",
+  "content": [
+   [
+    "40,000 CIVILIANS",
+    24
+   ],
+   [
+    "MOST OFTEN GIVEN",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 117.42,
+  "cx": 1450,
+  "cy": 832.0
+ },
+ {
+  "line": 8,
+  "kind": "photo",
+  "content": "mosru_ruins",
+  "ww": 850,
+  "hh": 616,
+  "rot": 2,
+  "t0": 117.42,
+  "cx": 2400,
+  "cy": 458.0
+ },
+ {
+  "line": 9,
+  "kind": "photo",
+  "content": "soviet_ppsh",
+  "ww": 850,
+  "hh": 478,
+  "rot": -2,
+  "t0": 126.84,
+  "cx": 2400,
+  "cy": 1045.0
+ },
+ {
+  "line": 9,
+  "kind": "paper",
+  "content": [
+   [
+    "62ND ARMY",
+    31
+   ],
+   [
+    "HOLD IT OR DIE",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 134.21,
+  "cx": 2400,
+  "cy": 1470.0
+ },
+ {
+  "line": 9,
+  "kind": "photo",
+  "content": "chuikov_photo",
+  "ww": 850,
+  "hh": 599,
+  "rot": -2,
+  "t0": 137.13,
+  "cx": 2400,
+  "cy": 1904.5
+ },
+ {
+  "line": 10,
+  "kind": "photo",
+  "content": "chuikov_command",
+  "ww": 850,
+  "hh": 594,
+  "rot": 2,
+  "t0": 142.33,
+  "cx": 2400,
+  "cy": 2660.0
+ },
+ {
+  "line": 10,
+  "kind": "paper",
+  "content": [
+   [
+    "HUG THE ENEMY",
+    27
+   ],
+   [
+    "WAR OF THE RATS",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 150.55,
+  "cx": 2400,
+  "cy": 3162.0
+ },
+ {
+  "line": 10,
+  "kind": "photo",
+  "content": "soviet_attack_house",
+  "ww": 850,
+  "hh": 305,
+  "rot": 2,
+  "t0": 152.13,
+  "cx": 2400,
+  "cy": 3450.5
+ },
+ {
+  "line": 11,
+  "kind": "paper",
+  "content": [
+   [
+    "13 SEPTEMBER",
+    27
+   ],
+   [
+    "MAMAYEV KURGAN",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 156.71,
+  "cx": 2400,
+  "cy": 3742.0
+ },
+ {
+  "line": 11,
+  "kind": "photo",
+  "content": "street_t34",
+  "ww": 850,
+  "hh": 586,
+  "rot": -2,
+  "t0": 158.7,
+  "cx": 2400,
+  "cy": 4215.0
+ },
+ {
+  "line": 11,
+  "kind": "photo",
+  "content": "mamayev_hill2",
+  "ww": 850,
+  "hh": 638,
+  "rot": -2,
+  "t0": 161.01,
+  "cx": 2400,
+  "cy": 4877.0
+ },
+ {
+  "line": 12,
+  "kind": "photo",
+  "content": "station_ruins",
+  "ww": 850,
+  "hh": 601,
+  "rot": 2,
+  "t0": 176.83,
+  "cx": 2400,
+  "cy": 5546.5
+ },
+ {
+  "line": 12,
+  "kind": "paper",
+  "content": [
+   [
+    "FIVE TIMES",
+    31
+   ],
+   [
+    "IN ONE MORNING",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 177.93,
+  "cx": 3350,
+  "cy": 5720.0
+ },
+ {
+  "line": 13,
+  "kind": "paper",
+  "content": [
+   [
+    "14 SEPTEMBER",
+    27
+   ],
+   [
+    "13TH GUARDS DIVISION",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 193.03,
+  "cx": 3350,
+  "cy": 5410.0
+ },
+ {
+  "line": 13,
+  "kind": "photo",
+  "content": "rodimtsev_photo",
+  "ww": 613,
+  "hh": 650,
+  "rot": -2,
+  "t0": 194.16,
+  "cx": 3350,
+  "cy": 4905.0
+ },
+ {
+  "line": 13,
+  "kind": "photo",
+  "content": "volga_mines",
+  "ww": 850,
+  "hh": 526,
+  "rot": -2,
+  "t0": 195.76,
+  "cx": 3350,
+  "cy": 4267.0
+ },
+ {
+  "line": 14,
+  "kind": "photo",
+  "content": "street_fight",
+  "ww": 426,
+  "hh": 650,
+  "rot": 2,
+  "t0": 211.27,
+  "cx": 3350,
+  "cy": 3524.0
+ },
+ {
+  "line": 14,
+  "kind": "paper",
+  "content": [
+   [
+    "THE MEN WHO",
+    27
+   ],
+   [
+    "FILMED IT",
+    31
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 212.89,
+  "cx": 3350,
+  "cy": 3064.0
+ },
+ {
+  "line": 15,
+  "kind": "paper",
+  "content": [
+   [
+    "GRAIN ELEVATOR",
+    27
+   ],
+   [
+    "HELD FOR DAYS",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 233.46,
+  "cx": 3350,
+  "cy": 2799.0
+ },
+ {
+  "line": 15,
+  "kind": "photo",
+  "content": "grain_elevator",
+  "ww": 850,
+  "hh": 638,
+  "rot": -2,
+  "t0": 233.46,
+  "cx": 3350,
+  "cy": 2345.0
+ },
+ {
+  "line": 16,
+  "kind": "photo",
+  "content": "pavlov_house",
+  "ww": 850,
+  "hh": 551,
+  "rot": 2,
+  "t0": 243.46,
+  "cx": 3350,
+  "cy": 1700.5
+ },
+ {
+  "line": 16,
+  "kind": "paper",
+  "content": [
+   [
+    "58 DAYS",
+    31
+   ],
+   [
+    "PAVLOV'S HOUSE",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 248.49,
+  "cx": 3350,
+  "cy": 1215.0
+ },
+ {
+  "line": 17,
+  "kind": "paper",
+  "content": [
+   [
+    "RED OCTOBER",
+    27
+   ],
+   [
+    "BARRIKADY",
+    27
+   ],
+   [
+    "TRACTOR WORKS",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 257.08,
+  "cx": 3350,
+  "cy": 905.0
+ },
+ {
+  "line": 17,
+  "kind": "photo",
+  "content": "red_october",
+  "ww": 850,
+  "hh": 576,
+  "rot": -2,
+  "t0": 257.08,
+  "cx": 4300,
+  "cy": 588.0
+ },
+ {
+  "line": 17,
+  "kind": "photo",
+  "content": "tractor_factory",
+  "ww": 850,
+  "hh": 567,
+  "rot": -2,
+  "t0": 260.64,
+  "cx": 4300,
+  "cy": 1217.5
+ },
+ {
+  "line": 18,
+  "kind": "photo",
+  "content": "zaitsev_team",
+  "ww": 850,
+  "hh": 560,
+  "rot": 2,
+  "t0": 270.45,
+  "cx": 4300,
+  "cy": 1798.0
+ },
+ {
+  "line": 18,
+  "kind": "paper",
+  "content": [
+   [
+    "VASILY ZAITSEV",
+    27
+   ],
+   [
+    "THE SNIPER",
+    31
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 273.0,
+  "cx": 4300,
+  "cy": 2220.0
+ },
+ {
+  "line": 18,
+  "kind": "photo",
+  "content": "zaitsev_portrait",
+  "ww": 681,
+  "hh": 650,
+  "rot": 2,
+  "t0": 273.0,
+  "cx": 4300,
+  "cy": 2700.0
+ },
+ {
+  "line": 19,
+  "kind": "photo",
+  "content": "stalin_full",
+  "ww": 412,
+  "hh": 650,
+  "rot": -2,
+  "t0": 283.98,
+  "cx": 4300,
+  "cy": 3488.0
+ },
+ {
+  "line": 19,
+  "kind": "paper",
+  "content": [
+   [
+    "ORDER 227",
+    31
+   ],
+   [
+    "NOT ONE STEP BACK",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 285.92,
+  "cx": 4300,
+  "cy": 3948.0
+ },
+ {
+  "line": 20,
+  "kind": "photo",
+  "content": "zaitsev_volga",
+  "ww": 850,
+  "hh": 624,
+  "rot": 2,
+  "t0": 298.9,
+  "cx": 4300,
+  "cy": 4408.0
+ },
+ {
+  "line": 20,
+  "kind": "paper",
+  "content": [
+   [
+    "LESS THAN A DAY",
+    24
+   ],
+   [
+    "STILL THEY CAME",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 310.02,
+  "cx": 4300,
+  "cy": 4868.0
+ },
+ {
+  "line": 21,
+  "kind": "paper",
+  "content": [
+   [
+    "NINETY PERCENT",
+    27
+   ],
+   [
+    "40,000 MEN LOST",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 316.67,
+  "cx": 4300,
+  "cy": 5137.0
+ },
+ {
+  "line": 21,
+  "kind": "photo",
+  "content": "ruins_redoctober",
+  "ww": 850,
+  "hh": 569,
+  "rot": -2,
+  "t0": 316.67,
+  "cx": 5250,
+  "cy": 5565.5
+ },
+ {
+  "line": 22,
+  "kind": "paper",
+  "content": [
+   [
+    "A MILLION MEN",
+    27
+   ],
+   [
+    "OPERATION URANUS",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 331.77,
+  "cx": 5250,
+  "cy": 5101.0
+ },
+ {
+  "line": 22,
+  "kind": "photo",
+  "content": "zhukov_portrait",
+  "ww": 850,
+  "hh": 603,
+  "rot": 2,
+  "t0": 333.84,
+  "cx": 5250,
+  "cy": 4619.5
+ },
+ {
+  "line": 22,
+  "kind": "photo",
+  "content": "vasilevsky4",
+  "ww": 490,
+  "hh": 650,
+  "rot": 2,
+  "t0": 335.04,
+  "cx": 5250,
+  "cy": 3943.0
+ },
+ {
+  "line": 23,
+  "kind": "paper",
+  "content": [
+   [
+    "19 NOVEMBER",
+    31
+   ],
+   [
+    "KALACH \u00b7 23 NOV",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 345.77,
+  "cx": 5250,
+  "cy": 3458.0
+ },
+ {
+  "line": 23,
+  "kind": "photo",
+  "content": "katyusha",
+  "ww": 850,
+  "hh": 566,
+  "rot": -2,
+  "t0": 348.55,
+  "cx": 5250,
+  "cy": 3005.0
+ },
+ {
+  "line": 23,
+  "kind": "photo",
+  "content": "romanian_soldiers",
+  "ww": 850,
+  "hh": 466,
+  "rot": -2,
+  "t0": 350.16,
+  "cx": 5250,
+  "cy": 2379.0
+ },
+ {
+  "line": 24,
+  "kind": "photo",
+  "content": "encirclement_map",
+  "ww": 750,
+  "hh": 650,
+  "rot": 2,
+  "t0": 361.94,
+  "cx": 5250,
+  "cy": 1766.0
+ },
+ {
+  "line": 24,
+  "kind": "paper",
+  "content": [
+   [
+    "300,000 MEN",
+    27
+   ],
+   [
+    "37 BY 28 MILES",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 362.61,
+  "cx": 5250,
+  "cy": 1306.0
+ },
+ {
+  "line": 25,
+  "kind": "photo",
+  "content": "goring_portrait",
+  "ww": 468,
+  "hh": 650,
+  "rot": -2,
+  "t0": 378.13,
+  "cx": 5250,
+  "cy": 791.0
+ },
+ {
+  "line": 25,
+  "kind": "photo",
+  "content": "ju52",
+  "ww": 850,
+  "hh": 541,
+  "rot": -2,
+  "t0": 379.68,
+  "cx": 6200,
+  "cy": 420.5
+ },
+ {
+  "line": 25,
+  "kind": "paper",
+  "content": [
+   [
+    "500 TONS A DAY",
+    24
+   ],
+   [
+    "BARELY 100",
+    31
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 380.58,
+  "cx": 6200,
+  "cy": 871.0
+ },
+ {
+  "line": 26,
+  "kind": "photo",
+  "content": "manstein_portrait",
+  "ww": 483,
+  "hh": 650,
+  "rot": 2,
+  "t0": 394.97,
+  "cx": 6200,
+  "cy": 1376.0
+ },
+ {
+  "line": 26,
+  "kind": "paper",
+  "content": [
+   [
+    "30 MILES",
+    31
+   ],
+   [
+    "23 DECEMBER",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 398.75,
+  "cx": 6200,
+  "cy": 1881.0
+ },
+ {
+  "line": 27,
+  "kind": "photo",
+  "content": "t34_uranus",
+  "ww": 850,
+  "hh": 444,
+  "rot": -2,
+  "t0": 408.65,
+  "cx": 6200,
+  "cy": 2283.0
+ },
+ {
+  "line": 27,
+  "kind": "paper",
+  "content": [
+   [
+    "THIRTY BELOW",
+    27
+   ],
+   [
+    "100 GRAMS A DAY",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 411.34,
+  "cx": 6200,
+  "cy": 2685.0
+ },
+ {
+  "line": 28,
+  "kind": "paper",
+  "content": [
+   [
+    "10 JANUARY",
+    31
+   ],
+   [
+    "OPERATION RING",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 425.13,
+  "cx": 6200,
+  "cy": 2995.0
+ },
+ {
+  "line": 28,
+  "kind": "photo",
+  "content": "uranus_map",
+  "ww": 850,
+  "hh": 523,
+  "rot": 2,
+  "t0": 429.26,
+  "cx": 6200,
+  "cy": 3436.5
+ },
+ {
+  "line": 29,
+  "kind": "paper",
+  "content": [
+   [
+    "24 JANUARY",
+    31
+   ],
+   [
+    "18,000 WOUNDED",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 439.44,
+  "cx": 6200,
+  "cy": 3878.0
+ },
+ {
+  "line": 29,
+  "kind": "photo",
+  "content": "paulus_mh5646",
+  "ww": 850,
+  "hh": 595,
+  "rot": -2,
+  "t0": 440.33,
+  "cx": 6200,
+  "cy": 4355.5
+ },
+ {
+  "line": 30,
+  "kind": "paper",
+  "content": [
+   [
+    "30 JANUARY",
+    31
+   ],
+   [
+    "FIELD MARSHAL",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 455.34,
+  "cx": 6200,
+  "cy": 4833.0
+ },
+ {
+  "line": 30,
+  "kind": "photo",
+  "content": "hitler_hq",
+  "ww": 850,
+  "hh": 587,
+  "rot": 2,
+  "t0": 459.36,
+  "cx": 6200,
+  "cy": 5276.5
+ },
+ {
+  "line": 31,
+  "kind": "paper",
+  "content": [
+   [
+    "31 JANUARY",
+    31
+   ],
+   [
+    "UNIVERMAG BASEMENT",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 469.56,
+  "cx": 7150,
+  "cy": 5720.0
+ },
+ {
+  "line": 31,
+  "kind": "photo",
+  "content": "univermag_square",
+  "ww": 850,
+  "hh": 563,
+  "rot": -2,
+  "t0": 472.4,
+  "cx": 7150,
+  "cy": 5258.5
+ },
+ {
+  "line": 31,
+  "kind": "photo",
+  "content": "paulus_capture",
+  "ww": 850,
+  "hh": 589,
+  "rot": -2,
+  "t0": 475.52,
+  "cx": 7150,
+  "cy": 4632.5
+ },
+ {
+  "line": 32,
+  "kind": "photo",
+  "content": "strecker_generals",
+  "ww": 850,
+  "hh": 600,
+  "rot": 2,
+  "t0": 491.87,
+  "cx": 7150,
+  "cy": 3988.0
+ },
+ {
+  "line": 32,
+  "kind": "paper",
+  "content": [
+   [
+    "2 FEBRUARY 1943",
+    24
+   ],
+   [
+    "THE BATTLE IS OVER",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 492.99,
+  "cx": 7150,
+  "cy": 3508.0
+ },
+ {
+  "line": 32,
+  "kind": "photo",
+  "content": "paulus_surrender",
+  "ww": 850,
+  "hh": 641,
+  "rot": 2,
+  "t0": 493.45,
+  "cx": 7150,
+  "cy": 3007.5
+ },
+ {
+  "line": 33,
+  "kind": "paper",
+  "content": [
+   [
+    "91,000 TAKEN",
+    27
+   ],
+   [
+    "6,000 CAME HOME",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 502.49,
+  "cx": 7150,
+  "cy": 2507.0
+ },
+ {
+  "line": 33,
+  "kind": "photo",
+  "content": "pows_march",
+  "ww": 850,
+  "hh": 606,
+  "rot": -2,
+  "t0": 504.15,
+  "cx": 7150,
+  "cy": 2024.0
+ },
+ {
+  "line": 34,
+  "kind": "photo",
+  "content": "civilians_monument",
+  "ww": 488,
+  "hh": 650,
+  "rot": 2,
+  "t0": 520.1,
+  "cx": 7150,
+  "cy": 1346.0
+ },
+ {
+  "line": 34,
+  "kind": "paper",
+  "content": [
+   [
+    "AROUND",
+    31
+   ],
+   [
+    "TWO MILLION",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 525.87,
+  "cx": 7150,
+  "cy": 841.0
+ },
+ {
+  "line": 35,
+  "kind": "paper",
+  "content": [
+   [
+    "A QUARTER OF",
+    27
+   ],
+   [
+    "THE WHOLE ARMY",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 533.98,
+  "cx": 7150,
+  "cy": 531.0
+ },
+ {
+  "line": 35,
+  "kind": "photo",
+  "content": "eastern_front_map",
+  "ww": 848,
+  "hh": 650,
+  "rot": -2,
+  "t0": 539.99,
+  "cx": 8100,
+  "cy": 475.0
+ },
+ {
+  "line": 36,
+  "kind": "paper",
+  "content": [
+   [
+    "1961",
+    31
+   ],
+   [
+    "RENAMED VOLGOGRAD",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 549.91,
+  "cx": 8100,
+  "cy": 980.0
+ },
+ {
+  "line": 36,
+  "kind": "photo",
+  "content": "mamayev_hill",
+  "ww": 850,
+  "hh": 638,
+  "rot": 2,
+  "t0": 552.42,
+  "cx": 8100,
+  "cy": 1479.0
+ },
+ {
+  "line": 36,
+  "kind": "photo",
+  "content": "motherland_okn",
+  "ww": 484,
+  "hh": 650,
+  "rot": 2,
+  "t0": 554.56,
+  "cx": 8100,
+  "cy": 2173.0
+ },
+ {
+  "line": 37,
+  "kind": "photo",
+  "content": "pavlov_house_modern",
+  "ww": 850,
+  "hh": 638,
+  "rot": -2,
+  "t0": 567.47,
+  "cx": 8100,
+  "cy": 2867.0
+ },
+ {
+  "line": 37,
+  "kind": "paper",
+  "content": [
+   [
+    "STILL STANDS",
+    27
+   ],
+   [
+    "BRICK BY BRICK",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 568.39,
+  "cx": 8100,
+  "cy": 3366.0
+ },
+ {
+  "line": 37,
+  "kind": "photo",
+  "content": "gerhardt_mill",
+  "ww": 850,
+  "hh": 638,
+  "rot": -2,
+  "t0": 573.24,
+  "cx": 8100,
+  "cy": 3865.0
+ },
+ {
+  "line": 38,
+  "kind": "paper",
+  "content": [
+   [
+    "A CITY THAT",
+    27
+   ],
+   [
+    "REFUSED TO FALL",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 586.12,
+  "cx": 8100,
+  "cy": 4364.0
+ },
+ {
+  "line": 38,
+  "kind": "photo",
+  "content": "uranus_deception",
+  "ww": 850,
+  "hh": 638,
+  "rot": 2,
+  "t0": 587.63,
+  "cx": 8100,
+  "cy": 4863.0
+ },
+ {
+  "line": 39,
+  "kind": "photo",
+  "content": "volga_basins_map",
+  "ww": 682,
+  "hh": 650,
+  "rot": -2,
+  "t0": 595.14,
+  "cx": 9050,
+  "cy": 5525.0
+ },
+ {
+  "line": 39,
+  "kind": "paper",
+  "content": [
+   [
+    "NINETY PERCENT",
+    27
+   ],
+   [
+    "THE LAST TEN",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 597.39,
+  "cx": 9050,
+  "cy": 5020.0
+ },
+ {
+  "line": 40,
+  "kind": "paper",
+  "content": [
+   [
+    "THE RIVER",
+    31
+   ],
+   [
+    "IN WINTER",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 607.78,
+  "cx": 9050,
+  "cy": 4710.0
+ },
+ {
+  "line": 40,
+  "kind": "photo",
+  "content": "volga_river",
+  "ww": 850,
+  "hh": 638,
+  "rot": 2,
+  "t0": 609.04,
+  "cx": 9050,
+  "cy": 4211.0
+ }
+]
