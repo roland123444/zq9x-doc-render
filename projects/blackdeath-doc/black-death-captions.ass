@@ -114,9 +114,9 @@ Dialogue: 0,0:01:22.14,0:01:22.72,Cap,,0,0,0,,carried it on
 Dialogue: 0,0:01:22.72,0:01:23.39,Cap,,0,0,0,,to Sicily
 Dialogue: 0,0:01:23.80,0:01:24.19,Cap,,0,0,0,,and by the
 Dialogue: 0,0:01:24.19,0:01:24.67,Cap,,0,0,0,,autumn of the
-Dialogue: 0,0:01:24.67,0:01:25.53,Cap,,0,0,0,,year thirteen forty
-Dialogue: 0,0:01:25.53,0:01:26.20,Cap,,0,0,0,,seven it was
-Dialogue: 0,0:01:26.20,0:01:27.31,Cap,,0,0,0,,in Messina and
+Dialogue: 0,0:01:24.67,0:01:25.53,CapLow,,0,0,0,,year thirteen forty
+Dialogue: 0,0:01:25.53,0:01:26.20,CapLow,,0,0,0,,seven it was
+Dialogue: 0,0:01:26.20,0:01:27.31,CapLow,,0,0,0,,in Messina and
 Dialogue: 0,0:01:27.31,0:01:27.86,Cap,,0,0,0,,before the year
 Dialogue: 0,0:01:27.86,0:01:28.44,Cap,,0,0,0,,was out it
 Dialogue: 0,0:01:28.44,0:01:29.36,Cap,,0,0,0,,had reached Genoa
