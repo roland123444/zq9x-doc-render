@@ -1,0 +1,197 @@
+name: Render Kaz proof (Hiroshima)
+
+# Proof render for the Hiroshima Kaz-engine build (#7 of the new
+# "history's biggest" batch, the last in the batch, after Stalingrad).
+# Film: 1920x1080, 30 fps, 19,820 frames (660.68 s = narration + 3
+# footage clip gaps — NO warning/disclaimer cards; the video starts
+# straight into the story, per the user rule 2026-11-28). 3
+# public-domain footage clips (B&W, footage's OWN voice, Liam pauses):
+# (1) "The Atom Strikes!" (1945, U.S. Army Signal Corps) film
+# 274.08-281.58 s, frames [8222, 8447), 225f, src 235.50-243.00 s:
+# "At 8:15 in the morning of August 6, Japanese time, the first atomic
+# bomb struck an enemy target." (2) Same film, src 1011.40-1021.30 s,
+# film 299.03-308.93 s, frames [8971, 9268), 297f: Father John A. Siemes
+# "Suddenly I saw a light, like a magnesium light, flash of light,
+# which filled the whole valley." (3) Truman announcement film (NARA /
+# Truman Library) src 16.00-25.90 s, film 409.95-419.85 s, frames
+# [12299, 12596), 297f: "A short time ago, an American airplane dropped
+# one bomb on Hiroshima and destroyed its usefulness to the enemy."
+# The proof SPLICEs the clips into the board when the proof range
+# overlaps a clip window (same trim/splice as the join), so a proof
+# over a clip window shows the clip, not the board. Clip audio is
+# already inside voice.wav (the gaps carry the footage's own voice,
+# peak-normalised to 0.45); the proof muxes voice + SFX bed only — no
+# separate clip-audio track (it would double the clip voice — the
+# Apollo 11 launch v1 defect, fixed by removing the clip-audio track).
+# 2 KILLED stamps, all on PLACE photos only (ruins_october 348.04,
+# ruins_elevated 586.25). 7 bold year cards (1945 x5, 1939, 1996).
+# Audit 0 failures / 0 warnings (audit_hiroshima.py + sim_audit.py).
+# Assets checked below. Nothing renders locally.
+#
+# Proof dispatch: A 0-1800 (opening, 1945 year card 2.42 + 1939 34.08);
+# B 8100-9900 (270-330 s, clips 1+2); C 10300-12700 (343-423 s, KILLED
+# stamp 348.04 + 1945 year card 352.33 + clip 3); D 17400-18000
+# (580-600 s, KILLED stamp 586.25 + 140,000 paper); E 19200-19820
+# (640-660.68 s, 1945 year card 642.84 + reveal 647.60 + title 655.50).
+# Voice is NOT delayed (film time = voice time); for a mid-film proof
+# the voice + SFX bed are sought to (start_frame/30) so they stay in
+# sync. Mux duration is computed from the frame range (DUR_S), NOT
+# hard-coded.
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_frame:
+        description: First frame (inclusive)
+        required: true
+        default: '0'
+        type: string
+      end_frame:
+        description: End frame (exclusive)
+        required: true
+        default: '1800'
+        type: string
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/hiroshima-doc
+      SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p "$SUNOFF_FONTS"
+          cp fonts/*.ttf "$SUNOFF_FONTS/"
+          ls -la "$SUNOFF_FONTS"
+
+      - name: Check project assets
+        run: |
+          cd projects/hiroshima-doc
+          ls -la assets/ | head -5
+          ls assets/ | wc -l
+          test -f assets/mushroom_cloud.jpg
+          test -f assets/enola_pano.jpg
+          test -f assets/nagasaki_cloud.jpg
+          test -f assets/dome_south.jpg
+          test -f assets/ruins_october.jpg
+          test -f assets/ruins_elevated.jpg
+          test -f voice/voice.wav
+          test -f voice/words.json
+          test -f voice/sfx_bed.wav
+          test -f hiroshima-captions.ass
+          test -f footage/clip-1.mp4
+          test -f footage/clip-2.mp4
+          test -f footage/clip-3.mp4
+          test -f footage/clip-1.wav
+          test -f footage/clip-2.wav
+          test -f footage/clip-3.wav
+          echo "assets OK"
+
+      - name: Render board proof
+        run: |
+          cd projects/hiroshima-doc
+          python board_engine.py full ${{ inputs.start_frame }} ${{ inputs.end_frame }} proof_board.mp4
+          ls -la proof_board.mp4
+
+      - name: Splice footage clip into proof range
+        run: |
+          cd projects/hiroshima-doc
+          cat > /tmp/splice_proof.py <<'PYEOF'
+          import subprocess, sys
+          S, E = int(sys.argv[1]), int(sys.argv[2])
+          # (film_start_frame, film_end_frame, clip_path)
+          CLIPS = [(8222, 8447, "footage/clip-1.mp4"), (8971, 9268, "footage/clip-2.mp4"), (12299, 12596, "footage/clip-3.mp4")]
+          def run(cmd):
+              print(" ".join(cmd))
+              subprocess.run(cmd, check=True)
+          pieces, cur, seg_i = [], S, 0
+          for cs, ce, clip in CLIPS:
+              if ce <= S or cs >= E:
+                  continue
+              os_, oe = max(S, cs), min(E, ce)
+              if os_ > cur:
+                  out = f"pseg{seg_i}.mp4"; seg_i += 1
+                  run(["ffmpeg","-y","-v","error","-i","proof_board.mp4",
+                       "-vf",f"trim=start_frame={cur-S}:end_frame={os_-S},setpts=PTS-STARTPTS",
+                       "-an","-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p",out])
+                  pieces.append(out)
+              out = f"pclip{cs}.mp4"
+              run(["ffmpeg","-y","-v","error","-i",clip,
+                   "-vf",f"trim=start_frame={os_-cs}:end_frame={oe-cs},setpts=PTS-STARTPTS",
+                   "-an","-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p",out])
+              pieces.append(out)
+              cur = oe
+          if cur < E:
+              out = f"pseg{seg_i}.mp4"
+              run(["ffmpeg","-y","-v","error","-i","proof_board.mp4",
+                   "-vf",f"trim=start_frame={cur-S}:end_frame={E-S},setpts=PTS-STARTPTS",
+                   "-an","-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p",out])
+              pieces.append(out)
+          with open("proof-splice-list.txt","w") as f:
+              for p in pieces:
+                  f.write(f"file '{p}'\n")
+          print("splice pieces:", pieces)
+          run(["ffmpeg","-y","-f","concat","-safe","0","-i","proof-splice-list.txt","-an","-c","copy","proof_spliced.mp4"])
+          PYEOF
+          python3 /tmp/splice_proof.py ${{ inputs.start_frame }} ${{ inputs.end_frame }}
+          ls -la proof_spliced.mp4
+
+      - name: Mux voice + SFX bed (loudnorm -15)
+        run: |
+          cd projects/hiroshima-doc
+          # Film time = voice time (no warning/disclaimer prepend). For a
+          # proof starting at frame 0 the audio runs from 0; for a
+          # mid-film proof both audio inputs are sought to
+          # start_frame/30 so they stay in sync. Fractional seconds via
+          # awk floats (the Ghosn 73.33s truncation trap). voice.wav
+          # already contains the clip's own voice mixed into the gap
+          # (insert_clip_gaps.py, peak-normalised to 0.45) — do NOT add
+          # a separate clip-audio track (it would double the clip voice).
+          START_S=$(awk "BEGIN{print ${{ inputs.start_frame }}/30}")
+          DUR_S=$(awk "BEGIN{print (${{ inputs.end_frame }} - ${{ inputs.start_frame }})/30}")
+          if [ "${{ inputs.start_frame }}" -gt 0 ]; then
+            SEEK="-ss $START_S"
+          else
+            SEEK=""
+          fi
+          ffmpeg -y -i proof_spliced.mp4 $SEEK -i voice/voice.wav $SEEK -i voice/sfx_bed.wav \
+            -filter_complex "[1:a][2:a]amix=inputs=2:duration=first:dropout_transition=0, loudnorm=I=-15:TP=-1.5:LRA=11[aout]" \
+            -map 0:v:0 -map "[aout]" -t "$DUR_S" \
+            -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart proof_v01.mp4
+          ls -la proof_v01.mp4
+
+      - name: Verify proof
+        run: |
+          cd projects/hiroshima-doc
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 proof_v01.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 proof_v01.mp4)
+          EXPECTED=$(( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ))
+          echo "proof frames: $FRAMES (expected $EXPECTED)"
+          test "$FRAMES" = "$EXPECTED"
+          ffmpeg -i proof_v01.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload proof artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: hiroshima-proof
+          path: projects/hiroshima-doc/proof_v01.mp4
+          if-no-files-found: error
+          retention-days: 30

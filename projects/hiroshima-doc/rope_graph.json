@@ -1,0 +1,1256 @@
+{
+ "nodes": [
+  {
+   "stem": "mushroom_cloud",
+   "line": 1,
+   "t0": 1.88,
+   "cx": 500,
+   "cy": 785.0,
+   "ww": 551,
+   "hh": 650,
+   "subject": "cloud"
+  },
+  {
+   "stem": "ruins_aerial",
+   "line": 1,
+   "t0": 11.97,
+   "cx": 500,
+   "cy": 1485.0,
+   "ww": 653,
+   "hh": 650,
+   "subject": "ruins"
+  },
+  {
+   "stem": "enola_crew",
+   "line": 2,
+   "t0": 24.23,
+   "cx": 500,
+   "cy": 2493.0,
+   "ww": 850,
+   "hh": 646,
+   "subject": "crew"
+  },
+  {
+   "stem": "szilard_portrait",
+   "line": 3,
+   "t0": 37.79,
+   "cx": 500,
+   "cy": 3191.0,
+   "ww": 507,
+   "hh": 650,
+   "subject": "szilard"
+  },
+  {
+   "stem": "einstein_letter",
+   "line": 3,
+   "t0": 38.86,
+   "cx": 500,
+   "cy": 4125.5,
+   "ww": 850,
+   "hh": 499,
+   "subject": "letter"
+  },
+  {
+   "stem": "groves_portrait",
+   "line": 4,
+   "t0": 54.85,
+   "cx": 500,
+   "cy": 5060.0,
+   "ww": 511,
+   "hh": 650,
+   "subject": "groves"
+  },
+  {
+   "stem": "oppenheimer_portrait",
+   "line": 4,
+   "t0": 59.38,
+   "cx": 1450,
+   "cy": 5525.0,
+   "ww": 525,
+   "hh": 650,
+   "subject": "oppenheimer"
+  },
+  {
+   "stem": "losalamos_d",
+   "line": 5,
+   "t0": 67.87,
+   "cx": 1450,
+   "cy": 4560.0,
+   "ww": 850,
+   "hh": 560,
+   "subject": "losalamos"
+  },
+  {
+   "stem": "calutron",
+   "line": 5,
+   "t0": 74.26,
+   "cx": 1450,
+   "cy": 3905.0,
+   "ww": 820,
+   "hh": 650,
+   "subject": "calutron"
+  },
+  {
+   "stem": "hanford_tplant",
+   "line": 5,
+   "t0": 78.57,
+   "cx": 1450,
+   "cy": 3245.5,
+   "ww": 850,
+   "hh": 569,
+   "subject": "hanford"
+  },
+  {
+   "stem": "littleboy_bomb",
+   "line": 6,
+   "t0": 88.82,
+   "cx": 1450,
+   "cy": 2320.0,
+   "ww": 850,
+   "hh": 562,
+   "subject": "bomb"
+  },
+  {
+   "stem": "littleboy_pit",
+   "line": 6,
+   "t0": 94.67,
+   "cx": 1450,
+   "cy": 1664.0,
+   "ww": 585,
+   "hh": 650,
+   "subject": "bomb"
+  },
+  {
+   "stem": "trinity_ctbto",
+   "line": 7,
+   "t0": 107.8,
+   "cx": 1450,
+   "cy": 964.0,
+   "ww": 489,
+   "hh": 650,
+   "subject": "trinity"
+  },
+  {
+   "stem": "trinity_fireball",
+   "line": 7,
+   "t0": 112.24,
+   "cx": 2400,
+   "cy": 436.5,
+   "ww": 850,
+   "hh": 573,
+   "subject": "trinity"
+  },
+  {
+   "stem": "potsdam_three",
+   "line": 8,
+   "t0": 125.66,
+   "cx": 2400,
+   "cy": 1363.0,
+   "ww": 850,
+   "hh": 560,
+   "subject": "potsdam"
+  },
+  {
+   "stem": "truman_portrait",
+   "line": 8,
+   "t0": 127.04,
+   "cx": 2400,
+   "cy": 2018.0,
+   "ww": 518,
+   "hh": 650,
+   "subject": "truman"
+  },
+  {
+   "stem": "strike_mosaic",
+   "line": 9,
+   "t0": 147.72,
+   "cx": 2400,
+   "cy": 2888.5,
+   "ww": 850,
+   "hh": 371,
+   "subject": "ruins"
+  },
+  {
+   "stem": "hiroshima_map1945",
+   "line": 9,
+   "t0": 152.01,
+   "cx": 2400,
+   "cy": 3449.0,
+   "ww": 762,
+   "hh": 650,
+   "subject": "map"
+  },
+  {
+   "stem": "kyoto_temple",
+   "line": 10,
+   "t0": 158.18,
+   "cx": 2400,
+   "cy": 4373.0,
+   "ww": 850,
+   "hh": 478,
+   "subject": "kyoto"
+  },
+  {
+   "stem": "stimson_portrait",
+   "line": 10,
+   "t0": 161.53,
+   "cx": 2400,
+   "cy": 4987.0,
+   "ww": 451,
+   "hh": 650,
+   "subject": "stimson"
+  },
+  {
+   "stem": "tinian_prep",
+   "line": 11,
+   "t0": 174.59,
+   "cx": 3350,
+   "cy": 5525.0,
+   "ww": 826,
+   "hh": 650,
+   "subject": "tinian"
+  },
+  {
+   "stem": "tinian_airfield",
+   "line": 12,
+   "t0": 189.98,
+   "cx": 3350,
+   "cy": 4208.5,
+   "ww": 850,
+   "hh": 643,
+   "subject": "tinian"
+  },
+  {
+   "stem": "tibbets_crew",
+   "line": 12,
+   "t0": 201.27,
+   "cx": 3350,
+   "cy": 3518.5,
+   "ww": 850,
+   "hh": 637,
+   "subject": "tibbets"
+  },
+  {
+   "stem": "littleboy_loading",
+   "line": 13,
+   "t0": 209.78,
+   "cx": 3350,
+   "cy": 2516.0,
+   "ww": 850,
+   "hh": 648,
+   "subject": "bomb"
+  },
+  {
+   "stem": "parsons_loading",
+   "line": 13,
+   "t0": 212.09,
+   "cx": 3350,
+   "cy": 1817.0,
+   "ww": 819,
+   "hh": 650,
+   "subject": "parsons"
+  },
+  {
+   "stem": "enola_pano",
+   "line": 14,
+   "t0": 223.87,
+   "cx": 3350,
+   "cy": 1302.5,
+   "ww": 850,
+   "hh": 279,
+   "subject": "enola"
+  },
+  {
+   "stem": "aioi_prewar",
+   "line": 15,
+   "t0": 243.07,
+   "cx": 4300,
+   "cy": 399.0,
+   "ww": 850,
+   "hh": 498,
+   "subject": "bridge"
+  },
+  {
+   "stem": "hiroshima_street_before",
+   "line": 15,
+   "t0": 251.0,
+   "cx": 4300,
+   "cy": 982.0,
+   "ww": 850,
+   "hh": 568,
+   "subject": "street"
+  },
+  {
+   "stem": "ferebee_portrait",
+   "line": 16,
+   "t0": 259.35,
+   "cx": 4300,
+   "cy": 1641.0,
+   "ww": 520,
+   "hh": 650,
+   "subject": "ferebee"
+  },
+  {
+   "stem": "aioi_aiming",
+   "line": 16,
+   "t0": 263.68,
+   "cx": 4300,
+   "cy": 2651.0,
+   "ww": 431,
+   "hh": 650,
+   "subject": "bridge"
+  },
+  {
+   "stem": "hiroshima_fireball",
+   "line": 17,
+   "t0": 282.9,
+   "cx": 4300,
+   "cy": 3661.0,
+   "ww": 510,
+   "hh": 650,
+   "subject": "fireball"
+  },
+  {
+   "stem": "shadow_stone",
+   "line": 17,
+   "t0": 289.15,
+   "cx": 4300,
+   "cy": 4361.0,
+   "ww": 543,
+   "hh": 650,
+   "subject": "shadow"
+  },
+  {
+   "stem": "atomic_bombing_japan",
+   "line": 18,
+   "t0": 310.23,
+   "cx": 4300,
+   "cy": 5298.0,
+   "ww": 850,
+   "hh": 504,
+   "subject": "cloud"
+  },
+  {
+   "stem": "ruins_hondori",
+   "line": 19,
+   "t0": 327.56,
+   "cx": 5250,
+   "cy": 5533.5,
+   "ww": 850,
+   "hh": 633,
+   "subject": "ruins"
+  },
+  {
+   "stem": "tram_651",
+   "line": 19,
+   "t0": 335.43,
+   "cx": 5250,
+   "cy": 4586.0,
+   "ww": 850,
+   "hh": 542,
+   "subject": "tram"
+  },
+  {
+   "stem": "ruins_october",
+   "line": 20,
+   "t0": 342.06,
+   "cx": 5250,
+   "cy": 3959.5,
+   "ww": 850,
+   "hh": 611,
+   "subject": "ruins"
+  },
+  {
+   "stem": "memorial_mound",
+   "line": 20,
+   "t0": 342.34,
+   "cx": 5250,
+   "cy": 3285.0,
+   "ww": 850,
+   "hh": 638,
+   "subject": "memorial"
+  },
+  {
+   "stem": "blackrain_painting",
+   "line": 21,
+   "t0": 359.92,
+   "cx": 5250,
+   "cy": 1971.0,
+   "ww": 688,
+   "hh": 650,
+   "subject": "rain"
+  },
+  {
+   "stem": "redcross_hospital",
+   "line": 21,
+   "t0": 372.92,
+   "cx": 5250,
+   "cy": 1305.0,
+   "ww": 850,
+   "hh": 582,
+   "subject": "hospital"
+  },
+  {
+   "stem": "memorial_hall",
+   "line": 22,
+   "t0": 375.89,
+   "cx": 5250,
+   "cy": 645.0,
+   "ww": 850,
+   "hh": 638,
+   "subject": "memorial"
+  },
+  {
+   "stem": "truman_kheel",
+   "line": 23,
+   "t0": 394.67,
+   "cx": 6200,
+   "cy": 1095.0,
+   "ww": 520,
+   "hh": 650,
+   "subject": "truman"
+  },
+  {
+   "stem": "nagasaki_cloud",
+   "line": 24,
+   "t0": 425.2,
+   "cx": 6200,
+   "cy": 2105.0,
+   "ww": 544,
+   "hh": 650,
+   "subject": "cloud"
+  },
+  {
+   "stem": "hirohito_announce",
+   "line": 24,
+   "t0": 434.03,
+   "cx": 6200,
+   "cy": 2805.0,
+   "ww": 544,
+   "hh": 650,
+   "subject": "hirohito"
+  },
+  {
+   "stem": "missouri_surrender",
+   "line": 25,
+   "t0": 443.8,
+   "cx": 6200,
+   "cy": 3815.0,
+   "ww": 830,
+   "hh": 650,
+   "subject": "missouri"
+  },
+  {
+   "stem": "surrender_document",
+   "line": 25,
+   "t0": 446.4,
+   "cx": 6200,
+   "cy": 4495.5,
+   "ww": 850,
+   "hh": 611,
+   "subject": "document"
+  },
+  {
+   "stem": "dome_1945",
+   "line": 26,
+   "t0": 459.21,
+   "cx": 6200,
+   "cy": 5176.0,
+   "ww": 412,
+   "hh": 650,
+   "subject": "dome"
+  },
+  {
+   "stem": "dome_modern",
+   "line": 26,
+   "t0": 473.54,
+   "cx": 7150,
+   "cy": 5567.0,
+   "ww": 850,
+   "hh": 566,
+   "subject": "dome"
+  },
+  {
+   "stem": "kokura_map",
+   "line": 27,
+   "t0": 482.15,
+   "cx": 7150,
+   "cy": 4909.0,
+   "ww": 760,
+   "hh": 650,
+   "subject": "map"
+  },
+  {
+   "stem": "aerial_after",
+   "line": 28,
+   "t0": 493.66,
+   "cx": 7150,
+   "cy": 3899.0,
+   "ww": 653,
+   "hh": 650,
+   "subject": "ruins"
+  },
+  {
+   "stem": "trinity_jumbo",
+   "line": 28,
+   "t0": 496.31,
+   "cx": 7150,
+   "cy": 3199.0,
+   "ww": 472,
+   "hh": 650,
+   "subject": "trinity"
+  },
+  {
+   "stem": "fatman_mockup",
+   "line": 29,
+   "t0": 515.03,
+   "cx": 7150,
+   "cy": 1932.0,
+   "ww": 850,
+   "hh": 544,
+   "subject": "bomb"
+  },
+  {
+   "stem": "sandstone",
+   "line": 30,
+   "t0": 523.82,
+   "cx": 7150,
+   "cy": 975.0,
+   "ww": 509,
+   "hh": 650,
+   "subject": "test"
+  },
+  {
+   "stem": "oppenheimer_house",
+   "line": 31,
+   "t0": 534.97,
+   "cx": 8100,
+   "cy": 389.0,
+   "ww": 850,
+   "hh": 478,
+   "subject": "oppenheimer"
+  },
+  {
+   "stem": "e_award",
+   "line": 32,
+   "t0": 543.32,
+   "cx": 8100,
+   "cy": 1313.0,
+   "ww": 843,
+   "hh": 650,
+   "subject": "oppenheimer"
+  },
+  {
+   "stem": "hall_inside",
+   "line": 33,
+   "t0": 556.75,
+   "cx": 8100,
+   "cy": 2592.5,
+   "ww": 850,
+   "hh": 569,
+   "subject": "memorial"
+  },
+  {
+   "stem": "cenotaph",
+   "line": 34,
+   "t0": 573.79,
+   "cx": 8100,
+   "cy": 3562.0,
+   "ww": 433,
+   "hh": 650,
+   "subject": "memorial"
+  },
+  {
+   "stem": "ruins_elevated",
+   "line": 35,
+   "t0": 584.74,
+   "cx": 8100,
+   "cy": 4262.0,
+   "ww": 798,
+   "hh": 650,
+   "subject": "ruins"
+  },
+  {
+   "stem": "dome_river",
+   "line": 36,
+   "t0": 594.41,
+   "cx": 8100,
+   "cy": 5540.5,
+   "ww": 850,
+   "hh": 567,
+   "subject": "dome"
+  },
+  {
+   "stem": "dome_modern_city",
+   "line": 37,
+   "t0": 608.06,
+   "cx": 9050,
+   "cy": 5221.0,
+   "ww": 850,
+   "hh": 638,
+   "subject": "dome"
+  },
+  {
+   "stem": "memorial_hall_2017",
+   "line": 38,
+   "t0": 617.61,
+   "cx": 9050,
+   "cy": 4533.0,
+   "ww": 850,
+   "hh": 638,
+   "subject": "memorial"
+  },
+  {
+   "stem": "motoyasu_river",
+   "line": 39,
+   "t0": 631.67,
+   "cx": 9050,
+   "cy": 3301.0,
+   "ww": 850,
+   "hh": 486,
+   "subject": "river"
+  },
+  {
+   "stem": "dome_south",
+   "line": 40,
+   "t0": 648.97,
+   "cx": 9050,
+   "cy": 2394.5,
+   "ww": 850,
+   "hh": 607,
+   "subject": "dome"
+  },
+  {
+   "stem": "hypocenter",
+   "line": 40,
+   "t0": 654.56,
+   "cx": 9050,
+   "cy": 1716.0,
+   "ww": 433,
+   "hh": 650,
+   "subject": "memorial"
+  }
+ ],
+ "edges": [
+  {
+   "a": "mushroom_cloud",
+   "b": "ruins_aerial",
+   "a_line": 1,
+   "b_line": 1,
+   "t0": 11.97,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 700
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "enola_crew",
+   "a_line": 1,
+   "b_line": 2,
+   "t0": 24.23,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1708
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "szilard_portrait",
+   "a_line": 1,
+   "b_line": 3,
+   "t0": 37.79,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2406
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "einstein_letter",
+   "a_line": 1,
+   "b_line": 3,
+   "t0": 38.86,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3340
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "groves_portrait",
+   "a_line": 1,
+   "b_line": 4,
+   "t0": 54.85,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 4275
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "oppenheimer_portrait",
+   "a_line": 1,
+   "b_line": 4,
+   "t0": 59.38,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 4834
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "losalamos_d",
+   "a_line": 1,
+   "b_line": 5,
+   "t0": 67.87,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3893
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "calutron",
+   "a_line": 1,
+   "b_line": 5,
+   "t0": 74.26,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3261
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "hanford_tplant",
+   "a_line": 1,
+   "b_line": 5,
+   "t0": 78.57,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2638
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "littleboy_bomb",
+   "a_line": 1,
+   "b_line": 6,
+   "t0": 88.82,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1805
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "littleboy_pit",
+   "a_line": 1,
+   "b_line": 6,
+   "t0": 94.67,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1294
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "trinity_ctbto",
+   "a_line": 1,
+   "b_line": 7,
+   "t0": 107.8,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 967
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "trinity_fireball",
+   "a_line": 1,
+   "b_line": 7,
+   "t0": 112.24,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1932
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "potsdam_three",
+   "a_line": 1,
+   "b_line": 8,
+   "t0": 125.66,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1986
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "truman_portrait",
+   "a_line": 1,
+   "b_line": 8,
+   "t0": 127.04,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2265
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "strike_mosaic",
+   "a_line": 1,
+   "b_line": 9,
+   "t0": 147.72,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2835
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "hiroshima_map1945",
+   "a_line": 1,
+   "b_line": 9,
+   "t0": 152.01,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3272
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "kyoto_temple",
+   "a_line": 1,
+   "b_line": 10,
+   "t0": 158.18,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 4060
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "stimson_portrait",
+   "a_line": 1,
+   "b_line": 10,
+   "t0": 161.53,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 4612
+  },
+  {
+   "a": "tinian_prep",
+   "b": "enola_pano",
+   "a_line": 11,
+   "b_line": 14,
+   "t0": 174.59,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 4222
+  },
+  {
+   "a": "tinian_airfield",
+   "b": "enola_pano",
+   "a_line": 12,
+   "b_line": 14,
+   "t0": 189.98,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2906
+  },
+  {
+   "a": "tibbets_crew",
+   "b": "enola_pano",
+   "a_line": 12,
+   "b_line": 14,
+   "t0": 201.27,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2216
+  },
+  {
+   "a": "littleboy_loading",
+   "b": "enola_pano",
+   "a_line": 13,
+   "b_line": 14,
+   "t0": 209.78,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1214
+  },
+  {
+   "a": "parsons_loading",
+   "b": "enola_pano",
+   "a_line": 13,
+   "b_line": 14,
+   "t0": 212.09,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 514
+  },
+  {
+   "a": "enola_pano",
+   "b": "aioi_prewar",
+   "a_line": 14,
+   "b_line": 15,
+   "t0": 243.07,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1311
+  },
+  {
+   "a": "enola_pano",
+   "b": "hiroshima_street_before",
+   "a_line": 14,
+   "b_line": 15,
+   "t0": 251.0,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1003
+  },
+  {
+   "a": "enola_pano",
+   "b": "ferebee_portrait",
+   "a_line": 14,
+   "b_line": 16,
+   "t0": 259.35,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1009
+  },
+  {
+   "a": "enola_pano",
+   "b": "aioi_aiming",
+   "a_line": 14,
+   "b_line": 16,
+   "t0": 263.68,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1650
+  },
+  {
+   "a": "enola_pano",
+   "b": "hiroshima_fireball",
+   "a_line": 14,
+   "b_line": 17,
+   "t0": 282.9,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2543
+  },
+  {
+   "a": "enola_pano",
+   "b": "shadow_stone",
+   "a_line": 14,
+   "b_line": 17,
+   "t0": 289.15,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3203
+  },
+  {
+   "a": "enola_pano",
+   "b": "atomic_bombing_japan",
+   "a_line": 14,
+   "b_line": 18,
+   "t0": 310.23,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 4107
+  },
+  {
+   "a": "enola_pano",
+   "b": "ruins_hondori",
+   "a_line": 14,
+   "b_line": 19,
+   "t0": 327.56,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 4638
+  },
+  {
+   "a": "enola_pano",
+   "b": "tram_651",
+   "a_line": 14,
+   "b_line": 19,
+   "t0": 335.43,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3794
+  },
+  {
+   "a": "enola_pano",
+   "b": "ruins_october",
+   "a_line": 14,
+   "b_line": 20,
+   "t0": 342.06,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3266
+  },
+  {
+   "a": "enola_pano",
+   "b": "memorial_mound",
+   "a_line": 14,
+   "b_line": 20,
+   "t0": 342.34,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2746
+  },
+  {
+   "a": "blackrain_painting",
+   "b": "nagasaki_cloud",
+   "a_line": 21,
+   "b_line": 24,
+   "t0": 359.92,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 959
+  },
+  {
+   "a": "redcross_hospital",
+   "b": "nagasaki_cloud",
+   "a_line": 21,
+   "b_line": 24,
+   "t0": 372.92,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1242
+  },
+  {
+   "a": "memorial_hall",
+   "b": "nagasaki_cloud",
+   "a_line": 22,
+   "b_line": 24,
+   "t0": 375.89,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1742
+  },
+  {
+   "a": "truman_kheel",
+   "b": "nagasaki_cloud",
+   "a_line": 23,
+   "b_line": 24,
+   "t0": 394.67,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1010
+  },
+  {
+   "a": "nagasaki_cloud",
+   "b": "hirohito_announce",
+   "a_line": 24,
+   "b_line": 24,
+   "t0": 434.03,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 700
+  },
+  {
+   "a": "nagasaki_cloud",
+   "b": "missouri_surrender",
+   "a_line": 24,
+   "b_line": 25,
+   "t0": 443.8,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1710
+  },
+  {
+   "a": "nagasaki_cloud",
+   "b": "surrender_document",
+   "a_line": 24,
+   "b_line": 25,
+   "t0": 446.4,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2390
+  },
+  {
+   "a": "nagasaki_cloud",
+   "b": "dome_1945",
+   "a_line": 24,
+   "b_line": 26,
+   "t0": 459.21,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3071
+  },
+  {
+   "a": "nagasaki_cloud",
+   "b": "dome_modern",
+   "a_line": 24,
+   "b_line": 26,
+   "t0": 473.54,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3590
+  },
+  {
+   "a": "nagasaki_cloud",
+   "b": "kokura_map",
+   "a_line": 24,
+   "b_line": 27,
+   "t0": 482.15,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2961
+  },
+  {
+   "a": "nagasaki_cloud",
+   "b": "aerial_after",
+   "a_line": 24,
+   "b_line": 28,
+   "t0": 493.66,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2030
+  },
+  {
+   "a": "nagasaki_cloud",
+   "b": "trinity_jumbo",
+   "a_line": 24,
+   "b_line": 28,
+   "t0": 496.31,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1449
+  },
+  {
+   "a": "nagasaki_cloud",
+   "b": "fatman_mockup",
+   "a_line": 24,
+   "b_line": 29,
+   "t0": 515.03,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 966
+  },
+  {
+   "a": "nagasaki_cloud",
+   "b": "sandstone",
+   "a_line": 24,
+   "b_line": 30,
+   "t0": 523.82,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1476
+  },
+  {
+   "a": "oppenheimer_house",
+   "b": "dome_south",
+   "a_line": 31,
+   "b_line": 40,
+   "t0": 534.97,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2219
+  },
+  {
+   "a": "e_award",
+   "b": "dome_south",
+   "a_line": 32,
+   "b_line": 40,
+   "t0": 543.32,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1439
+  },
+  {
+   "a": "hall_inside",
+   "b": "dome_south",
+   "a_line": 33,
+   "b_line": 40,
+   "t0": 556.75,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 970
+  },
+  {
+   "a": "cenotaph",
+   "b": "dome_south",
+   "a_line": 34,
+   "b_line": 40,
+   "t0": 573.79,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 1505
+  },
+  {
+   "a": "ruins_elevated",
+   "b": "dome_south",
+   "a_line": 35,
+   "b_line": 40,
+   "t0": 584.74,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2095
+  },
+  {
+   "a": "dome_river",
+   "b": "dome_south",
+   "a_line": 36,
+   "b_line": 40,
+   "t0": 594.41,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 3286
+  },
+  {
+   "a": "dome_modern_city",
+   "b": "dome_south",
+   "a_line": 37,
+   "b_line": 40,
+   "t0": 608.06,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2826
+  },
+  {
+   "a": "memorial_hall_2017",
+   "b": "dome_south",
+   "a_line": 38,
+   "b_line": 40,
+   "t0": 617.61,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 2138
+  },
+  {
+   "a": "motoyasu_river",
+   "b": "dome_south",
+   "a_line": 39,
+   "b_line": 40,
+   "t0": 631.67,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 906
+  },
+  {
+   "a": "dome_south",
+   "b": "hypocenter",
+   "a_line": 40,
+   "b_line": 40,
+   "t0": 654.56,
+   "du": 1.0,
+   "kind": "spoke",
+   "dist": 678
+  },
+  {
+   "a": "mushroom_cloud",
+   "b": "enola_pano",
+   "a_line": 1,
+   "b_line": 14,
+   "t0": 222.87,
+   "du": 1.0,
+   "kind": "rail",
+   "dist": 2897
+  },
+  {
+   "a": "enola_pano",
+   "b": "nagasaki_cloud",
+   "a_line": 14,
+   "b_line": 24,
+   "t0": 424.2,
+   "du": 1.0,
+   "kind": "rail",
+   "dist": 2961
+  },
+  {
+   "a": "nagasaki_cloud",
+   "b": "dome_south",
+   "a_line": 24,
+   "b_line": 40,
+   "t0": 647.97,
+   "du": 1.0,
+   "kind": "rail",
+   "dist": 2865
+  }
+ ]
+}

@@ -1,0 +1,1495 @@
+[
+ {
+  "line": 1,
+  "kind": "paper",
+  "content": [
+   [
+    "6 AUGUST 1945",
+    27
+   ],
+   [
+    "ONE BOMB \u00b7 ONE CITY",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 1.88,
+  "cx": 500,
+  "cy": 280.0
+ },
+ {
+  "line": 1,
+  "kind": "photo",
+  "content": "mushroom_cloud",
+  "ww": 551,
+  "hh": 650,
+  "rot": -2,
+  "t0": 1.88,
+  "cx": 500,
+  "cy": 785.0
+ },
+ {
+  "line": 1,
+  "kind": "photo",
+  "content": "ruins_aerial",
+  "ww": 653,
+  "hh": 650,
+  "rot": -2,
+  "t0": 11.97,
+  "cx": 500,
+  "cy": 1485.0
+ },
+ {
+  "line": 2,
+  "kind": "paper",
+  "content": [
+   [
+    "BUILT IN SECRET",
+    27
+   ],
+   [
+    "FLOWN IN THE DARK",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 19.7,
+  "cx": 500,
+  "cy": 1990.0
+ },
+ {
+  "line": 2,
+  "kind": "photo",
+  "content": "enola_crew",
+  "ww": 850,
+  "hh": 646,
+  "rot": 2,
+  "t0": 24.23,
+  "cx": 500,
+  "cy": 2493.0
+ },
+ {
+  "line": 3,
+  "kind": "photo",
+  "content": "szilard_portrait",
+  "ww": 507,
+  "hh": 650,
+  "rot": -2,
+  "t0": 37.79,
+  "cx": 500,
+  "cy": 3191.0
+ },
+ {
+  "line": 3,
+  "kind": "paper",
+  "content": [
+   [
+    "1939",
+    31
+   ],
+   [
+    "THE LETTER",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 38.86,
+  "cx": 500,
+  "cy": 3696.0
+ },
+ {
+  "line": 3,
+  "kind": "photo",
+  "content": "einstein_letter",
+  "ww": 850,
+  "hh": 499,
+  "rot": -2,
+  "t0": 38.86,
+  "cx": 500,
+  "cy": 4125.5
+ },
+ {
+  "line": 4,
+  "kind": "paper",
+  "content": [
+   [
+    "MANHATTAN PROJECT",
+    24
+   ],
+   [
+    "130,000 PEOPLE",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 50.22,
+  "cx": 500,
+  "cy": 4555.0
+ },
+ {
+  "line": 4,
+  "kind": "photo",
+  "content": "groves_portrait",
+  "ww": 511,
+  "hh": 650,
+  "rot": 2,
+  "t0": 54.85,
+  "cx": 500,
+  "cy": 5060.0
+ },
+ {
+  "line": 4,
+  "kind": "photo",
+  "content": "oppenheimer_portrait",
+  "ww": 525,
+  "hh": 650,
+  "rot": 2,
+  "t0": 59.38,
+  "cx": 1450,
+  "cy": 5525.0
+ },
+ {
+  "line": 5,
+  "kind": "paper",
+  "content": [
+   [
+    "LOS ALAMOS",
+    27
+   ],
+   [
+    "OAK RIDGE \u00b7 HANFORD",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 67.87,
+  "cx": 1450,
+  "cy": 5020.0
+ },
+ {
+  "line": 5,
+  "kind": "photo",
+  "content": "losalamos_d",
+  "ww": 850,
+  "hh": 560,
+  "rot": -2,
+  "t0": 67.87,
+  "cx": 1450,
+  "cy": 4560.0
+ },
+ {
+  "line": 5,
+  "kind": "photo",
+  "content": "calutron",
+  "ww": 820,
+  "hh": 650,
+  "rot": -2,
+  "t0": 74.26,
+  "cx": 1450,
+  "cy": 3905.0
+ },
+ {
+  "line": 5,
+  "kind": "photo",
+  "content": "hanford_tplant",
+  "ww": 850,
+  "hh": 569,
+  "rot": -2,
+  "t0": 78.57,
+  "cx": 1450,
+  "cy": 3245.5
+ },
+ {
+  "line": 6,
+  "kind": "paper",
+  "content": [
+   [
+    "LITTLE BOY",
+    27
+   ],
+   [
+    "10 FEET \u00b7 5 TONS",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 88.82,
+  "cx": 1450,
+  "cy": 2781.0
+ },
+ {
+  "line": 6,
+  "kind": "photo",
+  "content": "littleboy_bomb",
+  "ww": 850,
+  "hh": 562,
+  "rot": 2,
+  "t0": 88.82,
+  "cx": 1450,
+  "cy": 2320.0
+ },
+ {
+  "line": 6,
+  "kind": "photo",
+  "content": "littleboy_pit",
+  "ww": 585,
+  "hh": 650,
+  "rot": 2,
+  "t0": 94.67,
+  "cx": 1450,
+  "cy": 1664.0
+ },
+ {
+  "line": 7,
+  "kind": "photo",
+  "content": "trinity_ctbto",
+  "ww": 489,
+  "hh": 650,
+  "rot": -2,
+  "t0": 107.8,
+  "cx": 1450,
+  "cy": 964.0
+ },
+ {
+  "line": 7,
+  "kind": "paper",
+  "content": [
+   [
+    "16 JULY 1945",
+    27
+   ],
+   [
+    "TRINITY",
+    31
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 112.24,
+  "cx": 1450,
+  "cy": 459.0
+ },
+ {
+  "line": 7,
+  "kind": "photo",
+  "content": "trinity_fireball",
+  "ww": 850,
+  "hh": 573,
+  "rot": -2,
+  "t0": 112.24,
+  "cx": 2400,
+  "cy": 436.5
+ },
+ {
+  "line": 8,
+  "kind": "paper",
+  "content": [
+   [
+    "POTSDAM",
+    31
+   ],
+   [
+    "26 JULY 1945",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 125.66,
+  "cx": 2400,
+  "cy": 903.0
+ },
+ {
+  "line": 8,
+  "kind": "photo",
+  "content": "potsdam_three",
+  "ww": 850,
+  "hh": 560,
+  "rot": 2,
+  "t0": 125.66,
+  "cx": 2400,
+  "cy": 1363.0
+ },
+ {
+  "line": 8,
+  "kind": "photo",
+  "content": "truman_portrait",
+  "ww": 518,
+  "hh": 650,
+  "rot": 2,
+  "t0": 127.04,
+  "cx": 2400,
+  "cy": 2018.0
+ },
+ {
+  "line": 9,
+  "kind": "paper",
+  "content": [
+   [
+    "TARGET COMMITTEE",
+    24
+   ],
+   [
+    "HIROSHIMA CHOSEN",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 140.96,
+  "cx": 2400,
+  "cy": 2523.0
+ },
+ {
+  "line": 9,
+  "kind": "photo",
+  "content": "strike_mosaic",
+  "ww": 850,
+  "hh": 371,
+  "rot": -2,
+  "t0": 147.72,
+  "cx": 2400,
+  "cy": 2888.5
+ },
+ {
+  "line": 9,
+  "kind": "photo",
+  "content": "hiroshima_map1945",
+  "ww": 762,
+  "hh": 650,
+  "rot": -2,
+  "t0": 152.01,
+  "cx": 2400,
+  "cy": 3449.0
+ },
+ {
+  "line": 10,
+  "kind": "paper",
+  "content": [
+   [
+    "KYOTO SPARED",
+    27
+   ],
+   [
+    "STIMSON DECIDES",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 158.18,
+  "cx": 2400,
+  "cy": 3954.0
+ },
+ {
+  "line": 10,
+  "kind": "photo",
+  "content": "kyoto_temple",
+  "ww": 850,
+  "hh": 478,
+  "rot": 2,
+  "t0": 158.18,
+  "cx": 2400,
+  "cy": 4373.0
+ },
+ {
+  "line": 10,
+  "kind": "photo",
+  "content": "stimson_portrait",
+  "ww": 451,
+  "hh": 650,
+  "rot": 2,
+  "t0": 161.53,
+  "cx": 2400,
+  "cy": 4987.0
+ },
+ {
+  "line": 11,
+  "kind": "photo",
+  "content": "tinian_prep",
+  "ww": 826,
+  "hh": 650,
+  "rot": -2,
+  "t0": 174.59,
+  "cx": 3350,
+  "cy": 5525.0
+ },
+ {
+  "line": 11,
+  "kind": "paper",
+  "content": [
+   [
+    "25 JULY 1945",
+    27
+   ],
+   [
+    "THE ORDER",
+    31
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 175.2,
+  "cx": 3350,
+  "cy": 5020.0
+ },
+ {
+  "line": 12,
+  "kind": "paper",
+  "content": [
+   [
+    "TINIAN",
+    31
+   ],
+   [
+    "509TH COMPOSITE GROUP",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 189.98,
+  "cx": 3350,
+  "cy": 4710.0
+ },
+ {
+  "line": 12,
+  "kind": "photo",
+  "content": "tinian_airfield",
+  "ww": 850,
+  "hh": 643,
+  "rot": 2,
+  "t0": 189.98,
+  "cx": 3350,
+  "cy": 4208.5
+ },
+ {
+  "line": 12,
+  "kind": "photo",
+  "content": "tibbets_crew",
+  "ww": 850,
+  "hh": 637,
+  "rot": 2,
+  "t0": 201.27,
+  "cx": 3350,
+  "cy": 3518.5
+ },
+ {
+  "line": 13,
+  "kind": "paper",
+  "content": [
+   [
+    "5 AUGUST",
+    31
+   ],
+   [
+    "THE BOMB IS LOADED",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 209.78,
+  "cx": 3350,
+  "cy": 3020.0
+ },
+ {
+  "line": 13,
+  "kind": "photo",
+  "content": "littleboy_loading",
+  "ww": 850,
+  "hh": 648,
+  "rot": -2,
+  "t0": 209.78,
+  "cx": 3350,
+  "cy": 2516.0
+ },
+ {
+  "line": 13,
+  "kind": "photo",
+  "content": "parsons_loading",
+  "ww": 819,
+  "hh": 650,
+  "rot": -2,
+  "t0": 212.09,
+  "cx": 3350,
+  "cy": 1817.0
+ },
+ {
+  "line": 14,
+  "kind": "photo",
+  "content": "enola_pano",
+  "ww": 850,
+  "hh": 279,
+  "rot": 2,
+  "t0": 223.87,
+  "cx": 3350,
+  "cy": 1302.5
+ },
+ {
+  "line": 14,
+  "kind": "paper",
+  "content": [
+   [
+    "02:45",
+    31
+   ],
+   [
+    "SIX HOURS NORTH",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 224.57,
+  "cx": 3350,
+  "cy": 983.0
+ },
+ {
+  "line": 15,
+  "kind": "paper",
+  "content": [
+   [
+    "A CLEAR MORNING",
+    24
+   ],
+   [
+    "THE WARNING LIFTED",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 243.07,
+  "cx": 3350,
+  "cy": 673.0
+ },
+ {
+  "line": 15,
+  "kind": "photo",
+  "content": "aioi_prewar",
+  "ww": 850,
+  "hh": 498,
+  "rot": -2,
+  "t0": 243.07,
+  "cx": 4300,
+  "cy": 399.0
+ },
+ {
+  "line": 15,
+  "kind": "photo",
+  "content": "hiroshima_street_before",
+  "ww": 850,
+  "hh": 568,
+  "rot": -2,
+  "t0": 251.0,
+  "cx": 4300,
+  "cy": 982.0
+ },
+ {
+  "line": 16,
+  "kind": "photo",
+  "content": "ferebee_portrait",
+  "ww": 520,
+  "hh": 650,
+  "rot": 2,
+  "t0": 259.35,
+  "cx": 4300,
+  "cy": 1641.0
+ },
+ {
+  "line": 16,
+  "kind": "paper",
+  "content": [
+   [
+    "08:15:17",
+    31
+   ],
+   [
+    "FORTY THREE SECONDS",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 260.5,
+  "cx": 4300,
+  "cy": 2146.0
+ },
+ {
+  "line": 16,
+  "kind": "photo",
+  "content": "aioi_aiming",
+  "ww": 431,
+  "hh": 650,
+  "rot": 2,
+  "t0": 263.68,
+  "cx": 4300,
+  "cy": 2651.0
+ },
+ {
+  "line": 17,
+  "kind": "paper",
+  "content": [
+   [
+    "THE FIREBALL",
+    27
+   ],
+   [
+    "SHADOWS ON STONE",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 282.9,
+  "cx": 4300,
+  "cy": 3156.0
+ },
+ {
+  "line": 17,
+  "kind": "photo",
+  "content": "hiroshima_fireball",
+  "ww": 510,
+  "hh": 650,
+  "rot": -2,
+  "t0": 282.9,
+  "cx": 4300,
+  "cy": 3661.0
+ },
+ {
+  "line": 17,
+  "kind": "photo",
+  "content": "shadow_stone",
+  "ww": 543,
+  "hh": 650,
+  "rot": -2,
+  "t0": 289.15,
+  "cx": 4300,
+  "cy": 4361.0
+ },
+ {
+  "line": 18,
+  "kind": "paper",
+  "content": [
+   [
+    "40,000 FEET",
+    27
+   ],
+   [
+    "THE MUSHROOM CLOUD",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 310.23,
+  "cx": 4300,
+  "cy": 4866.0
+ },
+ {
+  "line": 18,
+  "kind": "photo",
+  "content": "atomic_bombing_japan",
+  "ww": 850,
+  "hh": 504,
+  "rot": 2,
+  "t0": 310.23,
+  "cx": 4300,
+  "cy": 5298.0
+ },
+ {
+  "line": 19,
+  "kind": "photo",
+  "content": "ruins_hondori",
+  "ww": 850,
+  "hh": 633,
+  "rot": -2,
+  "t0": 327.56,
+  "cx": 5250,
+  "cy": 5533.5
+ },
+ {
+  "line": 19,
+  "kind": "paper",
+  "content": [
+   [
+    "4.7 SQUARE MILES",
+    24
+   ],
+   [
+    "NINE OF TEN BUILDINGS",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 329.92,
+  "cx": 5250,
+  "cy": 5037.0
+ },
+ {
+  "line": 19,
+  "kind": "photo",
+  "content": "tram_651",
+  "ww": 850,
+  "hh": 542,
+  "rot": -2,
+  "t0": 335.43,
+  "cx": 5250,
+  "cy": 4586.0
+ },
+ {
+  "line": 20,
+  "kind": "photo",
+  "content": "ruins_october",
+  "ww": 850,
+  "hh": 611,
+  "rot": 2,
+  "t0": 342.06,
+  "cx": 5250,
+  "cy": 3959.5
+ },
+ {
+  "line": 20,
+  "kind": "photo",
+  "content": "memorial_mound",
+  "ww": 850,
+  "hh": 638,
+  "rot": 2,
+  "t0": 342.34,
+  "cx": 5250,
+  "cy": 3285.0
+ },
+ {
+  "line": 20,
+  "kind": "paper",
+  "content": [
+   [
+    "70,000\u201380,000",
+    24
+   ],
+   [
+    "MOST OFTEN GIVEN",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 348.04,
+  "cx": 5250,
+  "cy": 2786.0
+ },
+ {
+  "line": 21,
+  "kind": "paper",
+  "content": [
+   [
+    "BLACK RAIN",
+    31
+   ],
+   [
+    "NO NAME \u00b7 NO CURE",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 359.92,
+  "cx": 5250,
+  "cy": 2476.0
+ },
+ {
+  "line": 21,
+  "kind": "photo",
+  "content": "blackrain_painting",
+  "ww": 688,
+  "hh": 650,
+  "rot": -2,
+  "t0": 359.92,
+  "cx": 5250,
+  "cy": 1971.0
+ },
+ {
+  "line": 21,
+  "kind": "photo",
+  "content": "redcross_hospital",
+  "ww": 850,
+  "hh": 582,
+  "rot": -2,
+  "t0": 372.92,
+  "cx": 5250,
+  "cy": 1305.0
+ },
+ {
+  "line": 22,
+  "kind": "photo",
+  "content": "memorial_hall",
+  "ww": 850,
+  "hh": 638,
+  "rot": 2,
+  "t0": 375.89,
+  "cx": 5250,
+  "cy": 645.0
+ },
+ {
+  "line": 22,
+  "kind": "paper",
+  "content": [
+   [
+    "HIBAKUSHA",
+    31
+   ],
+   [
+    "THE SURVIVORS",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 376.87,
+  "cx": 6200,
+  "cy": 280.0
+ },
+ {
+  "line": 23,
+  "kind": "paper",
+  "content": [
+   [
+    "TRUMAN SPEAKS",
+    27
+   ],
+   [
+    "6 AUGUST 1945",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 394.67,
+  "cx": 6200,
+  "cy": 590.0
+ },
+ {
+  "line": 23,
+  "kind": "photo",
+  "content": "truman_kheel",
+  "ww": 520,
+  "hh": 650,
+  "rot": -2,
+  "t0": 394.67,
+  "cx": 6200,
+  "cy": 1095.0
+ },
+ {
+  "line": 24,
+  "kind": "paper",
+  "content": [
+   [
+    "9 AUGUST",
+    31
+   ],
+   [
+    "NAGASAKI \u00b7 SOVIETS",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 425.2,
+  "cx": 6200,
+  "cy": 1600.0
+ },
+ {
+  "line": 24,
+  "kind": "photo",
+  "content": "nagasaki_cloud",
+  "ww": 544,
+  "hh": 650,
+  "rot": 2,
+  "t0": 425.2,
+  "cx": 6200,
+  "cy": 2105.0
+ },
+ {
+  "line": 24,
+  "kind": "photo",
+  "content": "hirohito_announce",
+  "ww": 544,
+  "hh": 650,
+  "rot": 2,
+  "t0": 434.03,
+  "cx": 6200,
+  "cy": 2805.0
+ },
+ {
+  "line": 25,
+  "kind": "paper",
+  "content": [
+   [
+    "2 SEPTEMBER",
+    31
+   ],
+   [
+    "USS MISSOURI",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 442.09,
+  "cx": 6200,
+  "cy": 3310.0
+ },
+ {
+  "line": 25,
+  "kind": "photo",
+  "content": "missouri_surrender",
+  "ww": 830,
+  "hh": 650,
+  "rot": -2,
+  "t0": 443.8,
+  "cx": 6200,
+  "cy": 3815.0
+ },
+ {
+  "line": 25,
+  "kind": "photo",
+  "content": "surrender_document",
+  "ww": 850,
+  "hh": 611,
+  "rot": -2,
+  "t0": 446.4,
+  "cx": 6200,
+  "cy": 4495.5
+ },
+ {
+  "line": 26,
+  "kind": "photo",
+  "content": "dome_1945",
+  "ww": 412,
+  "hh": 650,
+  "rot": 2,
+  "t0": 459.21,
+  "cx": 6200,
+  "cy": 5176.0
+ },
+ {
+  "line": 26,
+  "kind": "paper",
+  "content": [
+   [
+    "THE DOME STANDS",
+    24
+   ],
+   [
+    "1996 WORLD HERITAGE",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 473.54,
+  "cx": 6200,
+  "cy": 5681.0
+ },
+ {
+  "line": 26,
+  "kind": "photo",
+  "content": "dome_modern",
+  "ww": 850,
+  "hh": 566,
+  "rot": 2,
+  "t0": 473.54,
+  "cx": 7150,
+  "cy": 5567.0
+ },
+ {
+  "line": 27,
+  "kind": "photo",
+  "content": "kokura_map",
+  "ww": 760,
+  "hh": 650,
+  "rot": -2,
+  "t0": 482.15,
+  "cx": 7150,
+  "cy": 4909.0
+ },
+ {
+  "line": 27,
+  "kind": "paper",
+  "content": [
+   [
+    "A MILLION MEN",
+    27
+   ],
+   [
+    "THE ARGUMENT",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 483.73,
+  "cx": 7150,
+  "cy": 4404.0
+ },
+ {
+  "line": 28,
+  "kind": "photo",
+  "content": "aerial_after",
+  "ww": 653,
+  "hh": 650,
+  "rot": 2,
+  "t0": 493.66,
+  "cx": 7150,
+  "cy": 3899.0
+ },
+ {
+  "line": 28,
+  "kind": "photo",
+  "content": "trinity_jumbo",
+  "ww": 472,
+  "hh": 650,
+  "rot": 2,
+  "t0": 496.31,
+  "cx": 7150,
+  "cy": 3199.0
+ },
+ {
+  "line": 28,
+  "kind": "paper",
+  "content": [
+   [
+    "THE ARGUMENT",
+    27
+   ],
+   [
+    "NEVER SETTLED",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 501.36,
+  "cx": 7150,
+  "cy": 2694.0
+ },
+ {
+  "line": 29,
+  "kind": "paper",
+  "content": [
+   [
+    "1949",
+    31
+   ],
+   [
+    "THE SOVIET BOMB",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 508.56,
+  "cx": 7150,
+  "cy": 2384.0
+ },
+ {
+  "line": 29,
+  "kind": "photo",
+  "content": "fatman_mockup",
+  "ww": 850,
+  "hh": 544,
+  "rot": -2,
+  "t0": 515.03,
+  "cx": 7150,
+  "cy": 1932.0
+ },
+ {
+  "line": 30,
+  "kind": "paper",
+  "content": [
+   [
+    "1,000 TIMES",
+    27
+   ],
+   [
+    "THE HYDROGEN BOMB",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 523.82,
+  "cx": 7150,
+  "cy": 1480.0
+ },
+ {
+  "line": 30,
+  "kind": "photo",
+  "content": "sandstone",
+  "ww": 509,
+  "hh": 650,
+  "rot": 2,
+  "t0": 523.82,
+  "cx": 7150,
+  "cy": 975.0
+ },
+ {
+  "line": 31,
+  "kind": "photo",
+  "content": "oppenheimer_house",
+  "ww": 850,
+  "hh": 478,
+  "rot": -2,
+  "t0": 534.97,
+  "cx": 8100,
+  "cy": 389.0
+ },
+ {
+  "line": 31,
+  "kind": "paper",
+  "content": [
+   [
+    "THE SCIENTISTS",
+    27
+   ],
+   [
+    "WARNINGS \u00b7 PETITIONS",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 542.09,
+  "cx": 8100,
+  "cy": 808.0
+ },
+ {
+  "line": 32,
+  "kind": "photo",
+  "content": "e_award",
+  "ww": 843,
+  "hh": 650,
+  "rot": 2,
+  "t0": 543.32,
+  "cx": 8100,
+  "cy": 1313.0
+ },
+ {
+  "line": 32,
+  "kind": "paper",
+  "content": [
+   [
+    "CLEARANCE REVOKED",
+    24
+   ],
+   [
+    "THE NEXT BOMB",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 544.94,
+  "cx": 8100,
+  "cy": 1818.0
+ },
+ {
+  "line": 33,
+  "kind": "paper",
+  "content": [
+   [
+    "THE SURVIVORS",
+    27
+   ],
+   [
+    "TELL THE STORY",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 556.75,
+  "cx": 8100,
+  "cy": 2128.0
+ },
+ {
+  "line": 33,
+  "kind": "photo",
+  "content": "hall_inside",
+  "ww": 850,
+  "hh": 569,
+  "rot": -2,
+  "t0": 556.75,
+  "cx": 8100,
+  "cy": 2592.5
+ },
+ {
+  "line": 34,
+  "kind": "paper",
+  "content": [
+   [
+    "THE NAMES",
+    31
+   ],
+   [
+    "READ ALOUD",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 573.79,
+  "cx": 8100,
+  "cy": 3057.0
+ },
+ {
+  "line": 34,
+  "kind": "photo",
+  "content": "cenotaph",
+  "ww": 433,
+  "hh": 650,
+  "rot": 2,
+  "t0": 573.79,
+  "cx": 8100,
+  "cy": 3562.0
+ },
+ {
+  "line": 35,
+  "kind": "photo",
+  "content": "ruins_elevated",
+  "ww": 798,
+  "hh": 650,
+  "rot": -2,
+  "t0": 584.74,
+  "cx": 8100,
+  "cy": 4262.0
+ },
+ {
+  "line": 35,
+  "kind": "paper",
+  "content": [
+   [
+    "LESS THAN 5 TONS",
+    24
+   ],
+   [
+    "140,000 DEAD",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 585.73,
+  "cx": 8100,
+  "cy": 4767.0
+ },
+ {
+  "line": 36,
+  "kind": "paper",
+  "content": [
+   [
+    "ONLY SCALE",
+    31
+   ],
+   [
+    "THE QUESTION",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 594.41,
+  "cx": 8100,
+  "cy": 5077.0
+ },
+ {
+  "line": 36,
+  "kind": "photo",
+  "content": "dome_river",
+  "ww": 850,
+  "hh": 567,
+  "rot": 2,
+  "t0": 594.41,
+  "cx": 8100,
+  "cy": 5540.5
+ },
+ {
+  "line": 37,
+  "kind": "paper",
+  "content": [
+   [
+    "WHY IT MATTERS",
+    27
+   ],
+   [
+    "STILL HERE",
+    31
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 604.19,
+  "cx": 9050,
+  "cy": 5720.0
+ },
+ {
+  "line": 37,
+  "kind": "photo",
+  "content": "dome_modern_city",
+  "ww": 850,
+  "hh": 638,
+  "rot": -2,
+  "t0": 608.06,
+  "cx": 9050,
+  "cy": 5221.0
+ },
+ {
+  "line": 38,
+  "kind": "photo",
+  "content": "memorial_hall_2017",
+  "ww": 850,
+  "hh": 638,
+  "rot": 2,
+  "t0": 617.61,
+  "cx": 9050,
+  "cy": 4533.0
+ },
+ {
+  "line": 38,
+  "kind": "paper",
+  "content": [
+   [
+    "NINE COUNTRIES",
+    27
+   ],
+   [
+    "STILL HERE",
+    31
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 618.13,
+  "cx": 9050,
+  "cy": 4034.0
+ },
+ {
+  "line": 39,
+  "kind": "paper",
+  "content": [
+   [
+    "A CLEAR MORNING",
+    24
+   ],
+   [
+    "BEFORE IT CAME",
+    27
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 626.77,
+  "cx": 9050,
+  "cy": 3724.0
+ },
+ {
+  "line": 39,
+  "kind": "photo",
+  "content": "motoyasu_river",
+  "ww": 850,
+  "hh": 486,
+  "rot": -2,
+  "t0": 631.67,
+  "cx": 9050,
+  "cy": 3301.0
+ },
+ {
+  "line": 40,
+  "kind": "paper",
+  "content": [
+   [
+    "6 AUGUST 1945",
+    27
+   ],
+   [
+    "NEVER UNCHANGED",
+    24
+   ]
+  ],
+  "ww": 510,
+  "hh": 260,
+  "rot": 2,
+  "t0": 642.24,
+  "cx": 9050,
+  "cy": 2878.0
+ },
+ {
+  "line": 40,
+  "kind": "photo",
+  "content": "dome_south",
+  "ww": 850,
+  "hh": 607,
+  "rot": 2,
+  "t0": 648.97,
+  "cx": 9050,
+  "cy": 2394.5
+ },
+ {
+  "line": 40,
+  "kind": "photo",
+  "content": "hypocenter",
+  "ww": 433,
+  "hh": 650,
+  "rot": 2,
+  "t0": 654.56,
+  "cx": 9050,
+  "cy": 1716.0
+ }
+]

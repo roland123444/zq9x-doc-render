@@ -1,0 +1,41 @@
+[
+ {
+  "id": 1,
+  "after_line": 16,
+  "film_start": 274.08,
+  "film_end": 281.58,
+  "frames": 225,
+  "dur": 7.5,
+  "label": "8:15 \u00b7 THE FIRST ATOMIC BOMB STRUCK \u00b7 6 AUGUST 1945",
+  "source": "The Atom Strikes! (1945), U.S. Army Signal Corps Pictorial Division \u2014 PUBLIC DOMAIN (Commons File:The Atom Strikes!.ogv; archive.org AtomStrikes, licenseurl publicdomain mark 1.0)",
+  "src_in": 235.5,
+  "src_out": 243.0,
+  "transcript": "At 8.15 in the morning of August 6, Japanese time, the first atomic bomb struck an enemy target."
+ },
+ {
+  "id": 2,
+  "after_line": 17,
+  "film_start": 299.03,
+  "film_end": 308.93,
+  "frames": 297,
+  "dur": 9.9,
+  "label": "FATHER SIEMES \u00b7 THE FLASH OF LIGHT \u00b7 6 AUGUST 1945",
+  "source": "The Atom Strikes! (1945), U.S. Army Signal Corps Pictorial Division \u2014 PUBLIC DOMAIN (Commons File:The Atom Strikes!.ogv; archive.org AtomStrikes, licenseurl publicdomain mark 1.0)",
+  "src_in": 1011.4,
+  "src_out": 1021.3,
+  "transcript": "Suddenly I saw a light, like a magnesium light, flash of light, which filled the whole valley."
+ },
+ {
+  "id": 3,
+  "after_line": 23,
+  "film_start": 409.95,
+  "film_end": 419.85,
+  "frames": 297,
+  "dur": 9.9,
+  "label": "TRUMAN ANNOUNCES THE BOMB \u00b7 6 AUGUST 1945",
+  "source": "President Harry S. Truman on the Atomic Bombing of Hiroshima (1945), National Archives / Harry S. Truman Presidential Library \u2014 PUBLIC DOMAIN (Commons File:President Harry S. Truman on the Atomic Bombing of Hiroshima (1945).webm)",
+  "src_in": 16.0,
+  "src_out": 25.9,
+  "transcript": "A short time ago, an American airplane dropped one bomb on Hiroshima and destroyed its usefulness to the enemy."
+ }
+]
