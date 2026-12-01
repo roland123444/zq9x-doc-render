@@ -7,6 +7,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,Noto Sans,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,100,100,260,1
+Style: CapLow,Noto Sans,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,100,100,100,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -447,7 +448,7 @@ Dialogue: 0,0:05:59.24,0:06:00.00,Cap,,0,0,0,,wave ebbed in
 Dialogue: 0,0:06:00.00,0:06:00.64,Cap,,0,0,0,,the year thirteen
 Dialogue: 0,0:06:00.64,0:06:01.73,Cap,,0,0,0,,fifty three after
 Dialogue: 0,0:06:01.73,0:06:02.25,Cap,,0,0,0,,six years of
-Dialogue: 0,0:06:02.25,0:06:03.04,Cap,,0,0,0,,dying but the
+Dialogue: 0,0:06:02.25,0:06:03.04,CapLow,,0,0,0,,dying but the
 Dialogue: 0,0:06:03.04,0:06:03.69,Cap,,0,0,0,,plague did not
 Dialogue: 0,0:06:03.69,0:06:04.81,Cap,,0,0,0,,leave Europe for
 Dialogue: 0,0:06:04.81,0:06:05.35,Cap,,0,0,0,,it came back
