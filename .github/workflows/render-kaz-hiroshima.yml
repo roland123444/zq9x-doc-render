@@ -90,18 +90,18 @@ jobs:
           test -f assets/enola_pano.jpg
           test -f assets/nagasaki_cloud.jpg
           test -f assets/dome_south.jpg
-          test -f assets/ruins_october.jpg
+          test -f assets/ruins_october.png
           test -f assets/ruins_elevated.jpg
           test -f voice/voice.wav
           test -f voice/words.json
           test -f voice/sfx_bed.wav
           test -f hiroshima-captions.ass
-          test -f footage/clip-1.mp4
-          test -f footage/clip-2.mp4
-          test -f footage/clip-3.mp4
-          test -f footage/clip-1.wav
-          test -f footage/clip-2.wav
-          test -f footage/clip-3.wav
+          test -f footage/clips/clip-1.mp4
+          test -f footage/clips/clip-2.mp4
+          test -f footage/clips/clip-3.mp4
+          test -f footage/clips/clip-1.wav
+          test -f footage/clips/clip-2.wav
+          test -f footage/clips/clip-3.wav
           echo "assets OK"
 
       - name: Render board proof
@@ -117,7 +117,7 @@ jobs:
           import subprocess, sys
           S, E = int(sys.argv[1]), int(sys.argv[2])
           # (film_start_frame, film_end_frame, clip_path)
-          CLIPS = [(8222, 8447, "footage/clip-1.mp4"), (8971, 9268, "footage/clip-2.mp4"), (12299, 12596, "footage/clip-3.mp4")]
+          CLIPS = [(8222, 8447, "footage/clips/clip-1.mp4"), (8971, 9268, "footage/clips/clip-2.mp4"), (12299, 12596, "footage/clips/clip-3.mp4")]
           def run(cmd):
               print(" ".join(cmd))
               subprocess.run(cmd, check=True)
