@@ -1,0 +1,586 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.68,
+  "text": "Five women were",
+  "width": 871.1,
+  "slot": 2
+ },
+ {
+  "i": 1,
+  "start": 0.68,
+  "end": 1.37,
+  "text": "murdered in ten",
+  "width": 811.9,
+  "slot": 2
+ },
+ {
+  "i": 2,
+  "start": 1.37,
+  "end": 2.08,
+  "text": "weeks in the",
+  "width": 631.9,
+  "slot": 2
+ },
+ {
+  "i": 3,
+  "start": 2.08,
+  "end": 2.46,
+  "text": "autumn of",
+  "width": 525.7,
+  "slot": 2
+ },
+ {
+  "i": 4,
+  "start": 2.46,
+  "end": 2.96,
+  "text": "eighteen eighty",
+  "width": 790.8,
+  "slot": 2
+ },
+ {
+  "i": 5,
+  "start": 2.96,
+  "end": 3.53,
+  "text": "eight and the",
+  "width": 671.6,
+  "slot": 2
+ },
+ {
+  "i": 6,
+  "start": 3.53,
+  "end": 4.31,
+  "text": "killer was never",
+  "width": 789.9,
+  "slot": 2
+ },
+ {
+  "i": 7,
+  "start": 4.31,
+  "end": 5.45,
+  "text": "caught The place",
+  "width": 849.3,
+  "slot": 2
+ },
+ {
+  "i": 8,
+  "start": 5.45,
+  "end": 6.27,
+  "text": "was Whitechapel",
+  "width": 847.5,
+  "slot": 2
+ },
+ {
+  "i": 9,
+  "start": 6.43,
+  "end": 6.87,
+  "text": "in the East",
+  "width": 525.9,
+  "slot": 2
+ },
+ {
+  "i": 10,
+  "start": 6.87,
+  "end": 7.39,
+  "text": "End of London",
+  "width": 712.6,
+  "slot": 2
+ },
+ {
+  "i": 11,
+  "start": 7.57,
+  "end": 8.01,
+  "text": "where a bed",
+  "width": 611.0,
+  "slot": 2
+ },
+ {
+  "i": 12,
+  "start": 8.01,
+  "end": 8.47,
+  "text": "for the night",
+  "width": 634.8,
+  "slot": 2
+ },
+ {
+  "i": 13,
+  "start": 8.47,
+  "end": 9.47,
+  "text": "cost four pence",
+  "width": 768.7,
+  "slot": 3
+ },
+ {
+  "i": 14,
+  "start": 9.84,
+  "end": 10.3,
+  "text": "The five were",
+  "width": 667.1,
+  "slot": 6
+ },
+ {
+  "i": 15,
+  "start": 10.3,
+  "end": 11.18,
+  "text": "Mary Ann Nichols",
+  "width": 880.4,
+  "slot": 6
+ },
+ {
+  "i": 16,
+  "start": 11.35,
+  "end": 12.03,
+  "text": "Annie Chapman",
+  "width": 793.4,
+  "slot": 6
+ },
+ {
+  "i": 17,
+  "start": 12.22,
+  "end": 13.06,
+  "text": "Elizabeth Stride",
+  "width": 780.5,
+  "slot": 20
+ },
+ {
+  "i": 18,
+  "start": 13.24,
+  "end": 13.67,
+  "text": "Catherine",
+  "width": 493.0,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 13.67,
+  "end": 14.81,
+  "text": "Eddowes and Mary",
+  "width": 935.3,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 14.81,
+  "end": 15.52,
+  "text": "Jane Kelly",
+  "width": 487.7,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.92,
+  "end": 16.46,
+  "text": "Then the killer",
+  "width": 726.6,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.46,
+  "end": 17.07,
+  "text": "got a name",
+  "width": 564.4,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.41,
+  "end": 17.84,
+  "text": "On the twenty",
+  "width": 719.6,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 17.84,
+  "end": 18.23,
+  "text": "seventh of",
+  "width": 524.2,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 18.23,
+  "end": 19.3,
+  "text": "September a letter",
+  "width": 939.3,
+  "slot": 8
+ },
+ {
+  "i": 26,
+  "start": 19.3,
+  "end": 19.65,
+  "text": "reached the",
+  "width": 596.6,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 19.65,
+  "end": 20.25,
+  "text": "Central News",
+  "width": 665.9,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 20.25,
+  "end": 21.27,
+  "text": "Agency written in",
+  "width": 886.7,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 21.27,
+  "end": 22.05,
+  "text": "red ink and",
+  "width": 565.4,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 22.05,
+  "end": 23.02,
+  "text": "signed Jack the",
+  "width": 758.7,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 23.02,
+  "end": 23.41,
+  "text": "Ripper",
+  "width": 327.6,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 23.9,
+  "end": 24.28,
+  "text": "On the night",
+  "width": 634.1,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 24.28,
+  "end": 24.86,
+  "text": "of the thirtieth",
+  "width": 747.9,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 24.86,
+  "end": 25.65,
+  "text": "of September he",
+  "width": 823.4,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 25.65,
+  "end": 26.81,
+  "text": "struck twice Stride",
+  "width": 936.4,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 26.98,
+  "end": 28.08,
+  "text": "then Eddowes less",
+  "width": 911.8,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 28.08,
+  "end": 28.48,
+  "text": "than an hour",
+  "width": 652.0,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 28.48,
+  "end": 29.37,
+  "text": "later in Mitre",
+  "width": 657.7,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 29.37,
+  "end": 29.8,
+  "text": "Square",
+  "width": 347.0,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 30.25,
+  "end": 30.68,
+  "text": "A piece of",
+  "width": 485.0,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 30.68,
+  "end": 31.49,
+  "text": "Eddowes's apron",
+  "width": 830.9,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 31.49,
+  "end": 31.99,
+  "text": "was found in",
+  "width": 639.2,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 31.99,
+  "end": 32.85,
+  "text": "Goulston Street",
+  "width": 780.7,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 33.14,
+  "end": 33.62,
+  "text": "and above it",
+  "width": 614.9,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 33.82,
+  "end": 34.54,
+  "text": "writing in white",
+  "width": 796.9,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 34.54,
+  "end": 35.53,
+  "text": "chalk washed off",
+  "width": 845.1,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 35.53,
+  "end": 36.18,
+  "text": "before dawn",
+  "width": 626.5,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 36.36,
+  "end": 36.8,
+  "text": "before it could",
+  "width": 724.2,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 36.8,
+  "end": 37.57,
+  "text": "be photographed",
+  "width": 863.1,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 37.94,
+  "end": 38.79,
+  "text": "In October a",
+  "width": 621.1,
+  "slot": 20
+ },
+ {
+  "i": 51,
+  "start": 38.79,
+  "end": 39.42,
+  "text": "third letter",
+  "width": 553.2,
+  "slot": 6
+ },
+ {
+  "i": 52,
+  "start": 39.42,
+  "end": 40.17,
+  "text": "arrived with a",
+  "width": 698.6,
+  "slot": 6
+ },
+ {
+  "i": 53,
+  "start": 40.17,
+  "end": 40.9,
+  "text": "small box",
+  "width": 476.3,
+  "slot": 6
+ },
+ {
+  "i": 54,
+  "start": 40.9,
+  "end": 41.69,
+  "text": "containing part of",
+  "width": 903.7,
+  "slot": 6
+ },
+ {
+  "i": 55,
+  "start": 41.69,
+  "end": 42.18,
+  "text": "a preserved",
+  "width": 585.7,
+  "slot": 6
+ },
+ {
+  "i": 56,
+  "start": 42.18,
+  "end": 42.92,
+  "text": "human kidney",
+  "width": 717.2,
+  "slot": 6
+ },
+ {
+  "i": 57,
+  "start": 43.3,
+  "end": 43.81,
+  "text": "Addressed from",
+  "width": 788.1,
+  "slot": 6
+ },
+ {
+  "i": 58,
+  "start": 43.81,
+  "end": 44.78,
+  "text": "hell More than",
+  "width": 731.7,
+  "slot": 6
+ },
+ {
+  "i": 59,
+  "start": 44.78,
+  "end": 45.12,
+  "text": "a hundred",
+  "width": 512.6,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 45.12,
+  "end": 45.68,
+  "text": "suspects have",
+  "width": 700.1,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 45.68,
+  "end": 46.36,
+  "text": "been named since",
+  "width": 902.3,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 46.36,
+  "end": 46.88,
+  "text": "eighteen eighty",
+  "width": 790.8,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 46.88,
+  "end": 47.68,
+  "text": "eight and not",
+  "width": 674.4,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 47.68,
+  "end": 48.04,
+  "text": "one of them",
+  "width": 605.7,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 48.04,
+  "end": 48.98,
+  "text": "was ever charged",
+  "width": 873.8,
+  "slot": 8
+ },
+ {
+  "i": 66,
+  "start": 49.33,
+  "end": 50.53,
+  "text": "Five names five",
+  "width": 771.7,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 50.53,
+  "end": 51.14,
+  "text": "dates and a",
+  "width": 577.7,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 51.14,
+  "end": 51.76,
+  "text": "sixth name",
+  "width": 556.5,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 51.76,
+  "end": 52.49,
+  "text": "nobody has ever",
+  "width": 819.3,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 52.49,
+  "end": 53.71,
+  "text": "found Watch the",
+  "width": 831.1,
+  "slot": 10
+ },
+ {
+  "i": 71,
+  "start": 53.71,
+  "end": 54.46,
+  "text": "full story on",
+  "width": 602.3,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 54.46,
+  "end": 55.0,
+  "text": "the channel",
+  "width": 592.7,
+  "slot": 1
+ }
+]
