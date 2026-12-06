@@ -1,0 +1,937 @@
+[
+ {
+  "word": "He",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "conquered",
+  "start": 0.1,
+  "end": 0.49
+ },
+ {
+  "word": "China",
+  "start": 0.49,
+  "end": 0.94
+ },
+ {
+  "word": "then",
+  "start": 1.15,
+  "end": 1.28
+ },
+ {
+  "word": "spent",
+  "start": 1.28,
+  "end": 1.5
+ },
+ {
+  "word": "his",
+  "start": 1.5,
+  "end": 1.63
+ },
+ {
+  "word": "life",
+  "start": 1.63,
+  "end": 1.89
+ },
+ {
+  "word": "trying",
+  "start": 1.89,
+  "end": 2.25
+ },
+ {
+  "word": "never",
+  "start": 2.25,
+  "end": 2.49
+ },
+ {
+  "word": "to",
+  "start": 2.49,
+  "end": 2.61
+ },
+ {
+  "word": "die",
+  "start": 2.61,
+  "end": 2.99
+ },
+ {
+  "word": "This",
+  "start": 3.42,
+  "end": 3.59
+ },
+ {
+  "word": "is",
+  "start": 3.59,
+  "end": 3.73
+ },
+ {
+  "word": "Qin",
+  "start": 3.73,
+  "end": 3.99
+ },
+ {
+  "word": "Shi",
+  "start": 3.99,
+  "end": 4.16
+ },
+ {
+  "word": "Huang",
+  "start": 4.16,
+  "end": 4.56
+ },
+ {
+  "word": "Born",
+  "start": 4.94,
+  "end": 5.13
+ },
+ {
+  "word": "in",
+  "start": 5.13,
+  "end": 5.26
+ },
+ {
+  "word": "two",
+  "start": 5.26,
+  "end": 5.47
+ },
+ {
+  "word": "fifty-nine",
+  "start": 5.47,
+  "end": 6.06
+ },
+ {
+  "word": "BC",
+  "start": 6.06,
+  "end": 6.46
+ },
+ {
+  "word": "he",
+  "start": 6.64,
+  "end": 6.74
+ },
+ {
+  "word": "became",
+  "start": 6.74,
+  "end": 7.09
+ },
+ {
+  "word": "king",
+  "start": 7.09,
+  "end": 7.3
+ },
+ {
+  "word": "of",
+  "start": 7.3,
+  "end": 7.37
+ },
+ {
+  "word": "Qin",
+  "start": 7.37,
+  "end": 7.72
+ },
+ {
+  "word": "and",
+  "start": 7.9,
+  "end": 8.13
+ },
+ {
+  "word": "in",
+  "start": 8.13,
+  "end": 8.26
+ },
+ {
+  "word": "two",
+  "start": 8.26,
+  "end": 8.48
+ },
+ {
+  "word": "twenty-one",
+  "start": 8.48,
+  "end": 8.97
+ },
+ {
+  "word": "BC",
+  "start": 8.97,
+  "end": 9.37
+ },
+ {
+  "word": "he",
+  "start": 9.37,
+  "end": 9.47
+ },
+ {
+  "word": "became",
+  "start": 9.47,
+  "end": 9.8
+ },
+ {
+  "word": "China's",
+  "start": 9.8,
+  "end": 10.38
+ },
+ {
+  "word": "first",
+  "start": 10.38,
+  "end": 10.7
+ },
+ {
+  "word": "emperor",
+  "start": 10.7,
+  "end": 11.12
+ },
+ {
+  "word": "With",
+  "start": 11.52,
+  "end": 11.64
+ },
+ {
+  "word": "Li",
+  "start": 11.64,
+  "end": 11.86
+ },
+ {
+  "word": "Si",
+  "start": 11.86,
+  "end": 12.12
+ },
+ {
+  "word": "he",
+  "start": 12.3,
+  "end": 12.39
+ },
+ {
+  "word": "forced",
+  "start": 12.39,
+  "end": 12.71
+ },
+ {
+  "word": "one",
+  "start": 12.71,
+  "end": 12.95
+ },
+ {
+  "word": "writing",
+  "start": 12.95,
+  "end": 13.39
+ },
+ {
+  "word": "one",
+  "start": 13.59,
+  "end": 13.8
+ },
+ {
+  "word": "coin",
+  "start": 13.8,
+  "end": 14.2
+ },
+ {
+  "word": "and",
+  "start": 14.37,
+  "end": 14.47
+ },
+ {
+  "word": "one",
+  "start": 14.47,
+  "end": 14.69
+ },
+ {
+  "word": "set",
+  "start": 14.69,
+  "end": 14.87
+ },
+ {
+  "word": "of",
+  "start": 14.87,
+  "end": 14.97
+ },
+ {
+  "word": "weights",
+  "start": 14.97,
+  "end": 15.3
+ },
+ {
+  "word": "and",
+  "start": 15.48,
+  "end": 15.65
+ },
+ {
+  "word": "joined",
+  "start": 15.65,
+  "end": 15.97
+ },
+ {
+  "word": "the",
+  "start": 15.97,
+  "end": 16.03
+ },
+ {
+  "word": "northern",
+  "start": 16.03,
+  "end": 16.39
+ },
+ {
+  "word": "walls",
+  "start": 16.39,
+  "end": 16.8
+ },
+ {
+  "word": "into",
+  "start": 16.8,
+  "end": 16.94
+ },
+ {
+  "word": "the",
+  "start": 16.94,
+  "end": 17.03
+ },
+ {
+  "word": "Great",
+  "start": 17.03,
+  "end": 17.3
+ },
+ {
+  "word": "Wall",
+  "start": 17.3,
+  "end": 17.67
+ },
+ {
+  "word": "Then",
+  "start": 18.02,
+  "end": 18.14
+ },
+ {
+  "word": "he",
+  "start": 18.14,
+  "end": 18.23
+ },
+ {
+  "word": "turned",
+  "start": 18.23,
+  "end": 18.53
+ },
+ {
+  "word": "to",
+  "start": 18.53,
+  "end": 18.6
+ },
+ {
+  "word": "the",
+  "start": 18.6,
+  "end": 18.67
+ },
+ {
+  "word": "one",
+  "start": 18.67,
+  "end": 18.9
+ },
+ {
+  "word": "enemy",
+  "start": 18.9,
+  "end": 19.19
+ },
+ {
+  "word": "he",
+  "start": 19.19,
+  "end": 19.3
+ },
+ {
+  "word": "could",
+  "start": 19.3,
+  "end": 19.43
+ },
+ {
+  "word": "not",
+  "start": 19.43,
+  "end": 19.61
+ },
+ {
+  "word": "conquer",
+  "start": 19.61,
+  "end": 20.04
+ },
+ {
+  "word": "death",
+  "start": 20.22,
+  "end": 20.55
+ },
+ {
+  "word": "and",
+  "start": 20.72,
+  "end": 20.83
+ },
+ {
+  "word": "sent",
+  "start": 20.83,
+  "end": 21.08
+ },
+ {
+  "word": "ships",
+  "start": 21.08,
+  "end": 21.35
+ },
+ {
+  "word": "to",
+  "start": 21.35,
+  "end": 21.45
+ },
+ {
+  "word": "find",
+  "start": 21.45,
+  "end": 21.69
+ },
+ {
+  "word": "the",
+  "start": 21.69,
+  "end": 21.75
+ },
+ {
+  "word": "elixir",
+  "start": 21.75,
+  "end": 22.15
+ },
+ {
+  "word": "of",
+  "start": 22.15,
+  "end": 22.24
+ },
+ {
+  "word": "life",
+  "start": 22.24,
+  "end": 22.59
+ },
+ {
+  "word": "The",
+  "start": 23.07,
+  "end": 23.13
+ },
+ {
+  "word": "ships",
+  "start": 23.13,
+  "end": 23.4
+ },
+ {
+  "word": "never",
+  "start": 23.4,
+  "end": 23.64
+ },
+ {
+  "word": "came",
+  "start": 23.64,
+  "end": 23.92
+ },
+ {
+  "word": "back",
+  "start": 23.92,
+  "end": 24.27
+ },
+ {
+  "word": "so",
+  "start": 24.51,
+  "end": 24.65
+ },
+ {
+  "word": "he",
+  "start": 24.65,
+  "end": 24.72
+ },
+ {
+  "word": "drank",
+  "start": 24.72,
+  "end": 25.01
+ },
+ {
+  "word": "potions",
+  "start": 25.01,
+  "end": 25.44
+ },
+ {
+  "word": "his",
+  "start": 25.44,
+  "end": 25.61
+ },
+ {
+  "word": "alchemists",
+  "start": 25.61,
+  "end": 26.31
+ },
+ {
+  "word": "made",
+  "start": 26.31,
+  "end": 26.59
+ },
+ {
+  "word": "laced",
+  "start": 26.82,
+  "end": 27.07
+ },
+ {
+  "word": "with",
+  "start": 27.07,
+  "end": 27.17
+ },
+ {
+  "word": "mercury",
+  "start": 27.17,
+  "end": 27.62
+ },
+ {
+  "word": "to",
+  "start": 27.8,
+  "end": 27.9
+ },
+ {
+  "word": "live",
+  "start": 27.9,
+  "end": 28.16
+ },
+ {
+  "word": "forever",
+  "start": 28.16,
+  "end": 28.63
+ },
+ {
+  "word": "In",
+  "start": 29.1,
+  "end": 29.24
+ },
+ {
+  "word": "two",
+  "start": 29.24,
+  "end": 29.47
+ },
+ {
+  "word": "ten",
+  "start": 29.47,
+  "end": 29.75
+ },
+ {
+  "word": "BC",
+  "start": 29.75,
+  "end": 30.2
+ },
+ {
+  "word": "he",
+  "start": 30.38,
+  "end": 30.48
+ },
+ {
+  "word": "died",
+  "start": 30.48,
+  "end": 30.88
+ },
+ {
+  "word": "aged",
+  "start": 31.07,
+  "end": 31.34
+ },
+ {
+  "word": "forty-nine",
+  "start": 31.34,
+  "end": 31.98
+ },
+ {
+  "word": "and",
+  "start": 32.16,
+  "end": 32.39
+ },
+ {
+  "word": "his",
+  "start": 32.39,
+  "end": 32.53
+ },
+ {
+  "word": "ministers",
+  "start": 32.53,
+  "end": 33.02
+ },
+ {
+  "word": "hid",
+  "start": 33.02,
+  "end": 33.21
+ },
+ {
+  "word": "the",
+  "start": 33.21,
+  "end": 33.27
+ },
+ {
+  "word": "death",
+  "start": 33.27,
+  "end": 33.58
+ },
+ {
+  "word": "with",
+  "start": 33.58,
+  "end": 33.7
+ },
+ {
+  "word": "carts",
+  "start": 33.7,
+  "end": 34.05
+ },
+ {
+  "word": "of",
+  "start": 34.05,
+  "end": 34.17
+ },
+ {
+  "word": "rotting",
+  "start": 34.17,
+  "end": 34.47
+ },
+ {
+  "word": "fish",
+  "start": 34.47,
+  "end": 34.84
+ },
+ {
+  "word": "Sima",
+  "start": 35.22,
+  "end": 35.56
+ },
+ {
+  "word": "Qian",
+  "start": 35.56,
+  "end": 36.02
+ },
+ {
+  "word": "says",
+  "start": 36.02,
+  "end": 36.23
+ },
+ {
+  "word": "seven",
+  "start": 36.23,
+  "end": 36.48
+ },
+ {
+  "word": "hundred",
+  "start": 36.48,
+  "end": 36.76
+ },
+ {
+  "word": "thousand",
+  "start": 36.76,
+  "end": 37.08
+ },
+ {
+  "word": "men",
+  "start": 37.08,
+  "end": 37.33
+ },
+ {
+  "word": "built",
+  "start": 37.33,
+  "end": 37.54
+ },
+ {
+  "word": "his",
+  "start": 37.54,
+  "end": 37.69
+ },
+ {
+  "word": "tomb",
+  "start": 37.69,
+  "end": 37.94
+ },
+ {
+  "word": "at",
+  "start": 37.94,
+  "end": 38.0
+ },
+ {
+  "word": "Mount",
+  "start": 38.0,
+  "end": 38.24
+ },
+ {
+  "word": "Li",
+  "start": 38.24,
+  "end": 38.47
+ },
+ {
+  "word": "with",
+  "start": 38.61,
+  "end": 38.75
+ },
+ {
+  "word": "rivers",
+  "start": 38.75,
+  "end": 39.09
+ },
+ {
+  "word": "of",
+  "start": 39.09,
+  "end": 39.16
+ },
+ {
+  "word": "mercury",
+  "start": 39.16,
+  "end": 39.58
+ },
+ {
+  "word": "under",
+  "start": 39.58,
+  "end": 39.76
+ },
+ {
+  "word": "a",
+  "start": 39.76,
+  "end": 39.8
+ },
+ {
+  "word": "ceiling",
+  "start": 39.8,
+  "end": 40.18
+ },
+ {
+  "word": "of",
+  "start": 40.18,
+  "end": 40.26
+ },
+ {
+  "word": "stars",
+  "start": 40.26,
+  "end": 40.79
+ },
+ {
+  "word": "The",
+  "start": 41.23,
+  "end": 41.31
+ },
+ {
+  "word": "tomb",
+  "start": 41.31,
+  "end": 41.56
+ },
+ {
+  "word": "has",
+  "start": 41.56,
+  "end": 41.7
+ },
+ {
+  "word": "never",
+  "start": 41.7,
+  "end": 41.9
+ },
+ {
+  "word": "been",
+  "start": 41.9,
+  "end": 42.04
+ },
+ {
+  "word": "opened",
+  "start": 42.04,
+  "end": 42.5
+ },
+ {
+  "word": "but",
+  "start": 42.8,
+  "end": 42.91
+ },
+ {
+  "word": "in",
+  "start": 42.91,
+  "end": 42.99
+ },
+ {
+  "word": "nineteen",
+  "start": 42.99,
+  "end": 43.33
+ },
+ {
+  "word": "seventy-four",
+  "start": 43.33,
+  "end": 43.93
+ },
+ {
+  "word": "farmers",
+  "start": 44.1,
+  "end": 44.52
+ },
+ {
+  "word": "digging",
+  "start": 44.52,
+  "end": 44.78
+ },
+ {
+  "word": "a",
+  "start": 44.78,
+  "end": 44.81
+ },
+ {
+  "word": "well",
+  "start": 44.81,
+  "end": 45.03
+ },
+ {
+  "word": "near",
+  "start": 45.03,
+  "end": 45.23
+ },
+ {
+  "word": "Xi'an",
+  "start": 45.23,
+  "end": 45.57
+ },
+ {
+  "word": "found",
+  "start": 45.57,
+  "end": 45.87
+ },
+ {
+  "word": "eight",
+  "start": 45.87,
+  "end": 46.06
+ },
+ {
+  "word": "thousand",
+  "start": 46.06,
+  "end": 46.39
+ },
+ {
+  "word": "clay",
+  "start": 46.39,
+  "end": 46.63
+ },
+ {
+  "word": "soldiers",
+  "start": 46.63,
+  "end": 47.16
+ },
+ {
+  "word": "standing",
+  "start": 47.34,
+  "end": 47.71
+ },
+ {
+  "word": "guard",
+  "start": 47.71,
+  "end": 47.98
+ },
+ {
+  "word": "for",
+  "start": 47.98,
+  "end": 48.12
+ },
+ {
+  "word": "two",
+  "start": 48.12,
+  "end": 48.34
+ },
+ {
+  "word": "thousand",
+  "start": 48.34,
+  "end": 48.74
+ },
+ {
+  "word": "years",
+  "start": 48.74,
+  "end": 49.12
+ },
+ {
+  "word": "The",
+  "start": 49.48,
+  "end": 49.56
+ },
+ {
+  "word": "first",
+  "start": 49.56,
+  "end": 49.88
+ },
+ {
+  "word": "emperor",
+  "start": 49.88,
+  "end": 50.19
+ },
+ {
+  "word": "the",
+  "start": 50.36,
+  "end": 50.45
+ },
+ {
+  "word": "wall",
+  "start": 50.45,
+  "end": 50.78
+ },
+ {
+  "word": "the",
+  "start": 50.95,
+  "end": 51.03
+ },
+ {
+  "word": "clay",
+  "start": 51.03,
+  "end": 51.3
+ },
+ {
+  "word": "army",
+  "start": 51.3,
+  "end": 51.64
+ },
+ {
+  "word": "and",
+  "start": 51.81,
+  "end": 51.91
+ },
+ {
+  "word": "a",
+  "start": 51.91,
+  "end": 51.95
+ },
+ {
+  "word": "tomb",
+  "start": 51.95,
+  "end": 52.27
+ },
+ {
+  "word": "still",
+  "start": 52.27,
+  "end": 52.54
+ },
+ {
+  "word": "sealed",
+  "start": 52.54,
+  "end": 52.88
+ },
+ {
+  "word": "today",
+  "start": 52.88,
+  "end": 53.31
+ },
+ {
+  "word": "Watch",
+  "start": 53.71,
+  "end": 53.98
+ },
+ {
+  "word": "the",
+  "start": 53.98,
+  "end": 54.05
+ },
+ {
+  "word": "full",
+  "start": 54.05,
+  "end": 54.27
+ },
+ {
+  "word": "story",
+  "start": 54.27,
+  "end": 54.64
+ },
+ {
+  "word": "on",
+  "start": 54.64,
+  "end": 54.76
+ },
+ {
+  "word": "the",
+  "start": 54.76,
+  "end": 54.83
+ },
+ {
+  "word": "channel",
+  "start": 54.83,
+  "end": 55.28
+ }
+]

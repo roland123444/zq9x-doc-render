@@ -1,0 +1,121 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.49,Cap1,,0,0,0,,He conquered
+Dialogue: 0,0:00:00.49,0:00:01.50,Cap1,,0,0,0,,China then spent
+Dialogue: 0,0:00:01.50,0:00:02.25,Cap1,,0,0,0,,his life trying
+Dialogue: 0,0:00:02.25,0:00:02.99,Cap1,,0,0,0,,never to die
+Dialogue: 0,0:00:03.42,0:00:03.99,Cap1,,0,0,0,,This is Qin
+Dialogue: 0,0:00:03.99,0:00:05.13,Cap14,,0,0,0,,Shi Huang Born
+Dialogue: 0,0:00:05.13,0:00:06.06,Cap6,,0,0,0,,in two fifty-nine
+Dialogue: 0,0:00:06.06,0:00:07.09,Cap6,,0,0,0,,BC he became
+Dialogue: 0,0:00:07.09,0:00:07.72,Cap6,,0,0,0,,king of Qin
+Dialogue: 0,0:00:07.90,0:00:08.48,Cap6,,0,0,0,,and in two
+Dialogue: 0,0:00:08.48,0:00:09.47,Cap6,,0,0,0,,twenty-one BC he
+Dialogue: 0,0:00:09.47,0:00:10.38,Cap6,,0,0,0,,became China's
+Dialogue: 0,0:00:10.38,0:00:11.12,Cap8,,0,0,0,,first emperor
+Dialogue: 0,0:00:11.52,0:00:12.12,Cap1,,0,0,0,,With Li Si
+Dialogue: 0,0:00:12.30,0:00:12.95,Cap1,,0,0,0,,he forced one
+Dialogue: 0,0:00:12.95,0:00:14.20,Cap3,,0,0,0,,writing one coin
+Dialogue: 0,0:00:14.37,0:00:14.87,Cap3,,0,0,0,,and one set
+Dialogue: 0,0:00:14.87,0:00:15.65,Cap3,,0,0,0,,of weights and
+Dialogue: 0,0:00:15.65,0:00:16.03,Cap1,,0,0,0,,joined the
+Dialogue: 0,0:00:16.03,0:00:16.80,Cap1,,0,0,0,,northern walls
+Dialogue: 0,0:00:16.80,0:00:17.30,Cap1,,0,0,0,,into the Great
+Dialogue: 0,0:00:17.30,0:00:18.23,Cap1,,0,0,0,,Wall Then he
+Dialogue: 0,0:00:18.23,0:00:18.67,Cap1,,0,0,0,,turned to the
+Dialogue: 0,0:00:18.67,0:00:19.30,Cap1,,0,0,0,,one enemy he
+Dialogue: 0,0:00:19.30,0:00:20.04,Cap1,,0,0,0,,could not conquer
+Dialogue: 0,0:00:20.22,0:00:21.08,Cap1,,0,0,0,,death and sent
+Dialogue: 0,0:00:21.08,0:00:21.69,Cap1,,0,0,0,,ships to find
+Dialogue: 0,0:00:21.69,0:00:22.24,Cap1,,0,0,0,,the elixir of
+Dialogue: 0,0:00:22.24,0:00:22.59,Cap1,,0,0,0,,life
+Dialogue: 0,0:00:23.07,0:00:23.64,Cap1,,0,0,0,,The ships never
+Dialogue: 0,0:00:23.64,0:00:24.65,Cap1,,0,0,0,,came back so
+Dialogue: 0,0:00:24.65,0:00:25.44,Cap1,,0,0,0,,he drank potions
+Dialogue: 0,0:00:25.44,0:00:26.31,Cap1,,0,0,0,,his alchemists
+Dialogue: 0,0:00:26.31,0:00:27.17,Cap1,,0,0,0,,made laced with
+Dialogue: 0,0:00:27.17,0:00:28.16,Cap1,,0,0,0,,mercury to live
+Dialogue: 0,0:00:28.16,0:00:28.63,Cap1,,0,0,0,,forever
+Dialogue: 0,0:00:29.10,0:00:29.75,Cap1,,0,0,0,,In two ten
+Dialogue: 0,0:00:29.75,0:00:30.88,Cap1,,0,0,0,,BC he died
+Dialogue: 0,0:00:31.07,0:00:31.98,Cap1,,0,0,0,,aged forty-nine
+Dialogue: 0,0:00:32.16,0:00:33.02,Cap1,,0,0,0,,and his ministers
+Dialogue: 0,0:00:33.02,0:00:33.58,Cap1,,0,0,0,,hid the death
+Dialogue: 0,0:00:33.58,0:00:34.17,Cap1,,0,0,0,,with carts of
+Dialogue: 0,0:00:34.17,0:00:35.56,Cap1,,0,0,0,,rotting fish Sima
+Dialogue: 0,0:00:35.56,0:00:36.48,Cap1,,0,0,0,,Qian says seven
+Dialogue: 0,0:00:36.48,0:00:37.08,Cap1,,0,0,0,,hundred thousand
+Dialogue: 0,0:00:37.08,0:00:37.69,Cap1,,0,0,0,,men built his
+Dialogue: 0,0:00:37.69,0:00:38.24,Cap1,,0,0,0,,tomb at Mount
+Dialogue: 0,0:00:38.24,0:00:39.09,Cap1,,0,0,0,,Li with rivers
+Dialogue: 0,0:00:39.09,0:00:39.76,Cap1,,0,0,0,,of mercury under
+Dialogue: 0,0:00:39.76,0:00:40.26,Cap1,,0,0,0,,a ceiling of
+Dialogue: 0,0:00:40.26,0:00:40.79,Cap1,,0,0,0,,stars
+Dialogue: 0,0:00:41.23,0:00:41.70,Cap3,,0,0,0,,The tomb has
+Dialogue: 0,0:00:41.70,0:00:42.04,Cap1,,0,0,0,,never been
+Dialogue: 0,0:00:42.04,0:00:42.99,Cap3,,0,0,0,,opened but in
+Dialogue: 0,0:00:42.99,0:00:43.33,Cap1,,0,0,0,,nineteen
+Dialogue: 0,0:00:43.33,0:00:43.93,Cap1,,0,0,0,,seventy-four
+Dialogue: 0,0:00:44.10,0:00:44.81,Cap10,,0,0,0,,farmers digging a
+Dialogue: 0,0:00:44.81,0:00:45.57,Cap1,,0,0,0,,well near Xi'an
+Dialogue: 0,0:00:45.57,0:00:46.06,Cap1,,0,0,0,,found eight
+Dialogue: 0,0:00:46.06,0:00:46.63,Cap1,,0,0,0,,thousand clay
+Dialogue: 0,0:00:46.63,0:00:47.71,Cap1,,0,0,0,,soldiers standing
+Dialogue: 0,0:00:47.71,0:00:48.34,Cap1,,0,0,0,,guard for two
+Dialogue: 0,0:00:48.34,0:00:49.12,Cap1,,0,0,0,,thousand years
+Dialogue: 0,0:00:49.48,0:00:50.19,Cap1,,0,0,0,,The first emperor
+Dialogue: 0,0:00:50.36,0:00:51.03,Cap1,,0,0,0,,the wall the
+Dialogue: 0,0:00:51.03,0:00:51.91,Cap1,,0,0,0,,clay army and
+Dialogue: 0,0:00:51.91,0:00:52.54,Cap1,,0,0,0,,a tomb still
+Dialogue: 0,0:00:52.54,0:00:53.31,Cap1,,0,0,0,,sealed today
+Dialogue: 0,0:00:53.71,0:00:54.27,Cap1,,0,0,0,,Watch the full
+Dialogue: 0,0:00:54.27,0:00:54.83,Cap5,,0,0,0,,story on the
+Dialogue: 0,0:00:54.83,0:00:55.28,Cap1,,0,0,0,,channel
