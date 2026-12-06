@@ -6,6 +6,11 @@ name: Join Kaz film + captions (Carlos Ghosn short)
 # then loudnorm -15) and burns carlos-ghosn-short-captions.ass, CRF-30.
 # No vintage inserts, no splice — the shorts are board-only.
 #
+# Chunk-targeted re-render: dispatch the full render with chunks '[2]' and
+# pass that run as run_id plus the earlier full run as base_run_id — parts
+# 0/1 are reused from the base run, only the re-rendered chunk comes from
+# run_id. Without base_run_id the join behaves exactly as before.
+#
 # Frame budget: 1,698 frames = 56.6 s at 30 fps (54.56 s narration + tail).
 # Board chunks are silent; voice comes only from voice/voice.wav + the SFX
 # bed from voice/sfx_bed.wav here, with explicit -map 0:v:0 -map "[aout]".
@@ -17,6 +22,11 @@ on:
         description: "Run ID of the render-kaz-shorts-carlos-ghosn-full run holding the shorts-carlos-ghosn-part-* artifacts"
         required: true
         type: string
+      base_run_id:
+        description: "Optional: run ID of an earlier full render whose part-0/part-1 artifacts are reused (chunk-targeted re-render)"
+        required: false
+        type: string
+        default: ''
 
 jobs:
   join:
@@ -46,6 +56,24 @@ jobs:
         run: |
           mkdir -p .doc-cache/fonts
           cp fonts/*.ttf .doc-cache/fonts/
+
+      - name: Download reused part-0 from base run
+        if: inputs.base_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: shorts-carlos-ghosn-part-0
+          path: parts/shorts-carlos-ghosn-part-0
+          run-id: ${{ inputs.base_run_id }}
+          github-token: ${{ github.token }}
+
+      - name: Download reused part-1 from base run
+        if: inputs.base_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: shorts-carlos-ghosn-part-1
+          path: parts/shorts-carlos-ghosn-part-1
+          run-id: ${{ inputs.base_run_id }}
+          github-token: ${{ github.token }}
 
       - name: Download part artifacts
         uses: actions/download-artifact@v4

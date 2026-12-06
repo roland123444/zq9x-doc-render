@@ -183,7 +183,7 @@ SLOT_DEFS = _slot_defs()
 # CTA end-card text boxes (screen overlay, t > CTA_T) — during the end card
 # the board is dimmed to 15%, so captions clear these boxes, not the photos.
 _ft = be.font(be.SERIF, 110); _tw = _ft.getbbox(be.CTA_TITLE)[2]
-_fm = be.font(be.MONO, 40)
+_fm = be.font(be.MONO, be.CTA_SUB_PX)
 _w1 = _fm.getbbox(be.CTA_SUB1)[2]; _w2 = _fm.getbbox(be.CTA_SUB2)[2]
 CTA_TEXT_BOXES = [("CTA title", ((W-_tw)/2, 700, (W+_tw)/2, 810)),
                   ("CTA sub1", ((W-_w1)/2, 880, (W+_w1)/2, 920)),
@@ -560,6 +560,17 @@ watch = [w for w in words if w["word"] == CTA_SPOKEN_WORD]
 if watch and be.CTA_T <= watch[0]["start"] <= DUR:
     print(f"ok:   CTA spoken at {watch[0]['start']}: {CTA_SPOKEN_WORD!r} ... (s)")
 else: fail(f"CTA not spoken in the last 4s: {watch} (s)")
+# NEW CTA RULE (v1 defect): the subtitle text's bounding box must fit in
+# frame with margin on both sides — the whole line fully readable end to
+# end. SUB1 at MONO 40 was 1127px wide on a 1080px frame, so "T...X"
+# clipped at both edges through the whole hold while the audit passed:
+# the boxes were computed but never checked against the frame. Fail when
+# any CTA text box leaves the frame or comes within 40px of an edge.
+for label, b in CTA_TEXT_BOXES:
+    if b[0] >= 40 and b[2] <= W - 40 and b[1] >= 0 and b[3] <= H:
+        print(f"ok:   CTA {label} in frame with margin: x {b[0]:.0f}-{b[2]:.0f} (s)")
+    else:
+        fail(f"CTA {label} box {tuple(round(v) for v in b)} outside frame margins 40px (s)")
 
 # ================= B&W =================
 src = open(os.path.join(PROJ, "board_engine.py")).read()

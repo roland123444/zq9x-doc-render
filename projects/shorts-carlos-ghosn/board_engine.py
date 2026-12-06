@@ -98,6 +98,12 @@ CTA_T = DUR - 4.0  # end card: dim board + title + CTA, last ~4s (52.6-56.6)
 CTA_TITLE = "GHOSN"   # red serif title
 CTA_SUB1 = "THE CEO WHO ESCAPED JAPAN HIDDEN IN A MUSIC BOX"  # the long's title, mono
 CTA_SUB2 = "WATCH THE FULL STORY ON THE CHANNEL"  # mono (spoken in L9 + on screen)
+# CTA subtitle mono size. SUB1 at 40px measured 1127px wide on a 1080px
+# frame (CourierPrime-Bold) — the leading "T" and trailing "X" clipped at
+# both edges through the whole CTA hold (v1 defect, seen at 54.0/55.5s).
+# At 34px SUB1 is 958px wide (61px margin each side); SUB2 713px. Both
+# lines share this size. The audit checks the boxes sit in frame (s).
+CTA_SUB_PX = 34
 
 def font(p, s): return ImageFont.truetype(p, int(s))
 def clamp(x, a=0, b=1): return max(a, min(b, x))
@@ -521,8 +527,8 @@ def screen_overlays(img, t):
         pil = Image.fromarray(cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(pil, "RGBA")
         al = int(255*a)
         text_center(d, 700, CTA_TITLE, font(SERIF, 110), RED+(al,))
-        text_center(d, 880, CTA_SUB1, font(MONO, 40), (220, 220, 212, al))
-        text_center(d, 950, CTA_SUB2, font(MONO, 40), (220, 220, 212, al))
+        text_center(d, 880, CTA_SUB1, font(MONO, CTA_SUB_PX), (220, 220, 212, al))
+        text_center(d, 950, CTA_SUB2, font(MONO, CTA_SUB_PX), (220, 220, 212, al))
         o = cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR)
         return (o * fade).astype(np.uint8)
     return np.clip(out, 0, 255).astype(np.uint8)
