@@ -1,0 +1,586 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.4,
+  "text": "He said by",
+  "width": 509.7,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.4,
+  "end": 1.49,
+  "text": "nineteen he flew",
+  "width": 837.0,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.49,
+  "end": 1.92,
+  "text": "as a Pan",
+  "width": 411.4,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 1.92,
+  "end": 2.95,
+  "text": "Am pilot worked",
+  "width": 826.1,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.95,
+  "end": 3.52,
+  "text": "as a doctor",
+  "width": 549.8,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.71,
+  "end": 4.45,
+  "text": "and practised law",
+  "width": 882.4,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.63,
+  "end": 5.21,
+  "text": "and cashed two",
+  "width": 781.9,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.21,
+  "end": 5.58,
+  "text": "and a half",
+  "width": 497.1,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.58,
+  "end": 6.38,
+  "text": "million dollars in",
+  "width": 837.7,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.38,
+  "end": 7.03,
+  "text": "fake cheques",
+  "width": 660.2,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.54,
+  "end": 8.06,
+  "text": "His name was",
+  "width": 687.8,
+  "slot": 6
+ },
+ {
+  "i": 11,
+  "start": 8.06,
+  "end": 9.46,
+  "text": "Frank Abagnale a",
+  "width": 870.5,
+  "slot": 6
+ },
+ {
+  "i": 12,
+  "start": 9.46,
+  "end": 10.16,
+  "text": "teenager from",
+  "width": 723.7,
+  "slot": 6
+ },
+ {
+  "i": 13,
+  "start": 10.16,
+  "end": 11.05,
+  "text": "New Rochelle and",
+  "width": 889.6,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 11.05,
+  "end": 11.81,
+  "text": "his story became",
+  "width": 846.7,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.81,
+  "end": 12.33,
+  "text": "Catch Me If",
+  "width": 567.6,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.33,
+  "end": 12.76,
+  "text": "You Can",
+  "width": 400.8,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 13.26,
+  "end": 13.58,
+  "text": "He said he",
+  "width": 516.3,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.58,
+  "end": 14.29,
+  "text": "wore a pilot's",
+  "width": 667.3,
+  "slot": 5
+ },
+ {
+  "i": 19,
+  "start": 14.29,
+  "end": 15.42,
+  "text": "uniform flew more",
+  "width": 932.6,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.42,
+  "end": 15.94,
+  "text": "than a million",
+  "width": 695.4,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.94,
+  "end": 17.04,
+  "text": "miles and printed",
+  "width": 880.1,
+  "slot": 2
+ },
+ {
+  "i": 22,
+  "start": 17.04,
+  "end": 17.91,
+  "text": "Pan Am payroll",
+  "width": 755.0,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.91,
+  "end": 19.0,
+  "text": "cheques He said",
+  "width": 805.5,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 19.0,
+  "end": 19.59,
+  "text": "he ran night",
+  "width": 614.9,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.59,
+  "end": 20.09,
+  "text": "shifts in an",
+  "width": 552.0,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 20.09,
+  "end": 21.08,
+  "text": "Atlanta hospital",
+  "width": 804.2,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 21.25,
+  "end": 21.75,
+  "text": "and passed the",
+  "width": 755.1,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 21.75,
+  "end": 22.68,
+  "text": "Louisiana bar",
+  "width": 676.4,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 22.68,
+  "end": 23.6,
+  "text": "exam in weeks",
+  "width": 737.2,
+  "slot": 2
+ },
+ {
+  "i": 30,
+  "start": 24.06,
+  "end": 24.69,
+  "text": "But the records",
+  "width": 768.7,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.69,
+  "end": 25.74,
+  "text": "disagree because",
+  "width": 863.5,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 25.74,
+  "end": 26.31,
+  "text": "while he claimed",
+  "width": 841.6,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 26.31,
+  "end": 26.92,
+  "text": "to be flying",
+  "width": 565.3,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 27.1,
+  "end": 27.7,
+  "text": "he was locked",
+  "width": 700.7,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 27.7,
+  "end": 28.31,
+  "text": "up in Great",
+  "width": 555.9,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 28.31,
+  "end": 29.07,
+  "text": "Meadow prison",
+  "width": 765.1,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 29.54,
+  "end": 30.3,
+  "text": "The records show",
+  "width": 867.8,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 30.3,
+  "end": 31.28,
+  "text": "inmate two five",
+  "width": 785.4,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 31.28,
+  "end": 32.12,
+  "text": "three six seven",
+  "width": 749.2,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 32.37,
+  "end": 33.31,
+  "text": "behind bars from",
+  "width": 860.6,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 33.31,
+  "end": 34.03,
+  "text": "July nineteen",
+  "width": 660.5,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 34.03,
+  "end": 34.83,
+  "text": "sixty-five to",
+  "width": 587.0,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 34.83,
+  "end": 35.23,
+  "text": "December",
+  "width": 509.6,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 35.23,
+  "end": 35.61,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 35.61,
+  "end": 36.68,
+  "text": "sixty-eight In",
+  "width": 663.1,
+  "slot": 10
+ },
+ {
+  "i": 46,
+  "start": 36.68,
+  "end": 37.44,
+  "text": "nineteen seventy",
+  "width": 863.1,
+  "slot": 20
+ },
+ {
+  "i": 47,
+  "start": 37.44,
+  "end": 38.6,
+  "text": "the FBI arrested",
+  "width": 805.0,
+  "slot": 16
+ },
+ {
+  "i": 48,
+  "start": 38.6,
+  "end": 39.31,
+  "text": "him in Georgia",
+  "width": 734.6,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 39.52,
+  "end": 40.47,
+  "text": "after ten forged",
+  "width": 797.9,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 40.47,
+  "end": 41.19,
+  "text": "Pan Am cheques",
+  "width": 822.1,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 41.19,
+  "end": 41.79,
+  "text": "worth less than",
+  "width": 778.2,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 41.79,
+  "end": 42.37,
+  "text": "fifteen hundred",
+  "width": 787.4,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 42.37,
+  "end": 43.39,
+  "text": "dollars In",
+  "width": 472.3,
+  "slot": 9
+ },
+ {
+  "i": 54,
+  "start": 43.39,
+  "end": 43.73,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 9
+ },
+ {
+  "i": 55,
+  "start": 43.73,
+  "end": 44.39,
+  "text": "seventy-one he",
+  "width": 758.5,
+  "slot": 9
+ },
+ {
+  "i": 56,
+  "start": 44.39,
+  "end": 44.93,
+  "text": "was sentenced to",
+  "width": 869.5,
+  "slot": 9
+ },
+ {
+  "i": 57,
+  "start": 44.93,
+  "end": 45.59,
+  "text": "twelve years",
+  "width": 632.1,
+  "slot": 9
+ },
+ {
+  "i": 58,
+  "start": 45.77,
+  "end": 46.29,
+  "text": "paroled in",
+  "width": 504.1,
+  "slot": 9
+ },
+ {
+  "i": 59,
+  "start": 46.29,
+  "end": 46.63,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 9
+ },
+ {
+  "i": 60,
+  "start": 46.63,
+  "end": 47.58,
+  "text": "seventy-four then",
+  "width": 892.6,
+  "slot": 14
+ },
+ {
+  "i": 61,
+  "start": 47.58,
+  "end": 48.02,
+  "text": "advised",
+  "width": 383.2,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 48.02,
+  "end": 48.63,
+  "text": "companies and",
+  "width": 755.6,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 48.63,
+  "end": 49.46,
+  "text": "the FBI on",
+  "width": 508.8,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 49.46,
+  "end": 49.89,
+  "text": "fraud",
+  "width": 271.5,
+  "slot": 3
+ },
+ {
+  "i": 65,
+  "start": 50.35,
+  "end": 50.95,
+  "text": "Hollywood turned",
+  "width": 897.6,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 50.95,
+  "end": 51.65,
+  "text": "the legend into",
+  "width": 762.7,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 51.65,
+  "end": 52.33,
+  "text": "a film but",
+  "width": 482.7,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 52.33,
+  "end": 53.04,
+  "text": "the paper trail",
+  "width": 719.9,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 53.04,
+  "end": 54.1,
+  "text": "tells another story",
+  "width": 924.2,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 54.48,
+  "end": 55.09,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 55.09,
+  "end": 55.67,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 55.67,
+  "end": 56.11,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

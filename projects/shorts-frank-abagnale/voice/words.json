@@ -1,0 +1,932 @@
+[
+ {
+  "word": "He",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "said",
+  "start": 0.1,
+  "end": 0.28
+ },
+ {
+  "word": "by",
+  "start": 0.28,
+  "end": 0.4
+ },
+ {
+  "word": "nineteen",
+  "start": 0.4,
+  "end": 0.93
+ },
+ {
+  "word": "he",
+  "start": 1.16,
+  "end": 1.25
+ },
+ {
+  "word": "flew",
+  "start": 1.25,
+  "end": 1.49
+ },
+ {
+  "word": "as",
+  "start": 1.49,
+  "end": 1.58
+ },
+ {
+  "word": "a",
+  "start": 1.58,
+  "end": 1.63
+ },
+ {
+  "word": "Pan",
+  "start": 1.63,
+  "end": 1.92
+ },
+ {
+  "word": "Am",
+  "start": 1.92,
+  "end": 2.03
+ },
+ {
+  "word": "pilot",
+  "start": 2.03,
+  "end": 2.44
+ },
+ {
+  "word": "worked",
+  "start": 2.69,
+  "end": 2.95
+ },
+ {
+  "word": "as",
+  "start": 2.95,
+  "end": 3.06
+ },
+ {
+  "word": "a",
+  "start": 3.06,
+  "end": 3.09
+ },
+ {
+  "word": "doctor",
+  "start": 3.09,
+  "end": 3.52
+ },
+ {
+  "word": "and",
+  "start": 3.71,
+  "end": 3.81
+ },
+ {
+  "word": "practised",
+  "start": 3.81,
+  "end": 4.25
+ },
+ {
+  "word": "law",
+  "start": 4.25,
+  "end": 4.45
+ },
+ {
+  "word": "and",
+  "start": 4.63,
+  "end": 4.75
+ },
+ {
+  "word": "cashed",
+  "start": 4.75,
+  "end": 5.06
+ },
+ {
+  "word": "two",
+  "start": 5.06,
+  "end": 5.21
+ },
+ {
+  "word": "and",
+  "start": 5.21,
+  "end": 5.3
+ },
+ {
+  "word": "a",
+  "start": 5.3,
+  "end": 5.34
+ },
+ {
+  "word": "half",
+  "start": 5.34,
+  "end": 5.58
+ },
+ {
+  "word": "million",
+  "start": 5.58,
+  "end": 5.92
+ },
+ {
+  "word": "dollars",
+  "start": 5.92,
+  "end": 6.29
+ },
+ {
+  "word": "in",
+  "start": 6.29,
+  "end": 6.38
+ },
+ {
+  "word": "fake",
+  "start": 6.38,
+  "end": 6.61
+ },
+ {
+  "word": "cheques",
+  "start": 6.61,
+  "end": 7.03
+ },
+ {
+  "word": "His",
+  "start": 7.54,
+  "end": 7.67
+ },
+ {
+  "word": "name",
+  "start": 7.67,
+  "end": 7.89
+ },
+ {
+  "word": "was",
+  "start": 7.89,
+  "end": 8.06
+ },
+ {
+  "word": "Frank",
+  "start": 8.06,
+  "end": 8.31
+ },
+ {
+  "word": "Abagnale",
+  "start": 8.31,
+  "end": 9.19
+ },
+ {
+  "word": "a",
+  "start": 9.4,
+  "end": 9.46
+ },
+ {
+  "word": "teenager",
+  "start": 9.46,
+  "end": 9.97
+ },
+ {
+  "word": "from",
+  "start": 9.97,
+  "end": 10.16
+ },
+ {
+  "word": "New",
+  "start": 10.16,
+  "end": 10.3
+ },
+ {
+  "word": "Rochelle",
+  "start": 10.3,
+  "end": 10.78
+ },
+ {
+  "word": "and",
+  "start": 10.96,
+  "end": 11.05
+ },
+ {
+  "word": "his",
+  "start": 11.05,
+  "end": 11.15
+ },
+ {
+  "word": "story",
+  "start": 11.15,
+  "end": 11.5
+ },
+ {
+  "word": "became",
+  "start": 11.5,
+  "end": 11.81
+ },
+ {
+  "word": "Catch",
+  "start": 11.81,
+  "end": 12.13
+ },
+ {
+  "word": "Me",
+  "start": 12.13,
+  "end": 12.24
+ },
+ {
+  "word": "If",
+  "start": 12.24,
+  "end": 12.33
+ },
+ {
+  "word": "You",
+  "start": 12.33,
+  "end": 12.42
+ },
+ {
+  "word": "Can",
+  "start": 12.42,
+  "end": 12.76
+ },
+ {
+  "word": "He",
+  "start": 13.26,
+  "end": 13.33
+ },
+ {
+  "word": "said",
+  "start": 13.33,
+  "end": 13.51
+ },
+ {
+  "word": "he",
+  "start": 13.51,
+  "end": 13.58
+ },
+ {
+  "word": "wore",
+  "start": 13.58,
+  "end": 13.81
+ },
+ {
+  "word": "a",
+  "start": 13.81,
+  "end": 13.84
+ },
+ {
+  "word": "pilot's",
+  "start": 13.84,
+  "end": 14.29
+ },
+ {
+  "word": "uniform",
+  "start": 14.29,
+  "end": 14.79
+ },
+ {
+  "word": "flew",
+  "start": 14.97,
+  "end": 15.22
+ },
+ {
+  "word": "more",
+  "start": 15.22,
+  "end": 15.42
+ },
+ {
+  "word": "than",
+  "start": 15.42,
+  "end": 15.54
+ },
+ {
+  "word": "a",
+  "start": 15.54,
+  "end": 15.57
+ },
+ {
+  "word": "million",
+  "start": 15.57,
+  "end": 15.94
+ },
+ {
+  "word": "miles",
+  "start": 15.94,
+  "end": 16.41
+ },
+ {
+  "word": "and",
+  "start": 16.58,
+  "end": 16.69
+ },
+ {
+  "word": "printed",
+  "start": 16.69,
+  "end": 17.04
+ },
+ {
+  "word": "Pan",
+  "start": 17.04,
+  "end": 17.36
+ },
+ {
+  "word": "Am",
+  "start": 17.36,
+  "end": 17.49
+ },
+ {
+  "word": "payroll",
+  "start": 17.49,
+  "end": 17.91
+ },
+ {
+  "word": "cheques",
+  "start": 17.91,
+  "end": 18.35
+ },
+ {
+  "word": "He",
+  "start": 18.72,
+  "end": 18.81
+ },
+ {
+  "word": "said",
+  "start": 18.81,
+  "end": 19.0
+ },
+ {
+  "word": "he",
+  "start": 19.0,
+  "end": 19.08
+ },
+ {
+  "word": "ran",
+  "start": 19.08,
+  "end": 19.34
+ },
+ {
+  "word": "night",
+  "start": 19.34,
+  "end": 19.59
+ },
+ {
+  "word": "shifts",
+  "start": 19.59,
+  "end": 19.94
+ },
+ {
+  "word": "in",
+  "start": 19.94,
+  "end": 20.01
+ },
+ {
+  "word": "an",
+  "start": 20.01,
+  "end": 20.09
+ },
+ {
+  "word": "Atlanta",
+  "start": 20.09,
+  "end": 20.48
+ },
+ {
+  "word": "hospital",
+  "start": 20.48,
+  "end": 21.08
+ },
+ {
+  "word": "and",
+  "start": 21.25,
+  "end": 21.4
+ },
+ {
+  "word": "passed",
+  "start": 21.4,
+  "end": 21.68
+ },
+ {
+  "word": "the",
+  "start": 21.68,
+  "end": 21.75
+ },
+ {
+  "word": "Louisiana",
+  "start": 21.75,
+  "end": 22.33
+ },
+ {
+  "word": "bar",
+  "start": 22.33,
+  "end": 22.68
+ },
+ {
+  "word": "exam",
+  "start": 22.68,
+  "end": 23.07
+ },
+ {
+  "word": "in",
+  "start": 23.07,
+  "end": 23.16
+ },
+ {
+  "word": "weeks",
+  "start": 23.16,
+  "end": 23.6
+ },
+ {
+  "word": "But",
+  "start": 24.06,
+  "end": 24.19
+ },
+ {
+  "word": "the",
+  "start": 24.19,
+  "end": 24.25
+ },
+ {
+  "word": "records",
+  "start": 24.25,
+  "end": 24.69
+ },
+ {
+  "word": "disagree",
+  "start": 24.69,
+  "end": 25.3
+ },
+ {
+  "word": "because",
+  "start": 25.5,
+  "end": 25.74
+ },
+ {
+  "word": "while",
+  "start": 25.74,
+  "end": 25.93
+ },
+ {
+  "word": "he",
+  "start": 25.93,
+  "end": 26.02
+ },
+ {
+  "word": "claimed",
+  "start": 26.02,
+  "end": 26.31
+ },
+ {
+  "word": "to",
+  "start": 26.31,
+  "end": 26.37
+ },
+ {
+  "word": "be",
+  "start": 26.37,
+  "end": 26.47
+ },
+ {
+  "word": "flying",
+  "start": 26.47,
+  "end": 26.92
+ },
+ {
+  "word": "he",
+  "start": 27.1,
+  "end": 27.19
+ },
+ {
+  "word": "was",
+  "start": 27.19,
+  "end": 27.35
+ },
+ {
+  "word": "locked",
+  "start": 27.35,
+  "end": 27.7
+ },
+ {
+  "word": "up",
+  "start": 27.7,
+  "end": 27.86
+ },
+ {
+  "word": "in",
+  "start": 27.86,
+  "end": 27.99
+ },
+ {
+  "word": "Great",
+  "start": 27.99,
+  "end": 28.31
+ },
+ {
+  "word": "Meadow",
+  "start": 28.31,
+  "end": 28.62
+ },
+ {
+  "word": "prison",
+  "start": 28.62,
+  "end": 29.07
+ },
+ {
+  "word": "The",
+  "start": 29.54,
+  "end": 29.62
+ },
+ {
+  "word": "records",
+  "start": 29.62,
+  "end": 30.04
+ },
+ {
+  "word": "show",
+  "start": 30.04,
+  "end": 30.3
+ },
+ {
+  "word": "inmate",
+  "start": 30.3,
+  "end": 30.75
+ },
+ {
+  "word": "two",
+  "start": 30.75,
+  "end": 30.97
+ },
+ {
+  "word": "five",
+  "start": 30.97,
+  "end": 31.28
+ },
+ {
+  "word": "three",
+  "start": 31.28,
+  "end": 31.47
+ },
+ {
+  "word": "six",
+  "start": 31.47,
+  "end": 31.75
+ },
+ {
+  "word": "seven",
+  "start": 31.75,
+  "end": 32.12
+ },
+ {
+  "word": "behind",
+  "start": 32.37,
+  "end": 32.74
+ },
+ {
+  "word": "bars",
+  "start": 32.74,
+  "end": 33.18
+ },
+ {
+  "word": "from",
+  "start": 33.18,
+  "end": 33.31
+ },
+ {
+  "word": "July",
+  "start": 33.31,
+  "end": 33.64
+ },
+ {
+  "word": "nineteen",
+  "start": 33.64,
+  "end": 34.03
+ },
+ {
+  "word": "sixty-five",
+  "start": 34.03,
+  "end": 34.72
+ },
+ {
+  "word": "to",
+  "start": 34.72,
+  "end": 34.83
+ },
+ {
+  "word": "December",
+  "start": 34.83,
+  "end": 35.23
+ },
+ {
+  "word": "nineteen",
+  "start": 35.23,
+  "end": 35.61
+ },
+ {
+  "word": "sixty-eight",
+  "start": 35.61,
+  "end": 36.25
+ },
+ {
+  "word": "In",
+  "start": 36.59,
+  "end": 36.68
+ },
+ {
+  "word": "nineteen",
+  "start": 36.68,
+  "end": 37.04
+ },
+ {
+  "word": "seventy",
+  "start": 37.04,
+  "end": 37.44
+ },
+ {
+  "word": "the",
+  "start": 37.44,
+  "end": 37.57
+ },
+ {
+  "word": "FBI",
+  "start": 37.57,
+  "end": 38.14
+ },
+ {
+  "word": "arrested",
+  "start": 38.14,
+  "end": 38.6
+ },
+ {
+  "word": "him",
+  "start": 38.6,
+  "end": 38.71
+ },
+ {
+  "word": "in",
+  "start": 38.71,
+  "end": 38.81
+ },
+ {
+  "word": "Georgia",
+  "start": 38.81,
+  "end": 39.31
+ },
+ {
+  "word": "after",
+  "start": 39.52,
+  "end": 39.81
+ },
+ {
+  "word": "ten",
+  "start": 39.81,
+  "end": 40.08
+ },
+ {
+  "word": "forged",
+  "start": 40.08,
+  "end": 40.47
+ },
+ {
+  "word": "Pan",
+  "start": 40.47,
+  "end": 40.72
+ },
+ {
+  "word": "Am",
+  "start": 40.72,
+  "end": 40.84
+ },
+ {
+  "word": "cheques",
+  "start": 40.84,
+  "end": 41.19
+ },
+ {
+  "word": "worth",
+  "start": 41.19,
+  "end": 41.42
+ },
+ {
+  "word": "less",
+  "start": 41.42,
+  "end": 41.66
+ },
+ {
+  "word": "than",
+  "start": 41.66,
+  "end": 41.79
+ },
+ {
+  "word": "fifteen",
+  "start": 41.79,
+  "end": 42.13
+ },
+ {
+  "word": "hundred",
+  "start": 42.13,
+  "end": 42.37
+ },
+ {
+  "word": "dollars",
+  "start": 42.37,
+  "end": 42.92
+ },
+ {
+  "word": "In",
+  "start": 43.31,
+  "end": 43.39
+ },
+ {
+  "word": "nineteen",
+  "start": 43.39,
+  "end": 43.73
+ },
+ {
+  "word": "seventy-one",
+  "start": 43.73,
+  "end": 44.29
+ },
+ {
+  "word": "he",
+  "start": 44.29,
+  "end": 44.39
+ },
+ {
+  "word": "was",
+  "start": 44.39,
+  "end": 44.5
+ },
+ {
+  "word": "sentenced",
+  "start": 44.5,
+  "end": 44.86
+ },
+ {
+  "word": "to",
+  "start": 44.86,
+  "end": 44.93
+ },
+ {
+  "word": "twelve",
+  "start": 44.93,
+  "end": 45.24
+ },
+ {
+  "word": "years",
+  "start": 45.24,
+  "end": 45.59
+ },
+ {
+  "word": "paroled",
+  "start": 45.77,
+  "end": 46.21
+ },
+ {
+  "word": "in",
+  "start": 46.21,
+  "end": 46.29
+ },
+ {
+  "word": "nineteen",
+  "start": 46.29,
+  "end": 46.63
+ },
+ {
+  "word": "seventy-four",
+  "start": 46.63,
+  "end": 47.25
+ },
+ {
+  "word": "then",
+  "start": 47.43,
+  "end": 47.58
+ },
+ {
+  "word": "advised",
+  "start": 47.58,
+  "end": 48.02
+ },
+ {
+  "word": "companies",
+  "start": 48.02,
+  "end": 48.53
+ },
+ {
+  "word": "and",
+  "start": 48.53,
+  "end": 48.63
+ },
+ {
+  "word": "the",
+  "start": 48.63,
+  "end": 48.74
+ },
+ {
+  "word": "FBI",
+  "start": 48.74,
+  "end": 49.32
+ },
+ {
+  "word": "on",
+  "start": 49.32,
+  "end": 49.46
+ },
+ {
+  "word": "fraud",
+  "start": 49.46,
+  "end": 49.89
+ },
+ {
+  "word": "Hollywood",
+  "start": 50.35,
+  "end": 50.75
+ },
+ {
+  "word": "turned",
+  "start": 50.75,
+  "end": 50.95
+ },
+ {
+  "word": "the",
+  "start": 50.95,
+  "end": 51.01
+ },
+ {
+  "word": "legend",
+  "start": 51.01,
+  "end": 51.42
+ },
+ {
+  "word": "into",
+  "start": 51.42,
+  "end": 51.65
+ },
+ {
+  "word": "a",
+  "start": 51.65,
+  "end": 51.68
+ },
+ {
+  "word": "film",
+  "start": 51.68,
+  "end": 52.04
+ },
+ {
+  "word": "but",
+  "start": 52.21,
+  "end": 52.33
+ },
+ {
+  "word": "the",
+  "start": 52.33,
+  "end": 52.4
+ },
+ {
+  "word": "paper",
+  "start": 52.4,
+  "end": 52.71
+ },
+ {
+  "word": "trail",
+  "start": 52.71,
+  "end": 53.04
+ },
+ {
+  "word": "tells",
+  "start": 53.04,
+  "end": 53.32
+ },
+ {
+  "word": "another",
+  "start": 53.32,
+  "end": 53.6
+ },
+ {
+  "word": "story",
+  "start": 53.6,
+  "end": 54.1
+ },
+ {
+  "word": "Watch",
+  "start": 54.48,
+  "end": 54.8
+ },
+ {
+  "word": "the",
+  "start": 54.8,
+  "end": 54.87
+ },
+ {
+  "word": "full",
+  "start": 54.87,
+  "end": 55.09
+ },
+ {
+  "word": "story",
+  "start": 55.09,
+  "end": 55.48
+ },
+ {
+  "word": "on",
+  "start": 55.48,
+  "end": 55.6
+ },
+ {
+  "word": "the",
+  "start": 55.6,
+  "end": 55.67
+ },
+ {
+  "word": "channel",
+  "start": 55.67,
+  "end": 56.11
+ }
+]
