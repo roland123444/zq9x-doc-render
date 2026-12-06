@@ -1,0 +1,118 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.92,Cap1,,0,0,0,,Two billion dollars
+Dialogue: 0,0:00:01.10,0:00:01.43,Cap1,,0,0,0,,gone in a
+Dialogue: 0,0:00:01.43,0:00:02.37,Cap1,,0,0,0,,single week and
+Dialogue: 0,0:00:02.37,0:00:03.04,Cap1,,0,0,0,,nobody took it
+Dialogue: 0,0:00:03.04,0:00:03.91,Cap1,,0,0,0,,from him The
+Dialogue: 0,0:00:03.91,0:00:04.67,Cap1,,0,0,0,,richest musician
+Dialogue: 0,0:00:04.67,0:00:05.12,Cap1,,0,0,0,,in the world
+Dialogue: 0,0:00:05.12,0:00:05.64,Cap1,,0,0,0,,gave it away
+Dialogue: 0,0:00:05.64,0:00:06.54,Cap1,,0,0,0,,himself one
+Dialogue: 0,0:00:06.54,0:00:07.13,Cap1,,0,0,0,,sentence at a
+Dialogue: 0,0:00:07.13,0:00:08.19,Cap1,,0,0,0,,time This is
+Dialogue: 0,0:00:08.19,0:00:09.73,Cap1,,0,0,0,,Kanye West Born
+Dialogue: 0,0:00:09.73,0:00:10.16,Cap1,,0,0,0,,in nineteen
+Dialogue: 0,0:00:10.16,0:00:10.82,Cap1,,0,0,0,,seventy-seven in
+Dialogue: 0,0:00:10.82,0:00:11.82,Cap1,,0,0,0,,Atlanta he grew
+Dialogue: 0,0:00:11.82,0:00:12.55,Cap1,,0,0,0,,up in Chicago
+Dialogue: 0,0:00:12.55,0:00:13.08,Cap1,,0,0,0,,with his mother
+Dialogue: 0,0:00:13.08,0:00:13.52,Cap1,,0,0,0,,Donda
+Dialogue: 0,0:00:13.94,0:00:14.70,Cap1,,0,0,0,,In two thousand
+Dialogue: 0,0:00:14.70,0:00:15.15,Cap1,,0,0,0,,and one he
+Dialogue: 0,0:00:15.15,0:00:15.82,Cap1,,0,0,0,,produced four
+Dialogue: 0,0:00:15.82,0:00:16.40,Cap1,,0,0,0,,tracks on an
+Dialogue: 0,0:00:16.40,0:00:17.43,Cap1,,0,0,0,,album by Jay-Z
+Dialogue: 0,0:00:17.43,0:00:17.73,Cap1,,0,0,0,,called The
+Dialogue: 0,0:00:17.73,0:00:18.75,Cap1,,0,0,0,,Blueprint A year
+Dialogue: 0,0:00:18.75,0:00:19.41,Cap1,,0,0,0,,later he crashed
+Dialogue: 0,0:00:19.41,0:00:20.50,Cap1,,0,0,0,,his car shattering
+Dialogue: 0,0:00:20.50,0:00:21.36,Cap1,,0,0,0,,his jaw and
+Dialogue: 0,0:00:21.36,0:00:21.90,Cap1,,0,0,0,,with his mouth
+Dialogue: 0,0:00:21.90,0:00:22.61,Cap1,,0,0,0,,wired shut he
+Dialogue: 0,0:00:22.61,0:00:23.34,Cap1,,0,0,0,,recorded a song
+Dialogue: 0,0:00:23.34,0:00:24.16,Cap1,,0,0,0,,about it The
+Dialogue: 0,0:00:24.16,0:00:25.00,Cap1,,0,0,0,,College Dropout
+Dialogue: 0,0:00:25.00,0:00:25.77,Cap1,,0,0,0,,arrived in two
+Dialogue: 0,0:00:25.77,0:00:26.67,Cap1,,0,0,0,,thousand and four
+Dialogue: 0,0:00:26.67,0:00:27.00,Cap1,,0,0,0,,and won the
+Dialogue: 0,0:00:27.00,0:00:27.84,Cap1,,0,0,0,,Grammy for best
+Dialogue: 0,0:00:27.84,0:00:28.52,Cap1,,0,0,0,,rap album
+Dialogue: 0,0:00:29.04,0:00:29.73,Cap12,,0,0,0,,Adidas paid him
+Dialogue: 0,0:00:29.73,0:00:30.35,Cap12,,0,0,0,,around fifteen
+Dialogue: 0,0:00:30.35,0:00:30.82,Cap23,,0,0,0,,percent of the
+Dialogue: 0,0:00:30.82,0:00:31.78,Cap14,,0,0,0,,revenue and in
+Dialogue: 0,0:00:31.78,0:00:32.55,Cap10,,0,0,0,,two thousand and
+Dialogue: 0,0:00:32.55,0:00:33.26,Cap10,,0,0,0,,twenty Forbes
+Dialogue: 0,0:00:33.26,0:00:33.67,Cap10,,0,0,0,,called him a
+Dialogue: 0,0:00:33.67,0:00:34.28,Cap3,,0,0,0,,billionaire
+Dialogue: 0,0:00:34.76,0:00:35.15,Cap3,,0,0,0,,Then came
+Dialogue: 0,0:00:35.15,0:00:35.99,Cap12,,0,0,0,,October of twenty
+Dialogue: 0,0:00:35.99,0:00:37.00,Cap10,,0,0,0,,twenty-two In
+Dialogue: 0,0:00:37.00,0:00:37.63,Cap1,,0,0,0,,seven days
+Dialogue: 0,0:00:37.63,0:00:39.00,Cap1,,0,0,0,,Balenciaga walked
+Dialogue: 0,0:00:39.00,0:00:39.86,Cap1,,0,0,0,,away the Gap
+Dialogue: 0,0:00:39.86,0:00:40.80,Cap1,,0,0,0,,walked away and
+Dialogue: 0,0:00:40.80,0:00:41.49,Cap1,,0,0,0,,Adidas ended the
+Dialogue: 0,0:00:41.49,0:00:42.15,Cap1,,0,0,0,,partnership
+Dialogue: 0,0:00:42.53,0:00:43.20,Cap1,,0,0,0,,Forbes took his
+Dialogue: 0,0:00:43.20,0:00:43.70,Cap1,,0,0,0,,name off the
+Dialogue: 0,0:00:43.70,0:00:45.05,Cap1,,0,0,0,,billionaires list He
+Dialogue: 0,0:00:45.05,0:00:45.65,Cap1,,0,0,0,,did not lose
+Dialogue: 0,0:00:45.65,0:00:46.60,Cap1,,0,0,0,,two billion dollars
+Dialogue: 0,0:00:46.60,0:00:47.45,Cap1,,0,0,0,,in cash he
+Dialogue: 0,0:00:47.45,0:00:48.15,Cap1,,0,0,0,,lost the value
+Dialogue: 0,0:00:48.15,0:00:48.82,Cap1,,0,0,0,,of his Adidas
+Dialogue: 0,0:00:48.82,0:00:49.90,Cap1,,0,0,0,,stake one point
+Dialogue: 0,0:00:49.90,0:00:51.08,Cap1,,0,0,0,,five billion dollars
+Dialogue: 0,0:00:51.47,0:00:52.06,Cap1,,0,0,0,,Watch the full
+Dialogue: 0,0:00:52.06,0:00:52.65,Cap1,,0,0,0,,story on the
+Dialogue: 0,0:00:52.65,0:00:53.12,Cap1,,0,0,0,,channel

@@ -1,0 +1,546 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.92,
+  "text": "Two billion dollars",
+  "width": 910.0,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 1.1,
+  "end": 1.43,
+  "text": "gone in a",
+  "width": 458.6,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.43,
+  "end": 2.37,
+  "text": "single week and",
+  "width": 806.0,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.37,
+  "end": 3.04,
+  "text": "nobody took it",
+  "width": 728.1,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.04,
+  "end": 3.91,
+  "text": "from him The",
+  "width": 671.3,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.91,
+  "end": 4.67,
+  "text": "richest musician",
+  "width": 823.3,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.67,
+  "end": 5.12,
+  "text": "in the world",
+  "width": 603.1,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.12,
+  "end": 5.64,
+  "text": "gave it away",
+  "width": 628.9,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.64,
+  "end": 6.54,
+  "text": "himself one",
+  "width": 585.1,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.54,
+  "end": 7.13,
+  "text": "sentence at a",
+  "width": 669.4,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.13,
+  "end": 8.19,
+  "text": "time This is",
+  "width": 567.2,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.19,
+  "end": 9.73,
+  "text": "Kanye West Born",
+  "width": 847.6,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 9.73,
+  "end": 10.16,
+  "text": "in nineteen",
+  "width": 570.5,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 10.16,
+  "end": 10.82,
+  "text": "seventy-seven in",
+  "width": 831.7,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.82,
+  "end": 11.82,
+  "text": "Atlanta he grew",
+  "width": 799.0,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.82,
+  "end": 12.55,
+  "text": "up in Chicago",
+  "width": 674.1,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.55,
+  "end": 13.08,
+  "text": "with his mother",
+  "width": 796.8,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 13.08,
+  "end": 13.52,
+  "text": "Donda",
+  "width": 325.3,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.94,
+  "end": 14.7,
+  "text": "In two thousand",
+  "width": 823.3,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.7,
+  "end": 15.15,
+  "text": "and one he",
+  "width": 552.9,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.15,
+  "end": 15.82,
+  "text": "produced four",
+  "width": 709.1,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.82,
+  "end": 16.4,
+  "text": "tracks on an",
+  "width": 616.0,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.4,
+  "end": 17.43,
+  "text": "album by Jay-Z",
+  "width": 728.8,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.43,
+  "end": 17.73,
+  "text": "called The",
+  "width": 503.9,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 17.73,
+  "end": 18.75,
+  "text": "Blueprint A year",
+  "width": 813.6,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 18.75,
+  "end": 19.41,
+  "text": "later he crashed",
+  "width": 808.6,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.41,
+  "end": 20.5,
+  "text": "his car shattering",
+  "width": 881.8,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 20.5,
+  "end": 21.36,
+  "text": "his jaw and",
+  "width": 563.8,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 21.36,
+  "end": 21.9,
+  "text": "with his mouth",
+  "width": 758.0,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 21.9,
+  "end": 22.61,
+  "text": "wired shut he",
+  "width": 683.2,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 22.61,
+  "end": 23.34,
+  "text": "recorded a song",
+  "width": 797.9,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 23.34,
+  "end": 24.16,
+  "text": "about it The",
+  "width": 603.3,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.16,
+  "end": 25.0,
+  "text": "College Dropout",
+  "width": 807.7,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 25.0,
+  "end": 25.77,
+  "text": "arrived in two",
+  "width": 700.1,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 25.77,
+  "end": 26.67,
+  "text": "thousand and four",
+  "width": 929.0,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 26.67,
+  "end": 27.0,
+  "text": "and won the",
+  "width": 622.8,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 27.0,
+  "end": 27.84,
+  "text": "Grammy for best",
+  "width": 843.0,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 27.84,
+  "end": 28.52,
+  "text": "rap album",
+  "width": 511.2,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 29.04,
+  "end": 29.73,
+  "text": "Adidas paid him",
+  "width": 800.1,
+  "slot": 12
+ },
+ {
+  "i": 39,
+  "start": 29.73,
+  "end": 30.35,
+  "text": "around fifteen",
+  "width": 721.6,
+  "slot": 12
+ },
+ {
+  "i": 40,
+  "start": 30.35,
+  "end": 30.82,
+  "text": "percent of the",
+  "width": 706.2,
+  "slot": 23
+ },
+ {
+  "i": 41,
+  "start": 30.82,
+  "end": 31.78,
+  "text": "revenue and in",
+  "width": 744.6,
+  "slot": 14
+ },
+ {
+  "i": 42,
+  "start": 31.78,
+  "end": 32.55,
+  "text": "two thousand and",
+  "width": 908.1,
+  "slot": 10
+ },
+ {
+  "i": 43,
+  "start": 32.55,
+  "end": 33.26,
+  "text": "twenty Forbes",
+  "width": 714.4,
+  "slot": 10
+ },
+ {
+  "i": 44,
+  "start": 33.26,
+  "end": 33.67,
+  "text": "called him a",
+  "width": 602.0,
+  "slot": 10
+ },
+ {
+  "i": 45,
+  "start": 33.67,
+  "end": 34.28,
+  "text": "billionaire",
+  "width": 506.3,
+  "slot": 3
+ },
+ {
+  "i": 46,
+  "start": 34.76,
+  "end": 35.15,
+  "text": "Then came",
+  "width": 543.5,
+  "slot": 3
+ },
+ {
+  "i": 47,
+  "start": 35.15,
+  "end": 35.99,
+  "text": "October of twenty",
+  "width": 910.8,
+  "slot": 12
+ },
+ {
+  "i": 48,
+  "start": 35.99,
+  "end": 37.0,
+  "text": "twenty-two In",
+  "width": 707.8,
+  "slot": 10
+ },
+ {
+  "i": 49,
+  "start": 37.0,
+  "end": 37.63,
+  "text": "seven days",
+  "width": 544.8,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 37.63,
+  "end": 39.0,
+  "text": "Balenciaga walked",
+  "width": 935.8,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 39.0,
+  "end": 39.86,
+  "text": "away the Gap",
+  "width": 679.6,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 39.86,
+  "end": 40.8,
+  "text": "walked away and",
+  "width": 865.6,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 40.8,
+  "end": 41.49,
+  "text": "Adidas ended the",
+  "width": 866.9,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 41.49,
+  "end": 42.15,
+  "text": "partnership",
+  "width": 591.9,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 42.53,
+  "end": 43.2,
+  "text": "Forbes took his",
+  "width": 761.4,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 43.2,
+  "end": 43.7,
+  "text": "name off the",
+  "width": 642.9,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 43.7,
+  "end": 45.05,
+  "text": "billionaires list He",
+  "width": 897.7,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 45.05,
+  "end": 45.65,
+  "text": "did not lose",
+  "width": 581.3,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 45.65,
+  "end": 46.6,
+  "text": "two billion dollars",
+  "width": 897.5,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 46.6,
+  "end": 47.45,
+  "text": "in cash he",
+  "width": 500.2,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 47.45,
+  "end": 48.15,
+  "text": "lost the value",
+  "width": 678.3,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 48.15,
+  "end": 48.82,
+  "text": "of his Adidas",
+  "width": 634.7,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 48.82,
+  "end": 49.9,
+  "text": "stake one point",
+  "width": 778.1,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 49.9,
+  "end": 51.08,
+  "text": "five billion dollars",
+  "width": 891.8,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 51.47,
+  "end": 52.06,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 52.06,
+  "end": 52.65,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 52.65,
+  "end": 53.12,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

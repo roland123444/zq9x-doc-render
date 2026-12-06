@@ -1,0 +1,912 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.19
+ },
+ {
+  "word": "billion",
+  "start": 0.19,
+  "end": 0.5
+ },
+ {
+  "word": "dollars",
+  "start": 0.5,
+  "end": 0.92
+ },
+ {
+  "word": "gone",
+  "start": 1.1,
+  "end": 1.33
+ },
+ {
+  "word": "in",
+  "start": 1.33,
+  "end": 1.4
+ },
+ {
+  "word": "a",
+  "start": 1.4,
+  "end": 1.43
+ },
+ {
+  "word": "single",
+  "start": 1.43,
+  "end": 1.79
+ },
+ {
+  "word": "week",
+  "start": 1.79,
+  "end": 2.06
+ },
+ {
+  "word": "and",
+  "start": 2.24,
+  "end": 2.37
+ },
+ {
+  "word": "nobody",
+  "start": 2.37,
+  "end": 2.77
+ },
+ {
+  "word": "took",
+  "start": 2.77,
+  "end": 2.96
+ },
+ {
+  "word": "it",
+  "start": 2.96,
+  "end": 3.04
+ },
+ {
+  "word": "from",
+  "start": 3.04,
+  "end": 3.2
+ },
+ {
+  "word": "him",
+  "start": 3.2,
+  "end": 3.45
+ },
+ {
+  "word": "The",
+  "start": 3.84,
+  "end": 3.91
+ },
+ {
+  "word": "richest",
+  "start": 3.91,
+  "end": 4.25
+ },
+ {
+  "word": "musician",
+  "start": 4.25,
+  "end": 4.67
+ },
+ {
+  "word": "in",
+  "start": 4.67,
+  "end": 4.75
+ },
+ {
+  "word": "the",
+  "start": 4.75,
+  "end": 4.81
+ },
+ {
+  "word": "world",
+  "start": 4.81,
+  "end": 5.12
+ },
+ {
+  "word": "gave",
+  "start": 5.12,
+  "end": 5.36
+ },
+ {
+  "word": "it",
+  "start": 5.36,
+  "end": 5.42
+ },
+ {
+  "word": "away",
+  "start": 5.42,
+  "end": 5.64
+ },
+ {
+  "word": "himself",
+  "start": 5.64,
+  "end": 6.14
+ },
+ {
+  "word": "one",
+  "start": 6.33,
+  "end": 6.54
+ },
+ {
+  "word": "sentence",
+  "start": 6.54,
+  "end": 6.99
+ },
+ {
+  "word": "at",
+  "start": 6.99,
+  "end": 7.08
+ },
+ {
+  "word": "a",
+  "start": 7.08,
+  "end": 7.13
+ },
+ {
+  "word": "time",
+  "start": 7.13,
+  "end": 7.54
+ },
+ {
+  "word": "This",
+  "start": 7.89,
+  "end": 8.05
+ },
+ {
+  "word": "is",
+  "start": 8.05,
+  "end": 8.19
+ },
+ {
+  "word": "Kanye",
+  "start": 8.19,
+  "end": 8.73
+ },
+ {
+  "word": "West",
+  "start": 8.73,
+  "end": 9.2
+ },
+ {
+  "word": "Born",
+  "start": 9.54,
+  "end": 9.73
+ },
+ {
+  "word": "in",
+  "start": 9.73,
+  "end": 9.82
+ },
+ {
+  "word": "nineteen",
+  "start": 9.82,
+  "end": 10.16
+ },
+ {
+  "word": "seventy-seven",
+  "start": 10.16,
+  "end": 10.73
+ },
+ {
+  "word": "in",
+  "start": 10.73,
+  "end": 10.82
+ },
+ {
+  "word": "Atlanta",
+  "start": 10.82,
+  "end": 11.29
+ },
+ {
+  "word": "he",
+  "start": 11.47,
+  "end": 11.6
+ },
+ {
+  "word": "grew",
+  "start": 11.6,
+  "end": 11.82
+ },
+ {
+  "word": "up",
+  "start": 11.82,
+  "end": 11.94
+ },
+ {
+  "word": "in",
+  "start": 11.94,
+  "end": 12.02
+ },
+ {
+  "word": "Chicago",
+  "start": 12.02,
+  "end": 12.55
+ },
+ {
+  "word": "with",
+  "start": 12.55,
+  "end": 12.69
+ },
+ {
+  "word": "his",
+  "start": 12.69,
+  "end": 12.83
+ },
+ {
+  "word": "mother",
+  "start": 12.83,
+  "end": 13.08
+ },
+ {
+  "word": "Donda",
+  "start": 13.08,
+  "end": 13.52
+ },
+ {
+  "word": "In",
+  "start": 13.94,
+  "end": 14.05
+ },
+ {
+  "word": "two",
+  "start": 14.05,
+  "end": 14.22
+ },
+ {
+  "word": "thousand",
+  "start": 14.22,
+  "end": 14.7
+ },
+ {
+  "word": "and",
+  "start": 14.7,
+  "end": 14.83
+ },
+ {
+  "word": "one",
+  "start": 14.83,
+  "end": 15.03
+ },
+ {
+  "word": "he",
+  "start": 15.03,
+  "end": 15.15
+ },
+ {
+  "word": "produced",
+  "start": 15.15,
+  "end": 15.56
+ },
+ {
+  "word": "four",
+  "start": 15.56,
+  "end": 15.82
+ },
+ {
+  "word": "tracks",
+  "start": 15.82,
+  "end": 16.23
+ },
+ {
+  "word": "on",
+  "start": 16.23,
+  "end": 16.31
+ },
+ {
+  "word": "an",
+  "start": 16.31,
+  "end": 16.4
+ },
+ {
+  "word": "album",
+  "start": 16.4,
+  "end": 16.73
+ },
+ {
+  "word": "by",
+  "start": 16.73,
+  "end": 16.89
+ },
+ {
+  "word": "Jay-Z",
+  "start": 16.89,
+  "end": 17.43
+ },
+ {
+  "word": "called",
+  "start": 17.43,
+  "end": 17.67
+ },
+ {
+  "word": "The",
+  "start": 17.67,
+  "end": 17.73
+ },
+ {
+  "word": "Blueprint",
+  "start": 17.73,
+  "end": 18.19
+ },
+ {
+  "word": "A",
+  "start": 18.56,
+  "end": 18.61
+ },
+ {
+  "word": "year",
+  "start": 18.61,
+  "end": 18.75
+ },
+ {
+  "word": "later",
+  "start": 18.75,
+  "end": 18.98
+ },
+ {
+  "word": "he",
+  "start": 18.98,
+  "end": 19.07
+ },
+ {
+  "word": "crashed",
+  "start": 19.07,
+  "end": 19.41
+ },
+ {
+  "word": "his",
+  "start": 19.41,
+  "end": 19.55
+ },
+ {
+  "word": "car",
+  "start": 19.55,
+  "end": 19.86
+ },
+ {
+  "word": "shattering",
+  "start": 20.03,
+  "end": 20.5
+ },
+ {
+  "word": "his",
+  "start": 20.5,
+  "end": 20.67
+ },
+ {
+  "word": "jaw",
+  "start": 20.67,
+  "end": 21.03
+ },
+ {
+  "word": "and",
+  "start": 21.24,
+  "end": 21.36
+ },
+ {
+  "word": "with",
+  "start": 21.36,
+  "end": 21.47
+ },
+ {
+  "word": "his",
+  "start": 21.47,
+  "end": 21.63
+ },
+ {
+  "word": "mouth",
+  "start": 21.63,
+  "end": 21.9
+ },
+ {
+  "word": "wired",
+  "start": 21.9,
+  "end": 22.23
+ },
+ {
+  "word": "shut",
+  "start": 22.23,
+  "end": 22.51
+ },
+ {
+  "word": "he",
+  "start": 22.51,
+  "end": 22.61
+ },
+ {
+  "word": "recorded",
+  "start": 22.61,
+  "end": 23.03
+ },
+ {
+  "word": "a",
+  "start": 23.03,
+  "end": 23.06
+ },
+ {
+  "word": "song",
+  "start": 23.06,
+  "end": 23.34
+ },
+ {
+  "word": "about",
+  "start": 23.34,
+  "end": 23.6
+ },
+ {
+  "word": "it",
+  "start": 23.6,
+  "end": 23.7
+ },
+ {
+  "word": "The",
+  "start": 24.07,
+  "end": 24.16
+ },
+ {
+  "word": "College",
+  "start": 24.16,
+  "end": 24.57
+ },
+ {
+  "word": "Dropout",
+  "start": 24.57,
+  "end": 25.0
+ },
+ {
+  "word": "arrived",
+  "start": 25.0,
+  "end": 25.41
+ },
+ {
+  "word": "in",
+  "start": 25.41,
+  "end": 25.53
+ },
+ {
+  "word": "two",
+  "start": 25.53,
+  "end": 25.77
+ },
+ {
+  "word": "thousand",
+  "start": 25.77,
+  "end": 26.18
+ },
+ {
+  "word": "and",
+  "start": 26.18,
+  "end": 26.28
+ },
+ {
+  "word": "four",
+  "start": 26.28,
+  "end": 26.67
+ },
+ {
+  "word": "and",
+  "start": 26.67,
+  "end": 26.8
+ },
+ {
+  "word": "won",
+  "start": 26.8,
+  "end": 26.94
+ },
+ {
+  "word": "the",
+  "start": 26.94,
+  "end": 27.0
+ },
+ {
+  "word": "Grammy",
+  "start": 27.0,
+  "end": 27.37
+ },
+ {
+  "word": "for",
+  "start": 27.37,
+  "end": 27.51
+ },
+ {
+  "word": "best",
+  "start": 27.51,
+  "end": 27.84
+ },
+ {
+  "word": "rap",
+  "start": 27.84,
+  "end": 28.09
+ },
+ {
+  "word": "album",
+  "start": 28.09,
+  "end": 28.52
+ },
+ {
+  "word": "Adidas",
+  "start": 29.04,
+  "end": 29.36
+ },
+ {
+  "word": "paid",
+  "start": 29.36,
+  "end": 29.63
+ },
+ {
+  "word": "him",
+  "start": 29.63,
+  "end": 29.73
+ },
+ {
+  "word": "around",
+  "start": 29.73,
+  "end": 29.97
+ },
+ {
+  "word": "fifteen",
+  "start": 29.97,
+  "end": 30.35
+ },
+ {
+  "word": "percent",
+  "start": 30.35,
+  "end": 30.68
+ },
+ {
+  "word": "of",
+  "start": 30.68,
+  "end": 30.75
+ },
+ {
+  "word": "the",
+  "start": 30.75,
+  "end": 30.82
+ },
+ {
+  "word": "revenue",
+  "start": 30.82,
+  "end": 31.29
+ },
+ {
+  "word": "and",
+  "start": 31.54,
+  "end": 31.66
+ },
+ {
+  "word": "in",
+  "start": 31.66,
+  "end": 31.78
+ },
+ {
+  "word": "two",
+  "start": 31.78,
+  "end": 32.02
+ },
+ {
+  "word": "thousand",
+  "start": 32.02,
+  "end": 32.43
+ },
+ {
+  "word": "and",
+  "start": 32.43,
+  "end": 32.55
+ },
+ {
+  "word": "twenty",
+  "start": 32.55,
+  "end": 32.81
+ },
+ {
+  "word": "Forbes",
+  "start": 32.81,
+  "end": 33.26
+ },
+ {
+  "word": "called",
+  "start": 33.26,
+  "end": 33.51
+ },
+ {
+  "word": "him",
+  "start": 33.51,
+  "end": 33.63
+ },
+ {
+  "word": "a",
+  "start": 33.63,
+  "end": 33.67
+ },
+ {
+  "word": "billionaire",
+  "start": 33.67,
+  "end": 34.28
+ },
+ {
+  "word": "Then",
+  "start": 34.76,
+  "end": 34.96
+ },
+ {
+  "word": "came",
+  "start": 34.96,
+  "end": 35.15
+ },
+ {
+  "word": "October",
+  "start": 35.15,
+  "end": 35.65
+ },
+ {
+  "word": "of",
+  "start": 35.65,
+  "end": 35.73
+ },
+ {
+  "word": "twenty",
+  "start": 35.73,
+  "end": 35.99
+ },
+ {
+  "word": "twenty-two",
+  "start": 35.99,
+  "end": 36.52
+ },
+ {
+  "word": "In",
+  "start": 36.9,
+  "end": 37.0
+ },
+ {
+  "word": "seven",
+  "start": 37.0,
+  "end": 37.36
+ },
+ {
+  "word": "days",
+  "start": 37.36,
+  "end": 37.63
+ },
+ {
+  "word": "Balenciaga",
+  "start": 37.63,
+  "end": 38.69
+ },
+ {
+  "word": "walked",
+  "start": 38.69,
+  "end": 39.0
+ },
+ {
+  "word": "away",
+  "start": 39.0,
+  "end": 39.3
+ },
+ {
+  "word": "the",
+  "start": 39.47,
+  "end": 39.56
+ },
+ {
+  "word": "Gap",
+  "start": 39.56,
+  "end": 39.86
+ },
+ {
+  "word": "walked",
+  "start": 39.86,
+  "end": 40.12
+ },
+ {
+  "word": "away",
+  "start": 40.12,
+  "end": 40.45
+ },
+ {
+  "word": "and",
+  "start": 40.62,
+  "end": 40.8
+ },
+ {
+  "word": "Adidas",
+  "start": 40.8,
+  "end": 41.18
+ },
+ {
+  "word": "ended",
+  "start": 41.18,
+  "end": 41.42
+ },
+ {
+  "word": "the",
+  "start": 41.42,
+  "end": 41.49
+ },
+ {
+  "word": "partnership",
+  "start": 41.49,
+  "end": 42.15
+ },
+ {
+  "word": "Forbes",
+  "start": 42.53,
+  "end": 42.87
+ },
+ {
+  "word": "took",
+  "start": 42.87,
+  "end": 43.05
+ },
+ {
+  "word": "his",
+  "start": 43.05,
+  "end": 43.2
+ },
+ {
+  "word": "name",
+  "start": 43.2,
+  "end": 43.46
+ },
+ {
+  "word": "off",
+  "start": 43.46,
+  "end": 43.61
+ },
+ {
+  "word": "the",
+  "start": 43.61,
+  "end": 43.7
+ },
+ {
+  "word": "billionaires",
+  "start": 43.7,
+  "end": 44.25
+ },
+ {
+  "word": "list",
+  "start": 44.25,
+  "end": 44.62
+ },
+ {
+  "word": "He",
+  "start": 44.96,
+  "end": 45.05
+ },
+ {
+  "word": "did",
+  "start": 45.05,
+  "end": 45.17
+ },
+ {
+  "word": "not",
+  "start": 45.17,
+  "end": 45.36
+ },
+ {
+  "word": "lose",
+  "start": 45.36,
+  "end": 45.65
+ },
+ {
+  "word": "two",
+  "start": 45.65,
+  "end": 45.89
+ },
+ {
+  "word": "billion",
+  "start": 45.89,
+  "end": 46.22
+ },
+ {
+  "word": "dollars",
+  "start": 46.22,
+  "end": 46.6
+ },
+ {
+  "word": "in",
+  "start": 46.6,
+  "end": 46.7
+ },
+ {
+  "word": "cash",
+  "start": 46.7,
+  "end": 47.14
+ },
+ {
+  "word": "he",
+  "start": 47.32,
+  "end": 47.45
+ },
+ {
+  "word": "lost",
+  "start": 47.45,
+  "end": 47.73
+ },
+ {
+  "word": "the",
+  "start": 47.73,
+  "end": 47.81
+ },
+ {
+  "word": "value",
+  "start": 47.81,
+  "end": 48.15
+ },
+ {
+  "word": "of",
+  "start": 48.15,
+  "end": 48.23
+ },
+ {
+  "word": "his",
+  "start": 48.23,
+  "end": 48.41
+ },
+ {
+  "word": "Adidas",
+  "start": 48.41,
+  "end": 48.82
+ },
+ {
+  "word": "stake",
+  "start": 48.82,
+  "end": 49.15
+ },
+ {
+  "word": "one",
+  "start": 49.39,
+  "end": 49.62
+ },
+ {
+  "word": "point",
+  "start": 49.62,
+  "end": 49.9
+ },
+ {
+  "word": "five",
+  "start": 49.9,
+  "end": 50.27
+ },
+ {
+  "word": "billion",
+  "start": 50.27,
+  "end": 50.57
+ },
+ {
+  "word": "dollars",
+  "start": 50.57,
+  "end": 51.08
+ },
+ {
+  "word": "Watch",
+  "start": 51.47,
+  "end": 51.77
+ },
+ {
+  "word": "the",
+  "start": 51.77,
+  "end": 51.85
+ },
+ {
+  "word": "full",
+  "start": 51.85,
+  "end": 52.06
+ },
+ {
+  "word": "story",
+  "start": 52.06,
+  "end": 52.46
+ },
+ {
+  "word": "on",
+  "start": 52.46,
+  "end": 52.58
+ },
+ {
+  "word": "the",
+  "start": 52.58,
+  "end": 52.65
+ },
+ {
+  "word": "channel",
+  "start": 52.65,
+  "end": 53.12
+ }
+]
