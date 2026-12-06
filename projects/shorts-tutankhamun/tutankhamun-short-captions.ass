@@ -1,0 +1,124 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.69,Cap1,,0,0,0,,A boy became
+Dialogue: 0,0:00:00.69,0:00:01.35,Cap1,,0,0,0,,king at nine
+Dialogue: 0,0:00:01.53,0:00:02.02,Cap1,,0,0,0,,and died at
+Dialogue: 0,0:00:02.02,0:00:02.53,Cap1,,0,0,0,,nineteen
+Dialogue: 0,0:00:02.98,0:00:03.49,Cap1,,0,0,0,,His name was
+Dialogue: 0,0:00:03.49,0:00:04.32,Cap1,,0,0,0,,Tutankhamun
+Dialogue: 0,0:00:04.50,0:00:05.22,Cap1,,0,0,0,,king of Egypt
+Dialogue: 0,0:00:05.44,0:00:05.90,Cap1,,0,0,0,,and the world
+Dialogue: 0,0:00:05.90,0:00:06.48,Cap1,,0,0,0,,forgot him for
+Dialogue: 0,0:00:06.48,0:00:07.16,Cap6,,0,0,0,,three thousand
+Dialogue: 0,0:00:07.16,0:00:08.30,Cap1,,0,0,0,,years He ruled
+Dialogue: 0,0:00:08.30,0:00:08.84,Cap1,,0,0,0,,from thirteen
+Dialogue: 0,0:00:08.84,0:00:09.35,Cap1,,0,0,0,,thirty-two to
+Dialogue: 0,0:00:09.35,0:00:09.73,Cap1,,0,0,0,,thirteen
+Dialogue: 0,0:00:09.73,0:00:10.71,Cap5,,0,0,0,,twenty-three B C
+Dialogue: 0,0:00:10.88,0:00:11.48,Cap1,,0,0,0,,in the eighteenth
+Dialogue: 0,0:00:11.48,0:00:12.05,Cap1,,0,0,0,,dynasty
+Dialogue: 0,0:00:12.50,0:00:12.95,Cap2,,0,0,0,,In nineteen
+Dialogue: 0,0:00:12.95,0:00:13.79,Cap16,,0,0,0,,twenty-two in the
+Dialogue: 0,0:00:13.79,0:00:14.26,Cap6,,0,0,0,,Valley of the
+Dialogue: 0,0:00:14.26,0:00:14.88,Cap6,,0,0,0,,Kings an
+Dialogue: 0,0:00:14.88,0:00:15.69,Cap6,,0,0,0,,archaeologist
+Dialogue: 0,0:00:15.69,0:00:16.16,Cap6,,0,0,0,,named Howard
+Dialogue: 0,0:00:16.16,0:00:16.75,Cap18,,0,0,0,,Carter found a
+Dialogue: 0,0:00:16.75,0:00:17.93,Cap1,,0,0,0,,staircase and at
+Dialogue: 0,0:00:17.93,0:00:18.72,Cap1,,0,0,0,,the bottom a
+Dialogue: 0,0:00:18.72,0:00:19.85,Cap12,,0,0,0,,sealed door On
+Dialogue: 0,0:00:19.85,0:00:20.47,Cap12,,0,0,0,,the twenty-sixth
+Dialogue: 0,0:00:20.47,0:00:21.06,Cap1,,0,0,0,,of November
+Dialogue: 0,0:00:21.23,0:00:21.77,Cap1,,0,0,0,,Carter cut a
+Dialogue: 0,0:00:21.77,0:00:22.85,Cap1,,0,0,0,,small hole held
+Dialogue: 0,0:00:22.85,0:00:23.44,Cap1,,0,0,0,,up a candle
+Dialogue: 0,0:00:23.62,0:00:24.51,Cap1,,0,0,0,,and looked inside
+Dialogue: 0,0:00:24.82,0:00:25.36,Cap1,,0,0,0,,and when Lord
+Dialogue: 0,0:00:25.36,0:00:26.42,Cap1,,0,0,0,,Carnarvon asked
+Dialogue: 0,0:00:26.42,0:00:26.76,Cap1,,0,0,0,,what he could
+Dialogue: 0,0:00:26.76,0:00:27.71,Cap1,,0,0,0,,see he said
+Dialogue: 0,0:00:27.87,0:00:28.79,Cap1,,0,0,0,,wonderful things
+Dialogue: 0,0:00:29.31,0:00:30.02,Cap18,,0,0,0,,Behind that door
+Dialogue: 0,0:00:30.02,0:00:30.52,Cap1,,0,0,0,,lay more than
+Dialogue: 0,0:00:30.52,0:00:31.25,Cap1,,0,0,0,,five thousand
+Dialogue: 0,0:00:31.25,0:00:32.22,Cap14,,0,0,0,,treasures gold
+Dialogue: 0,0:00:32.22,0:00:32.70,Cap3,,0,0,0,,everywhere
+Dialogue: 0,0:00:32.88,0:00:33.47,Cap3,,0,0,0,,chariots and
+Dialogue: 0,0:00:33.47,0:00:34.61,Cap3,,0,0,0,,statues almost
+Dialogue: 0,0:00:34.61,0:00:35.22,Cap3,,0,0,0,,untouched for
+Dialogue: 0,0:00:35.22,0:00:35.90,Cap3,,0,0,0,,three thousand
+Dialogue: 0,0:00:35.90,0:00:37.12,Cap18,,0,0,0,,years Three years
+Dialogue: 0,0:00:37.12,0:00:38.02,Cap2,,0,0,0,,later inside a
+Dialogue: 0,0:00:38.02,0:00:39.09,Cap1,,0,0,0,,solid gold coffin
+Dialogue: 0,0:00:39.26,0:00:39.68,Cap1,,0,0,0,,they found the
+Dialogue: 0,0:00:39.68,0:00:40.49,Cap1,,0,0,0,,boy himself
+Dialogue: 0,0:00:40.64,0:00:41.26,Cap2,,0,0,0,,wearing the gold
+Dialogue: 0,0:00:41.26,0:00:42.01,Cap2,,0,0,0,,mask the world
+Dialogue: 0,0:00:42.01,0:00:42.72,Cap2,,0,0,0,,knows today
+Dialogue: 0,0:00:43.14,0:00:43.64,Cap4,,0,0,0,,And the curse
+Dialogue: 0,0:00:43.82,0:00:44.43,Cap4,,0,0,0,,the papers said
+Dialogue: 0,0:00:44.43,0:00:44.90,Cap4,,0,0,0,,the tomb was
+Dialogue: 0,0:00:44.90,0:00:45.73,Cap4,,0,0,0,,cursed because
+Dialogue: 0,0:00:45.73,0:00:46.74,Cap12,,0,0,0,,Lord Carnarvon
+Dialogue: 0,0:00:46.74,0:00:47.56,Cap3,,0,0,0,,died months later
+Dialogue: 0,0:00:47.73,0:00:48.18,Cap3,,0,0,0,,but the man
+Dialogue: 0,0:00:48.18,0:00:48.65,Cap3,,0,0,0,,who opened the
+Dialogue: 0,0:00:48.65,0:00:49.46,Cap6,,0,0,0,,tomb Howard
+Dialogue: 0,0:00:49.46,0:00:50.26,Cap6,,0,0,0,,Carter lived
+Dialogue: 0,0:00:50.26,0:00:50.93,Cap6,,0,0,0,,sixteen more
+Dialogue: 0,0:00:50.93,0:00:52.31,Cap6,,0,0,0,,years A forgotten
+Dialogue: 0,0:00:52.31,0:00:53.16,Cap6,,0,0,0,,boy king and
+Dialogue: 0,0:00:53.16,0:00:53.63,Cap6,,0,0,0,,the greatest
+Dialogue: 0,0:00:53.63,0:00:54.13,Cap6,,0,0,0,,treasure ever
+Dialogue: 0,0:00:54.13,0:00:54.58,Cap6,,0,0,0,,found
+Dialogue: 0,0:00:54.99,0:00:55.59,Cap1,,0,0,0,,Watch the full
+Dialogue: 0,0:00:55.59,0:00:56.15,Cap1,,0,0,0,,story on the
+Dialogue: 0,0:00:56.15,0:00:56.61,Cap1,,0,0,0,,channel

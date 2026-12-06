@@ -1,0 +1,594 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.69,
+  "text": "A boy became",
+  "width": 692.6,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.69,
+  "end": 1.35,
+  "text": "king at nine",
+  "width": 598.3,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.53,
+  "end": 2.02,
+  "text": "and died at",
+  "width": 561.4,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.02,
+  "end": 2.53,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.98,
+  "end": 3.49,
+  "text": "His name was",
+  "width": 687.8,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.49,
+  "end": 4.32,
+  "text": "Tutankhamun",
+  "width": 705.8,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.5,
+  "end": 5.22,
+  "text": "king of Egypt",
+  "width": 657.0,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.44,
+  "end": 5.9,
+  "text": "and the world",
+  "width": 696.3,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.9,
+  "end": 6.48,
+  "text": "forgot him for",
+  "width": 706.0,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.48,
+  "end": 7.16,
+  "text": "three thousand",
+  "width": 772.5,
+  "slot": 6
+ },
+ {
+  "i": 10,
+  "start": 7.16,
+  "end": 8.3,
+  "text": "years He ruled",
+  "width": 723.1,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.3,
+  "end": 8.84,
+  "text": "from thirteen",
+  "width": 680.5,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 8.84,
+  "end": 9.35,
+  "text": "thirty-two to",
+  "width": 639.8,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 9.35,
+  "end": 9.73,
+  "text": "thirteen",
+  "width": 412.3,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 9.73,
+  "end": 10.71,
+  "text": "twenty-three B C",
+  "width": 839.9,
+  "slot": 5
+ },
+ {
+  "i": 15,
+  "start": 10.88,
+  "end": 11.48,
+  "text": "in the eighteenth",
+  "width": 871.4,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 11.48,
+  "end": 12.05,
+  "text": "dynasty",
+  "width": 396.3,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.5,
+  "end": 12.95,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 2
+ },
+ {
+  "i": 18,
+  "start": 12.95,
+  "end": 13.79,
+  "text": "twenty-two in the",
+  "width": 893.6,
+  "slot": 16
+ },
+ {
+  "i": 19,
+  "start": 13.79,
+  "end": 14.26,
+  "text": "Valley of the",
+  "width": 619.2,
+  "slot": 6
+ },
+ {
+  "i": 20,
+  "start": 14.26,
+  "end": 14.88,
+  "text": "Kings an",
+  "width": 427.7,
+  "slot": 6
+ },
+ {
+  "i": 21,
+  "start": 14.88,
+  "end": 15.69,
+  "text": "archaeologist",
+  "width": 681.6,
+  "slot": 6
+ },
+ {
+  "i": 22,
+  "start": 15.69,
+  "end": 16.16,
+  "text": "named Howard",
+  "width": 761.8,
+  "slot": 6
+ },
+ {
+  "i": 23,
+  "start": 16.16,
+  "end": 16.75,
+  "text": "Carter found a",
+  "width": 725.1,
+  "slot": 18
+ },
+ {
+  "i": 24,
+  "start": 16.75,
+  "end": 17.93,
+  "text": "staircase and at",
+  "width": 793.2,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 17.93,
+  "end": 18.72,
+  "text": "the bottom a",
+  "width": 652.7,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 18.72,
+  "end": 19.85,
+  "text": "sealed door On",
+  "width": 751.9,
+  "slot": 12
+ },
+ {
+  "i": 27,
+  "start": 19.85,
+  "end": 20.47,
+  "text": "the twenty-sixth",
+  "width": 827.6,
+  "slot": 12
+ },
+ {
+  "i": 28,
+  "start": 20.47,
+  "end": 21.06,
+  "text": "of November",
+  "width": 649.8,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 21.23,
+  "end": 21.77,
+  "text": "Carter cut a",
+  "width": 590.3,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 21.77,
+  "end": 22.85,
+  "text": "small hole held",
+  "width": 757.1,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 22.85,
+  "end": 23.44,
+  "text": "up a candle",
+  "width": 571.8,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 23.62,
+  "end": 24.51,
+  "text": "and looked inside",
+  "width": 878.9,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 24.82,
+  "end": 25.36,
+  "text": "and when Lord",
+  "width": 742.6,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 25.36,
+  "end": 26.42,
+  "text": "Carnarvon asked",
+  "width": 846.0,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 26.42,
+  "end": 26.76,
+  "text": "what he could",
+  "width": 704.7,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 26.76,
+  "end": 27.71,
+  "text": "see he said",
+  "width": 548.6,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 27.87,
+  "end": 28.79,
+  "text": "wonderful things",
+  "width": 860.2,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 29.31,
+  "end": 30.02,
+  "text": "Behind that door",
+  "width": 848.9,
+  "slot": 18
+ },
+ {
+  "i": 39,
+  "start": 30.02,
+  "end": 30.52,
+  "text": "lay more than",
+  "width": 697.6,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 30.52,
+  "end": 31.25,
+  "text": "five thousand",
+  "width": 687.0,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 31.25,
+  "end": 32.22,
+  "text": "treasures gold",
+  "width": 718.9,
+  "slot": 14
+ },
+ {
+  "i": 42,
+  "start": 32.22,
+  "end": 32.7,
+  "text": "everywhere",
+  "width": 588.3,
+  "slot": 3
+ },
+ {
+  "i": 43,
+  "start": 32.88,
+  "end": 33.47,
+  "text": "chariots and",
+  "width": 623.8,
+  "slot": 3
+ },
+ {
+  "i": 44,
+  "start": 33.47,
+  "end": 34.61,
+  "text": "statues almost",
+  "width": 741.5,
+  "slot": 3
+ },
+ {
+  "i": 45,
+  "start": 34.61,
+  "end": 35.22,
+  "text": "untouched for",
+  "width": 713.9,
+  "slot": 3
+ },
+ {
+  "i": 46,
+  "start": 35.22,
+  "end": 35.9,
+  "text": "three thousand",
+  "width": 772.5,
+  "slot": 3
+ },
+ {
+  "i": 47,
+  "start": 35.9,
+  "end": 37.12,
+  "text": "years Three years",
+  "width": 880.2,
+  "slot": 18
+ },
+ {
+  "i": 48,
+  "start": 37.12,
+  "end": 38.02,
+  "text": "later inside a",
+  "width": 650.0,
+  "slot": 2
+ },
+ {
+  "i": 49,
+  "start": 38.02,
+  "end": 39.09,
+  "text": "solid gold coffin",
+  "width": 793.8,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 39.26,
+  "end": 39.68,
+  "text": "they found the",
+  "width": 738.6,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 39.68,
+  "end": 40.49,
+  "text": "boy himself",
+  "width": 578.5,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 40.64,
+  "end": 41.26,
+  "text": "wearing the gold",
+  "width": 849.2,
+  "slot": 2
+ },
+ {
+  "i": 53,
+  "start": 41.26,
+  "end": 42.01,
+  "text": "mask the world",
+  "width": 777.2,
+  "slot": 2
+ },
+ {
+  "i": 54,
+  "start": 42.01,
+  "end": 42.72,
+  "text": "knows today",
+  "width": 634.8,
+  "slot": 2
+ },
+ {
+  "i": 55,
+  "start": 43.14,
+  "end": 43.64,
+  "text": "And the curse",
+  "width": 689.5,
+  "slot": 4
+ },
+ {
+  "i": 56,
+  "start": 43.82,
+  "end": 44.43,
+  "text": "the papers said",
+  "width": 765.3,
+  "slot": 4
+ },
+ {
+  "i": 57,
+  "start": 44.43,
+  "end": 44.9,
+  "text": "the tomb was",
+  "width": 682.7,
+  "slot": 4
+ },
+ {
+  "i": 58,
+  "start": 44.9,
+  "end": 45.73,
+  "text": "cursed because",
+  "width": 769.3,
+  "slot": 4
+ },
+ {
+  "i": 59,
+  "start": 45.73,
+  "end": 46.74,
+  "text": "Lord Carnarvon",
+  "width": 776.7,
+  "slot": 12
+ },
+ {
+  "i": 60,
+  "start": 46.74,
+  "end": 47.56,
+  "text": "died months later",
+  "width": 891.6,
+  "slot": 3
+ },
+ {
+  "i": 61,
+  "start": 47.73,
+  "end": 48.18,
+  "text": "but the man",
+  "width": 616.9,
+  "slot": 3
+ },
+ {
+  "i": 62,
+  "start": 48.18,
+  "end": 48.65,
+  "text": "who opened the",
+  "width": 805.8,
+  "slot": 3
+ },
+ {
+  "i": 63,
+  "start": 48.65,
+  "end": 49.46,
+  "text": "tomb Howard",
+  "width": 681.9,
+  "slot": 6
+ },
+ {
+  "i": 64,
+  "start": 49.46,
+  "end": 50.26,
+  "text": "Carter lived",
+  "width": 583.7,
+  "slot": 6
+ },
+ {
+  "i": 65,
+  "start": 50.26,
+  "end": 50.93,
+  "text": "sixteen more",
+  "width": 653.9,
+  "slot": 6
+ },
+ {
+  "i": 66,
+  "start": 50.93,
+  "end": 52.31,
+  "text": "years A forgotten",
+  "width": 874.3,
+  "slot": 6
+ },
+ {
+  "i": 67,
+  "start": 52.31,
+  "end": 53.16,
+  "text": "boy king and",
+  "width": 643.0,
+  "slot": 6
+ },
+ {
+  "i": 68,
+  "start": 53.16,
+  "end": 53.63,
+  "text": "the greatest",
+  "width": 616.0,
+  "slot": 6
+ },
+ {
+  "i": 69,
+  "start": 53.63,
+  "end": 54.13,
+  "text": "treasure ever",
+  "width": 668.7,
+  "slot": 6
+ },
+ {
+  "i": 70,
+  "start": 54.13,
+  "end": 54.58,
+  "text": "found",
+  "width": 295.3,
+  "slot": 6
+ },
+ {
+  "i": 71,
+  "start": 54.99,
+  "end": 55.59,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 55.59,
+  "end": 56.15,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 73,
+  "start": 56.15,
+  "end": 56.61,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
