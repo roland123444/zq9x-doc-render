@@ -1,0 +1,124 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.52,Cap1,,0,0,0,,He was stabbed
+Dialogue: 0,0:00:00.52,0:00:01.02,Cap1,,0,0,0,,twenty-three
+Dialogue: 0,0:00:01.02,0:00:01.76,Cap1,,0,0,0,,times by his
+Dialogue: 0,0:00:01.76,0:00:02.74,Cap1,,0,0,0,,best friends and
+Dialogue: 0,0:00:02.74,0:00:03.39,Cap1,,0,0,0,,he had trusted
+Dialogue: 0,0:00:03.39,0:00:03.86,Cap1,,0,0,0,,every one of
+Dialogue: 0,0:00:03.86,0:00:04.25,Cap1,,0,0,0,,them with his
+Dialogue: 0,0:00:04.25,0:00:04.61,Cap1,,0,0,0,,life
+Dialogue: 0,0:00:05.05,0:00:05.40,Cap5,,0,0,0,,This is the
+Dialogue: 0,0:00:05.40,0:00:06.27,Cap6,,0,0,0,,story of Julius
+Dialogue: 0,0:00:06.27,0:00:06.95,Cap1,,0,0,0,,Caesar who
+Dialogue: 0,0:00:06.95,0:00:07.66,Cap1,,0,0,0,,conquered Gaul
+Dialogue: 0,0:00:07.66,0:00:08.29,Cap1,,0,0,0,,and made himself
+Dialogue: 0,0:00:08.29,0:00:09.04,Cap12,,0,0,0,,ruler of Rome
+Dialogue: 0,0:00:09.42,0:00:10.08,Cap20,,0,0,0,,Caesar was born
+Dialogue: 0,0:00:10.08,0:00:10.62,Cap20,,0,0,0,,in one hundred
+Dialogue: 0,0:00:10.62,0:00:11.86,Cap20,,0,0,0,,BC in Rome
+Dialogue: 0,0:00:12.10,0:00:12.70,Cap20,,0,0,0,,into a family
+Dialogue: 0,0:00:12.70,0:00:13.08,Cap20,,0,0,0,,who claimed
+Dialogue: 0,0:00:13.08,0:00:13.67,Cap20,,0,0,0,,descent from the
+Dialogue: 0,0:00:13.67,0:00:14.33,Cap20,,0,0,0,,goddess Venus
+Dialogue: 0,0:00:14.33,0:00:14.78,Cap18,,0,0,0,,herself
+Dialogue: 0,0:00:15.25,0:00:16.19,Cap20,,0,0,0,,In sixty BC
+Dialogue: 0,0:00:16.19,0:00:16.97,Cap20,,0,0,0,,he joined Pompey
+Dialogue: 0,0:00:16.97,0:00:17.49,Cap20,,0,0,0,,the Great and
+Dialogue: 0,0:00:17.49,0:00:18.33,Cap1,,0,0,0,,Crassus in an
+Dialogue: 0,0:00:18.33,0:00:19.09,Cap10,,0,0,0,,alliance called the
+Dialogue: 0,0:00:19.09,0:00:20.13,Cap20,,0,0,0,,First Triumvirate
+Dialogue: 0,0:00:20.47,0:00:21.58,Cap12,,0,0,0,,In forty-nine BC
+Dialogue: 0,0:00:21.58,0:00:22.08,Cap1,,0,0,0,,he crossed the
+Dialogue: 0,0:00:22.08,0:00:23.06,Cap1,,0,0,0,,Rubicon the river
+Dialogue: 0,0:00:23.06,0:00:23.79,Cap1,,0,0,0,,no general could
+Dialogue: 0,0:00:23.79,0:00:24.28,Cap1,,0,0,0,,cross with an
+Dialogue: 0,0:00:24.28,0:00:25.25,Cap1,,0,0,0,,army and Rome
+Dialogue: 0,0:00:25.25,0:00:25.96,Cap1,,0,0,0,,was plunged into
+Dialogue: 0,0:00:25.96,0:00:26.64,Cap1,,0,0,0,,civil war
+Dialogue: 0,0:00:27.12,0:00:27.72,Cap1,,0,0,0,,He beat every
+Dialogue: 0,0:00:27.72,0:00:28.52,Cap1,,0,0,0,,enemy and in
+Dialogue: 0,0:00:28.52,0:00:29.00,Cap1,,0,0,0,,February
+Dialogue: 0,0:00:29.16,0:00:30.35,Cap1,,0,0,0,,forty-four BC the
+Dialogue: 0,0:00:30.35,0:00:30.96,Cap1,,0,0,0,,Senate named him
+Dialogue: 0,0:00:30.96,0:00:31.78,Cap1,,0,0,0,,dictator for life
+Dialogue: 0,0:00:31.98,0:00:32.63,Cap1,,0,0,0,,a title no
+Dialogue: 0,0:00:32.63,0:00:33.25,Cap1,,0,0,0,,Roman had ever
+Dialogue: 0,0:00:33.25,0:00:33.59,Cap1,,0,0,0,,held
+Dialogue: 0,0:00:34.06,0:00:34.43,Cap1,,0,0,0,,A group of
+Dialogue: 0,0:00:34.43,0:00:35.18,Cap1,,0,0,0,,senators met in
+Dialogue: 0,0:00:35.18,0:00:36.20,Cap1,,0,0,0,,secret led by
+Dialogue: 0,0:00:36.20,0:00:37.25,Cap1,,0,0,0,,Cassius and by
+Dialogue: 0,0:00:37.25,0:00:38.36,Cap1,,0,0,0,,Brutus a senator
+Dialogue: 0,0:00:38.36,0:00:39.16,Cap1,,0,0,0,,Caesar trusted
+Dialogue: 0,0:00:39.16,0:00:39.62,Cap1,,0,0,0,,and treated
+Dialogue: 0,0:00:39.62,0:00:40.17,Cap1,,0,0,0,,almost like a
+Dialogue: 0,0:00:40.17,0:00:41.05,Cap1,,0,0,0,,son He was
+Dialogue: 0,0:00:41.05,0:00:41.81,Cap1,,0,0,0,,warned by a
+Dialogue: 0,0:00:41.81,0:00:42.91,Cap1,,0,0,0,,soothsayer by his
+Dialogue: 0,0:00:42.91,0:00:43.83,Cap1,,0,0,0,,wife Calpurnia's
+Dialogue: 0,0:00:43.83,0:00:44.72,Cap1,,0,0,0,,dream and by
+Dialogue: 0,0:00:44.72,0:00:45.30,Cap1,,0,0,0,,a written note
+Dialogue: 0,0:00:45.30,0:00:46.02,Cap8,,0,0,0,,he never read
+Dialogue: 0,0:00:46.20,0:00:46.75,Cap12,,0,0,0,,and still he
+Dialogue: 0,0:00:46.75,0:00:47.29,Cap12,,0,0,0,,walked into the
+Dialogue: 0,0:00:47.29,0:00:48.22,Cap12,,0,0,0,,Senate unarmed
+Dialogue: 0,0:00:48.74,0:00:49.29,Cap12,,0,0,0,,On the fifteenth
+Dialogue: 0,0:00:49.29,0:00:49.69,Cap3,,0,0,0,,of March
+Dialogue: 0,0:00:49.87,0:00:51.36,Cap3,,0,0,0,,forty-four BC his
+Dialogue: 0,0:00:51.36,0:00:51.99,Cap18,,0,0,0,,friends gathered
+Dialogue: 0,0:00:51.99,0:00:52.52,Cap14,,0,0,0,,around him with
+Dialogue: 0,0:00:52.52,0:00:53.49,Cap3,,0,0,0,,petitions in hand
+Dialogue: 0,0:00:53.49,0:00:54.04,Cap3,,0,0,0,,and daggers
+Dialogue: 0,0:00:54.04,0:00:54.77,Cap3,,0,0,0,,under their cloaks
+Dialogue: 0,0:00:55.22,0:00:55.80,Cap1,,0,0,0,,Watch the full
+Dialogue: 0,0:00:55.80,0:00:56.46,Cap1,,0,0,0,,story on the
+Dialogue: 0,0:00:56.46,0:00:56.92,Cap1,,0,0,0,,channel

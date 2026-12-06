@@ -1,0 +1,987 @@
+[
+ {
+  "word": "He",
+  "start": 0.0,
+  "end": 0.07
+ },
+ {
+  "word": "was",
+  "start": 0.07,
+  "end": 0.18
+ },
+ {
+  "word": "stabbed",
+  "start": 0.18,
+  "end": 0.52
+ },
+ {
+  "word": "twenty-three",
+  "start": 0.52,
+  "end": 1.02
+ },
+ {
+  "word": "times",
+  "start": 1.02,
+  "end": 1.45
+ },
+ {
+  "word": "by",
+  "start": 1.45,
+  "end": 1.59
+ },
+ {
+  "word": "his",
+  "start": 1.59,
+  "end": 1.76
+ },
+ {
+  "word": "best",
+  "start": 1.76,
+  "end": 2.03
+ },
+ {
+  "word": "friends",
+  "start": 2.03,
+  "end": 2.42
+ },
+ {
+  "word": "and",
+  "start": 2.59,
+  "end": 2.74
+ },
+ {
+  "word": "he",
+  "start": 2.74,
+  "end": 2.82
+ },
+ {
+  "word": "had",
+  "start": 2.82,
+  "end": 2.94
+ },
+ {
+  "word": "trusted",
+  "start": 2.94,
+  "end": 3.39
+ },
+ {
+  "word": "every",
+  "start": 3.39,
+  "end": 3.64
+ },
+ {
+  "word": "one",
+  "start": 3.64,
+  "end": 3.78
+ },
+ {
+  "word": "of",
+  "start": 3.78,
+  "end": 3.86
+ },
+ {
+  "word": "them",
+  "start": 3.86,
+  "end": 3.98
+ },
+ {
+  "word": "with",
+  "start": 3.98,
+  "end": 4.1
+ },
+ {
+  "word": "his",
+  "start": 4.1,
+  "end": 4.25
+ },
+ {
+  "word": "life",
+  "start": 4.25,
+  "end": 4.61
+ },
+ {
+  "word": "This",
+  "start": 5.05,
+  "end": 5.21
+ },
+ {
+  "word": "is",
+  "start": 5.21,
+  "end": 5.33
+ },
+ {
+  "word": "the",
+  "start": 5.33,
+  "end": 5.4
+ },
+ {
+  "word": "story",
+  "start": 5.4,
+  "end": 5.75
+ },
+ {
+  "word": "of",
+  "start": 5.75,
+  "end": 5.83
+ },
+ {
+  "word": "Julius",
+  "start": 5.83,
+  "end": 6.27
+ },
+ {
+  "word": "Caesar",
+  "start": 6.27,
+  "end": 6.65
+ },
+ {
+  "word": "who",
+  "start": 6.83,
+  "end": 6.95
+ },
+ {
+  "word": "conquered",
+  "start": 6.95,
+  "end": 7.37
+ },
+ {
+  "word": "Gaul",
+  "start": 7.37,
+  "end": 7.66
+ },
+ {
+  "word": "and",
+  "start": 7.66,
+  "end": 7.75
+ },
+ {
+  "word": "made",
+  "start": 7.75,
+  "end": 7.9
+ },
+ {
+  "word": "himself",
+  "start": 7.9,
+  "end": 8.29
+ },
+ {
+  "word": "ruler",
+  "start": 8.29,
+  "end": 8.62
+ },
+ {
+  "word": "of",
+  "start": 8.62,
+  "end": 8.74
+ },
+ {
+  "word": "Rome",
+  "start": 8.74,
+  "end": 9.04
+ },
+ {
+  "word": "Caesar",
+  "start": 9.42,
+  "end": 9.71
+ },
+ {
+  "word": "was",
+  "start": 9.71,
+  "end": 9.86
+ },
+ {
+  "word": "born",
+  "start": 9.86,
+  "end": 10.08
+ },
+ {
+  "word": "in",
+  "start": 10.08,
+  "end": 10.16
+ },
+ {
+  "word": "one",
+  "start": 10.16,
+  "end": 10.3
+ },
+ {
+  "word": "hundred",
+  "start": 10.3,
+  "end": 10.62
+ },
+ {
+  "word": "BC",
+  "start": 10.62,
+  "end": 11.13
+ },
+ {
+  "word": "in",
+  "start": 11.31,
+  "end": 11.43
+ },
+ {
+  "word": "Rome",
+  "start": 11.43,
+  "end": 11.86
+ },
+ {
+  "word": "into",
+  "start": 12.1,
+  "end": 12.28
+ },
+ {
+  "word": "a",
+  "start": 12.28,
+  "end": 12.31
+ },
+ {
+  "word": "family",
+  "start": 12.31,
+  "end": 12.7
+ },
+ {
+  "word": "who",
+  "start": 12.7,
+  "end": 12.83
+ },
+ {
+  "word": "claimed",
+  "start": 12.83,
+  "end": 13.08
+ },
+ {
+  "word": "descent",
+  "start": 13.08,
+  "end": 13.46
+ },
+ {
+  "word": "from",
+  "start": 13.46,
+  "end": 13.61
+ },
+ {
+  "word": "the",
+  "start": 13.61,
+  "end": 13.67
+ },
+ {
+  "word": "goddess",
+  "start": 13.67,
+  "end": 14.04
+ },
+ {
+  "word": "Venus",
+  "start": 14.04,
+  "end": 14.33
+ },
+ {
+  "word": "herself",
+  "start": 14.33,
+  "end": 14.78
+ },
+ {
+  "word": "In",
+  "start": 15.25,
+  "end": 15.35
+ },
+ {
+  "word": "sixty",
+  "start": 15.35,
+  "end": 15.75
+ },
+ {
+  "word": "BC",
+  "start": 15.75,
+  "end": 16.19
+ },
+ {
+  "word": "he",
+  "start": 16.19,
+  "end": 16.3
+ },
+ {
+  "word": "joined",
+  "start": 16.3,
+  "end": 16.63
+ },
+ {
+  "word": "Pompey",
+  "start": 16.63,
+  "end": 16.97
+ },
+ {
+  "word": "the",
+  "start": 16.97,
+  "end": 17.05
+ },
+ {
+  "word": "Great",
+  "start": 17.05,
+  "end": 17.37
+ },
+ {
+  "word": "and",
+  "start": 17.37,
+  "end": 17.49
+ },
+ {
+  "word": "Crassus",
+  "start": 17.49,
+  "end": 18.14
+ },
+ {
+  "word": "in",
+  "start": 18.14,
+  "end": 18.26
+ },
+ {
+  "word": "an",
+  "start": 18.26,
+  "end": 18.33
+ },
+ {
+  "word": "alliance",
+  "start": 18.33,
+  "end": 18.82
+ },
+ {
+  "word": "called",
+  "start": 18.82,
+  "end": 19.03
+ },
+ {
+  "word": "the",
+  "start": 19.03,
+  "end": 19.09
+ },
+ {
+  "word": "First",
+  "start": 19.09,
+  "end": 19.45
+ },
+ {
+  "word": "Triumvirate",
+  "start": 19.45,
+  "end": 20.13
+ },
+ {
+  "word": "In",
+  "start": 20.47,
+  "end": 20.57
+ },
+ {
+  "word": "forty-nine",
+  "start": 20.57,
+  "end": 21.21
+ },
+ {
+  "word": "BC",
+  "start": 21.21,
+  "end": 21.58
+ },
+ {
+  "word": "he",
+  "start": 21.58,
+  "end": 21.68
+ },
+ {
+  "word": "crossed",
+  "start": 21.68,
+  "end": 22.02
+ },
+ {
+  "word": "the",
+  "start": 22.02,
+  "end": 22.08
+ },
+ {
+  "word": "Rubicon",
+  "start": 22.08,
+  "end": 22.56
+ },
+ {
+  "word": "the",
+  "start": 22.73,
+  "end": 22.81
+ },
+ {
+  "word": "river",
+  "start": 22.81,
+  "end": 23.06
+ },
+ {
+  "word": "no",
+  "start": 23.06,
+  "end": 23.29
+ },
+ {
+  "word": "general",
+  "start": 23.29,
+  "end": 23.64
+ },
+ {
+  "word": "could",
+  "start": 23.64,
+  "end": 23.79
+ },
+ {
+  "word": "cross",
+  "start": 23.79,
+  "end": 24.07
+ },
+ {
+  "word": "with",
+  "start": 24.07,
+  "end": 24.2
+ },
+ {
+  "word": "an",
+  "start": 24.2,
+  "end": 24.28
+ },
+ {
+  "word": "army",
+  "start": 24.28,
+  "end": 24.64
+ },
+ {
+  "word": "and",
+  "start": 24.87,
+  "end": 24.99
+ },
+ {
+  "word": "Rome",
+  "start": 24.99,
+  "end": 25.25
+ },
+ {
+  "word": "was",
+  "start": 25.25,
+  "end": 25.42
+ },
+ {
+  "word": "plunged",
+  "start": 25.42,
+  "end": 25.81
+ },
+ {
+  "word": "into",
+  "start": 25.81,
+  "end": 25.96
+ },
+ {
+  "word": "civil",
+  "start": 25.96,
+  "end": 26.28
+ },
+ {
+  "word": "war",
+  "start": 26.28,
+  "end": 26.64
+ },
+ {
+  "word": "He",
+  "start": 27.12,
+  "end": 27.2
+ },
+ {
+  "word": "beat",
+  "start": 27.2,
+  "end": 27.42
+ },
+ {
+  "word": "every",
+  "start": 27.42,
+  "end": 27.72
+ },
+ {
+  "word": "enemy",
+  "start": 27.72,
+  "end": 28.13
+ },
+ {
+  "word": "and",
+  "start": 28.33,
+  "end": 28.44
+ },
+ {
+  "word": "in",
+  "start": 28.44,
+  "end": 28.52
+ },
+ {
+  "word": "February",
+  "start": 28.52,
+  "end": 29.0
+ },
+ {
+  "word": "forty-four",
+  "start": 29.16,
+  "end": 29.72
+ },
+ {
+  "word": "BC",
+  "start": 29.72,
+  "end": 30.1
+ },
+ {
+  "word": "the",
+  "start": 30.28,
+  "end": 30.35
+ },
+ {
+  "word": "Senate",
+  "start": 30.35,
+  "end": 30.64
+ },
+ {
+  "word": "named",
+  "start": 30.64,
+  "end": 30.85
+ },
+ {
+  "word": "him",
+  "start": 30.85,
+  "end": 30.96
+ },
+ {
+  "word": "dictator",
+  "start": 30.96,
+  "end": 31.35
+ },
+ {
+  "word": "for",
+  "start": 31.35,
+  "end": 31.49
+ },
+ {
+  "word": "life",
+  "start": 31.49,
+  "end": 31.78
+ },
+ {
+  "word": "a",
+  "start": 31.98,
+  "end": 32.04
+ },
+ {
+  "word": "title",
+  "start": 32.04,
+  "end": 32.44
+ },
+ {
+  "word": "no",
+  "start": 32.44,
+  "end": 32.63
+ },
+ {
+  "word": "Roman",
+  "start": 32.63,
+  "end": 32.95
+ },
+ {
+  "word": "had",
+  "start": 32.95,
+  "end": 33.06
+ },
+ {
+  "word": "ever",
+  "start": 33.06,
+  "end": 33.25
+ },
+ {
+  "word": "held",
+  "start": 33.25,
+  "end": 33.59
+ },
+ {
+  "word": "A",
+  "start": 34.06,
+  "end": 34.11
+ },
+ {
+  "word": "group",
+  "start": 34.11,
+  "end": 34.35
+ },
+ {
+  "word": "of",
+  "start": 34.35,
+  "end": 34.43
+ },
+ {
+  "word": "senators",
+  "start": 34.43,
+  "end": 34.92
+ },
+ {
+  "word": "met",
+  "start": 34.92,
+  "end": 35.08
+ },
+ {
+  "word": "in",
+  "start": 35.08,
+  "end": 35.18
+ },
+ {
+  "word": "secret",
+  "start": 35.18,
+  "end": 35.67
+ },
+ {
+  "word": "led",
+  "start": 35.88,
+  "end": 36.05
+ },
+ {
+  "word": "by",
+  "start": 36.05,
+  "end": 36.2
+ },
+ {
+  "word": "Cassius",
+  "start": 36.2,
+  "end": 36.79
+ },
+ {
+  "word": "and",
+  "start": 36.97,
+  "end": 37.12
+ },
+ {
+  "word": "by",
+  "start": 37.12,
+  "end": 37.25
+ },
+ {
+  "word": "Brutus",
+  "start": 37.25,
+  "end": 37.7
+ },
+ {
+  "word": "a",
+  "start": 37.9,
+  "end": 37.95
+ },
+ {
+  "word": "senator",
+  "start": 37.95,
+  "end": 38.36
+ },
+ {
+  "word": "Caesar",
+  "start": 38.36,
+  "end": 38.74
+ },
+ {
+  "word": "trusted",
+  "start": 38.74,
+  "end": 39.16
+ },
+ {
+  "word": "and",
+  "start": 39.16,
+  "end": 39.27
+ },
+ {
+  "word": "treated",
+  "start": 39.27,
+  "end": 39.62
+ },
+ {
+  "word": "almost",
+  "start": 39.62,
+  "end": 39.99
+ },
+ {
+  "word": "like",
+  "start": 39.99,
+  "end": 40.14
+ },
+ {
+  "word": "a",
+  "start": 40.14,
+  "end": 40.17
+ },
+ {
+  "word": "son",
+  "start": 40.17,
+  "end": 40.48
+ },
+ {
+  "word": "He",
+  "start": 40.83,
+  "end": 40.9
+ },
+ {
+  "word": "was",
+  "start": 40.9,
+  "end": 41.05
+ },
+ {
+  "word": "warned",
+  "start": 41.05,
+  "end": 41.44
+ },
+ {
+  "word": "by",
+  "start": 41.62,
+  "end": 41.77
+ },
+ {
+  "word": "a",
+  "start": 41.77,
+  "end": 41.81
+ },
+ {
+  "word": "soothsayer",
+  "start": 41.81,
+  "end": 42.43
+ },
+ {
+  "word": "by",
+  "start": 42.6,
+  "end": 42.75
+ },
+ {
+  "word": "his",
+  "start": 42.75,
+  "end": 42.91
+ },
+ {
+  "word": "wife",
+  "start": 42.91,
+  "end": 43.17
+ },
+ {
+  "word": "Calpurnia's",
+  "start": 43.17,
+  "end": 43.83
+ },
+ {
+  "word": "dream",
+  "start": 43.83,
+  "end": 44.25
+ },
+ {
+  "word": "and",
+  "start": 44.43,
+  "end": 44.6
+ },
+ {
+  "word": "by",
+  "start": 44.6,
+  "end": 44.72
+ },
+ {
+  "word": "a",
+  "start": 44.72,
+  "end": 44.77
+ },
+ {
+  "word": "written",
+  "start": 44.77,
+  "end": 45.06
+ },
+ {
+  "word": "note",
+  "start": 45.06,
+  "end": 45.3
+ },
+ {
+  "word": "he",
+  "start": 45.3,
+  "end": 45.4
+ },
+ {
+  "word": "never",
+  "start": 45.4,
+  "end": 45.69
+ },
+ {
+  "word": "read",
+  "start": 45.69,
+  "end": 46.02
+ },
+ {
+  "word": "and",
+  "start": 46.2,
+  "end": 46.37
+ },
+ {
+  "word": "still",
+  "start": 46.37,
+  "end": 46.63
+ },
+ {
+  "word": "he",
+  "start": 46.63,
+  "end": 46.75
+ },
+ {
+  "word": "walked",
+  "start": 46.75,
+  "end": 47.06
+ },
+ {
+  "word": "into",
+  "start": 47.06,
+  "end": 47.21
+ },
+ {
+  "word": "the",
+  "start": 47.21,
+  "end": 47.29
+ },
+ {
+  "word": "Senate",
+  "start": 47.29,
+  "end": 47.67
+ },
+ {
+  "word": "unarmed",
+  "start": 47.67,
+  "end": 48.22
+ },
+ {
+  "word": "On",
+  "start": 48.74,
+  "end": 48.84
+ },
+ {
+  "word": "the",
+  "start": 48.84,
+  "end": 48.91
+ },
+ {
+  "word": "fifteenth",
+  "start": 48.91,
+  "end": 49.29
+ },
+ {
+  "word": "of",
+  "start": 49.29,
+  "end": 49.36
+ },
+ {
+  "word": "March",
+  "start": 49.36,
+  "end": 49.69
+ },
+ {
+  "word": "forty-four",
+  "start": 49.87,
+  "end": 50.45
+ },
+ {
+  "word": "BC",
+  "start": 50.45,
+  "end": 51.03
+ },
+ {
+  "word": "his",
+  "start": 51.2,
+  "end": 51.36
+ },
+ {
+  "word": "friends",
+  "start": 51.36,
+  "end": 51.65
+ },
+ {
+  "word": "gathered",
+  "start": 51.65,
+  "end": 51.99
+ },
+ {
+  "word": "around",
+  "start": 51.99,
+  "end": 52.28
+ },
+ {
+  "word": "him",
+  "start": 52.28,
+  "end": 52.4
+ },
+ {
+  "word": "with",
+  "start": 52.4,
+  "end": 52.52
+ },
+ {
+  "word": "petitions",
+  "start": 52.52,
+  "end": 53.04
+ },
+ {
+  "word": "in",
+  "start": 53.04,
+  "end": 53.13
+ },
+ {
+  "word": "hand",
+  "start": 53.13,
+  "end": 53.49
+ },
+ {
+  "word": "and",
+  "start": 53.49,
+  "end": 53.62
+ },
+ {
+  "word": "daggers",
+  "start": 53.62,
+  "end": 54.04
+ },
+ {
+  "word": "under",
+  "start": 54.04,
+  "end": 54.16
+ },
+ {
+  "word": "their",
+  "start": 54.16,
+  "end": 54.3
+ },
+ {
+  "word": "cloaks",
+  "start": 54.3,
+  "end": 54.77
+ },
+ {
+  "word": "Watch",
+  "start": 55.22,
+  "end": 55.51
+ },
+ {
+  "word": "the",
+  "start": 55.51,
+  "end": 55.58
+ },
+ {
+  "word": "full",
+  "start": 55.58,
+  "end": 55.8
+ },
+ {
+  "word": "story",
+  "start": 55.8,
+  "end": 56.28
+ },
+ {
+  "word": "on",
+  "start": 56.28,
+  "end": 56.39
+ },
+ {
+  "word": "the",
+  "start": 56.39,
+  "end": 56.46
+ },
+ {
+  "word": "channel",
+  "start": 56.46,
+  "end": 56.92
+ }
+]

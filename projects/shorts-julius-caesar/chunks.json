@@ -1,0 +1,594 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.52,
+  "text": "He was stabbed",
+  "width": 785.8,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.52,
+  "end": 1.02,
+  "text": "twenty-three",
+  "width": 657.0,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.02,
+  "end": 1.76,
+  "text": "times by his",
+  "width": 597.0,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 1.76,
+  "end": 2.74,
+  "text": "best friends and",
+  "width": 809.3,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.74,
+  "end": 3.39,
+  "text": "he had trusted",
+  "width": 736.2,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.39,
+  "end": 3.86,
+  "text": "every one of",
+  "width": 614.7,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 3.86,
+  "end": 4.25,
+  "text": "them with his",
+  "width": 689.5,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 4.25,
+  "end": 4.61,
+  "text": "life",
+  "width": 158.8,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.05,
+  "end": 5.4,
+  "text": "This is the",
+  "width": 504.2,
+  "slot": 5
+ },
+ {
+  "i": 9,
+  "start": 5.4,
+  "end": 6.27,
+  "text": "story of Julius",
+  "width": 685.1,
+  "slot": 6
+ },
+ {
+  "i": 10,
+  "start": 6.27,
+  "end": 6.95,
+  "text": "Caesar who",
+  "width": 577.9,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 6.95,
+  "end": 7.66,
+  "text": "conquered Gaul",
+  "width": 787.9,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 7.66,
+  "end": 8.29,
+  "text": "and made himself",
+  "width": 894.8,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 8.29,
+  "end": 9.04,
+  "text": "ruler of Rome",
+  "width": 683.9,
+  "slot": 12
+ },
+ {
+  "i": 14,
+  "start": 9.42,
+  "end": 10.08,
+  "text": "Caesar was born",
+  "width": 822.7,
+  "slot": 20
+ },
+ {
+  "i": 15,
+  "start": 10.08,
+  "end": 10.62,
+  "text": "in one hundred",
+  "width": 761.1,
+  "slot": 20
+ },
+ {
+  "i": 16,
+  "start": 10.62,
+  "end": 11.86,
+  "text": "BC in Rome",
+  "width": 564.3,
+  "slot": 20
+ },
+ {
+  "i": 17,
+  "start": 12.1,
+  "end": 12.7,
+  "text": "into a family",
+  "width": 629.1,
+  "slot": 20
+ },
+ {
+  "i": 18,
+  "start": 12.7,
+  "end": 13.08,
+  "text": "who claimed",
+  "width": 632.6,
+  "slot": 20
+ },
+ {
+  "i": 19,
+  "start": 13.08,
+  "end": 13.67,
+  "text": "descent from the",
+  "width": 854.1,
+  "slot": 20
+ },
+ {
+  "i": 20,
+  "start": 13.67,
+  "end": 14.33,
+  "text": "goddess Venus",
+  "width": 739.5,
+  "slot": 20
+ },
+ {
+  "i": 21,
+  "start": 14.33,
+  "end": 14.78,
+  "text": "herself",
+  "width": 348.2,
+  "slot": 18
+ },
+ {
+  "i": 22,
+  "start": 15.25,
+  "end": 16.19,
+  "text": "In sixty BC",
+  "width": 525.8,
+  "slot": 20
+ },
+ {
+  "i": 23,
+  "start": 16.19,
+  "end": 16.97,
+  "text": "he joined Pompey",
+  "width": 888.0,
+  "slot": 20
+ },
+ {
+  "i": 24,
+  "start": 16.97,
+  "end": 17.49,
+  "text": "the Great and",
+  "width": 688.3,
+  "slot": 20
+ },
+ {
+  "i": 25,
+  "start": 17.49,
+  "end": 18.33,
+  "text": "Crassus in an",
+  "width": 656.6,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 18.33,
+  "end": 19.09,
+  "text": "alliance called the",
+  "width": 903.9,
+  "slot": 10
+ },
+ {
+  "i": 27,
+  "start": 19.09,
+  "end": 20.13,
+  "text": "First Triumvirate",
+  "width": 836.4,
+  "slot": 20
+ },
+ {
+  "i": 28,
+  "start": 20.47,
+  "end": 21.58,
+  "text": "In forty-nine BC",
+  "width": 787.0,
+  "slot": 12
+ },
+ {
+  "i": 29,
+  "start": 21.58,
+  "end": 22.08,
+  "text": "he crossed the",
+  "width": 723.5,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 22.08,
+  "end": 23.06,
+  "text": "Rubicon the river",
+  "width": 862.0,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 23.06,
+  "end": 23.79,
+  "text": "no general could",
+  "width": 833.9,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 23.79,
+  "end": 24.28,
+  "text": "cross with an",
+  "width": 659.4,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 24.28,
+  "end": 25.25,
+  "text": "army and Rome",
+  "width": 787.5,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 25.25,
+  "end": 25.96,
+  "text": "was plunged into",
+  "width": 860.1,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 25.96,
+  "end": 26.64,
+  "text": "civil war",
+  "width": 417.2,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 27.12,
+  "end": 27.72,
+  "text": "He beat every",
+  "width": 689.2,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 27.72,
+  "end": 28.52,
+  "text": "enemy and in",
+  "width": 676.6,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 28.52,
+  "end": 29.0,
+  "text": "February",
+  "width": 451.1,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 29.16,
+  "end": 30.35,
+  "text": "forty-four BC the",
+  "width": 841.4,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 30.35,
+  "end": 30.96,
+  "text": "Senate named him",
+  "width": 935.9,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 30.96,
+  "end": 31.78,
+  "text": "dictator for life",
+  "width": 756.5,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 31.98,
+  "end": 32.63,
+  "text": "a title no",
+  "width": 446.9,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 32.63,
+  "end": 33.25,
+  "text": "Roman had ever",
+  "width": 812.1,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 33.25,
+  "end": 33.59,
+  "text": "held",
+  "width": 218.6,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 34.06,
+  "end": 34.43,
+  "text": "A group of",
+  "width": 519.2,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 34.43,
+  "end": 35.18,
+  "text": "senators met in",
+  "width": 784.2,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 35.18,
+  "end": 36.2,
+  "text": "secret led by",
+  "width": 629.2,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 36.2,
+  "end": 37.25,
+  "text": "Cassius and by",
+  "width": 729.0,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 37.25,
+  "end": 38.36,
+  "text": "Brutus a senator",
+  "width": 835.2,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 38.36,
+  "end": 39.16,
+  "text": "Caesar trusted",
+  "width": 734.7,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 39.16,
+  "end": 39.62,
+  "text": "and treated",
+  "width": 587.5,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 39.62,
+  "end": 40.17,
+  "text": "almost like a",
+  "width": 638.6,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 40.17,
+  "end": 41.05,
+  "text": "son He was",
+  "width": 560.6,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 41.05,
+  "end": 41.81,
+  "text": "warned by a",
+  "width": 610.1,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 41.81,
+  "end": 42.91,
+  "text": "soothsayer by his",
+  "width": 870.2,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 42.91,
+  "end": 43.83,
+  "text": "wife Calpurnia's",
+  "width": 797.8,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 43.83,
+  "end": 44.72,
+  "text": "dream and by",
+  "width": 684.0,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 44.72,
+  "end": 45.3,
+  "text": "a written note",
+  "width": 715.6,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 45.3,
+  "end": 46.02,
+  "text": "he never read",
+  "width": 687.2,
+  "slot": 8
+ },
+ {
+  "i": 60,
+  "start": 46.2,
+  "end": 46.75,
+  "text": "and still he",
+  "width": 550.8,
+  "slot": 12
+ },
+ {
+  "i": 61,
+  "start": 46.75,
+  "end": 47.29,
+  "text": "walked into the",
+  "width": 782.6,
+  "slot": 12
+ },
+ {
+  "i": 62,
+  "start": 47.29,
+  "end": 48.22,
+  "text": "Senate unarmed",
+  "width": 826.6,
+  "slot": 12
+ },
+ {
+  "i": 63,
+  "start": 48.74,
+  "end": 49.29,
+  "text": "On the fifteenth",
+  "width": 809.8,
+  "slot": 12
+ },
+ {
+  "i": 64,
+  "start": 49.29,
+  "end": 49.69,
+  "text": "of March",
+  "width": 441.8,
+  "slot": 3
+ },
+ {
+  "i": 65,
+  "start": 49.87,
+  "end": 51.36,
+  "text": "forty-four BC his",
+  "width": 819.1,
+  "slot": 3
+ },
+ {
+  "i": 66,
+  "start": 51.36,
+  "end": 51.99,
+  "text": "friends gathered",
+  "width": 836.1,
+  "slot": 18
+ },
+ {
+  "i": 67,
+  "start": 51.99,
+  "end": 52.52,
+  "text": "around him with",
+  "width": 832.0,
+  "slot": 14
+ },
+ {
+  "i": 68,
+  "start": 52.52,
+  "end": 53.49,
+  "text": "petitions in hand",
+  "width": 850.8,
+  "slot": 3
+ },
+ {
+  "i": 69,
+  "start": 53.49,
+  "end": 54.04,
+  "text": "and daggers",
+  "width": 619.9,
+  "slot": 3
+ },
+ {
+  "i": 70,
+  "start": 54.04,
+  "end": 54.77,
+  "text": "under their cloaks",
+  "width": 911.2,
+  "slot": 3
+ },
+ {
+  "i": 71,
+  "start": 55.22,
+  "end": 55.8,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 55.8,
+  "end": 56.46,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 73,
+  "start": 56.46,
+  "end": 56.92,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
