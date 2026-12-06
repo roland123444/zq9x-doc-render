@@ -559,7 +559,7 @@ def build():
     add(make_paper([('$825 MILLION', 36), ('2016', 36)], 600, 260), 1800, 5900, 0, 47.95, "make_paper", 600, 260)
     # Photos appear at LINE starts (not trigger words) so each punch-in lands
     # on a fully opaque photo.
-    add(make_card(IMG["mj_hub"], 550), 1200, 800, -2, 0.0, "make_card", 550, PHOTO["mj_hub"]["h"])
+    add(make_card(IMG["mj_hub"], 550, crop=CROPS["mj_hub"]), 1200, 800, -2, 0.0, "make_card", 550, PHOTO["mj_hub"]["h"])  # crop MUST be passed here — CROPS only feeds PHOTO h otherwise (proof 2 showed the full sleeve + a 7.5% vertical stretch)
     add(make_card(IMG["o2_arena"], 650), 2400, 800, 2, 0.0, "make_card", 650, PHOTO["o2_arena"]["h"])
     add(make_card(IMG["gary_indiana"], 600), 900, 1900, -2, 4.73, "make_card", 600, PHOTO["gary_indiana"]["h"])
     add(make_card(IMG["white_house"], 600), 2700, 1900, 2, 4.73, "make_card", 600, PHOTO["white_house"]["h"])
