@@ -1,0 +1,115 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.55,Cap1,,0,0,0,,Three hundred
+Dialogue: 0,0:00:00.55,0:00:01.13,Cap1,,0,0,0,,men stayed to
+Dialogue: 0,0:00:01.13,0:00:01.51,Cap1,,0,0,0,,die in a
+Dialogue: 0,0:00:01.51,0:00:02.32,Cap1,,0,0,0,,mountain pass
+Dialogue: 0,0:00:02.61,0:00:03.25,Cap1,,0,0,0,,and their stand
+Dialogue: 0,0:00:03.25,0:00:03.81,Cap1,,0,0,0,,outlived the
+Dialogue: 0,0:00:03.81,0:00:04.83,Cap1,,0,0,0,,empire that killed
+Dialogue: 0,0:00:04.83,0:00:05.07,Cap1,,0,0,0,,them
+Dialogue: 0,0:00:05.49,0:00:06.12,Cap6,,0,0,0,,The three hundred
+Dialogue: 0,0:00:06.12,0:00:06.93,Cap6,,0,0,0,,Spartans held the
+Dialogue: 0,0:00:06.93,0:00:07.64,Cap6,,0,0,0,,world for three
+Dialogue: 0,0:00:07.64,0:00:08.85,Cap1,,0,0,0,,days In four
+Dialogue: 0,0:00:08.85,0:00:09.40,Cap18,,0,0,0,,hundred eighty
+Dialogue: 0,0:00:09.40,0:00:10.15,Cap8,,0,0,0,,before Christ
+Dialogue: 0,0:00:10.32,0:00:11.18,Cap1,,0,0,0,,Xerxes of Persia
+Dialogue: 0,0:00:11.18,0:00:11.76,Cap1,,0,0,0,,marched on
+Dialogue: 0,0:00:11.76,0:00:12.32,Cap1,,0,0,0,,Greece with the
+Dialogue: 0,0:00:12.32,0:00:13.27,Cap1,,0,0,0,,greatest army the
+Dialogue: 0,0:00:13.27,0:00:13.98,Cap1,,0,0,0,,ancient world had
+Dialogue: 0,0:00:13.98,0:00:14.81,Cap1,,0,0,0,,ever assembled
+Dialogue: 0,0:00:15.16,0:00:15.84,Cap1,,0,0,0,,The Greeks chose
+Dialogue: 0,0:00:15.84,0:00:16.92,Cap1,,0,0,0,,Thermopylae the
+Dialogue: 0,0:00:16.92,0:00:17.85,Cap1,,0,0,0,,Hot Gates a
+Dialogue: 0,0:00:17.85,0:00:18.64,Cap1,,0,0,0,,pass so narrow
+Dialogue: 0,0:00:18.64,0:00:19.12,Cap1,,0,0,0,,only a few
+Dialogue: 0,0:00:19.12,0:00:19.74,Cap1,,0,0,0,,men could fight
+Dialogue: 0,0:00:19.74,0:00:20.23,Cap1,,0,0,0,,abreast
+Dialogue: 0,0:00:20.72,0:00:21.63,Cap1,,0,0,0,,Leonidas a king
+Dialogue: 0,0:00:21.63,0:00:22.63,Cap1,,0,0,0,,of Sparta marched
+Dialogue: 0,0:00:22.63,0:00:23.27,Cap1,,0,0,0,,north with three
+Dialogue: 0,0:00:23.27,0:00:24.04,Cap1,,0,0,0,,hundred Spartans
+Dialogue: 0,0:00:24.31,0:00:24.88,Cap1,,0,0,0,,picked men who
+Dialogue: 0,0:00:24.88,0:00:25.23,Cap1,,0,0,0,,each had a
+Dialogue: 0,0:00:25.23,0:00:25.88,Cap1,,0,0,0,,living son
+Dialogue: 0,0:00:26.35,0:00:26.94,Cap1,,0,0,0,,For two days
+Dialogue: 0,0:00:26.94,0:00:27.73,Cap1,,0,0,0,,the Persians broke
+Dialogue: 0,0:00:27.73,0:00:28.48,Cap1,,0,0,0,,against the wall
+Dialogue: 0,0:00:28.65,0:00:29.42,Cap1,,0,0,0,,the Medes then
+Dialogue: 0,0:00:29.42,0:00:30.15,Cap14,,0,0,0,,the ten thousand
+Dialogue: 0,0:00:30.15,0:00:31.03,Cap14,,0,0,0,,Immortals and the
+Dialogue: 0,0:00:31.03,0:00:31.95,Cap12,,0,0,0,,pass still held
+Dialogue: 0,0:00:32.29,0:00:33.69,Cap1,,0,0,0,,Then Ephialtes for
+Dialogue: 0,0:00:33.69,0:00:34.58,Cap1,,0,0,0,,a reward showed
+Dialogue: 0,0:00:34.58,0:00:35.13,Cap1,,0,0,0,,the Persians a
+Dialogue: 0,0:00:35.13,0:00:35.78,Cap1,,0,0,0,,mountain path
+Dialogue: 0,0:00:35.78,0:00:36.41,Cap1,,0,0,0,,behind the Greek
+Dialogue: 0,0:00:36.41,0:00:37.60,Cap1,,0,0,0,,lines and Leonidas
+Dialogue: 0,0:00:37.60,0:00:38.14,Cap1,,0,0,0,,sent the rest
+Dialogue: 0,0:00:38.14,0:00:38.51,Cap1,,0,0,0,,away
+Dialogue: 0,0:00:38.97,0:00:39.58,Cap1,,0,0,0,,The three hundred
+Dialogue: 0,0:00:39.58,0:00:40.23,Cap1,,0,0,0,,stayed with seven
+Dialogue: 0,0:00:40.23,0:00:40.51,Cap1,,0,0,0,,hundred
+Dialogue: 0,0:00:40.51,0:00:41.46,Cap1,,0,0,0,,Thespians and
+Dialogue: 0,0:00:41.46,0:00:41.85,Cap1,,0,0,0,,fought to the
+Dialogue: 0,0:00:41.85,0:00:42.51,Cap1,,0,0,0,,last man on
+Dialogue: 0,0:00:42.51,0:00:42.86,Cap1,,0,0,0,,the hill of
+Dialogue: 0,0:00:42.86,0:00:44.26,Cap1,,0,0,0,,Kolonos Go tell
+Dialogue: 0,0:00:44.26,0:00:44.85,Cap1,,0,0,0,,the Spartans
+Dialogue: 0,0:00:45.01,0:00:45.88,Cap1,,0,0,0,,stranger passing
+Dialogue: 0,0:00:45.88,0:00:46.70,Cap1,,0,0,0,,by that here
+Dialogue: 0,0:00:46.87,0:00:47.56,Cap1,,0,0,0,,obedient to their
+Dialogue: 0,0:00:47.56,0:00:48.52,Cap1,,0,0,0,,laws we lie
+Dialogue: 0,0:00:48.90,0:00:49.46,Cap1,,0,0,0,,Watch the full
+Dialogue: 0,0:00:49.46,0:00:50.03,Cap1,,0,0,0,,story on the
+Dialogue: 0,0:00:50.03,0:00:50.48,Cap1,,0,0,0,,channel

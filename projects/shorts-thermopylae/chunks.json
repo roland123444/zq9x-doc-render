@@ -1,0 +1,522 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.55,
+  "text": "Three hundred",
+  "width": 737.4,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.55,
+  "end": 1.13,
+  "text": "men stayed to",
+  "width": 713.1,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.13,
+  "end": 1.51,
+  "text": "die in a",
+  "width": 361.5,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 1.51,
+  "end": 2.32,
+  "text": "mountain pass",
+  "width": 740.6,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.61,
+  "end": 3.25,
+  "text": "and their stand",
+  "width": 768.0,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.25,
+  "end": 3.81,
+  "text": "outlived the",
+  "width": 605.5,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 3.81,
+  "end": 4.83,
+  "text": "empire that killed",
+  "width": 894.4,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 4.83,
+  "end": 5.07,
+  "text": "them",
+  "width": 266.4,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.49,
+  "end": 6.12,
+  "text": "The three hundred",
+  "width": 931.6,
+  "slot": 6
+ },
+ {
+  "i": 9,
+  "start": 6.12,
+  "end": 6.93,
+  "text": "Spartans held the",
+  "width": 882.2,
+  "slot": 6
+ },
+ {
+  "i": 10,
+  "start": 6.93,
+  "end": 7.64,
+  "text": "world for three",
+  "width": 755.4,
+  "slot": 6
+ },
+ {
+  "i": 11,
+  "start": 7.64,
+  "end": 8.85,
+  "text": "days In four",
+  "width": 598.6,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 8.85,
+  "end": 9.4,
+  "text": "hundred eighty",
+  "width": 771.1,
+  "slot": 18
+ },
+ {
+  "i": 13,
+  "start": 9.4,
+  "end": 10.15,
+  "text": "before Christ",
+  "width": 649.9,
+  "slot": 8
+ },
+ {
+  "i": 14,
+  "start": 10.32,
+  "end": 11.18,
+  "text": "Xerxes of Persia",
+  "width": 796.3,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.18,
+  "end": 11.76,
+  "text": "marched on",
+  "width": 595.1,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 11.76,
+  "end": 12.32,
+  "text": "Greece with the",
+  "width": 789.9,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.32,
+  "end": 13.27,
+  "text": "greatest army the",
+  "width": 902.9,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.27,
+  "end": 13.98,
+  "text": "ancient world had",
+  "width": 904.3,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 13.98,
+  "end": 14.81,
+  "text": "ever assembled",
+  "width": 777.8,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.16,
+  "end": 15.84,
+  "text": "The Greeks chose",
+  "width": 868.2,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.84,
+  "end": 16.92,
+  "text": "Thermopylae the",
+  "width": 850.6,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.92,
+  "end": 17.85,
+  "text": "Hot Gates a",
+  "width": 579.2,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.85,
+  "end": 18.64,
+  "text": "pass so narrow",
+  "width": 747.1,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 18.64,
+  "end": 19.12,
+  "text": "only a few",
+  "width": 508.8,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.12,
+  "end": 19.74,
+  "text": "men could fight",
+  "width": 789.4,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.74,
+  "end": 20.23,
+  "text": "abreast",
+  "width": 379.7,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 20.72,
+  "end": 21.63,
+  "text": "Leonidas a king",
+  "width": 781.0,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 21.63,
+  "end": 22.63,
+  "text": "of Sparta marched",
+  "width": 922.1,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 22.63,
+  "end": 23.27,
+  "text": "north with three",
+  "width": 830.0,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 23.27,
+  "end": 24.04,
+  "text": "hundred Spartans",
+  "width": 895.6,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.31,
+  "end": 24.88,
+  "text": "picked men who",
+  "width": 817.8,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.88,
+  "end": 25.23,
+  "text": "each had a",
+  "width": 538.4,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 25.23,
+  "end": 25.88,
+  "text": "living son",
+  "width": 480.7,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 26.35,
+  "end": 26.94,
+  "text": "For two days",
+  "width": 635.4,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 26.94,
+  "end": 27.73,
+  "text": "the Persians broke",
+  "width": 933.2,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 27.73,
+  "end": 28.48,
+  "text": "against the wall",
+  "width": 800.6,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 28.65,
+  "end": 29.42,
+  "text": "the Medes then",
+  "width": 779.6,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 29.42,
+  "end": 30.15,
+  "text": "the ten thousand",
+  "width": 864.2,
+  "slot": 14
+ },
+ {
+  "i": 39,
+  "start": 30.15,
+  "end": 31.03,
+  "text": "Immortals and the",
+  "width": 936.2,
+  "slot": 14
+ },
+ {
+  "i": 40,
+  "start": 31.03,
+  "end": 31.95,
+  "text": "pass still held",
+  "width": 678.3,
+  "slot": 12
+ },
+ {
+  "i": 41,
+  "start": 32.29,
+  "end": 33.69,
+  "text": "Then Ephialtes for",
+  "width": 905.0,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 33.69,
+  "end": 34.58,
+  "text": "a reward showed",
+  "width": 848.9,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 34.58,
+  "end": 35.13,
+  "text": "the Persians a",
+  "width": 703.9,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 35.13,
+  "end": 35.78,
+  "text": "mountain path",
+  "width": 750.3,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 35.78,
+  "end": 36.41,
+  "text": "behind the Greek",
+  "width": 863.8,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 36.41,
+  "end": 37.6,
+  "text": "lines and Leonidas",
+  "width": 924.0,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 37.6,
+  "end": 38.14,
+  "text": "sent the rest",
+  "width": 633.7,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 38.14,
+  "end": 38.51,
+  "text": "away",
+  "width": 263.3,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 38.97,
+  "end": 39.58,
+  "text": "The three hundred",
+  "width": 931.6,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 39.58,
+  "end": 40.23,
+  "text": "stayed with seven",
+  "width": 898.5,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 40.23,
+  "end": 40.51,
+  "text": "hundred",
+  "width": 426.2,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 40.51,
+  "end": 41.46,
+  "text": "Thespians and",
+  "width": 717.4,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 41.46,
+  "end": 41.85,
+  "text": "fought to the",
+  "width": 664.2,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 41.85,
+  "end": 42.51,
+  "text": "last man on",
+  "width": 587.9,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 42.51,
+  "end": 42.86,
+  "text": "the hill of",
+  "width": 478.0,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 42.86,
+  "end": 44.26,
+  "text": "Kolonos Go tell",
+  "width": 747.8,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 44.26,
+  "end": 44.85,
+  "text": "the Spartans",
+  "width": 637.6,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 45.01,
+  "end": 45.88,
+  "text": "stranger passing",
+  "width": 839.0,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 45.88,
+  "end": 46.7,
+  "text": "by that here",
+  "width": 610.4,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 46.87,
+  "end": 47.56,
+  "text": "obedient to their",
+  "width": 847.7,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 47.56,
+  "end": 48.52,
+  "text": "laws we lie",
+  "width": 543.0,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 48.9,
+  "end": 49.46,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 49.46,
+  "end": 50.03,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 50.03,
+  "end": 50.48,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

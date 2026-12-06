@@ -1,0 +1,857 @@
+[
+ {
+  "word": "Three",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "hundred",
+  "start": 0.22,
+  "end": 0.55
+ },
+ {
+  "word": "men",
+  "start": 0.55,
+  "end": 0.82
+ },
+ {
+  "word": "stayed",
+  "start": 0.82,
+  "end": 1.05
+ },
+ {
+  "word": "to",
+  "start": 1.05,
+  "end": 1.13
+ },
+ {
+  "word": "die",
+  "start": 1.13,
+  "end": 1.37
+ },
+ {
+  "word": "in",
+  "start": 1.37,
+  "end": 1.47
+ },
+ {
+  "word": "a",
+  "start": 1.47,
+  "end": 1.51
+ },
+ {
+  "word": "mountain",
+  "start": 1.51,
+  "end": 1.92
+ },
+ {
+  "word": "pass",
+  "start": 1.92,
+  "end": 2.32
+ },
+ {
+  "word": "and",
+  "start": 2.61,
+  "end": 2.73
+ },
+ {
+  "word": "their",
+  "start": 2.73,
+  "end": 2.83
+ },
+ {
+  "word": "stand",
+  "start": 2.83,
+  "end": 3.25
+ },
+ {
+  "word": "outlived",
+  "start": 3.25,
+  "end": 3.68
+ },
+ {
+  "word": "the",
+  "start": 3.68,
+  "end": 3.81
+ },
+ {
+  "word": "empire",
+  "start": 3.81,
+  "end": 4.32
+ },
+ {
+  "word": "that",
+  "start": 4.32,
+  "end": 4.49
+ },
+ {
+  "word": "killed",
+  "start": 4.49,
+  "end": 4.83
+ },
+ {
+  "word": "them",
+  "start": 4.83,
+  "end": 5.07
+ },
+ {
+  "word": "The",
+  "start": 5.49,
+  "end": 5.56
+ },
+ {
+  "word": "three",
+  "start": 5.56,
+  "end": 5.82
+ },
+ {
+  "word": "hundred",
+  "start": 5.82,
+  "end": 6.12
+ },
+ {
+  "word": "Spartans",
+  "start": 6.12,
+  "end": 6.63
+ },
+ {
+  "word": "held",
+  "start": 6.63,
+  "end": 6.87
+ },
+ {
+  "word": "the",
+  "start": 6.87,
+  "end": 6.93
+ },
+ {
+  "word": "world",
+  "start": 6.93,
+  "end": 7.25
+ },
+ {
+  "word": "for",
+  "start": 7.25,
+  "end": 7.38
+ },
+ {
+  "word": "three",
+  "start": 7.38,
+  "end": 7.64
+ },
+ {
+  "word": "days",
+  "start": 7.64,
+  "end": 8.09
+ },
+ {
+  "word": "In",
+  "start": 8.46,
+  "end": 8.57
+ },
+ {
+  "word": "four",
+  "start": 8.57,
+  "end": 8.85
+ },
+ {
+  "word": "hundred",
+  "start": 8.85,
+  "end": 9.11
+ },
+ {
+  "word": "eighty",
+  "start": 9.11,
+  "end": 9.4
+ },
+ {
+  "word": "before",
+  "start": 9.4,
+  "end": 9.67
+ },
+ {
+  "word": "Christ",
+  "start": 9.67,
+  "end": 10.15
+ },
+ {
+  "word": "Xerxes",
+  "start": 10.32,
+  "end": 10.73
+ },
+ {
+  "word": "of",
+  "start": 10.73,
+  "end": 10.8
+ },
+ {
+  "word": "Persia",
+  "start": 10.8,
+  "end": 11.18
+ },
+ {
+  "word": "marched",
+  "start": 11.18,
+  "end": 11.59
+ },
+ {
+  "word": "on",
+  "start": 11.59,
+  "end": 11.76
+ },
+ {
+  "word": "Greece",
+  "start": 11.76,
+  "end": 12.11
+ },
+ {
+  "word": "with",
+  "start": 12.11,
+  "end": 12.24
+ },
+ {
+  "word": "the",
+  "start": 12.24,
+  "end": 12.32
+ },
+ {
+  "word": "greatest",
+  "start": 12.32,
+  "end": 12.81
+ },
+ {
+  "word": "army",
+  "start": 12.81,
+  "end": 13.12
+ },
+ {
+  "word": "the",
+  "start": 13.12,
+  "end": 13.27
+ },
+ {
+  "word": "ancient",
+  "start": 13.27,
+  "end": 13.59
+ },
+ {
+  "word": "world",
+  "start": 13.59,
+  "end": 13.84
+ },
+ {
+  "word": "had",
+  "start": 13.84,
+  "end": 13.98
+ },
+ {
+  "word": "ever",
+  "start": 13.98,
+  "end": 14.25
+ },
+ {
+  "word": "assembled",
+  "start": 14.25,
+  "end": 14.81
+ },
+ {
+  "word": "The",
+  "start": 15.16,
+  "end": 15.23
+ },
+ {
+  "word": "Greeks",
+  "start": 15.23,
+  "end": 15.56
+ },
+ {
+  "word": "chose",
+  "start": 15.56,
+  "end": 15.84
+ },
+ {
+  "word": "Thermopylae",
+  "start": 15.84,
+  "end": 16.65
+ },
+ {
+  "word": "the",
+  "start": 16.82,
+  "end": 16.92
+ },
+ {
+  "word": "Hot",
+  "start": 16.92,
+  "end": 17.2
+ },
+ {
+  "word": "Gates",
+  "start": 17.2,
+  "end": 17.58
+ },
+ {
+  "word": "a",
+  "start": 17.8,
+  "end": 17.85
+ },
+ {
+  "word": "pass",
+  "start": 17.85,
+  "end": 18.13
+ },
+ {
+  "word": "so",
+  "start": 18.13,
+  "end": 18.26
+ },
+ {
+  "word": "narrow",
+  "start": 18.26,
+  "end": 18.64
+ },
+ {
+  "word": "only",
+  "start": 18.64,
+  "end": 18.88
+ },
+ {
+  "word": "a",
+  "start": 18.88,
+  "end": 18.92
+ },
+ {
+  "word": "few",
+  "start": 18.92,
+  "end": 19.12
+ },
+ {
+  "word": "men",
+  "start": 19.12,
+  "end": 19.34
+ },
+ {
+  "word": "could",
+  "start": 19.34,
+  "end": 19.47
+ },
+ {
+  "word": "fight",
+  "start": 19.47,
+  "end": 19.74
+ },
+ {
+  "word": "abreast",
+  "start": 19.74,
+  "end": 20.23
+ },
+ {
+  "word": "Leonidas",
+  "start": 20.72,
+  "end": 21.23
+ },
+ {
+  "word": "a",
+  "start": 21.4,
+  "end": 21.44
+ },
+ {
+  "word": "king",
+  "start": 21.44,
+  "end": 21.63
+ },
+ {
+  "word": "of",
+  "start": 21.63,
+  "end": 21.7
+ },
+ {
+  "word": "Sparta",
+  "start": 21.7,
+  "end": 22.09
+ },
+ {
+  "word": "marched",
+  "start": 22.27,
+  "end": 22.63
+ },
+ {
+  "word": "north",
+  "start": 22.63,
+  "end": 22.93
+ },
+ {
+  "word": "with",
+  "start": 22.93,
+  "end": 23.06
+ },
+ {
+  "word": "three",
+  "start": 23.06,
+  "end": 23.27
+ },
+ {
+  "word": "hundred",
+  "start": 23.27,
+  "end": 23.51
+ },
+ {
+  "word": "Spartans",
+  "start": 23.51,
+  "end": 24.04
+ },
+ {
+  "word": "picked",
+  "start": 24.31,
+  "end": 24.57
+ },
+ {
+  "word": "men",
+  "start": 24.57,
+  "end": 24.75
+ },
+ {
+  "word": "who",
+  "start": 24.75,
+  "end": 24.88
+ },
+ {
+  "word": "each",
+  "start": 24.88,
+  "end": 25.09
+ },
+ {
+  "word": "had",
+  "start": 25.09,
+  "end": 25.2
+ },
+ {
+  "word": "a",
+  "start": 25.2,
+  "end": 25.23
+ },
+ {
+  "word": "living",
+  "start": 25.23,
+  "end": 25.55
+ },
+ {
+  "word": "son",
+  "start": 25.55,
+  "end": 25.88
+ },
+ {
+  "word": "For",
+  "start": 26.35,
+  "end": 26.45
+ },
+ {
+  "word": "two",
+  "start": 26.45,
+  "end": 26.65
+ },
+ {
+  "word": "days",
+  "start": 26.65,
+  "end": 26.94
+ },
+ {
+  "word": "the",
+  "start": 26.94,
+  "end": 27.03
+ },
+ {
+  "word": "Persians",
+  "start": 27.03,
+  "end": 27.49
+ },
+ {
+  "word": "broke",
+  "start": 27.49,
+  "end": 27.73
+ },
+ {
+  "word": "against",
+  "start": 27.73,
+  "end": 27.99
+ },
+ {
+  "word": "the",
+  "start": 27.99,
+  "end": 28.05
+ },
+ {
+  "word": "wall",
+  "start": 28.05,
+  "end": 28.48
+ },
+ {
+  "word": "the",
+  "start": 28.65,
+  "end": 28.72
+ },
+ {
+  "word": "Medes",
+  "start": 28.72,
+  "end": 29.12
+ },
+ {
+  "word": "then",
+  "start": 29.3,
+  "end": 29.42
+ },
+ {
+  "word": "the",
+  "start": 29.42,
+  "end": 29.5
+ },
+ {
+  "word": "ten",
+  "start": 29.5,
+  "end": 29.75
+ },
+ {
+  "word": "thousand",
+  "start": 29.75,
+  "end": 30.15
+ },
+ {
+  "word": "Immortals",
+  "start": 30.15,
+  "end": 30.67
+ },
+ {
+  "word": "and",
+  "start": 30.84,
+  "end": 30.96
+ },
+ {
+  "word": "the",
+  "start": 30.96,
+  "end": 31.03
+ },
+ {
+  "word": "pass",
+  "start": 31.03,
+  "end": 31.33
+ },
+ {
+  "word": "still",
+  "start": 31.33,
+  "end": 31.57
+ },
+ {
+  "word": "held",
+  "start": 31.57,
+  "end": 31.95
+ },
+ {
+  "word": "Then",
+  "start": 32.29,
+  "end": 32.41
+ },
+ {
+  "word": "Ephialtes",
+  "start": 32.41,
+  "end": 33.37
+ },
+ {
+  "word": "for",
+  "start": 33.56,
+  "end": 33.69
+ },
+ {
+  "word": "a",
+  "start": 33.69,
+  "end": 33.72
+ },
+ {
+  "word": "reward",
+  "start": 33.72,
+  "end": 34.16
+ },
+ {
+  "word": "showed",
+  "start": 34.34,
+  "end": 34.58
+ },
+ {
+  "word": "the",
+  "start": 34.58,
+  "end": 34.65
+ },
+ {
+  "word": "Persians",
+  "start": 34.65,
+  "end": 35.09
+ },
+ {
+  "word": "a",
+  "start": 35.09,
+  "end": 35.13
+ },
+ {
+  "word": "mountain",
+  "start": 35.13,
+  "end": 35.52
+ },
+ {
+  "word": "path",
+  "start": 35.52,
+  "end": 35.78
+ },
+ {
+  "word": "behind",
+  "start": 35.78,
+  "end": 36.04
+ },
+ {
+  "word": "the",
+  "start": 36.04,
+  "end": 36.1
+ },
+ {
+  "word": "Greek",
+  "start": 36.1,
+  "end": 36.41
+ },
+ {
+  "word": "lines",
+  "start": 36.41,
+  "end": 36.87
+ },
+ {
+  "word": "and",
+  "start": 37.05,
+  "end": 37.18
+ },
+ {
+  "word": "Leonidas",
+  "start": 37.18,
+  "end": 37.6
+ },
+ {
+  "word": "sent",
+  "start": 37.6,
+  "end": 37.81
+ },
+ {
+  "word": "the",
+  "start": 37.81,
+  "end": 37.87
+ },
+ {
+  "word": "rest",
+  "start": 37.87,
+  "end": 38.14
+ },
+ {
+  "word": "away",
+  "start": 38.14,
+  "end": 38.51
+ },
+ {
+  "word": "The",
+  "start": 38.97,
+  "end": 39.04
+ },
+ {
+  "word": "three",
+  "start": 39.04,
+  "end": 39.3
+ },
+ {
+  "word": "hundred",
+  "start": 39.3,
+  "end": 39.58
+ },
+ {
+  "word": "stayed",
+  "start": 39.58,
+  "end": 39.88
+ },
+ {
+  "word": "with",
+  "start": 39.88,
+  "end": 40.0
+ },
+ {
+  "word": "seven",
+  "start": 40.0,
+  "end": 40.23
+ },
+ {
+  "word": "hundred",
+  "start": 40.23,
+  "end": 40.51
+ },
+ {
+  "word": "Thespians",
+  "start": 40.51,
+  "end": 41.15
+ },
+ {
+  "word": "and",
+  "start": 41.32,
+  "end": 41.46
+ },
+ {
+  "word": "fought",
+  "start": 41.46,
+  "end": 41.69
+ },
+ {
+  "word": "to",
+  "start": 41.69,
+  "end": 41.77
+ },
+ {
+  "word": "the",
+  "start": 41.77,
+  "end": 41.85
+ },
+ {
+  "word": "last",
+  "start": 41.85,
+  "end": 42.18
+ },
+ {
+  "word": "man",
+  "start": 42.18,
+  "end": 42.42
+ },
+ {
+  "word": "on",
+  "start": 42.42,
+  "end": 42.51
+ },
+ {
+  "word": "the",
+  "start": 42.51,
+  "end": 42.57
+ },
+ {
+  "word": "hill",
+  "start": 42.57,
+  "end": 42.78
+ },
+ {
+  "word": "of",
+  "start": 42.78,
+  "end": 42.86
+ },
+ {
+  "word": "Kolonos",
+  "start": 42.86,
+  "end": 43.52
+ },
+ {
+  "word": "Go",
+  "start": 43.92,
+  "end": 44.05
+ },
+ {
+  "word": "tell",
+  "start": 44.05,
+  "end": 44.26
+ },
+ {
+  "word": "the",
+  "start": 44.26,
+  "end": 44.33
+ },
+ {
+  "word": "Spartans",
+  "start": 44.33,
+  "end": 44.85
+ },
+ {
+  "word": "stranger",
+  "start": 45.01,
+  "end": 45.48
+ },
+ {
+  "word": "passing",
+  "start": 45.48,
+  "end": 45.88
+ },
+ {
+  "word": "by",
+  "start": 45.88,
+  "end": 46.12
+ },
+ {
+  "word": "that",
+  "start": 46.31,
+  "end": 46.48
+ },
+ {
+  "word": "here",
+  "start": 46.48,
+  "end": 46.7
+ },
+ {
+  "word": "obedient",
+  "start": 46.87,
+  "end": 47.36
+ },
+ {
+  "word": "to",
+  "start": 47.36,
+  "end": 47.43
+ },
+ {
+  "word": "their",
+  "start": 47.43,
+  "end": 47.56
+ },
+ {
+  "word": "laws",
+  "start": 47.56,
+  "end": 47.91
+ },
+ {
+  "word": "we",
+  "start": 48.08,
+  "end": 48.18
+ },
+ {
+  "word": "lie",
+  "start": 48.18,
+  "end": 48.52
+ },
+ {
+  "word": "Watch",
+  "start": 48.9,
+  "end": 49.18
+ },
+ {
+  "word": "the",
+  "start": 49.18,
+  "end": 49.25
+ },
+ {
+  "word": "full",
+  "start": 49.25,
+  "end": 49.46
+ },
+ {
+  "word": "story",
+  "start": 49.46,
+  "end": 49.84
+ },
+ {
+  "word": "on",
+  "start": 49.84,
+  "end": 49.95
+ },
+ {
+  "word": "the",
+  "start": 49.95,
+  "end": 50.03
+ },
+ {
+  "word": "channel",
+  "start": 50.03,
+  "end": 50.48
+ }
+]
