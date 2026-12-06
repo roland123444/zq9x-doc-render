@@ -56,8 +56,8 @@ jobs:
           cd projects/shorts-qin-shi-huang
           ls -la assets/
           ls -la voice/
-          test -f assets/abagnale_2008.jpg
-          test -f assets/panam_707.jpg
+          test -f assets/pit1_wide.jpg
+          test -f assets/qin_map.png
           test -f voice/voice.wav
           test -f voice/words.json
           test -f voice/sfx_bed.wav
