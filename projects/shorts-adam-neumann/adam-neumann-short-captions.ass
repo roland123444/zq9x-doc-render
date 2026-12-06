@@ -1,0 +1,121 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.68,Cap5,,0,0,0,,A company that
+Dialogue: 0,0:00:00.68,0:00:01.51,Cap5,,0,0,0,,rented out office
+Dialogue: 0,0:00:01.51,0:00:02.29,Cap6,,0,0,0,,desks was worth
+Dialogue: 0,0:00:02.29,0:00:03.27,Cap1,,0,0,0,,forty-seven billion
+Dialogue: 0,0:00:03.27,0:00:04.40,Cap1,,0,0,0,,dollars more than
+Dialogue: 0,0:00:04.40,0:00:05.35,Cap1,,0,0,0,,Ford more than
+Dialogue: 0,0:00:05.35,0:00:06.36,Cap1,,0,0,0,,American Airlines
+Dialogue: 0,0:00:06.53,0:00:07.43,Cap1,,0,0,0,,and in forty-seven
+Dialogue: 0,0:00:07.43,0:00:08.12,Cap1,,0,0,0,,days it was
+Dialogue: 0,0:00:08.12,0:00:08.52,Cap1,,0,0,0,,gone
+Dialogue: 0,0:00:09.06,0:00:09.83,Cap1,,0,0,0,,This is WeWork
+Dialogue: 0,0:00:10.03,0:00:10.49,Cap1,,0,0,0,,and Adam
+Dialogue: 0,0:00:10.49,0:00:11.12,Cap1,,0,0,0,,Neumann who
+Dialogue: 0,0:00:11.12,0:00:11.99,Cap1,,0,0,0,,turned desks into
+Dialogue: 0,0:00:11.99,0:00:12.77,Cap1,,0,0,0,,a forty-seven
+Dialogue: 0,0:00:12.77,0:00:13.37,Cap1,,0,0,0,,billion dollar
+Dialogue: 0,0:00:13.37,0:00:13.77,Cap1,,0,0,0,,dream
+Dialogue: 0,0:00:14.25,0:00:14.88,Cap1,,0,0,0,,Neumann grew up
+Dialogue: 0,0:00:14.88,0:00:15.42,Cap1,,0,0,0,,on a kibbutz
+Dialogue: 0,0:00:15.42,0:00:16.31,Cap1,,0,0,0,,in Israel where
+Dialogue: 0,0:00:16.31,0:00:16.79,Cap1,,0,0,0,,everything was
+Dialogue: 0,0:00:16.79,0:00:17.65,Cap1,,0,0,0,,shared With
+Dialogue: 0,0:00:17.65,0:00:18.48,Cap1,,0,0,0,,Miguel McKelvey
+Dialogue: 0,0:00:18.66,0:00:19.10,Cap1,,0,0,0,,he leased a
+Dialogue: 0,0:00:19.10,0:00:20.07,Cap1,,0,0,0,,floor in Brooklyn
+Dialogue: 0,0:00:20.07,0:00:20.58,Cap1,,0,0,0,,and rented it
+Dialogue: 0,0:00:20.58,0:00:20.96,Cap1,,0,0,0,,out by the
+Dialogue: 0,0:00:20.96,0:00:21.39,Cap1,,0,0,0,,desk
+Dialogue: 0,0:00:21.86,0:00:22.51,Cap1,,0,0,0,,In two thousand
+Dialogue: 0,0:00:22.51,0:00:22.96,Cap1,,0,0,0,,and eleven
+Dialogue: 0,0:00:23.15,0:00:24.04,Cap1,,0,0,0,,WeWork opened in
+Dialogue: 0,0:00:24.04,0:00:25.03,Cap1,,0,0,0,,SoHo and
+Dialogue: 0,0:00:25.03,0:00:25.64,Cap1,,0,0,0,,Neumann did not
+Dialogue: 0,0:00:25.64,0:00:26.56,Cap1,,0,0,0,,sell desks he
+Dialogue: 0,0:00:26.56,0:00:27.63,Cap1,,0,0,0,,sold belonging a
+Dialogue: 0,0:00:27.63,0:00:28.24,Cap1,,0,0,0,,technology
+Dialogue: 0,0:00:28.24,0:00:28.70,Cap1,,0,0,0,,company
+Dialogue: 0,0:00:29.18,0:00:30.05,Cap1,,0,0,0,,Son of SoftBank
+Dialogue: 0,0:00:30.05,0:00:30.59,Cap1,,0,0,0,,put in four
+Dialogue: 0,0:00:30.59,0:00:31.50,Cap1,,0,0,0,,point four billion
+Dialogue: 0,0:00:31.50,0:00:32.51,Cap1,,0,0,0,,dollars and by
+Dialogue: 0,0:00:32.51,0:00:33.29,Cap1,,0,0,0,,twenty nineteen it
+Dialogue: 0,0:00:33.29,0:00:34.14,Cap1,,0,0,0,,was forty-seven
+Dialogue: 0,0:00:34.14,0:00:35.07,Cap1,,0,0,0,,billion On the
+Dialogue: 0,0:00:35.07,0:00:35.55,Cap1,,0,0,0,,fourteenth of
+Dialogue: 0,0:00:35.55,0:00:36.34,Cap1,,0,0,0,,August twenty
+Dialogue: 0,0:00:36.34,0:00:37.29,Cap1,,0,0,0,,nineteen WeWork
+Dialogue: 0,0:00:37.29,0:00:38.15,Cap1,,0,0,0,,filed its S-1
+Dialogue: 0,0:00:38.32,0:00:38.82,Cap1,,0,0,0,,and the numbers
+Dialogue: 0,0:00:38.82,0:00:39.73,Cap1,,0,0,0,,came out one
+Dialogue: 0,0:00:39.73,0:00:40.52,Cap1,,0,0,0,,point eight billion
+Dialogue: 0,0:00:40.71,0:00:41.42,Cap1,,0,0,0,,one point six
+Dialogue: 0,0:00:41.42,0:00:41.86,Cap1,,0,0,0,,lost
+Dialogue: 0,0:00:42.27,0:00:42.57,Cap3,,0,0,0,,It showed
+Dialogue: 0,0:00:42.57,0:00:43.45,Cap3,,0,0,0,,forty-seven billion
+Dialogue: 0,0:00:43.45,0:00:44.40,Cap3,,0,0,0,,owed against only
+Dialogue: 0,0:00:44.40,0:00:45.35,Cap12,,0,0,0,,four billion and
+Dialogue: 0,0:00:45.35,0:00:45.74,Cap1,,0,0,0,,Neumann had
+Dialogue: 0,0:00:45.74,0:00:46.35,Cap1,,0,0,0,,sold the word
+Dialogue: 0,0:00:46.35,0:00:47.04,Cap1,,0,0,0,,We for five
+Dialogue: 0,0:00:47.04,0:00:47.86,Cap1,,0,0,0,,point nine million
+Dialogue: 0,0:00:47.86,0:00:48.40,Cap1,,0,0,0,,dollars
+Dialogue: 0,0:00:48.76,0:00:49.53,Cap1,,0,0,0,,Forty-seven days
+Dialogue: 0,0:00:49.53,0:00:50.39,Cap1,,0,0,0,,later the offering
+Dialogue: 0,0:00:50.39,0:00:51.02,Cap1,,0,0,0,,was withdrawn
+Dialogue: 0,0:00:51.19,0:00:51.81,Cap1,,0,0,0,,the valuation
+Dialogue: 0,0:00:51.81,0:00:52.40,Cap1,,0,0,0,,down to eight
+Dialogue: 0,0:00:52.40,0:00:52.87,Cap1,,0,0,0,,billion
+Dialogue: 0,0:00:53.29,0:00:53.87,Cap5,,0,0,0,,Watch the full
+Dialogue: 0,0:00:53.87,0:00:54.44,Cap1,,0,0,0,,story on the
+Dialogue: 0,0:00:54.44,0:00:54.89,Cap1,,0,0,0,,channel

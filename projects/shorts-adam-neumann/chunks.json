@@ -1,0 +1,570 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.68,
+  "text": "A company that",
+  "width": 791.8,
+  "slot": 5
+ },
+ {
+  "i": 1,
+  "start": 0.68,
+  "end": 1.51,
+  "text": "rented out office",
+  "width": 837.3,
+  "slot": 5
+ },
+ {
+  "i": 2,
+  "start": 1.51,
+  "end": 2.29,
+  "text": "desks was worth",
+  "width": 833.5,
+  "slot": 6
+ },
+ {
+  "i": 3,
+  "start": 2.29,
+  "end": 3.27,
+  "text": "forty-seven billion",
+  "width": 905.9,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.27,
+  "end": 4.4,
+  "text": "dollars more than",
+  "width": 891.5,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 4.4,
+  "end": 5.35,
+  "text": "Ford more than",
+  "width": 773.3,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 5.35,
+  "end": 6.36,
+  "text": "American Airlines",
+  "width": 886.1,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 6.53,
+  "end": 7.43,
+  "text": "and in forty-seven",
+  "width": 904.6,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 7.43,
+  "end": 8.12,
+  "text": "days it was",
+  "width": 551.9,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 8.12,
+  "end": 8.52,
+  "text": "gone",
+  "width": 250.0,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 9.06,
+  "end": 9.83,
+  "text": "This is WeWork",
+  "width": 753.8,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 10.03,
+  "end": 10.49,
+  "text": "and Adam",
+  "width": 506.3,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 10.49,
+  "end": 11.12,
+  "text": "Neumann who",
+  "width": 735.3,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 11.12,
+  "end": 11.99,
+  "text": "turned desks into",
+  "width": 879.9,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 11.99,
+  "end": 12.77,
+  "text": "a forty-seven",
+  "width": 653.4,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 12.77,
+  "end": 13.37,
+  "text": "billion dollar",
+  "width": 630.9,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 13.37,
+  "end": 13.77,
+  "text": "dream",
+  "width": 324.4,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 14.25,
+  "end": 14.88,
+  "text": "Neumann grew up",
+  "width": 926.5,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 14.88,
+  "end": 15.42,
+  "text": "on a kibbutz",
+  "width": 617.0,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 15.42,
+  "end": 16.31,
+  "text": "in Israel where",
+  "width": 743.1,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 16.31,
+  "end": 16.79,
+  "text": "everything was",
+  "width": 765.7,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 16.79,
+  "end": 17.65,
+  "text": "shared With",
+  "width": 603.9,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 17.65,
+  "end": 18.48,
+  "text": "Miguel McKelvey",
+  "width": 842.0,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 18.66,
+  "end": 19.1,
+  "text": "he leased a",
+  "width": 559.3,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 19.1,
+  "end": 20.07,
+  "text": "floor in Brooklyn",
+  "width": 836.2,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 20.07,
+  "end": 20.58,
+  "text": "and rented it",
+  "width": 649.3,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 20.58,
+  "end": 20.96,
+  "text": "out by the",
+  "width": 509.4,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 20.96,
+  "end": 21.39,
+  "text": "desk",
+  "width": 234.1,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 21.86,
+  "end": 22.51,
+  "text": "In two thousand",
+  "width": 823.3,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 22.51,
+  "end": 22.96,
+  "text": "and eleven",
+  "width": 543.8,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 23.15,
+  "end": 24.04,
+  "text": "WeWork opened in",
+  "width": 938.4,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.04,
+  "end": 25.03,
+  "text": "SoHo and",
+  "width": 470.8,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 25.03,
+  "end": 25.64,
+  "text": "Neumann did not",
+  "width": 876.2,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 25.64,
+  "end": 26.56,
+  "text": "sell desks he",
+  "width": 630.4,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 26.56,
+  "end": 27.63,
+  "text": "sold belonging a",
+  "width": 821.1,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 27.63,
+  "end": 28.24,
+  "text": "technology",
+  "width": 559.8,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 28.24,
+  "end": 28.7,
+  "text": "company",
+  "width": 457.8,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 29.18,
+  "end": 30.05,
+  "text": "Son of SoftBank",
+  "width": 789.7,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 30.05,
+  "end": 30.59,
+  "text": "put in four",
+  "width": 532.3,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 30.59,
+  "end": 31.5,
+  "text": "point four billion",
+  "width": 841.4,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 31.5,
+  "end": 32.51,
+  "text": "dollars and by",
+  "width": 701.3,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 32.51,
+  "end": 33.29,
+  "text": "twenty nineteen it",
+  "width": 928.3,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 33.29,
+  "end": 34.14,
+  "text": "was forty-seven",
+  "width": 788.7,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 34.14,
+  "end": 35.07,
+  "text": "billion On the",
+  "width": 678.4,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 35.07,
+  "end": 35.55,
+  "text": "fourteenth of",
+  "width": 674.7,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 35.55,
+  "end": 36.34,
+  "text": "August twenty",
+  "width": 736.9,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 36.34,
+  "end": 37.29,
+  "text": "nineteen WeWork",
+  "width": 892.1,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 37.29,
+  "end": 38.15,
+  "text": "filed its S-1",
+  "width": 542.2,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 38.32,
+  "end": 38.82,
+  "text": "and the numbers",
+  "width": 856.7,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 38.82,
+  "end": 39.73,
+  "text": "came out one",
+  "width": 678.8,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 39.73,
+  "end": 40.52,
+  "text": "point eight billion",
+  "width": 891.7,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 40.71,
+  "end": 41.42,
+  "text": "one point six",
+  "width": 641.5,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 41.42,
+  "end": 41.86,
+  "text": "lost",
+  "width": 185.5,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 42.27,
+  "end": 42.57,
+  "text": "It showed",
+  "width": 491.6,
+  "slot": 3
+ },
+ {
+  "i": 54,
+  "start": 42.57,
+  "end": 43.45,
+  "text": "forty-seven billion",
+  "width": 905.9,
+  "slot": 3
+ },
+ {
+  "i": 55,
+  "start": 43.45,
+  "end": 44.4,
+  "text": "owed against only",
+  "width": 908.3,
+  "slot": 3
+ },
+ {
+  "i": 56,
+  "start": 44.4,
+  "end": 45.35,
+  "text": "four billion and",
+  "width": 766.0,
+  "slot": 12
+ },
+ {
+  "i": 57,
+  "start": 45.35,
+  "end": 45.74,
+  "text": "Neumann had",
+  "width": 711.5,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 45.74,
+  "end": 46.35,
+  "text": "sold the word",
+  "width": 679.8,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 46.35,
+  "end": 47.04,
+  "text": "We for five",
+  "width": 537.0,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 47.04,
+  "end": 47.86,
+  "text": "point nine million",
+  "width": 885.6,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 47.86,
+  "end": 48.4,
+  "text": "dollars",
+  "width": 341.7,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 48.76,
+  "end": 49.53,
+  "text": "Forty-seven days",
+  "width": 839.5,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 49.53,
+  "end": 50.39,
+  "text": "later the offering",
+  "width": 862.3,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 50.39,
+  "end": 51.02,
+  "text": "was withdrawn",
+  "width": 765.3,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 51.19,
+  "end": 51.81,
+  "text": "the valuation",
+  "width": 669.6,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 51.81,
+  "end": 52.4,
+  "text": "down to eight",
+  "width": 693.8,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 52.4,
+  "end": 52.87,
+  "text": "billion",
+  "width": 312.9,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 53.29,
+  "end": 53.87,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 5
+ },
+ {
+  "i": 69,
+  "start": 53.87,
+  "end": 54.44,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 54.44,
+  "end": 54.89,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
