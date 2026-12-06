@@ -1,0 +1,546 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.48,
+  "text": "She called it",
+  "width": 601.0,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.48,
+  "end": 1.58,
+  "text": "stolen her own",
+  "width": 743.7,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.58,
+  "end": 2.37,
+  "text": "music taken from",
+  "width": 880.3,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.37,
+  "end": 3.1,
+  "text": "her and built",
+  "width": 645.0,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.1,
+  "end": 3.8,
+  "text": "the biggest tour",
+  "width": 809.2,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.8,
+  "end": 4.37,
+  "text": "in history to",
+  "width": 607.0,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.37,
+  "end": 5.09,
+  "text": "buy it back",
+  "width": 548.9,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.56,
+  "end": 5.96,
+  "text": "This is the",
+  "width": 504.2,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.96,
+  "end": 6.85,
+  "text": "story of Taylor",
+  "width": 715.0,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.85,
+  "end": 7.85,
+  "text": "Swift who lost",
+  "width": 704.0,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.85,
+  "end": 8.49,
+  "text": "her first six",
+  "width": 567.9,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.49,
+  "end": 9.36,
+  "text": "albums and took",
+  "width": 838.4,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 9.36,
+  "end": 10.34,
+  "text": "them back She",
+  "width": 735.4,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 10.34,
+  "end": 10.87,
+  "text": "was born on",
+  "width": 611.6,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.87,
+  "end": 11.42,
+  "text": "the thirteenth of",
+  "width": 842.2,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.42,
+  "end": 11.86,
+  "text": "December",
+  "width": 509.6,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.04,
+  "end": 12.41,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.41,
+  "end": 13.24,
+  "text": "eighty-nine in",
+  "width": 694.3,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.24,
+  "end": 14.01,
+  "text": "Pennsylvania",
+  "width": 664.3,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.17,
+  "end": 14.64,
+  "text": "named after",
+  "width": 619.7,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 14.64,
+  "end": 15.93,
+  "text": "James Taylor At",
+  "width": 769.9,
+  "slot": 10
+ },
+ {
+  "i": 21,
+  "start": 15.93,
+  "end": 16.85,
+  "text": "fifteen she signed",
+  "width": 893.3,
+  "slot": 10
+ },
+ {
+  "i": 22,
+  "start": 16.85,
+  "end": 17.45,
+  "text": "to Big Machine",
+  "width": 745.4,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.45,
+  "end": 18.27,
+  "text": "Records and the",
+  "width": 804.4,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 18.27,
+  "end": 19.07,
+  "text": "contract gave the",
+  "width": 881.0,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.07,
+  "end": 19.87,
+  "text": "label her first",
+  "width": 673.7,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.87,
+  "end": 20.64,
+  "text": "six albums",
+  "width": 531.8,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 21.12,
+  "end": 21.55,
+  "text": "In June of",
+  "width": 480.8,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 21.55,
+  "end": 22.23,
+  "text": "twenty nineteen",
+  "width": 828.4,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 22.39,
+  "end": 22.93,
+  "text": "the label was",
+  "width": 659.7,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 22.93,
+  "end": 23.64,
+  "text": "sold to Scooter",
+  "width": 740.9,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 23.64,
+  "end": 24.43,
+  "text": "Braun's company",
+  "width": 858.5,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.7,
+  "end": 25.39,
+  "text": "reported at more",
+  "width": 857.3,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 25.39,
+  "end": 25.8,
+  "text": "than three",
+  "width": 531.9,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 25.8,
+  "end": 26.42,
+  "text": "hundred million",
+  "width": 800.0,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 26.42,
+  "end": 27.24,
+  "text": "dollars and the",
+  "width": 751.3,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 27.24,
+  "end": 28.1,
+  "text": "masters went with",
+  "width": 936.9,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 28.1,
+  "end": 28.22,
+  "text": "it",
+  "width": 73.9,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 28.71,
+  "end": 29.2,
+  "text": "She learned of",
+  "width": 716.0,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 29.2,
+  "end": 29.76,
+  "text": "the sale when",
+  "width": 696.0,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 29.76,
+  "end": 30.4,
+  "text": "it was announced",
+  "width": 880.5,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 30.57,
+  "end": 31.04,
+  "text": "and called it",
+  "width": 610.5,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 31.04,
+  "end": 31.72,
+  "text": "her worst case",
+  "width": 728.8,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 31.72,
+  "end": 32.94,
+  "text": "scenario So she",
+  "width": 767.6,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 32.94,
+  "end": 33.45,
+  "text": "recorded the",
+  "width": 639.1,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 33.45,
+  "end": 34.26,
+  "text": "catalogue again",
+  "width": 802.4,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 34.44,
+  "end": 35.29,
+  "text": "song by song",
+  "width": 651.4,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 35.46,
+  "end": 35.82,
+  "text": "and the new",
+  "width": 618.0,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 35.82,
+  "end": 36.9,
+  "text": "versions Taylor's",
+  "width": 827.2,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 36.9,
+  "end": 37.63,
+  "text": "Version went to",
+  "width": 786.4,
+  "slot": 8
+ },
+ {
+  "i": 50,
+  "start": 37.63,
+  "end": 38.73,
+  "text": "number one Then",
+  "width": 884.5,
+  "slot": 8
+ },
+ {
+  "i": 51,
+  "start": 38.73,
+  "end": 39.39,
+  "text": "came the Eras",
+  "width": 698.8,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 39.39,
+  "end": 40.33,
+  "text": "Tour a hundred",
+  "width": 762.5,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 40.33,
+  "end": 40.98,
+  "text": "and forty-nine",
+  "width": 714.9,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 40.98,
+  "end": 41.88,
+  "text": "shows and two",
+  "width": 742.9,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 41.88,
+  "end": 42.77,
+  "text": "billion dollars in",
+  "width": 802.8,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 42.77,
+  "end": 43.5,
+  "text": "ticket sales",
+  "width": 565.2,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 43.96,
+  "end": 44.54,
+  "text": "On the thirtieth",
+  "width": 792.6,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 44.54,
+  "end": 45.29,
+  "text": "of May twenty",
+  "width": 718.3,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 45.29,
+  "end": 46.18,
+  "text": "twenty-five she",
+  "width": 772.0,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 46.18,
+  "end": 46.47,
+  "text": "bought her",
+  "width": 559.5,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 46.47,
+  "end": 47.24,
+  "text": "masters back",
+  "width": 669.0,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 47.56,
+  "end": 48.29,
+  "text": "every recording",
+  "width": 783.4,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 48.29,
+  "end": 48.72,
+  "text": "she had ever",
+  "width": 634.4,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 48.72,
+  "end": 49.07,
+  "text": "made",
+  "width": 281.0,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 49.49,
+  "end": 50.09,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 50.09,
+  "end": 50.66,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 50.66,
+  "end": 51.11,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

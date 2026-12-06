@@ -1,0 +1,882 @@
+[
+ {
+  "word": "She",
+  "start": 0.0,
+  "end": 0.15
+ },
+ {
+  "word": "called",
+  "start": 0.15,
+  "end": 0.4
+ },
+ {
+  "word": "it",
+  "start": 0.4,
+  "end": 0.48
+ },
+ {
+  "word": "stolen",
+  "start": 0.48,
+  "end": 0.98
+ },
+ {
+  "word": "her",
+  "start": 1.23,
+  "end": 1.4
+ },
+ {
+  "word": "own",
+  "start": 1.4,
+  "end": 1.58
+ },
+ {
+  "word": "music",
+  "start": 1.58,
+  "end": 1.88
+ },
+ {
+  "word": "taken",
+  "start": 1.88,
+  "end": 2.19
+ },
+ {
+  "word": "from",
+  "start": 2.19,
+  "end": 2.37
+ },
+ {
+  "word": "her",
+  "start": 2.37,
+  "end": 2.54
+ },
+ {
+  "word": "and",
+  "start": 2.69,
+  "end": 2.88
+ },
+ {
+  "word": "built",
+  "start": 2.88,
+  "end": 3.1
+ },
+ {
+  "word": "the",
+  "start": 3.1,
+  "end": 3.18
+ },
+ {
+  "word": "biggest",
+  "start": 3.18,
+  "end": 3.57
+ },
+ {
+  "word": "tour",
+  "start": 3.57,
+  "end": 3.8
+ },
+ {
+  "word": "in",
+  "start": 3.8,
+  "end": 3.87
+ },
+ {
+  "word": "history",
+  "start": 3.87,
+  "end": 4.27
+ },
+ {
+  "word": "to",
+  "start": 4.27,
+  "end": 4.37
+ },
+ {
+  "word": "buy",
+  "start": 4.37,
+  "end": 4.6
+ },
+ {
+  "word": "it",
+  "start": 4.6,
+  "end": 4.71
+ },
+ {
+  "word": "back",
+  "start": 4.71,
+  "end": 5.09
+ },
+ {
+  "word": "This",
+  "start": 5.56,
+  "end": 5.74
+ },
+ {
+  "word": "is",
+  "start": 5.74,
+  "end": 5.88
+ },
+ {
+  "word": "the",
+  "start": 5.88,
+  "end": 5.96
+ },
+ {
+  "word": "story",
+  "start": 5.96,
+  "end": 6.39
+ },
+ {
+  "word": "of",
+  "start": 6.39,
+  "end": 6.47
+ },
+ {
+  "word": "Taylor",
+  "start": 6.47,
+  "end": 6.85
+ },
+ {
+  "word": "Swift",
+  "start": 6.85,
+  "end": 7.29
+ },
+ {
+  "word": "who",
+  "start": 7.47,
+  "end": 7.57
+ },
+ {
+  "word": "lost",
+  "start": 7.57,
+  "end": 7.85
+ },
+ {
+  "word": "her",
+  "start": 7.85,
+  "end": 7.94
+ },
+ {
+  "word": "first",
+  "start": 7.94,
+  "end": 8.27
+ },
+ {
+  "word": "six",
+  "start": 8.27,
+  "end": 8.49
+ },
+ {
+  "word": "albums",
+  "start": 8.49,
+  "end": 8.88
+ },
+ {
+  "word": "and",
+  "start": 9.05,
+  "end": 9.17
+ },
+ {
+  "word": "took",
+  "start": 9.17,
+  "end": 9.36
+ },
+ {
+  "word": "them",
+  "start": 9.36,
+  "end": 9.5
+ },
+ {
+  "word": "back",
+  "start": 9.5,
+  "end": 9.85
+ },
+ {
+  "word": "She",
+  "start": 10.24,
+  "end": 10.34
+ },
+ {
+  "word": "was",
+  "start": 10.34,
+  "end": 10.48
+ },
+ {
+  "word": "born",
+  "start": 10.48,
+  "end": 10.77
+ },
+ {
+  "word": "on",
+  "start": 10.77,
+  "end": 10.87
+ },
+ {
+  "word": "the",
+  "start": 10.87,
+  "end": 10.94
+ },
+ {
+  "word": "thirteenth",
+  "start": 10.94,
+  "end": 11.35
+ },
+ {
+  "word": "of",
+  "start": 11.35,
+  "end": 11.42
+ },
+ {
+  "word": "December",
+  "start": 11.42,
+  "end": 11.86
+ },
+ {
+  "word": "nineteen",
+  "start": 12.04,
+  "end": 12.41
+ },
+ {
+  "word": "eighty-nine",
+  "start": 12.41,
+  "end": 12.93
+ },
+ {
+  "word": "in",
+  "start": 13.11,
+  "end": 13.24
+ },
+ {
+  "word": "Pennsylvania",
+  "start": 13.24,
+  "end": 14.01
+ },
+ {
+  "word": "named",
+  "start": 14.17,
+  "end": 14.42
+ },
+ {
+  "word": "after",
+  "start": 14.42,
+  "end": 14.64
+ },
+ {
+  "word": "James",
+  "start": 14.64,
+  "end": 15.02
+ },
+ {
+  "word": "Taylor",
+  "start": 15.02,
+  "end": 15.49
+ },
+ {
+  "word": "At",
+  "start": 15.83,
+  "end": 15.93
+ },
+ {
+  "word": "fifteen",
+  "start": 15.93,
+  "end": 16.41
+ },
+ {
+  "word": "she",
+  "start": 16.41,
+  "end": 16.55
+ },
+ {
+  "word": "signed",
+  "start": 16.55,
+  "end": 16.85
+ },
+ {
+  "word": "to",
+  "start": 16.85,
+  "end": 16.95
+ },
+ {
+  "word": "Big",
+  "start": 16.95,
+  "end": 17.14
+ },
+ {
+  "word": "Machine",
+  "start": 17.14,
+  "end": 17.45
+ },
+ {
+  "word": "Records",
+  "start": 17.45,
+  "end": 17.9
+ },
+ {
+  "word": "and",
+  "start": 18.09,
+  "end": 18.21
+ },
+ {
+  "word": "the",
+  "start": 18.21,
+  "end": 18.27
+ },
+ {
+  "word": "contract",
+  "start": 18.27,
+  "end": 18.78
+ },
+ {
+  "word": "gave",
+  "start": 18.78,
+  "end": 18.99
+ },
+ {
+  "word": "the",
+  "start": 18.99,
+  "end": 19.07
+ },
+ {
+  "word": "label",
+  "start": 19.07,
+  "end": 19.41
+ },
+ {
+  "word": "her",
+  "start": 19.41,
+  "end": 19.52
+ },
+ {
+  "word": "first",
+  "start": 19.52,
+  "end": 19.87
+ },
+ {
+  "word": "six",
+  "start": 19.87,
+  "end": 20.1
+ },
+ {
+  "word": "albums",
+  "start": 20.1,
+  "end": 20.64
+ },
+ {
+  "word": "In",
+  "start": 21.12,
+  "end": 21.24
+ },
+ {
+  "word": "June",
+  "start": 21.24,
+  "end": 21.48
+ },
+ {
+  "word": "of",
+  "start": 21.48,
+  "end": 21.55
+ },
+ {
+  "word": "twenty",
+  "start": 21.55,
+  "end": 21.79
+ },
+ {
+  "word": "nineteen",
+  "start": 21.79,
+  "end": 22.23
+ },
+ {
+  "word": "the",
+  "start": 22.39,
+  "end": 22.46
+ },
+ {
+  "word": "label",
+  "start": 22.46,
+  "end": 22.8
+ },
+ {
+  "word": "was",
+  "start": 22.8,
+  "end": 22.93
+ },
+ {
+  "word": "sold",
+  "start": 22.93,
+  "end": 23.19
+ },
+ {
+  "word": "to",
+  "start": 23.19,
+  "end": 23.27
+ },
+ {
+  "word": "Scooter",
+  "start": 23.27,
+  "end": 23.64
+ },
+ {
+  "word": "Braun's",
+  "start": 23.64,
+  "end": 24.0
+ },
+ {
+  "word": "company",
+  "start": 24.0,
+  "end": 24.43
+ },
+ {
+  "word": "reported",
+  "start": 24.7,
+  "end": 25.12
+ },
+ {
+  "word": "at",
+  "start": 25.12,
+  "end": 25.2
+ },
+ {
+  "word": "more",
+  "start": 25.2,
+  "end": 25.39
+ },
+ {
+  "word": "than",
+  "start": 25.39,
+  "end": 25.55
+ },
+ {
+  "word": "three",
+  "start": 25.55,
+  "end": 25.8
+ },
+ {
+  "word": "hundred",
+  "start": 25.8,
+  "end": 26.08
+ },
+ {
+  "word": "million",
+  "start": 26.08,
+  "end": 26.42
+ },
+ {
+  "word": "dollars",
+  "start": 26.42,
+  "end": 26.89
+ },
+ {
+  "word": "and",
+  "start": 27.06,
+  "end": 27.18
+ },
+ {
+  "word": "the",
+  "start": 27.18,
+  "end": 27.24
+ },
+ {
+  "word": "masters",
+  "start": 27.24,
+  "end": 27.74
+ },
+ {
+  "word": "went",
+  "start": 27.74,
+  "end": 27.91
+ },
+ {
+  "word": "with",
+  "start": 27.91,
+  "end": 28.1
+ },
+ {
+  "word": "it",
+  "start": 28.1,
+  "end": 28.22
+ },
+ {
+  "word": "She",
+  "start": 28.71,
+  "end": 28.84
+ },
+ {
+  "word": "learned",
+  "start": 28.84,
+  "end": 29.13
+ },
+ {
+  "word": "of",
+  "start": 29.13,
+  "end": 29.2
+ },
+ {
+  "word": "the",
+  "start": 29.2,
+  "end": 29.28
+ },
+ {
+  "word": "sale",
+  "start": 29.28,
+  "end": 29.64
+ },
+ {
+  "word": "when",
+  "start": 29.64,
+  "end": 29.76
+ },
+ {
+  "word": "it",
+  "start": 29.76,
+  "end": 29.82
+ },
+ {
+  "word": "was",
+  "start": 29.82,
+  "end": 29.95
+ },
+ {
+  "word": "announced",
+  "start": 29.95,
+  "end": 30.4
+ },
+ {
+  "word": "and",
+  "start": 30.57,
+  "end": 30.69
+ },
+ {
+  "word": "called",
+  "start": 30.69,
+  "end": 30.98
+ },
+ {
+  "word": "it",
+  "start": 30.98,
+  "end": 31.04
+ },
+ {
+  "word": "her",
+  "start": 31.04,
+  "end": 31.13
+ },
+ {
+  "word": "worst",
+  "start": 31.13,
+  "end": 31.45
+ },
+ {
+  "word": "case",
+  "start": 31.45,
+  "end": 31.72
+ },
+ {
+  "word": "scenario",
+  "start": 31.72,
+  "end": 32.3
+ },
+ {
+  "word": "So",
+  "start": 32.68,
+  "end": 32.8
+ },
+ {
+  "word": "she",
+  "start": 32.8,
+  "end": 32.94
+ },
+ {
+  "word": "recorded",
+  "start": 32.94,
+  "end": 33.39
+ },
+ {
+  "word": "the",
+  "start": 33.39,
+  "end": 33.45
+ },
+ {
+  "word": "catalogue",
+  "start": 33.45,
+  "end": 33.99
+ },
+ {
+  "word": "again",
+  "start": 33.99,
+  "end": 34.26
+ },
+ {
+  "word": "song",
+  "start": 34.44,
+  "end": 34.73
+ },
+ {
+  "word": "by",
+  "start": 34.73,
+  "end": 34.88
+ },
+ {
+  "word": "song",
+  "start": 34.88,
+  "end": 35.29
+ },
+ {
+  "word": "and",
+  "start": 35.46,
+  "end": 35.56
+ },
+ {
+  "word": "the",
+  "start": 35.56,
+  "end": 35.62
+ },
+ {
+  "word": "new",
+  "start": 35.62,
+  "end": 35.82
+ },
+ {
+  "word": "versions",
+  "start": 35.82,
+  "end": 36.29
+ },
+ {
+  "word": "Taylor's",
+  "start": 36.47,
+  "end": 36.9
+ },
+ {
+  "word": "Version",
+  "start": 36.9,
+  "end": 37.23
+ },
+ {
+  "word": "went",
+  "start": 37.41,
+  "end": 37.56
+ },
+ {
+  "word": "to",
+  "start": 37.56,
+  "end": 37.63
+ },
+ {
+  "word": "number",
+  "start": 37.63,
+  "end": 37.85
+ },
+ {
+  "word": "one",
+  "start": 37.85,
+  "end": 38.18
+ },
+ {
+  "word": "Then",
+  "start": 38.55,
+  "end": 38.73
+ },
+ {
+  "word": "came",
+  "start": 38.73,
+  "end": 38.94
+ },
+ {
+  "word": "the",
+  "start": 38.94,
+  "end": 39.09
+ },
+ {
+  "word": "Eras",
+  "start": 39.09,
+  "end": 39.39
+ },
+ {
+  "word": "Tour",
+  "start": 39.39,
+  "end": 39.69
+ },
+ {
+  "word": "a",
+  "start": 39.87,
+  "end": 39.91
+ },
+ {
+  "word": "hundred",
+  "start": 39.91,
+  "end": 40.33
+ },
+ {
+  "word": "and",
+  "start": 40.33,
+  "end": 40.44
+ },
+ {
+  "word": "forty-nine",
+  "start": 40.44,
+  "end": 40.98
+ },
+ {
+  "word": "shows",
+  "start": 40.98,
+  "end": 41.36
+ },
+ {
+  "word": "and",
+  "start": 41.53,
+  "end": 41.67
+ },
+ {
+  "word": "two",
+  "start": 41.67,
+  "end": 41.88
+ },
+ {
+  "word": "billion",
+  "start": 41.88,
+  "end": 42.22
+ },
+ {
+  "word": "dollars",
+  "start": 42.22,
+  "end": 42.65
+ },
+ {
+  "word": "in",
+  "start": 42.65,
+  "end": 42.77
+ },
+ {
+  "word": "ticket",
+  "start": 42.77,
+  "end": 43.06
+ },
+ {
+  "word": "sales",
+  "start": 43.06,
+  "end": 43.5
+ },
+ {
+  "word": "On",
+  "start": 43.96,
+  "end": 44.08
+ },
+ {
+  "word": "the",
+  "start": 44.08,
+  "end": 44.15
+ },
+ {
+  "word": "thirtieth",
+  "start": 44.15,
+  "end": 44.54
+ },
+ {
+  "word": "of",
+  "start": 44.54,
+  "end": 44.61
+ },
+ {
+  "word": "May",
+  "start": 44.61,
+  "end": 44.83
+ },
+ {
+  "word": "twenty",
+  "start": 45.02,
+  "end": 45.29
+ },
+ {
+  "word": "twenty-five",
+  "start": 45.29,
+  "end": 45.86
+ },
+ {
+  "word": "she",
+  "start": 46.03,
+  "end": 46.18
+ },
+ {
+  "word": "bought",
+  "start": 46.18,
+  "end": 46.38
+ },
+ {
+  "word": "her",
+  "start": 46.38,
+  "end": 46.47
+ },
+ {
+  "word": "masters",
+  "start": 46.47,
+  "end": 46.92
+ },
+ {
+  "word": "back",
+  "start": 46.92,
+  "end": 47.24
+ },
+ {
+  "word": "every",
+  "start": 47.56,
+  "end": 47.8
+ },
+ {
+  "word": "recording",
+  "start": 47.8,
+  "end": 48.29
+ },
+ {
+  "word": "she",
+  "start": 48.29,
+  "end": 48.44
+ },
+ {
+  "word": "had",
+  "start": 48.44,
+  "end": 48.54
+ },
+ {
+  "word": "ever",
+  "start": 48.54,
+  "end": 48.72
+ },
+ {
+  "word": "made",
+  "start": 48.72,
+  "end": 49.07
+ },
+ {
+  "word": "Watch",
+  "start": 49.49,
+  "end": 49.8
+ },
+ {
+  "word": "the",
+  "start": 49.8,
+  "end": 49.88
+ },
+ {
+  "word": "full",
+  "start": 49.88,
+  "end": 50.09
+ },
+ {
+  "word": "story",
+  "start": 50.09,
+  "end": 50.47
+ },
+ {
+  "word": "on",
+  "start": 50.47,
+  "end": 50.58
+ },
+ {
+  "word": "the",
+  "start": 50.58,
+  "end": 50.66
+ },
+ {
+  "word": "channel",
+  "start": 50.66,
+  "end": 51.11
+ }
+]
