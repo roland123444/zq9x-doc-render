@@ -1,0 +1,610 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.72,
+  "text": "Over one Easter",
+  "width": 793.7,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.72,
+  "end": 1.78,
+  "text": "weekend a gang",
+  "width": 819.0,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.78,
+  "end": 2.44,
+  "text": "of pensioners",
+  "width": 676.7,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.44,
+  "end": 2.9,
+  "text": "drilled through",
+  "width": 757.7,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.9,
+  "end": 3.43,
+  "text": "half a metre",
+  "width": 610.9,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.43,
+  "end": 4.33,
+  "text": "of concrete and",
+  "width": 777.4,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.33,
+  "end": 5.11,
+  "text": "stole fourteen",
+  "width": 709.6,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.11,
+  "end": 5.92,
+  "text": "million pounds in",
+  "width": 865.6,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.92,
+  "end": 6.39,
+  "text": "jewels",
+  "width": 312.5,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.83,
+  "end": 7.33,
+  "text": "The place was",
+  "width": 695.1,
+  "slot": 6
+ },
+ {
+  "i": 10,
+  "start": 7.33,
+  "end": 8.0,
+  "text": "Hatton Garden",
+  "width": 741.6,
+  "slot": 6
+ },
+ {
+  "i": 11,
+  "start": 8.18,
+  "end": 9.07,
+  "text": "London's diamond",
+  "width": 916.6,
+  "slot": 6
+ },
+ {
+  "i": 12,
+  "start": 9.07,
+  "end": 9.97,
+  "text": "district and the",
+  "width": 767.2,
+  "slot": 6
+ },
+ {
+  "i": 13,
+  "start": 9.97,
+  "end": 10.53,
+  "text": "target was a",
+  "width": 622.1,
+  "slot": 6
+ },
+ {
+  "i": 14,
+  "start": 10.53,
+  "end": 11.23,
+  "text": "vault holding",
+  "width": 663.8,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.23,
+  "end": 12.06,
+  "text": "nearly a thousand",
+  "width": 906.2,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.06,
+  "end": 13.44,
+  "text": "safe deposit boxes",
+  "width": 918.9,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 13.87,
+  "end": 14.47,
+  "text": "On Thursday the",
+  "width": 830.5,
+  "slot": 18
+ },
+ {
+  "i": 18,
+  "start": 14.47,
+  "end": 15.19,
+  "text": "second of April",
+  "width": 742.4,
+  "slot": 18
+ },
+ {
+  "i": 19,
+  "start": 15.38,
+  "end": 15.88,
+  "text": "two thousand",
+  "width": 692.7,
+  "slot": 11
+ },
+ {
+  "i": 20,
+  "start": 15.88,
+  "end": 16.93,
+  "text": "fifteen the staff",
+  "width": 786.3,
+  "slot": 11
+ },
+ {
+  "i": 21,
+  "start": 16.93,
+  "end": 17.84,
+  "text": "locked up and",
+  "width": 698.6,
+  "slot": 11
+ },
+ {
+  "i": 22,
+  "start": 17.84,
+  "end": 18.5,
+  "text": "the gang slipped",
+  "width": 832.6,
+  "slot": 16
+ },
+ {
+  "i": 23,
+  "start": 18.5,
+  "end": 18.85,
+  "text": "in through a",
+  "width": 617.7,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 18.85,
+  "end": 19.98,
+  "text": "lift shaft A",
+  "width": 522.0,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.98,
+  "end": 20.78,
+  "text": "diamond drill",
+  "width": 669.5,
+  "slot": 6
+ },
+ {
+  "i": 26,
+  "start": 20.78,
+  "end": 21.7,
+  "text": "bored three holes",
+  "width": 880.6,
+  "slot": 6
+ },
+ {
+  "i": 27,
+  "start": 21.7,
+  "end": 22.18,
+  "text": "through the vault",
+  "width": 886.2,
+  "slot": 6
+ },
+ {
+  "i": 28,
+  "start": 22.18,
+  "end": 22.85,
+  "text": "wall but a",
+  "width": 491.8,
+  "slot": 6
+ },
+ {
+  "i": 29,
+  "start": 22.85,
+  "end": 23.6,
+  "text": "steel cabinet",
+  "width": 641.6,
+  "slot": 17
+ },
+ {
+  "i": 30,
+  "start": 23.6,
+  "end": 24.17,
+  "text": "blocked the way",
+  "width": 814.6,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.34,
+  "end": 24.7,
+  "text": "and they went",
+  "width": 718.3,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.7,
+  "end": 24.97,
+  "text": "home",
+  "width": 284.9,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 24.97,
+  "end": 25.68,
+  "text": "empty-handed",
+  "width": 730.6,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 26.15,
+  "end": 26.65,
+  "text": "The alarm had",
+  "width": 719.0,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 26.65,
+  "end": 27.26,
+  "text": "gone off after",
+  "width": 688.3,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 27.26,
+  "end": 28.02,
+  "text": "midnight and the",
+  "width": 870.2,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 28.02,
+  "end": 28.84,
+  "text": "police were told",
+  "width": 795.0,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 29.04,
+  "end": 29.87,
+  "text": "but nobody came",
+  "width": 866.5,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 30.04,
+  "end": 30.73,
+  "text": "so on Saturday",
+  "width": 739.8,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 30.73,
+  "end": 31.52,
+  "text": "night the gang",
+  "width": 741.5,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 31.52,
+  "end": 32.07,
+  "text": "came back",
+  "width": 532.2,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 32.52,
+  "end": 32.92,
+  "text": "They pushed the",
+  "width": 824.6,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 32.92,
+  "end": 33.69,
+  "text": "cabinet aside",
+  "width": 662.8,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 33.87,
+  "end": 34.4,
+  "text": "crawled through",
+  "width": 828.8,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 34.4,
+  "end": 35.2,
+  "text": "the wall and",
+  "width": 616.6,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 35.2,
+  "end": 35.5,
+  "text": "emptied",
+  "width": 416.9,
+  "slot": 3
+ },
+ {
+  "i": 47,
+  "start": 35.5,
+  "end": 36.09,
+  "text": "seventy-three",
+  "width": 691.7,
+  "slot": 3
+ },
+ {
+  "i": 48,
+  "start": 36.09,
+  "end": 36.95,
+  "text": "boxes of gold",
+  "width": 659.4,
+  "slot": 3
+ },
+ {
+  "i": 49,
+  "start": 37.14,
+  "end": 37.9,
+  "text": "diamonds and",
+  "width": 708.4,
+  "slot": 3
+ },
+ {
+  "i": 50,
+  "start": 37.9,
+  "end": 38.76,
+  "text": "cash The",
+  "width": 435.9,
+  "slot": 3
+ },
+ {
+  "i": 51,
+  "start": 38.76,
+  "end": 39.4,
+  "text": "ringleader was",
+  "width": 744.4,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 39.4,
+  "end": 40.2,
+  "text": "Brian Reader",
+  "width": 648.5,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 40.39,
+  "end": 41.76,
+  "text": "seventy-six a thief",
+  "width": 908.8,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 41.76,
+  "end": 42.21,
+  "text": "who had once",
+  "width": 692.7,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 42.21,
+  "end": 42.81,
+  "text": "helped launder",
+  "width": 757.1,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 42.81,
+  "end": 43.54,
+  "text": "the proceeds of",
+  "width": 772.0,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 43.54,
+  "end": 44.2,
+  "text": "the Brink's-Mat",
+  "width": 768.6,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 44.2,
+  "end": 45.49,
+  "text": "robbery Cameras",
+  "width": 854.2,
+  "slot": 12
+ },
+ {
+  "i": 59,
+  "start": 45.49,
+  "end": 46.23,
+  "text": "and bugged cars",
+  "width": 826.3,
+  "slot": 3
+ },
+ {
+  "i": 60,
+  "start": 46.23,
+  "end": 47.01,
+  "text": "gave them away",
+  "width": 821.4,
+  "slot": 3
+ },
+ {
+  "i": 61,
+  "start": 47.22,
+  "end": 47.55,
+  "text": "and in two",
+  "width": 528.5,
+  "slot": 3
+ },
+ {
+  "i": 62,
+  "start": 47.55,
+  "end": 48.36,
+  "text": "thousand sixteen",
+  "width": 867.1,
+  "slot": 3
+ },
+ {
+  "i": 63,
+  "start": 48.52,
+  "end": 49.12,
+  "text": "six men were",
+  "width": 660.2,
+  "slot": 3
+ },
+ {
+  "i": 64,
+  "start": 49.12,
+  "end": 50.3,
+  "text": "jailed The man",
+  "width": 733.3,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 50.3,
+  "end": 51.01,
+  "text": "they called Basil",
+  "width": 808.6,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 51.01,
+  "end": 51.7,
+  "text": "was not caught",
+  "width": 768.6,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 51.7,
+  "end": 52.15,
+  "text": "until two",
+  "width": 452.7,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 52.15,
+  "end": 52.53,
+  "text": "thousand",
+  "width": 475.8,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 52.53,
+  "end": 53.25,
+  "text": "eighteen and",
+  "width": 661.3,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 53.25,
+  "end": 53.68,
+  "text": "most of the",
+  "width": 574.0,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 53.68,
+  "end": 54.32,
+  "text": "loot was never",
+  "width": 729.6,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 54.32,
+  "end": 54.78,
+  "text": "found",
+  "width": 295.3,
+  "slot": 1
+ },
+ {
+  "i": 73,
+  "start": 55.2,
+  "end": 55.83,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 5
+ },
+ {
+  "i": 74,
+  "start": 55.83,
+  "end": 56.44,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 2
+ },
+ {
+  "i": 75,
+  "start": 56.44,
+  "end": 56.9,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

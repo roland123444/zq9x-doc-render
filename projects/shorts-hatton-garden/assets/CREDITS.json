@@ -1,0 +1,136 @@
+{
+ "building.jpg": {
+  "title": "88-90 Hatton Garden, front door TQ3181 U23 (perspective).jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:88-90_Hatton_Garden%2C_front_door_TQ3181_U23_%28perspective%29.jpg",
+  "licence": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:RHaworth\" title=\"User:RHaworth\">RHaworth</a>",
+  "orig_size": [
+   1314,
+   1592
+  ],
+  "bytes": 440097
+ },
+ "premises.jpg": {
+  "title": "Hatton Garden Safe Deposit Ltd.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Hatton_Garden_Safe_Deposit_Ltd.jpg",
+  "licence": "CC BY-SA 3.0",
+  "artist": "<a href=\"https://en.wikipedia.org/wiki/User:Andrew_Davidson\" class=\"extiw\" title=\"wikipedia:User:Andrew Davidson\">Andrew",
+  "orig_size": [
+   1239,
+   1171
+  ],
+  "bytes": 553630
+ },
+ "drill.jpg": {
+  "title": "Kernbohrgeraet auf stativ.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Kernbohrgeraet_auf_stativ.jpg",
+  "licence": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Starwhooper\" title=\"User:Starwhooper\">Thiemo Schuff</a>",
+  "orig_size": [
+   2304,
+   3072
+  ],
+  "bytes": 4349680
+ },
+ "shaft.jpg": {
+  "title": "Lift Shaft - Flickr - SpindlierHades.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Lift_Shaft_-_Flickr_-_SpindlierHades.jpg",
+  "licence": "CC BY 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/69045767@N00\">Richard Kelly</a> from Manches",
+  "orig_size": [
+   2048,
+   1536
+  ],
+  "bytes": 877742
+ },
+ "cctv.jpg": {
+  "title": "CCTV cameras in Mumbai.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:CCTV_cameras_in_Mumbai.jpg",
+  "licence": "CC0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Punit_Rajpal&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"U",
+  "orig_size": [
+   5184,
+   2592
+  ],
+  "bytes": 2576673
+ },
+ "court.jpg": {
+  "title": "Woolwich Crown Court - geograph.org.uk - 7717781.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Woolwich_Crown_Court_-_geograph.org.uk_-_7717781.jpg",
+  "licence": "CC BY-SA 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/profile/3101\">N Chadwick</a>\u00a0<span class=\"mw-v",
+  "orig_size": [
+   1024,
+   684
+  ],
+  "bytes": 195617
+ },
+ "gold.jpg": {
+  "title": "Gold Ingots on white background.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gold_Ingots_on_white_background.jpg",
+  "licence": "Public domain",
+  "artist": "Szaaman",
+  "orig_size": [
+   3445,
+   2082
+  ],
+  "bytes": 2934953
+ },
+ "diamonds.jpg": {
+  "title": "Diamond Jewellery Ghat work.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Diamond_Jewellery_Ghat_work.jpg",
+  "licence": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Bapon5243\" title=\"User:Bapon5243\">Bapon5243</a>",
+  "orig_size": [
+   1250,
+   815
+  ],
+  "bytes": 242636
+ },
+ "hatton_map.jpg": {
+  "title": "1890 Bacon Traveler's Pocket Map of London, England - Geographicus - London-bacon-1890.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:1890_Bacon_Traveler%27s_Pocket_Map_of_London%2C_England_-_Geographicus_-_London-bacon-1890.jpg",
+  "licence": "Public domain",
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:George_Washington_Bacon\" class=\"extiw\" title=\"w:en:George Washington Baco",
+  "orig_size": [
+   1440,
+   1149
+  ],
+  "bytes": 1125433,
+  "note": "Crop of the 1890 Bacon map centred on Hatton Garden / Holborn / Farringdon Road (original 6000x4598, public domain)"
+ },
+ "boxes.jpg": {
+  "title": "Safe Deposit Boxes.png",
+  "commons": "https://commons.wikimedia.org/wiki/File:Safe_Deposit_Boxes.png",
+  "licence": "CC0",
+  "artist": "Fixedsun",
+  "orig_size": [
+   4762,
+   3170
+  ],
+  "bytes": 628586,
+  "note": "Downscaled to 1920w from 80MB original"
+ },
+ "vault_wall.jpg": {
+  "title": "Generated illustration \u2014 vault wall with three core-drilled holes + diamond drill rig",
+  "commons": "n/a (generated, place/object illustration \u2014 never a fake photo of a real person)",
+  "licence": "generated",
+  "artist": "Muse media pipeline",
+  "orig_size": [
+   1920,
+   1280
+  ],
+  "bytes": 641123
+ },
+ "cabinet.jpg": {
+  "title": "Generated illustration \u2014 steel cabinet bolted to floor and ceiling in front of a vault wall",
+  "commons": "n/a (generated, place/object illustration \u2014 never a fake photo of a real person)",
+  "licence": "generated",
+  "artist": "Muse media pipeline",
+  "orig_size": [
+   1920,
+   1280
+  ],
+  "bytes": 558542
+ }
+}
