@@ -12,8 +12,9 @@ STATUS: FILLED from ~/workspace/long-form-videos/doc-shorts/robert-downey-jr-s1/
 56.8s = 1,704 frames. 10 photos, each once; NO background map (MAP_KEY None
 — no clean raster LA map verified; the hub row is the two RDJ portraits).
 SEVEN year cards (1965, 1992, 1996, 1999, 2001, 2008, 2024). Two stamps:
-PRISON on corcoran (the prison), COMEBACK on rdj_2014a (the suit / Iron Man
-turn). NO KILLED stamp — nobody dies in this story. NO long exists for this
+PRISON on corcoran (the prison), COMEBACK on the helmet (the suit / Iron
+Man turn — stamped at "suit", 39.85, as the camera whips to the helmet
+punch). NO KILLED stamp — nobody dies in this story. NO long exists for this
 topic — every image gathered fresh from Wikimedia Commons (PD/CC, licences
 in ASSETS.md in the prep dir). NEVER a generated fake photograph of a real
 person — portraits are real photos only (Alan Light 1990, Gage Skidmore
@@ -257,7 +258,7 @@ K = [
      (35.75, 900, 3573, 0.88, 0),    # hollywood_sign punch (Hollywood)
      (36.4, 900, 3573, 0.89, 0),     # hollywood_sign hold
      (37.69, 900, 4673, 0.88, 0),    # rdj_2014a punch (clean)
-     (38.3, 900, 4673, 0.89, 0),     # rdj_2014a hold (COMEBACK stamp at 39.85)
+     (38.3, 900, 4673, 0.89, 0),     # rdj_2014a hold (camera leaves for the helmet punch at 38.3; COMEBACK stamp lands on the helmet at 39.85)
      (40.60, 2700, 3561, 0.90, 0),   # helmet punch (Iron)
      (41.2, 2700, 3561, 0.91, 0),    # helmet hold
      (43.0, 1800, 4200, 0.43, 0),    # pull back to Row C cluster ($585m paper)
@@ -532,10 +533,13 @@ def build():
     add(make_card(IMG["oscar_statue"], 500), 2700, 4150, -2, 44.56, "make_card", 500, PHOTO["oscar_statue"]["h"])
     add(make_card(IMG["rdj_2014b"], 600), 900, 5250, 2, 44.56, "make_card", 600, PHOTO["rdj_2014b"]["h"])
     add(make_card(IMG["rdj_2009"], 500), 2700, 5250, -2, 50.70, "make_card", 500, PHOTO["rdj_2009"]["h"])  # L9 line start; the oscar hold runs to 50.3 so the board is never empty and the "Oppenheimer" caption has a free band
-    # Two stamps: PRISON on the prison (Corcoran), COMEBACK on the turn
-    # (modern RDJ / the suit). Both persist.
+    # Two stamps: PRISON on the prison (Corcoran), COMEBACK on the suit
+    # (the Iron Man helmet — stamped at "suit", 39.85, while the camera
+    # whips to the helmet punch; stamping it on rdj_2014a put it off-frame,
+    # the camera having already left that photo by 39.85 — caught by the
+    # proof pixel check, 2026-12-06). Both persist.
     return [(make_stamp("PRISON"), (2700, 1950), -12, 27.17, None),
-            (make_stamp("COMEBACK"), (900, 4150), -12, 39.85, None)]
+            (make_stamp("COMEBACK"), (2700, 3050), -12, 39.85, None)]
 
 SHAKE_TIMES = (27.17, 39.85)  # stamp slams: PRISON (prison) + COMEBACK (suit); shake 0.35 s, RGB split 0.2 s
 
