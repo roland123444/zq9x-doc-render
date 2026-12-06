@@ -236,7 +236,10 @@ def add(img, cx, cy, rot, t0, kind, w, h):
 # NEVER FROZEN: drift keys ~4s apart (max key gap 3.4s).
 # Deliberate skips: mateo_street is punched at its L2 naming ("Dunbar", 7.89)
 # AND at L4 ("fired", 22.59) — same card, camera revisit, not a reuse.
-# cash_straps is punched at L7 ("original", 43.56) AND at L9 ("five", 51.47).
+# cash_straps is punched once, at L7 ("original", 43.56) — the L9 revisit
+# punch was removed (audit fix 2): a punch->cluster transition mid-caption
+# shares no free caption band, so the L9 cluster comes straight from the
+# prison hold and cash_straps is visible in it for "five"/"missing".
 # The L6 "vault" (35.72) is NOT re-punched — vault was punched at its L3
 # naming ("Allen", 14.47); a whip up to Row B and back inside 1s would break
 # the L6 hold. The L8 "broker" (44.99) is NOT re-punched — forsale was
@@ -352,7 +355,10 @@ ELLS = [
 # 1997 "nineteen" 5.87 ("nineteen" also occurs at 11.33 = "nineteen million",
 # no card); 2001 "two" 47.91 ("two" also occurs at 40.19 = "two years later",
 # no card). ~2.5s each.
-YEAR_CARDS = [(5.57, 8.07, "1997"), (47.61, 50.11, "2001")]
+YEAR_CARDS = [(5.57, 8.07, "1997"), (47.61, 49.46, "2001")]  # 2001 ends
+# the instant the CAUGHT stamp slams (49.46) — the card at full opacity
+# sat on top of the stamp + oval (proof v1 frame 49.61); the card still
+# covers "two" (47.91) with 1.15 s at full opacity after it.
 def to_screen(p, C):
     cx, cy, z, r = C; a = math.radians(-r)
     x, y = (p[0]-cx)*z, (p[1]-cy)*z
