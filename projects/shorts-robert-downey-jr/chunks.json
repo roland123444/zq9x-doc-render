@@ -1,0 +1,618 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.45,
+  "text": "He went from",
+  "width": 683.6,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.45,
+  "end": 1.17,
+  "text": "a prison cell",
+  "width": 600.4,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.17,
+  "end": 1.35,
+  "text": "to the",
+  "width": 299.5,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 1.35,
+  "end": 2.52,
+  "text": "highest-paid actor",
+  "width": 915.6,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.52,
+  "end": 2.98,
+  "text": "on Earth",
+  "width": 424.5,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.42,
+  "end": 4.13,
+  "text": "This is Robert",
+  "width": 675.1,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.13,
+  "end": 5.37,
+  "text": "Downey Jr Born",
+  "width": 769.9,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.37,
+  "end": 5.81,
+  "text": "in nineteen",
+  "width": 570.5,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.81,
+  "end": 7.07,
+  "text": "sixty-five he was",
+  "width": 828.2,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 7.07,
+  "end": 7.77,
+  "text": "acting by the",
+  "width": 653.1,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.77,
+  "end": 8.53,
+  "text": "age of five",
+  "width": 520.6,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.74,
+  "end": 9.07,
+  "text": "and by the",
+  "width": 527.8,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 9.07,
+  "end": 9.82,
+  "text": "nineteen eighties",
+  "width": 875.6,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 9.82,
+  "end": 10.03,
+  "text": "he was",
+  "width": 346.5,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.03,
+  "end": 10.64,
+  "text": "Hollywood's",
+  "width": 602.3,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 10.64,
+  "end": 11.29,
+  "text": "brightest young",
+  "width": 803.3,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 11.29,
+  "end": 11.75,
+  "text": "star",
+  "width": 198.9,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.26,
+  "end": 12.7,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 12.7,
+  "end": 13.37,
+  "text": "ninety-two he",
+  "width": 695.2,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 13.37,
+  "end": 14.04,
+  "text": "played Charlie",
+  "width": 714.8,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 14.04,
+  "end": 15.15,
+  "text": "Chaplin and was",
+  "width": 816.9,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.15,
+  "end": 15.89,
+  "text": "nominated for an",
+  "width": 872.3,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 15.89,
+  "end": 16.9,
+  "text": "Academy Award",
+  "width": 806.0,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.24,
+  "end": 17.76,
+  "text": "Then the drugs",
+  "width": 756.0,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 17.76,
+  "end": 18.63,
+  "text": "took over and",
+  "width": 691.9,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 18.63,
+  "end": 19.06,
+  "text": "in nineteen",
+  "width": 570.5,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.06,
+  "end": 19.83,
+  "text": "ninety-six he was",
+  "width": 864.0,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 19.83,
+  "end": 20.41,
+  "text": "arrested on",
+  "width": 577.4,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 20.41,
+  "end": 21.39,
+  "text": "Sunset Boulevard",
+  "width": 871.1,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 21.56,
+  "end": 22.22,
+  "text": "with cocaine",
+  "width": 631.6,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 22.4,
+  "end": 23.22,
+  "text": "heroin and a",
+  "width": 628.1,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 23.22,
+  "end": 23.56,
+  "text": "gun",
+  "width": 194.7,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.19,
+  "end": 24.78,
+  "text": "Arrested again",
+  "width": 738.7,
+  "slot": 2
+ },
+ {
+  "i": 33,
+  "start": 24.78,
+  "end": 25.51,
+  "text": "and again in",
+  "width": 617.9,
+  "slot": 2
+ },
+ {
+  "i": 34,
+  "start": 25.51,
+  "end": 25.85,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 25.85,
+  "end": 26.43,
+  "text": "ninety-nine a",
+  "width": 660.9,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 26.43,
+  "end": 27.1,
+  "text": "judge sent him",
+  "width": 746.2,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 27.1,
+  "end": 27.69,
+  "text": "to prison for",
+  "width": 619.8,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 27.69,
+  "end": 28.55,
+  "text": "three years for",
+  "width": 740.2,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 28.55,
+  "end": 29.03,
+  "text": "breaking his",
+  "width": 619.6,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 29.03,
+  "end": 29.67,
+  "text": "probation",
+  "width": 493.8,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 30.21,
+  "end": 30.62,
+  "text": "He served a",
+  "width": 581.5,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 30.62,
+  "end": 31.48,
+  "text": "year got out",
+  "width": 613.4,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 31.67,
+  "end": 32.23,
+  "text": "was arrested",
+  "width": 645.5,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 32.23,
+  "end": 33.11,
+  "text": "again and by",
+  "width": 639.9,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 33.11,
+  "end": 33.9,
+  "text": "two thousand and",
+  "width": 908.1,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 33.9,
+  "end": 34.36,
+  "text": "one he was",
+  "width": 559.2,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 34.36,
+  "end": 34.87,
+  "text": "fired from",
+  "width": 503.2,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 34.87,
+  "end": 35.75,
+  "text": "television and",
+  "width": 700.7,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 35.75,
+  "end": 36.29,
+  "text": "Hollywood had",
+  "width": 744.4,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 36.29,
+  "end": 36.94,
+  "text": "written him off",
+  "width": 758.8,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 37.29,
+  "end": 37.69,
+  "text": "Then he got",
+  "width": 593.8,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 37.69,
+  "end": 38.44,
+  "text": "clean and in",
+  "width": 604.7,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 38.44,
+  "end": 39.22,
+  "text": "two thousand and",
+  "width": 908.1,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 39.22,
+  "end": 39.67,
+  "text": "eight he put",
+  "width": 611.2,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 39.67,
+  "end": 40.22,
+  "text": "on the suit",
+  "width": 537.1,
+  "slot": 3
+ },
+ {
+  "i": 56,
+  "start": 40.44,
+  "end": 41.11,
+  "text": "and Iron Man",
+  "width": 671.7,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 41.11,
+  "end": 41.68,
+  "text": "made five",
+  "width": 492.2,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 41.68,
+  "end": 42.12,
+  "text": "hundred and",
+  "width": 641.6,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 42.12,
+  "end": 42.98,
+  "text": "eighty-five million",
+  "width": 910.1,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 42.98,
+  "end": 43.69,
+  "text": "dollars around the",
+  "width": 922.3,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 43.69,
+  "end": 44.09,
+  "text": "world",
+  "width": 286.7,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 44.56,
+  "end": 45.0,
+  "text": "He became the",
+  "width": 747.3,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 45.0,
+  "end": 46.08,
+  "text": "highest-paid actor",
+  "width": 915.6,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 46.08,
+  "end": 46.59,
+  "text": "in the world",
+  "width": 603.1,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 46.82,
+  "end": 47.23,
+  "text": "and in two",
+  "width": 528.5,
+  "slot": 12
+ },
+ {
+  "i": 66,
+  "start": 47.23,
+  "end": 47.75,
+  "text": "thousand and",
+  "width": 691.2,
+  "slot": 24
+ },
+ {
+  "i": 67,
+  "start": 47.75,
+  "end": 48.46,
+  "text": "twenty-four he",
+  "width": 748.8,
+  "slot": 2
+ },
+ {
+  "i": 68,
+  "start": 48.46,
+  "end": 49.21,
+  "text": "won the Academy",
+  "width": 891.7,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 49.21,
+  "end": 49.71,
+  "text": "Award for",
+  "width": 493.7,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 49.71,
+  "end": 50.35,
+  "text": "Oppenheimer",
+  "width": 689.0,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 50.7,
+  "end": 51.23,
+  "text": "From a prison",
+  "width": 687.3,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 51.23,
+  "end": 51.72,
+  "text": "cell to the",
+  "width": 497.0,
+  "slot": 1
+ },
+ {
+  "i": 73,
+  "start": 51.72,
+  "end": 52.62,
+  "text": "top of Hollywood",
+  "width": 850.2,
+  "slot": 1
+ },
+ {
+  "i": 74,
+  "start": 52.99,
+  "end": 53.62,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 75,
+  "start": 53.62,
+  "end": 54.29,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 5
+ },
+ {
+  "i": 76,
+  "start": 54.29,
+  "end": 54.75,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
