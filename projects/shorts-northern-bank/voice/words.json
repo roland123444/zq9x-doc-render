@@ -1,0 +1,927 @@
+[
+ {
+  "word": "No",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "word": "one",
+  "start": 0.2,
+  "end": 0.46
+ },
+ {
+  "word": "broke",
+  "start": 0.46,
+  "end": 0.7
+ },
+ {
+  "word": "into",
+  "start": 0.7,
+  "end": 0.82
+ },
+ {
+  "word": "the",
+  "start": 0.82,
+  "end": 0.9
+ },
+ {
+  "word": "Northern",
+  "start": 0.9,
+  "end": 1.28
+ },
+ {
+  "word": "Bank",
+  "start": 1.28,
+  "end": 1.54
+ },
+ {
+  "word": "in",
+  "start": 1.54,
+  "end": 1.65
+ },
+ {
+  "word": "Belfast",
+  "start": 1.65,
+  "end": 2.22
+ },
+ {
+  "word": "the",
+  "start": 2.37,
+  "end": 2.46
+ },
+ {
+  "word": "robbers",
+  "start": 2.46,
+  "end": 2.94
+ },
+ {
+  "word": "made",
+  "start": 2.94,
+  "end": 3.11
+ },
+ {
+  "word": "the",
+  "start": 3.11,
+  "end": 3.18
+ },
+ {
+  "word": "bankers",
+  "start": 3.18,
+  "end": 3.6
+ },
+ {
+  "word": "rob",
+  "start": 3.6,
+  "end": 3.86
+ },
+ {
+  "word": "it",
+  "start": 3.86,
+  "end": 3.95
+ },
+ {
+  "word": "themselves",
+  "start": 3.95,
+  "end": 4.59
+ },
+ {
+  "word": "On",
+  "start": 5.05,
+  "end": 5.18
+ },
+ {
+  "word": "the",
+  "start": 5.18,
+  "end": 5.25
+ },
+ {
+  "word": "night",
+  "start": 5.25,
+  "end": 5.5
+ },
+ {
+  "word": "of",
+  "start": 5.5,
+  "end": 5.57
+ },
+ {
+  "word": "the",
+  "start": 5.57,
+  "end": 5.64
+ },
+ {
+  "word": "nineteenth",
+  "start": 5.64,
+  "end": 6.06
+ },
+ {
+  "word": "of",
+  "start": 6.06,
+  "end": 6.12
+ },
+ {
+  "word": "December",
+  "start": 6.12,
+  "end": 6.57
+ },
+ {
+  "word": "two",
+  "start": 6.75,
+  "end": 6.97
+ },
+ {
+  "word": "thousand",
+  "start": 6.97,
+  "end": 7.38
+ },
+ {
+  "word": "and",
+  "start": 7.38,
+  "end": 7.48
+ },
+ {
+  "word": "four",
+  "start": 7.48,
+  "end": 7.87
+ },
+ {
+  "word": "armed",
+  "start": 8.13,
+  "end": 8.43
+ },
+ {
+  "word": "men",
+  "start": 8.43,
+  "end": 8.68
+ },
+ {
+  "word": "took",
+  "start": 8.68,
+  "end": 8.85
+ },
+ {
+  "word": "the",
+  "start": 8.85,
+  "end": 8.92
+ },
+ {
+  "word": "families",
+  "start": 8.92,
+  "end": 9.39
+ },
+ {
+  "word": "of",
+  "start": 9.39,
+  "end": 9.47
+ },
+ {
+  "word": "Chris",
+  "start": 9.47,
+  "end": 9.76
+ },
+ {
+  "word": "Ward",
+  "start": 9.76,
+  "end": 10.15
+ },
+ {
+  "word": "and",
+  "start": 10.15,
+  "end": 10.25
+ },
+ {
+  "word": "Kevin",
+  "start": 10.25,
+  "end": 10.57
+ },
+ {
+  "word": "McMullan",
+  "start": 10.57,
+  "end": 11.03
+ },
+ {
+  "word": "hostage",
+  "start": 11.03,
+  "end": 11.66
+ },
+ {
+  "word": "Obey",
+  "start": 12.12,
+  "end": 12.65
+ },
+ {
+  "word": "or",
+  "start": 12.83,
+  "end": 13.05
+ },
+ {
+  "word": "your",
+  "start": 13.05,
+  "end": 13.17
+ },
+ {
+  "word": "families",
+  "start": 13.17,
+  "end": 13.72
+ },
+ {
+  "word": "die",
+  "start": 13.72,
+  "end": 14.01
+ },
+ {
+  "word": "was",
+  "start": 14.19,
+  "end": 14.36
+ },
+ {
+  "word": "the",
+  "start": 14.36,
+  "end": 14.43
+ },
+ {
+  "word": "threat",
+  "start": 14.43,
+  "end": 14.84
+ },
+ {
+  "word": "and",
+  "start": 15.13,
+  "end": 15.26
+ },
+ {
+  "word": "next",
+  "start": 15.26,
+  "end": 15.51
+ },
+ {
+  "word": "morning",
+  "start": 15.51,
+  "end": 15.86
+ },
+ {
+  "word": "the",
+  "start": 15.86,
+  "end": 15.92
+ },
+ {
+  "word": "men",
+  "start": 15.92,
+  "end": 16.15
+ },
+ {
+  "word": "went",
+  "start": 16.15,
+  "end": 16.28
+ },
+ {
+  "word": "to",
+  "start": 16.28,
+  "end": 16.36
+ },
+ {
+  "word": "work",
+  "start": 16.36,
+  "end": 16.67
+ },
+ {
+  "word": "as",
+  "start": 16.67,
+  "end": 16.81
+ },
+ {
+  "word": "if",
+  "start": 16.81,
+  "end": 16.9
+ },
+ {
+  "word": "nothing",
+  "start": 16.9,
+  "end": 17.22
+ },
+ {
+  "word": "had",
+  "start": 17.22,
+  "end": 17.33
+ },
+ {
+  "word": "happened",
+  "start": 17.33,
+  "end": 17.77
+ },
+ {
+  "word": "All",
+  "start": 18.12,
+  "end": 18.28
+ },
+ {
+  "word": "day",
+  "start": 18.28,
+  "end": 18.47
+ },
+ {
+  "word": "the",
+  "start": 18.47,
+  "end": 18.56
+ },
+ {
+  "word": "gang",
+  "start": 18.56,
+  "end": 18.82
+ },
+ {
+  "word": "stayed",
+  "start": 18.82,
+  "end": 19.14
+ },
+ {
+  "word": "on",
+  "start": 19.14,
+  "end": 19.26
+ },
+ {
+  "word": "the",
+  "start": 19.26,
+  "end": 19.32
+ },
+ {
+  "word": "phone",
+  "start": 19.32,
+  "end": 19.77
+ },
+ {
+  "word": "and",
+  "start": 20.05,
+  "end": 20.17
+ },
+ {
+  "word": "they",
+  "start": 20.17,
+  "end": 20.27
+ },
+ {
+  "word": "tested",
+  "start": 20.27,
+  "end": 20.69
+ },
+ {
+  "word": "the",
+  "start": 20.69,
+  "end": 20.75
+ },
+ {
+  "word": "men",
+  "start": 20.75,
+  "end": 21.08
+ },
+ {
+  "word": "a",
+  "start": 21.25,
+  "end": 21.32
+ },
+ {
+  "word": "bag",
+  "start": 21.32,
+  "end": 21.61
+ },
+ {
+  "word": "with",
+  "start": 21.61,
+  "end": 21.72
+ },
+ {
+  "word": "a",
+  "start": 21.72,
+  "end": 21.75
+ },
+ {
+  "word": "million",
+  "start": 21.75,
+  "end": 22.09
+ },
+ {
+  "word": "pounds",
+  "start": 22.09,
+  "end": 22.54
+ },
+ {
+  "word": "carried",
+  "start": 22.72,
+  "end": 23.09
+ },
+ {
+  "word": "to",
+  "start": 23.09,
+  "end": 23.21
+ },
+ {
+  "word": "a",
+  "start": 23.21,
+  "end": 23.25
+ },
+ {
+  "word": "bus",
+  "start": 23.25,
+  "end": 23.51
+ },
+ {
+  "word": "stop",
+  "start": 23.51,
+  "end": 23.84
+ },
+ {
+  "word": "and",
+  "start": 23.84,
+  "end": 23.93
+ },
+ {
+  "word": "handed",
+  "start": 23.93,
+  "end": 24.29
+ },
+ {
+  "word": "over",
+  "start": 24.29,
+  "end": 24.67
+ },
+ {
+  "word": "After",
+  "start": 25.21,
+  "end": 25.48
+ },
+ {
+  "word": "closing",
+  "start": 25.48,
+  "end": 25.9
+ },
+ {
+  "word": "time",
+  "start": 25.9,
+  "end": 26.25
+ },
+ {
+  "word": "the",
+  "start": 26.41,
+  "end": 26.48
+ },
+ {
+  "word": "men",
+  "start": 26.48,
+  "end": 26.69
+ },
+ {
+  "word": "sent",
+  "start": 26.69,
+  "end": 26.89
+ },
+ {
+  "word": "the",
+  "start": 26.89,
+  "end": 26.95
+ },
+ {
+  "word": "staff",
+  "start": 26.95,
+  "end": 27.29
+ },
+ {
+  "word": "home",
+  "start": 27.29,
+  "end": 27.72
+ },
+ {
+  "word": "early",
+  "start": 27.72,
+  "end": 28.05
+ },
+ {
+  "word": "loaded",
+  "start": 28.22,
+  "end": 28.62
+ },
+ {
+  "word": "crates",
+  "start": 28.62,
+  "end": 28.96
+ },
+ {
+  "word": "of",
+  "start": 28.96,
+  "end": 29.03
+ },
+ {
+  "word": "banknotes",
+  "start": 29.03,
+  "end": 29.5
+ },
+ {
+  "word": "onto",
+  "start": 29.5,
+  "end": 29.68
+ },
+ {
+  "word": "trolleys",
+  "start": 29.68,
+  "end": 30.25
+ },
+ {
+  "word": "and",
+  "start": 30.66,
+  "end": 30.79
+ },
+ {
+  "word": "wheeled",
+  "start": 30.79,
+  "end": 31.09
+ },
+ {
+  "word": "them",
+  "start": 31.09,
+  "end": 31.23
+ },
+ {
+  "word": "out",
+  "start": 31.23,
+  "end": 31.39
+ },
+ {
+  "word": "past",
+  "start": 31.39,
+  "end": 31.71
+ },
+ {
+  "word": "security",
+  "start": 31.71,
+  "end": 32.27
+ },
+ {
+  "word": "dressed",
+  "start": 32.51,
+  "end": 32.8
+ },
+ {
+  "word": "up",
+  "start": 32.8,
+  "end": 32.96
+ },
+ {
+  "word": "as",
+  "start": 32.96,
+  "end": 33.08
+ },
+ {
+  "word": "rubbish",
+  "start": 33.08,
+  "end": 33.52
+ },
+ {
+  "word": "A",
+  "start": 33.86,
+  "end": 33.91
+ },
+ {
+  "word": "white",
+  "start": 33.91,
+  "end": 34.21
+ },
+ {
+  "word": "van",
+  "start": 34.21,
+  "end": 34.53
+ },
+ {
+  "word": "took",
+  "start": 34.53,
+  "end": 34.68
+ },
+ {
+  "word": "the",
+  "start": 34.68,
+  "end": 34.75
+ },
+ {
+  "word": "rest",
+  "start": 34.75,
+  "end": 35.01
+ },
+ {
+  "word": "away",
+  "start": 35.01,
+  "end": 35.26
+ },
+ {
+  "word": "in",
+  "start": 35.26,
+  "end": 35.39
+ },
+ {
+  "word": "two",
+  "start": 35.39,
+  "end": 35.6
+ },
+ {
+  "word": "trips",
+  "start": 35.6,
+  "end": 35.93
+ },
+ {
+  "word": "and",
+  "start": 36.11,
+  "end": 36.23
+ },
+ {
+  "word": "the",
+  "start": 36.23,
+  "end": 36.29
+ },
+ {
+  "word": "total",
+  "start": 36.29,
+  "end": 36.7
+ },
+ {
+  "word": "was",
+  "start": 36.7,
+  "end": 36.88
+ },
+ {
+  "word": "twenty-six",
+  "start": 36.88,
+  "end": 37.44
+ },
+ {
+  "word": "and",
+  "start": 37.44,
+  "end": 37.53
+ },
+ {
+  "word": "a",
+  "start": 37.53,
+  "end": 37.56
+ },
+ {
+  "word": "half",
+  "start": 37.56,
+  "end": 37.8
+ },
+ {
+  "word": "million",
+  "start": 37.8,
+  "end": 38.15
+ },
+ {
+  "word": "pounds",
+  "start": 38.15,
+  "end": 38.62
+ },
+ {
+  "word": "and",
+  "start": 38.79,
+  "end": 38.93
+ },
+ {
+  "word": "no",
+  "start": 38.93,
+  "end": 39.15
+ },
+ {
+  "word": "alarm",
+  "start": 39.15,
+  "end": 39.57
+ },
+ {
+  "word": "ever",
+  "start": 39.57,
+  "end": 39.82
+ },
+ {
+  "word": "sounded",
+  "start": 39.82,
+  "end": 40.25
+ },
+ {
+  "word": "Most",
+  "start": 40.68,
+  "end": 40.91
+ },
+ {
+  "word": "of",
+  "start": 40.91,
+  "end": 40.98
+ },
+ {
+  "word": "the",
+  "start": 40.98,
+  "end": 41.04
+ },
+ {
+  "word": "money",
+  "start": 41.04,
+  "end": 41.31
+ },
+ {
+  "word": "was",
+  "start": 41.31,
+  "end": 41.5
+ },
+ {
+  "word": "new",
+  "start": 41.5,
+  "end": 41.65
+ },
+ {
+  "word": "notes",
+  "start": 41.65,
+  "end": 41.95
+ },
+ {
+  "word": "and",
+  "start": 42.13,
+  "end": 42.23
+ },
+ {
+  "word": "the",
+  "start": 42.23,
+  "end": 42.29
+ },
+ {
+  "word": "bank",
+  "start": 42.29,
+  "end": 42.62
+ },
+ {
+  "word": "published",
+  "start": 42.62,
+  "end": 43.03
+ },
+ {
+  "word": "the",
+  "start": 43.03,
+  "end": 43.09
+ },
+ {
+  "word": "serial",
+  "start": 43.09,
+  "end": 43.53
+ },
+ {
+  "word": "numbers",
+  "start": 43.53,
+  "end": 43.99
+ },
+ {
+  "word": "The",
+  "start": 44.35,
+  "end": 44.43
+ },
+ {
+  "word": "police",
+  "start": 44.43,
+  "end": 44.78
+ },
+ {
+  "word": "blamed",
+  "start": 44.78,
+  "end": 45.11
+ },
+ {
+  "word": "the",
+  "start": 45.11,
+  "end": 45.17
+ },
+ {
+  "word": "Provisional",
+  "start": 45.17,
+  "end": 45.76
+ },
+ {
+  "word": "I",
+  "start": 45.76,
+  "end": 45.92
+ },
+ {
+  "word": "R",
+  "start": 45.92,
+  "end": 46.19
+ },
+ {
+  "word": "A",
+  "start": 46.19,
+  "end": 46.46
+ },
+ {
+  "word": "the",
+  "start": 46.64,
+  "end": 46.8
+ },
+ {
+  "word": "I",
+  "start": 46.8,
+  "end": 46.97
+ },
+ {
+  "word": "R",
+  "start": 46.97,
+  "end": 47.21
+ },
+ {
+  "word": "A",
+  "start": 47.21,
+  "end": 47.25
+ },
+ {
+  "word": "denied",
+  "start": 47.25,
+  "end": 47.63
+ },
+ {
+  "word": "it",
+  "start": 47.63,
+  "end": 47.77
+ },
+ {
+  "word": "and",
+  "start": 47.94,
+  "end": 48.08
+ },
+ {
+  "word": "no",
+  "start": 48.08,
+  "end": 48.25
+ },
+ {
+  "word": "one",
+  "start": 48.25,
+  "end": 48.4
+ },
+ {
+  "word": "has",
+  "start": 48.4,
+  "end": 48.57
+ },
+ {
+  "word": "ever",
+  "start": 48.57,
+  "end": 48.76
+ },
+ {
+  "word": "been",
+  "start": 48.76,
+  "end": 48.91
+ },
+ {
+  "word": "convicted",
+  "start": 48.91,
+  "end": 49.37
+ },
+ {
+  "word": "of",
+  "start": 49.37,
+  "end": 49.45
+ },
+ {
+  "word": "the",
+  "start": 49.45,
+  "end": 49.52
+ },
+ {
+  "word": "robbery",
+  "start": 49.52,
+  "end": 50.09
+ },
+ {
+  "word": "Watch",
+  "start": 50.47,
+  "end": 50.77
+ },
+ {
+  "word": "the",
+  "start": 50.77,
+  "end": 50.84
+ },
+ {
+  "word": "full",
+  "start": 50.84,
+  "end": 51.06
+ },
+ {
+  "word": "story",
+  "start": 51.06,
+  "end": 51.48
+ },
+ {
+  "word": "on",
+  "start": 51.48,
+  "end": 51.6
+ },
+ {
+  "word": "the",
+  "start": 51.6,
+  "end": 51.67
+ },
+ {
+  "word": "channel",
+  "start": 51.67,
+  "end": 52.13
+ }
+]
