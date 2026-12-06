@@ -1,0 +1,538 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.54,
+  "text": "The machine did",
+  "width": 822.8,
+  "slot": 6
+ },
+ {
+  "i": 1,
+  "start": 0.54,
+  "end": 1.33,
+  "text": "not work and",
+  "width": 667.3,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.33,
+  "end": 1.95,
+  "text": "the company was",
+  "width": 873.7,
+  "slot": 6
+ },
+ {
+  "i": 3,
+  "start": 1.95,
+  "end": 2.89,
+  "text": "worth nine billion",
+  "width": 887.9,
+  "slot": 6
+ },
+ {
+  "i": 4,
+  "start": 2.89,
+  "end": 3.72,
+  "text": "dollars and a",
+  "width": 643.5,
+  "slot": 6
+ },
+ {
+  "i": 5,
+  "start": 3.72,
+  "end": 4.4,
+  "text": "drop of blood",
+  "width": 665.4,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.4,
+  "end": 5.0,
+  "text": "was supposed to",
+  "width": 829.0,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.0,
+  "end": 5.79,
+  "text": "change medicine",
+  "width": 849.4,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.79,
+  "end": 6.31,
+  "text": "for ever",
+  "width": 390.5,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.78,
+  "end": 7.19,
+  "text": "This is the",
+  "width": 504.2,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.19,
+  "end": 8.45,
+  "text": "story of Theranos",
+  "width": 873.8,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.63,
+  "end": 9.25,
+  "text": "and of Elizabeth",
+  "width": 799.7,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 9.25,
+  "end": 10.12,
+  "text": "Holmes born in",
+  "width": 760.4,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 10.12,
+  "end": 10.48,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.48,
+  "end": 11.25,
+  "text": "eighty-four the",
+  "width": 757.0,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.25,
+  "end": 12.24,
+  "text": "Stanford dropout",
+  "width": 860.8,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.24,
+  "end": 12.7,
+  "text": "in the black",
+  "width": 584.0,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.7,
+  "end": 13.24,
+  "text": "turtleneck",
+  "width": 525.7,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.73,
+  "end": 14.03,
+  "text": "She went to",
+  "width": 591.0,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.03,
+  "end": 14.89,
+  "text": "Stanford in two",
+  "width": 771.0,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 14.89,
+  "end": 15.72,
+  "text": "thousand and two",
+  "width": 908.1,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.89,
+  "end": 16.34,
+  "text": "and left in",
+  "width": 509.3,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.34,
+  "end": 16.97,
+  "text": "her second year",
+  "width": 795.1,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 16.97,
+  "end": 17.93,
+  "text": "to run Theranos",
+  "width": 798.0,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 17.93,
+  "end": 19.02,
+  "text": "full time The",
+  "width": 631.3,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.02,
+  "end": 19.96,
+  "text": "Edison about the",
+  "width": 842.0,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.96,
+  "end": 20.4,
+  "text": "size of a",
+  "width": 401.1,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 20.4,
+  "end": 21.46,
+  "text": "bread maker was",
+  "width": 862.3,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 21.46,
+  "end": 21.98,
+  "text": "said to run",
+  "width": 538.0,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 21.98,
+  "end": 22.9,
+  "text": "two hundred tests",
+  "width": 914.4,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 22.9,
+  "end": 23.61,
+  "text": "from one finger",
+  "width": 783.6,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 23.61,
+  "end": 23.92,
+  "text": "prick",
+  "width": 252.6,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.36,
+  "end": 25.04,
+  "text": "By two thousand",
+  "width": 842.8,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 25.04,
+  "end": 25.82,
+  "text": "and fourteen it",
+  "width": 754.3,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 25.82,
+  "end": 26.44,
+  "text": "had raised more",
+  "width": 810.4,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 26.44,
+  "end": 26.89,
+  "text": "than seven",
+  "width": 549.7,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 26.89,
+  "end": 27.58,
+  "text": "hundred million",
+  "width": 800.0,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 27.58,
+  "end": 28.65,
+  "text": "dollars and was",
+  "width": 778.8,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 28.65,
+  "end": 29.54,
+  "text": "valued at nine",
+  "width": 712.7,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 29.54,
+  "end": 30.38,
+  "text": "billion dollars",
+  "width": 680.6,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 30.84,
+  "end": 31.27,
+  "text": "By the end",
+  "width": 532.4,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 31.27,
+  "end": 31.89,
+  "text": "of two thousand",
+  "width": 819.3,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 31.89,
+  "end": 32.87,
+  "text": "and fourteen the",
+  "width": 848.6,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 32.87,
+  "end": 33.91,
+  "text": "Edison ran only",
+  "width": 763.6,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 33.91,
+  "end": 34.62,
+  "text": "about fifteen of",
+  "width": 782.5,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 34.62,
+  "end": 35.1,
+  "text": "its more than",
+  "width": 673.4,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 35.1,
+  "end": 35.72,
+  "text": "two hundred and",
+  "width": 858.5,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 35.72,
+  "end": 36.99,
+  "text": "forty tests In",
+  "width": 648.2,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 36.99,
+  "end": 37.67,
+  "text": "two thousand and",
+  "width": 908.1,
+  "slot": 10
+ },
+ {
+  "i": 49,
+  "start": 37.67,
+  "end": 38.43,
+  "text": "fifteen the Wall",
+  "width": 771.5,
+  "slot": 12
+ },
+ {
+  "i": 50,
+  "start": 38.43,
+  "end": 39.08,
+  "text": "Street Journal",
+  "width": 692.2,
+  "slot": 6
+ },
+ {
+  "i": 51,
+  "start": 39.08,
+  "end": 40.2,
+  "text": "exposed it and",
+  "width": 727.5,
+  "slot": 12
+ },
+ {
+  "i": 52,
+  "start": 40.2,
+  "end": 41.0,
+  "text": "the regulator said",
+  "width": 897.2,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 41.0,
+  "end": 41.69,
+  "text": "the laboratory",
+  "width": 721.8,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 41.69,
+  "end": 42.61,
+  "text": "posed immediate",
+  "width": 866.0,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 42.61,
+  "end": 43.17,
+  "text": "jeopardy to",
+  "width": 570.1,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 43.17,
+  "end": 43.78,
+  "text": "patients",
+  "width": 415.5,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 44.3,
+  "end": 45.06,
+  "text": "In two thousand",
+  "width": 823.3,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 45.06,
+  "end": 45.69,
+  "text": "and twenty-two",
+  "width": 792.6,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 45.69,
+  "end": 46.5,
+  "text": "Holmes was found",
+  "width": 918.9,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 46.5,
+  "end": 47.53,
+  "text": "guilty of fraud",
+  "width": 714.4,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 47.88,
+  "end": 48.64,
+  "text": "and given eleven",
+  "width": 845.3,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 48.64,
+  "end": 49.35,
+  "text": "years and three",
+  "width": 783.6,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 49.35,
+  "end": 50.25,
+  "text": "months in prison",
+  "width": 849.3,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 50.74,
+  "end": 51.35,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 51.35,
+  "end": 52.04,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 52.04,
+  "end": 52.51,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

@@ -1,0 +1,117 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.54,Cap6,,0,0,0,,The machine did
+Dialogue: 0,0:00:00.54,0:00:01.33,Cap1,,0,0,0,,not work and
+Dialogue: 0,0:00:01.33,0:00:01.95,Cap6,,0,0,0,,the company was
+Dialogue: 0,0:00:01.95,0:00:02.89,Cap6,,0,0,0,,worth nine billion
+Dialogue: 0,0:00:02.89,0:00:03.72,Cap6,,0,0,0,,dollars and a
+Dialogue: 0,0:00:03.72,0:00:04.40,Cap1,,0,0,0,,drop of blood
+Dialogue: 0,0:00:04.40,0:00:05.00,Cap1,,0,0,0,,was supposed to
+Dialogue: 0,0:00:05.00,0:00:05.79,Cap1,,0,0,0,,change medicine
+Dialogue: 0,0:00:05.79,0:00:06.31,Cap1,,0,0,0,,for ever
+Dialogue: 0,0:00:06.78,0:00:07.19,Cap1,,0,0,0,,This is the
+Dialogue: 0,0:00:07.19,0:00:08.45,Cap1,,0,0,0,,story of Theranos
+Dialogue: 0,0:00:08.63,0:00:09.25,Cap1,,0,0,0,,and of Elizabeth
+Dialogue: 0,0:00:09.25,0:00:10.12,Cap1,,0,0,0,,Holmes born in
+Dialogue: 0,0:00:10.12,0:00:10.48,Cap1,,0,0,0,,nineteen
+Dialogue: 0,0:00:10.48,0:00:11.25,Cap1,,0,0,0,,eighty-four the
+Dialogue: 0,0:00:11.25,0:00:12.24,Cap1,,0,0,0,,Stanford dropout
+Dialogue: 0,0:00:12.24,0:00:12.70,Cap1,,0,0,0,,in the black
+Dialogue: 0,0:00:12.70,0:00:13.24,Cap1,,0,0,0,,turtleneck
+Dialogue: 0,0:00:13.73,0:00:14.03,Cap1,,0,0,0,,She went to
+Dialogue: 0,0:00:14.03,0:00:14.89,Cap1,,0,0,0,,Stanford in two
+Dialogue: 0,0:00:14.89,0:00:15.72,Cap1,,0,0,0,,thousand and two
+Dialogue: 0,0:00:15.89,0:00:16.34,Cap1,,0,0,0,,and left in
+Dialogue: 0,0:00:16.34,0:00:16.97,Cap1,,0,0,0,,her second year
+Dialogue: 0,0:00:16.97,0:00:17.93,Cap1,,0,0,0,,to run Theranos
+Dialogue: 0,0:00:17.93,0:00:19.02,Cap1,,0,0,0,,full time The
+Dialogue: 0,0:00:19.02,0:00:19.96,Cap1,,0,0,0,,Edison about the
+Dialogue: 0,0:00:19.96,0:00:20.40,Cap1,,0,0,0,,size of a
+Dialogue: 0,0:00:20.40,0:00:21.46,Cap1,,0,0,0,,bread maker was
+Dialogue: 0,0:00:21.46,0:00:21.98,Cap1,,0,0,0,,said to run
+Dialogue: 0,0:00:21.98,0:00:22.90,Cap1,,0,0,0,,two hundred tests
+Dialogue: 0,0:00:22.90,0:00:23.61,Cap1,,0,0,0,,from one finger
+Dialogue: 0,0:00:23.61,0:00:23.92,Cap1,,0,0,0,,prick
+Dialogue: 0,0:00:24.36,0:00:25.04,Cap1,,0,0,0,,By two thousand
+Dialogue: 0,0:00:25.04,0:00:25.82,Cap1,,0,0,0,,and fourteen it
+Dialogue: 0,0:00:25.82,0:00:26.44,Cap1,,0,0,0,,had raised more
+Dialogue: 0,0:00:26.44,0:00:26.89,Cap1,,0,0,0,,than seven
+Dialogue: 0,0:00:26.89,0:00:27.58,Cap1,,0,0,0,,hundred million
+Dialogue: 0,0:00:27.58,0:00:28.65,Cap1,,0,0,0,,dollars and was
+Dialogue: 0,0:00:28.65,0:00:29.54,Cap1,,0,0,0,,valued at nine
+Dialogue: 0,0:00:29.54,0:00:30.38,Cap1,,0,0,0,,billion dollars
+Dialogue: 0,0:00:30.84,0:00:31.27,Cap1,,0,0,0,,By the end
+Dialogue: 0,0:00:31.27,0:00:31.89,Cap1,,0,0,0,,of two thousand
+Dialogue: 0,0:00:31.89,0:00:32.87,Cap1,,0,0,0,,and fourteen the
+Dialogue: 0,0:00:32.87,0:00:33.91,Cap1,,0,0,0,,Edison ran only
+Dialogue: 0,0:00:33.91,0:00:34.62,Cap1,,0,0,0,,about fifteen of
+Dialogue: 0,0:00:34.62,0:00:35.10,Cap1,,0,0,0,,its more than
+Dialogue: 0,0:00:35.10,0:00:35.72,Cap1,,0,0,0,,two hundred and
+Dialogue: 0,0:00:35.72,0:00:36.99,Cap1,,0,0,0,,forty tests In
+Dialogue: 0,0:00:36.99,0:00:37.67,Cap10,,0,0,0,,two thousand and
+Dialogue: 0,0:00:37.67,0:00:38.43,Cap12,,0,0,0,,fifteen the Wall
+Dialogue: 0,0:00:38.43,0:00:39.08,Cap6,,0,0,0,,Street Journal
+Dialogue: 0,0:00:39.08,0:00:40.20,Cap12,,0,0,0,,exposed it and
+Dialogue: 0,0:00:40.20,0:00:41.00,Cap1,,0,0,0,,the regulator said
+Dialogue: 0,0:00:41.00,0:00:41.69,Cap1,,0,0,0,,the laboratory
+Dialogue: 0,0:00:41.69,0:00:42.61,Cap1,,0,0,0,,posed immediate
+Dialogue: 0,0:00:42.61,0:00:43.17,Cap1,,0,0,0,,jeopardy to
+Dialogue: 0,0:00:43.17,0:00:43.78,Cap1,,0,0,0,,patients
+Dialogue: 0,0:00:44.30,0:00:45.06,Cap1,,0,0,0,,In two thousand
+Dialogue: 0,0:00:45.06,0:00:45.69,Cap1,,0,0,0,,and twenty-two
+Dialogue: 0,0:00:45.69,0:00:46.50,Cap1,,0,0,0,,Holmes was found
+Dialogue: 0,0:00:46.50,0:00:47.53,Cap1,,0,0,0,,guilty of fraud
+Dialogue: 0,0:00:47.88,0:00:48.64,Cap1,,0,0,0,,and given eleven
+Dialogue: 0,0:00:48.64,0:00:49.35,Cap1,,0,0,0,,years and three
+Dialogue: 0,0:00:49.35,0:00:50.25,Cap1,,0,0,0,,months in prison
+Dialogue: 0,0:00:50.74,0:00:51.35,Cap1,,0,0,0,,Watch the full
+Dialogue: 0,0:00:51.35,0:00:52.04,Cap1,,0,0,0,,story on the
+Dialogue: 0,0:00:52.04,0:00:52.51,Cap1,,0,0,0,,channel
