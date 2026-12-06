@@ -1,0 +1,562 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.63,
+  "text": "Two men entered",
+  "width": 871.5,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.63,
+  "end": 1.25,
+  "text": "a jewellers and",
+  "width": 749.3,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.25,
+  "end": 2.23,
+  "text": "stole forty million",
+  "width": 890.8,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.23,
+  "end": 2.71,
+  "text": "pounds",
+  "width": 369.6,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.16,
+  "end": 3.39,
+  "text": "It was the",
+  "width": 498.2,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.39,
+  "end": 4.07,
+  "text": "sixth of August",
+  "width": 756.5,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.25,
+  "end": 4.9,
+  "text": "two thousand and",
+  "width": 908.1,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 4.9,
+  "end": 5.64,
+  "text": "nine and the",
+  "width": 630.6,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.64,
+  "end": 6.39,
+  "text": "shop was Graff",
+  "width": 741.9,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.39,
+  "end": 7.32,
+  "text": "Diamonds on New",
+  "width": 907.3,
+  "slot": 6
+ },
+ {
+  "i": 10,
+  "start": 7.32,
+  "end": 8.03,
+  "text": "Bond Street in",
+  "width": 709.8,
+  "slot": 6
+ },
+ {
+  "i": 11,
+  "start": 8.03,
+  "end": 8.99,
+  "text": "Mayfair They",
+  "width": 650.2,
+  "slot": 12
+ },
+ {
+  "i": 12,
+  "start": 8.99,
+  "end": 10.0,
+  "text": "arrived by taxi",
+  "width": 723.3,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 10.17,
+  "end": 10.91,
+  "text": "in sharp suits",
+  "width": 671.7,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 11.09,
+  "end": 11.59,
+  "text": "and nobody",
+  "width": 588.4,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.59,
+  "end": 12.14,
+  "text": "stopped them",
+  "width": 696.4,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.3,
+  "end": 12.66,
+  "text": "because their",
+  "width": 678.8,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.66,
+  "end": 13.39,
+  "text": "faces were not",
+  "width": 729.5,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.39,
+  "end": 13.85,
+  "text": "their own",
+  "width": 481.3,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.29,
+  "end": 15.13,
+  "text": "A make-up artist",
+  "width": 834.7,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.13,
+  "end": 15.76,
+  "text": "had spent four",
+  "width": 734.3,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.76,
+  "end": 16.49,
+  "text": "hours fitting them",
+  "width": 922.3,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.49,
+  "end": 17.44,
+  "text": "with latex masks",
+  "width": 846.4,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.44,
+  "end": 18.34,
+  "text": "and wigs told",
+  "width": 669.6,
+  "slot": 2
+ },
+ {
+  "i": 24,
+  "start": 18.34,
+  "end": 18.74,
+  "text": "it was all",
+  "width": 443.0,
+  "slot": 2
+ },
+ {
+  "i": 25,
+  "start": 18.74,
+  "end": 19.21,
+  "text": "for a music",
+  "width": 553.9,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.21,
+  "end": 20.63,
+  "text": "video Inside they",
+  "width": 854.0,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 20.63,
+  "end": 21.3,
+  "text": "pulled out two",
+  "width": 726.3,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 21.3,
+  "end": 22.32,
+  "text": "handguns and at",
+  "width": 844.7,
+  "slot": 2
+ },
+ {
+  "i": 29,
+  "start": 22.32,
+  "end": 23.27,
+  "text": "gunpoint a shop",
+  "width": 812.5,
+  "slot": 2
+ },
+ {
+  "i": 30,
+  "start": 23.27,
+  "end": 24.01,
+  "text": "assistant emptied",
+  "width": 895.8,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.01,
+  "end": 24.61,
+  "text": "the cabinets",
+  "width": 617.7,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.95,
+  "end": 25.87,
+  "text": "forty-three pieces",
+  "width": 888.3,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 25.87,
+  "end": 27.08,
+  "text": "of jewellery rings",
+  "width": 861.9,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 27.26,
+  "end": 27.81,
+  "text": "bracelets",
+  "width": 460.3,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 27.99,
+  "end": 28.63,
+  "text": "necklaces and",
+  "width": 704.7,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 28.63,
+  "end": 29.19,
+  "text": "watches",
+  "width": 415.3,
+  "slot": 2
+ },
+ {
+  "i": 37,
+  "start": 29.68,
+  "end": 30.2,
+  "text": "They marched her",
+  "width": 901.3,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 30.2,
+  "end": 30.76,
+  "text": "outside as a",
+  "width": 596.1,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 30.76,
+  "end": 31.92,
+  "text": "hostage fired a",
+  "width": 750.9,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 31.92,
+  "end": 32.58,
+  "text": "shot into the",
+  "width": 642.4,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 32.58,
+  "end": 33.56,
+  "text": "air and escaped",
+  "width": 784.0,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 33.56,
+  "end": 33.97,
+  "text": "in a blue",
+  "width": 427.2,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 33.97,
+  "end": 35.0,
+  "text": "BMW then a",
+  "width": 604.5,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 35.0,
+  "end": 36.12,
+  "text": "silver Mercedes",
+  "width": 777.5,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 36.49,
+  "end": 36.74,
+  "text": "But in the",
+  "width": 492.7,
+  "slot": 2
+ },
+ {
+  "i": 46,
+  "start": 36.74,
+  "end": 37.43,
+  "text": "rush they left",
+  "width": 673.3,
+  "slot": 2
+ },
+ {
+  "i": 47,
+  "start": 37.43,
+  "end": 38.16,
+  "text": "a mobile phone",
+  "width": 771.6,
+  "slot": 2
+ },
+ {
+  "i": 48,
+  "start": 38.16,
+  "end": 38.65,
+  "text": "wedged in the",
+  "width": 710.1,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 38.65,
+  "end": 39.48,
+  "text": "car and the",
+  "width": 566.8,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 39.48,
+  "end": 40.34,
+  "text": "numbers inside it",
+  "width": 871.8,
+  "slot": 2
+ },
+ {
+  "i": 51,
+  "start": 40.34,
+  "end": 40.92,
+  "text": "led the police",
+  "width": 669.8,
+  "slot": 10
+ },
+ {
+  "i": 52,
+  "start": 40.92,
+  "end": 41.54,
+  "text": "straight to them",
+  "width": 823.5,
+  "slot": 10
+ },
+ {
+  "i": 53,
+  "start": 42.05,
+  "end": 42.66,
+  "text": "In two thousand",
+  "width": 823.3,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 42.66,
+  "end": 43.46,
+  "text": "and ten Aman",
+  "width": 702.9,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 43.46,
+  "end": 44.46,
+  "text": "Kassaye was jailed",
+  "width": 924.6,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 44.46,
+  "end": 45.08,
+  "text": "for twenty-three",
+  "width": 829.0,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 45.08,
+  "end": 45.85,
+  "text": "years and a",
+  "width": 573.3,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 45.85,
+  "end": 46.53,
+  "text": "year later his",
+  "width": 658.5,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 46.53,
+  "end": 47.39,
+  "text": "accomplice Craig",
+  "width": 845.4,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 47.39,
+  "end": 48.05,
+  "text": "Calderwood got",
+  "width": 789.7,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 48.05,
+  "end": 48.9,
+  "text": "twenty-one and",
+  "width": 788.4,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 48.9,
+  "end": 49.7,
+  "text": "not one jewel",
+  "width": 672.5,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 49.7,
+  "end": 50.15,
+  "text": "has ever been",
+  "width": 693.5,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 50.15,
+  "end": 51.21,
+  "text": "found Forty",
+  "width": 583.8,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 51.21,
+  "end": 52.0,
+  "text": "million pounds",
+  "width": 743.4,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 52.18,
+  "end": 52.7,
+  "text": "gone in two",
+  "width": 589.1,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 52.7,
+  "end": 53.79,
+  "text": "minutes Watch",
+  "width": 753.9,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 53.79,
+  "end": 54.46,
+  "text": "the full story",
+  "width": 642.9,
+  "slot": 5
+ },
+ {
+  "i": 69,
+  "start": 54.46,
+  "end": 55.1,
+  "text": "on the channel",
+  "width": 746.3,
+  "slot": 2
+ }
+]
