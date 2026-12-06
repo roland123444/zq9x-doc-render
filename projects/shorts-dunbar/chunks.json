@@ -1,0 +1,610 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.69,
+  "text": "The biggest cash",
+  "width": 834.5,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.69,
+  "end": 1.51,
+  "text": "robbery America",
+  "width": 833.3,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.51,
+  "end": 2.19,
+  "text": "had ever seen",
+  "width": 693.5,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.19,
+  "end": 2.77,
+  "text": "was pulled off",
+  "width": 699.4,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.77,
+  "end": 3.26,
+  "text": "by the man",
+  "width": 562.7,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.26,
+  "end": 4.02,
+  "text": "paid to stop",
+  "width": 593.1,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.02,
+  "end": 4.14,
+  "text": "it",
+  "width": 73.9,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 4.64,
+  "end": 5.14,
+  "text": "On the twelfth",
+  "width": 731.9,
+  "slot": 2
+ },
+ {
+  "i": 8,
+  "start": 5.14,
+  "end": 5.7,
+  "text": "of September",
+  "width": 672.6,
+  "slot": 5
+ },
+ {
+  "i": 9,
+  "start": 5.87,
+  "end": 6.22,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 3
+ },
+ {
+  "i": 10,
+  "start": 6.22,
+  "end": 7.32,
+  "text": "ninety-seven six",
+  "width": 806.0,
+  "slot": 10
+ },
+ {
+  "i": 11,
+  "start": 7.32,
+  "end": 7.89,
+  "text": "men entered the",
+  "width": 836.3,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 7.89,
+  "end": 8.71,
+  "text": "Dunbar depot in",
+  "width": 813.7,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 8.71,
+  "end": 9.93,
+  "text": "Los Angeles and",
+  "width": 805.9,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 9.93,
+  "end": 10.57,
+  "text": "in thirty minutes",
+  "width": 845.8,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 10.57,
+  "end": 11.33,
+  "text": "they loaded nearly",
+  "width": 931.6,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 11.33,
+  "end": 12.04,
+  "text": "nineteen million",
+  "width": 822.1,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.04,
+  "end": 12.67,
+  "text": "dollars into a",
+  "width": 655.6,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 12.67,
+  "end": 13.39,
+  "text": "U-Haul truck",
+  "width": 634.8,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 13.9,
+  "end": 14.47,
+  "text": "The plan was",
+  "width": 650.3,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 14.47,
+  "end": 15.53,
+  "text": "Allen Pace's a",
+  "width": 673.2,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.53,
+  "end": 16.27,
+  "text": "Dunbar safety",
+  "width": 708.7,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.27,
+  "end": 17.14,
+  "text": "inspector who",
+  "width": 709.6,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.14,
+  "end": 17.65,
+  "text": "spent months",
+  "width": 691.8,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 17.65,
+  "end": 18.33,
+  "text": "photographing it",
+  "width": 851.7,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 18.57,
+  "end": 18.99,
+  "text": "timing the",
+  "width": 525.8,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 18.99,
+  "end": 19.75,
+  "text": "cameras and",
+  "width": 638.0,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 19.75,
+  "end": 20.55,
+  "text": "mapping the vault",
+  "width": 921.8,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 20.93,
+  "end": 21.44,
+  "text": "The day before",
+  "width": 740.8,
+  "slot": 8
+ },
+ {
+  "i": 29,
+  "start": 21.44,
+  "end": 22.04,
+  "text": "the robbery",
+  "width": 587.5,
+  "slot": 10
+ },
+ {
+  "i": 30,
+  "start": 22.26,
+  "end": 23.07,
+  "text": "Dunbar fired him",
+  "width": 855.9,
+  "slot": 2
+ },
+ {
+  "i": 31,
+  "start": 23.07,
+  "end": 23.65,
+  "text": "for tampering",
+  "width": 701.3,
+  "slot": 2
+ },
+ {
+  "i": 32,
+  "start": 23.65,
+  "end": 24.15,
+  "text": "with company",
+  "width": 709.0,
+  "slot": 2
+ },
+ {
+  "i": 33,
+  "start": 24.15,
+  "end": 25.03,
+  "text": "vehicles and he",
+  "width": 769.1,
+  "slot": 16
+ },
+ {
+  "i": 34,
+  "start": 25.03,
+  "end": 25.44,
+  "text": "went ahead",
+  "width": 588.7,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 25.44,
+  "end": 25.91,
+  "text": "anyway",
+  "width": 385.9,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 26.46,
+  "end": 27.1,
+  "text": "That night the",
+  "width": 716.2,
+  "slot": 10
+ },
+ {
+  "i": 37,
+  "start": 27.1,
+  "end": 27.68,
+  "text": "six met at",
+  "width": 494.5,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 27.68,
+  "end": 28.34,
+  "text": "a house party",
+  "width": 683.9,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 28.34,
+  "end": 29.19,
+  "text": "for their alibi",
+  "width": 657.3,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 29.44,
+  "end": 30.2,
+  "text": "then Pace opened",
+  "width": 892.0,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 30.2,
+  "end": 30.75,
+  "text": "the depot with",
+  "width": 736.4,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 30.75,
+  "end": 31.46,
+  "text": "his keys and",
+  "width": 613.0,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 31.46,
+  "end": 31.94,
+  "text": "waited in the",
+  "width": 658.7,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 31.94,
+  "end": 32.83,
+  "text": "cafeteria for the",
+  "width": 814.6,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 32.83,
+  "end": 33.35,
+  "text": "guards",
+  "width": 345.8,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 33.83,
+  "end": 34.47,
+  "text": "One by one",
+  "width": 561.3,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 34.47,
+  "end": 34.97,
+  "text": "the guards were",
+  "width": 813.2,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 34.97,
+  "end": 35.72,
+  "text": "tied up the",
+  "width": 545.5,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 35.72,
+  "end": 36.51,
+  "text": "vault was open",
+  "width": 754.6,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 36.73,
+  "end": 37.11,
+  "text": "and not a",
+  "width": 472.8,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 37.11,
+  "end": 38.09,
+  "text": "shot was fired",
+  "width": 703.4,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 38.44,
+  "end": 39.09,
+  "text": "They waited six",
+  "width": 769.9,
+  "slot": 2
+ },
+ {
+  "i": 53,
+  "start": 39.09,
+  "end": 39.74,
+  "text": "months to spend",
+  "width": 843.0,
+  "slot": 2
+ },
+ {
+  "i": 54,
+  "start": 39.74,
+  "end": 40.36,
+  "text": "it but two",
+  "width": 489.2,
+  "slot": 14
+ },
+ {
+  "i": 55,
+  "start": 40.36,
+  "end": 41.19,
+  "text": "years later one",
+  "width": 749.0,
+  "slot": 14
+ },
+ {
+  "i": 56,
+  "start": 41.19,
+  "end": 41.59,
+  "text": "of them paid",
+  "width": 636.5,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 41.59,
+  "end": 42.31,
+  "text": "a real estate",
+  "width": 620.9,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 42.31,
+  "end": 43.09,
+  "text": "broker with cash",
+  "width": 839.5,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 43.09,
+  "end": 43.56,
+  "text": "still in the",
+  "width": 501.0,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 43.56,
+  "end": 44.49,
+  "text": "original straps",
+  "width": 724.1,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 44.92,
+  "end": 45.51,
+  "text": "The broker went",
+  "width": 823.6,
+  "slot": 16
+ },
+ {
+  "i": 62,
+  "start": 45.51,
+  "end": 46.12,
+  "text": "to the police",
+  "width": 622.2,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 46.27,
+  "end": 46.96,
+  "text": "he confessed and",
+  "width": 864.8,
+  "slot": 4
+ },
+ {
+  "i": 64,
+  "start": 46.96,
+  "end": 47.59,
+  "text": "named them all",
+  "width": 786.5,
+  "slot": 4
+ },
+ {
+  "i": 65,
+  "start": 47.77,
+  "end": 48.51,
+  "text": "in two thousand",
+  "width": 814.9,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 48.51,
+  "end": 49.34,
+  "text": "and one Pace",
+  "width": 661.8,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 49.34,
+  "end": 49.94,
+  "text": "was sentenced to",
+  "width": 869.5,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 49.94,
+  "end": 50.85,
+  "text": "twenty-four years",
+  "width": 895.5,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 51.23,
+  "end": 52.13,
+  "text": "Only five million",
+  "width": 817.7,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 52.13,
+  "end": 52.93,
+  "text": "was found and",
+  "width": 732.4,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 52.93,
+  "end": 53.62,
+  "text": "nearly fourteen",
+  "width": 783.0,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 53.62,
+  "end": 54.57,
+  "text": "million is missing",
+  "width": 867.6,
+  "slot": 14
+ },
+ {
+  "i": 73,
+  "start": 54.96,
+  "end": 55.57,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 74,
+  "start": 55.57,
+  "end": 56.13,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 75,
+  "start": 56.13,
+  "end": 56.59,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

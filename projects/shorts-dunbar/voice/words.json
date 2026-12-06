@@ -1,0 +1,1002 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.09
+ },
+ {
+  "word": "biggest",
+  "start": 0.09,
+  "end": 0.4
+ },
+ {
+  "word": "cash",
+  "start": 0.4,
+  "end": 0.69
+ },
+ {
+  "word": "robbery",
+  "start": 0.69,
+  "end": 1.08
+ },
+ {
+  "word": "America",
+  "start": 1.08,
+  "end": 1.51
+ },
+ {
+  "word": "had",
+  "start": 1.51,
+  "end": 1.66
+ },
+ {
+  "word": "ever",
+  "start": 1.66,
+  "end": 1.9
+ },
+ {
+  "word": "seen",
+  "start": 1.9,
+  "end": 2.19
+ },
+ {
+  "word": "was",
+  "start": 2.19,
+  "end": 2.33
+ },
+ {
+  "word": "pulled",
+  "start": 2.33,
+  "end": 2.57
+ },
+ {
+  "word": "off",
+  "start": 2.57,
+  "end": 2.77
+ },
+ {
+  "word": "by",
+  "start": 2.77,
+  "end": 2.91
+ },
+ {
+  "word": "the",
+  "start": 2.91,
+  "end": 2.99
+ },
+ {
+  "word": "man",
+  "start": 2.99,
+  "end": 3.26
+ },
+ {
+  "word": "paid",
+  "start": 3.26,
+  "end": 3.53
+ },
+ {
+  "word": "to",
+  "start": 3.53,
+  "end": 3.62
+ },
+ {
+  "word": "stop",
+  "start": 3.62,
+  "end": 4.02
+ },
+ {
+  "word": "it",
+  "start": 4.02,
+  "end": 4.14
+ },
+ {
+  "word": "On",
+  "start": 4.64,
+  "end": 4.77
+ },
+ {
+  "word": "the",
+  "start": 4.77,
+  "end": 4.85
+ },
+ {
+  "word": "twelfth",
+  "start": 4.85,
+  "end": 5.14
+ },
+ {
+  "word": "of",
+  "start": 5.14,
+  "end": 5.22
+ },
+ {
+  "word": "September",
+  "start": 5.22,
+  "end": 5.7
+ },
+ {
+  "word": "nineteen",
+  "start": 5.87,
+  "end": 6.22
+ },
+ {
+  "word": "ninety-seven",
+  "start": 6.22,
+  "end": 6.84
+ },
+ {
+  "word": "six",
+  "start": 7.02,
+  "end": 7.32
+ },
+ {
+  "word": "men",
+  "start": 7.32,
+  "end": 7.55
+ },
+ {
+  "word": "entered",
+  "start": 7.55,
+  "end": 7.83
+ },
+ {
+  "word": "the",
+  "start": 7.83,
+  "end": 7.89
+ },
+ {
+  "word": "Dunbar",
+  "start": 7.89,
+  "end": 8.24
+ },
+ {
+  "word": "depot",
+  "start": 8.24,
+  "end": 8.64
+ },
+ {
+  "word": "in",
+  "start": 8.64,
+  "end": 8.71
+ },
+ {
+  "word": "Los",
+  "start": 8.71,
+  "end": 9.01
+ },
+ {
+  "word": "Angeles",
+  "start": 9.01,
+  "end": 9.56
+ },
+ {
+  "word": "and",
+  "start": 9.81,
+  "end": 9.93
+ },
+ {
+  "word": "in",
+  "start": 9.93,
+  "end": 10.01
+ },
+ {
+  "word": "thirty",
+  "start": 10.01,
+  "end": 10.29
+ },
+ {
+  "word": "minutes",
+  "start": 10.29,
+  "end": 10.57
+ },
+ {
+  "word": "they",
+  "start": 10.57,
+  "end": 10.68
+ },
+ {
+  "word": "loaded",
+  "start": 10.68,
+  "end": 11.06
+ },
+ {
+  "word": "nearly",
+  "start": 11.06,
+  "end": 11.33
+ },
+ {
+  "word": "nineteen",
+  "start": 11.33,
+  "end": 11.7
+ },
+ {
+  "word": "million",
+  "start": 11.7,
+  "end": 12.04
+ },
+ {
+  "word": "dollars",
+  "start": 12.04,
+  "end": 12.44
+ },
+ {
+  "word": "into",
+  "start": 12.44,
+  "end": 12.64
+ },
+ {
+  "word": "a",
+  "start": 12.64,
+  "end": 12.67
+ },
+ {
+  "word": "U-Haul",
+  "start": 12.67,
+  "end": 13.03
+ },
+ {
+  "word": "truck",
+  "start": 13.03,
+  "end": 13.39
+ },
+ {
+  "word": "The",
+  "start": 13.9,
+  "end": 13.97
+ },
+ {
+  "word": "plan",
+  "start": 13.97,
+  "end": 14.27
+ },
+ {
+  "word": "was",
+  "start": 14.27,
+  "end": 14.47
+ },
+ {
+  "word": "Allen",
+  "start": 14.47,
+  "end": 14.79
+ },
+ {
+  "word": "Pace's",
+  "start": 14.79,
+  "end": 15.32
+ },
+ {
+  "word": "a",
+  "start": 15.48,
+  "end": 15.53
+ },
+ {
+  "word": "Dunbar",
+  "start": 15.53,
+  "end": 15.93
+ },
+ {
+  "word": "safety",
+  "start": 15.93,
+  "end": 16.27
+ },
+ {
+  "word": "inspector",
+  "start": 16.27,
+  "end": 16.83
+ },
+ {
+  "word": "who",
+  "start": 17.01,
+  "end": 17.14
+ },
+ {
+  "word": "spent",
+  "start": 17.14,
+  "end": 17.36
+ },
+ {
+  "word": "months",
+  "start": 17.36,
+  "end": 17.65
+ },
+ {
+  "word": "photographing",
+  "start": 17.65,
+  "end": 18.21
+ },
+ {
+  "word": "it",
+  "start": 18.21,
+  "end": 18.33
+ },
+ {
+  "word": "timing",
+  "start": 18.57,
+  "end": 18.93
+ },
+ {
+  "word": "the",
+  "start": 18.93,
+  "end": 18.99
+ },
+ {
+  "word": "cameras",
+  "start": 18.99,
+  "end": 19.46
+ },
+ {
+  "word": "and",
+  "start": 19.63,
+  "end": 19.75
+ },
+ {
+  "word": "mapping",
+  "start": 19.75,
+  "end": 20.13
+ },
+ {
+  "word": "the",
+  "start": 20.13,
+  "end": 20.19
+ },
+ {
+  "word": "vault",
+  "start": 20.19,
+  "end": 20.55
+ },
+ {
+  "word": "The",
+  "start": 20.93,
+  "end": 21.0
+ },
+ {
+  "word": "day",
+  "start": 21.0,
+  "end": 21.19
+ },
+ {
+  "word": "before",
+  "start": 21.19,
+  "end": 21.44
+ },
+ {
+  "word": "the",
+  "start": 21.44,
+  "end": 21.52
+ },
+ {
+  "word": "robbery",
+  "start": 21.52,
+  "end": 22.04
+ },
+ {
+  "word": "Dunbar",
+  "start": 22.26,
+  "end": 22.59
+ },
+ {
+  "word": "fired",
+  "start": 22.59,
+  "end": 22.97
+ },
+ {
+  "word": "him",
+  "start": 22.97,
+  "end": 23.07
+ },
+ {
+  "word": "for",
+  "start": 23.07,
+  "end": 23.19
+ },
+ {
+  "word": "tampering",
+  "start": 23.19,
+  "end": 23.65
+ },
+ {
+  "word": "with",
+  "start": 23.65,
+  "end": 23.78
+ },
+ {
+  "word": "company",
+  "start": 23.78,
+  "end": 24.15
+ },
+ {
+  "word": "vehicles",
+  "start": 24.15,
+  "end": 24.66
+ },
+ {
+  "word": "and",
+  "start": 24.84,
+  "end": 24.95
+ },
+ {
+  "word": "he",
+  "start": 24.95,
+  "end": 25.03
+ },
+ {
+  "word": "went",
+  "start": 25.03,
+  "end": 25.18
+ },
+ {
+  "word": "ahead",
+  "start": 25.18,
+  "end": 25.44
+ },
+ {
+  "word": "anyway",
+  "start": 25.44,
+  "end": 25.91
+ },
+ {
+  "word": "That",
+  "start": 26.46,
+  "end": 26.61
+ },
+ {
+  "word": "night",
+  "start": 26.61,
+  "end": 26.85
+ },
+ {
+  "word": "the",
+  "start": 27.02,
+  "end": 27.1
+ },
+ {
+  "word": "six",
+  "start": 27.1,
+  "end": 27.42
+ },
+ {
+  "word": "met",
+  "start": 27.42,
+  "end": 27.6
+ },
+ {
+  "word": "at",
+  "start": 27.6,
+  "end": 27.68
+ },
+ {
+  "word": "a",
+  "start": 27.68,
+  "end": 27.71
+ },
+ {
+  "word": "house",
+  "start": 27.71,
+  "end": 28.0
+ },
+ {
+  "word": "party",
+  "start": 28.0,
+  "end": 28.34
+ },
+ {
+  "word": "for",
+  "start": 28.34,
+  "end": 28.49
+ },
+ {
+  "word": "their",
+  "start": 28.49,
+  "end": 28.67
+ },
+ {
+  "word": "alibi",
+  "start": 28.67,
+  "end": 29.19
+ },
+ {
+  "word": "then",
+  "start": 29.44,
+  "end": 29.61
+ },
+ {
+  "word": "Pace",
+  "start": 29.61,
+  "end": 29.92
+ },
+ {
+  "word": "opened",
+  "start": 29.92,
+  "end": 30.2
+ },
+ {
+  "word": "the",
+  "start": 30.2,
+  "end": 30.26
+ },
+ {
+  "word": "depot",
+  "start": 30.26,
+  "end": 30.59
+ },
+ {
+  "word": "with",
+  "start": 30.59,
+  "end": 30.75
+ },
+ {
+  "word": "his",
+  "start": 30.75,
+  "end": 30.9
+ },
+ {
+  "word": "keys",
+  "start": 30.9,
+  "end": 31.32
+ },
+ {
+  "word": "and",
+  "start": 31.32,
+  "end": 31.46
+ },
+ {
+  "word": "waited",
+  "start": 31.46,
+  "end": 31.8
+ },
+ {
+  "word": "in",
+  "start": 31.8,
+  "end": 31.87
+ },
+ {
+  "word": "the",
+  "start": 31.87,
+  "end": 31.94
+ },
+ {
+  "word": "cafeteria",
+  "start": 31.94,
+  "end": 32.61
+ },
+ {
+  "word": "for",
+  "start": 32.61,
+  "end": 32.74
+ },
+ {
+  "word": "the",
+  "start": 32.74,
+  "end": 32.83
+ },
+ {
+  "word": "guards",
+  "start": 32.83,
+  "end": 33.35
+ },
+ {
+  "word": "One",
+  "start": 33.83,
+  "end": 34.07
+ },
+ {
+  "word": "by",
+  "start": 34.07,
+  "end": 34.21
+ },
+ {
+  "word": "one",
+  "start": 34.21,
+  "end": 34.47
+ },
+ {
+  "word": "the",
+  "start": 34.47,
+  "end": 34.54
+ },
+ {
+  "word": "guards",
+  "start": 34.54,
+  "end": 34.89
+ },
+ {
+  "word": "were",
+  "start": 34.89,
+  "end": 34.97
+ },
+ {
+  "word": "tied",
+  "start": 34.97,
+  "end": 35.28
+ },
+ {
+  "word": "up",
+  "start": 35.28,
+  "end": 35.45
+ },
+ {
+  "word": "the",
+  "start": 35.64,
+  "end": 35.72
+ },
+ {
+  "word": "vault",
+  "start": 35.72,
+  "end": 35.98
+ },
+ {
+  "word": "was",
+  "start": 35.98,
+  "end": 36.14
+ },
+ {
+  "word": "open",
+  "start": 36.14,
+  "end": 36.51
+ },
+ {
+  "word": "and",
+  "start": 36.73,
+  "end": 36.86
+ },
+ {
+  "word": "not",
+  "start": 36.86,
+  "end": 37.07
+ },
+ {
+  "word": "a",
+  "start": 37.07,
+  "end": 37.11
+ },
+ {
+  "word": "shot",
+  "start": 37.11,
+  "end": 37.46
+ },
+ {
+  "word": "was",
+  "start": 37.46,
+  "end": 37.65
+ },
+ {
+  "word": "fired",
+  "start": 37.65,
+  "end": 38.09
+ },
+ {
+  "word": "They",
+  "start": 38.44,
+  "end": 38.53
+ },
+ {
+  "word": "waited",
+  "start": 38.53,
+  "end": 38.83
+ },
+ {
+  "word": "six",
+  "start": 38.83,
+  "end": 39.09
+ },
+ {
+  "word": "months",
+  "start": 39.09,
+  "end": 39.33
+ },
+ {
+  "word": "to",
+  "start": 39.33,
+  "end": 39.43
+ },
+ {
+  "word": "spend",
+  "start": 39.43,
+  "end": 39.74
+ },
+ {
+  "word": "it",
+  "start": 39.74,
+  "end": 39.85
+ },
+ {
+  "word": "but",
+  "start": 40.02,
+  "end": 40.19
+ },
+ {
+  "word": "two",
+  "start": 40.19,
+  "end": 40.36
+ },
+ {
+  "word": "years",
+  "start": 40.36,
+  "end": 40.58
+ },
+ {
+  "word": "later",
+  "start": 40.58,
+  "end": 40.85
+ },
+ {
+  "word": "one",
+  "start": 41.02,
+  "end": 41.19
+ },
+ {
+  "word": "of",
+  "start": 41.19,
+  "end": 41.26
+ },
+ {
+  "word": "them",
+  "start": 41.26,
+  "end": 41.4
+ },
+ {
+  "word": "paid",
+  "start": 41.4,
+  "end": 41.59
+ },
+ {
+  "word": "a",
+  "start": 41.59,
+  "end": 41.62
+ },
+ {
+  "word": "real",
+  "start": 41.62,
+  "end": 41.96
+ },
+ {
+  "word": "estate",
+  "start": 41.96,
+  "end": 42.31
+ },
+ {
+  "word": "broker",
+  "start": 42.31,
+  "end": 42.64
+ },
+ {
+  "word": "with",
+  "start": 42.64,
+  "end": 42.79
+ },
+ {
+  "word": "cash",
+  "start": 42.79,
+  "end": 43.09
+ },
+ {
+  "word": "still",
+  "start": 43.09,
+  "end": 43.37
+ },
+ {
+  "word": "in",
+  "start": 43.37,
+  "end": 43.44
+ },
+ {
+  "word": "the",
+  "start": 43.44,
+  "end": 43.56
+ },
+ {
+  "word": "original",
+  "start": 43.56,
+  "end": 43.94
+ },
+ {
+  "word": "straps",
+  "start": 43.94,
+  "end": 44.49
+ },
+ {
+  "word": "The",
+  "start": 44.92,
+  "end": 44.99
+ },
+ {
+  "word": "broker",
+  "start": 44.99,
+  "end": 45.33
+ },
+ {
+  "word": "went",
+  "start": 45.33,
+  "end": 45.51
+ },
+ {
+  "word": "to",
+  "start": 45.51,
+  "end": 45.58
+ },
+ {
+  "word": "the",
+  "start": 45.58,
+  "end": 45.67
+ },
+ {
+  "word": "police",
+  "start": 45.67,
+  "end": 46.12
+ },
+ {
+  "word": "he",
+  "start": 46.27,
+  "end": 46.36
+ },
+ {
+  "word": "confessed",
+  "start": 46.36,
+  "end": 46.86
+ },
+ {
+  "word": "and",
+  "start": 46.86,
+  "end": 46.96
+ },
+ {
+  "word": "named",
+  "start": 46.96,
+  "end": 47.22
+ },
+ {
+  "word": "them",
+  "start": 47.22,
+  "end": 47.36
+ },
+ {
+  "word": "all",
+  "start": 47.36,
+  "end": 47.59
+ },
+ {
+  "word": "in",
+  "start": 47.77,
+  "end": 47.91
+ },
+ {
+  "word": "two",
+  "start": 47.91,
+  "end": 48.1
+ },
+ {
+  "word": "thousand",
+  "start": 48.1,
+  "end": 48.51
+ },
+ {
+  "word": "and",
+  "start": 48.51,
+  "end": 48.62
+ },
+ {
+  "word": "one",
+  "start": 48.62,
+  "end": 48.84
+ },
+ {
+  "word": "Pace",
+  "start": 49.05,
+  "end": 49.34
+ },
+ {
+  "word": "was",
+  "start": 49.34,
+  "end": 49.46
+ },
+ {
+  "word": "sentenced",
+  "start": 49.46,
+  "end": 49.86
+ },
+ {
+  "word": "to",
+  "start": 49.86,
+  "end": 49.94
+ },
+ {
+  "word": "twenty-four",
+  "start": 49.94,
+  "end": 50.45
+ },
+ {
+  "word": "years",
+  "start": 50.45,
+  "end": 50.85
+ },
+ {
+  "word": "Only",
+  "start": 51.23,
+  "end": 51.47
+ },
+ {
+  "word": "five",
+  "start": 51.47,
+  "end": 51.81
+ },
+ {
+  "word": "million",
+  "start": 51.81,
+  "end": 52.13
+ },
+ {
+  "word": "was",
+  "start": 52.13,
+  "end": 52.31
+ },
+ {
+  "word": "found",
+  "start": 52.31,
+  "end": 52.66
+ },
+ {
+  "word": "and",
+  "start": 52.84,
+  "end": 52.93
+ },
+ {
+  "word": "nearly",
+  "start": 52.93,
+  "end": 53.16
+ },
+ {
+  "word": "fourteen",
+  "start": 53.16,
+  "end": 53.62
+ },
+ {
+  "word": "million",
+  "start": 53.62,
+  "end": 53.99
+ },
+ {
+  "word": "is",
+  "start": 53.99,
+  "end": 54.14
+ },
+ {
+  "word": "missing",
+  "start": 54.14,
+  "end": 54.57
+ },
+ {
+  "word": "Watch",
+  "start": 54.96,
+  "end": 55.28
+ },
+ {
+  "word": "the",
+  "start": 55.28,
+  "end": 55.35
+ },
+ {
+  "word": "full",
+  "start": 55.35,
+  "end": 55.57
+ },
+ {
+  "word": "story",
+  "start": 55.57,
+  "end": 55.94
+ },
+ {
+  "word": "on",
+  "start": 55.94,
+  "end": 56.05
+ },
+ {
+  "word": "the",
+  "start": 56.05,
+  "end": 56.13
+ },
+ {
+  "word": "channel",
+  "start": 56.13,
+  "end": 56.59
+ }
+]

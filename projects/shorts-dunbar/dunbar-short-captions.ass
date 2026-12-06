@@ -1,0 +1,126 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.69,Cap1,,0,0,0,,The biggest cash
+Dialogue: 0,0:00:00.69,0:00:01.51,Cap1,,0,0,0,,robbery America
+Dialogue: 0,0:00:01.51,0:00:02.19,Cap1,,0,0,0,,had ever seen
+Dialogue: 0,0:00:02.19,0:00:02.77,Cap1,,0,0,0,,was pulled off
+Dialogue: 0,0:00:02.77,0:00:03.26,Cap1,,0,0,0,,by the man
+Dialogue: 0,0:00:03.26,0:00:04.02,Cap1,,0,0,0,,paid to stop
+Dialogue: 0,0:00:04.02,0:00:04.14,Cap1,,0,0,0,,it
+Dialogue: 0,0:00:04.64,0:00:05.14,Cap2,,0,0,0,,On the twelfth
+Dialogue: 0,0:00:05.14,0:00:05.70,Cap5,,0,0,0,,of September
+Dialogue: 0,0:00:05.87,0:00:06.22,Cap3,,0,0,0,,nineteen
+Dialogue: 0,0:00:06.22,0:00:07.32,Cap10,,0,0,0,,ninety-seven six
+Dialogue: 0,0:00:07.32,0:00:07.89,Cap1,,0,0,0,,men entered the
+Dialogue: 0,0:00:07.89,0:00:08.71,Cap1,,0,0,0,,Dunbar depot in
+Dialogue: 0,0:00:08.71,0:00:09.93,Cap1,,0,0,0,,Los Angeles and
+Dialogue: 0,0:00:09.93,0:00:10.57,Cap1,,0,0,0,,in thirty minutes
+Dialogue: 0,0:00:10.57,0:00:11.33,Cap1,,0,0,0,,they loaded nearly
+Dialogue: 0,0:00:11.33,0:00:12.04,Cap1,,0,0,0,,nineteen million
+Dialogue: 0,0:00:12.04,0:00:12.67,Cap1,,0,0,0,,dollars into a
+Dialogue: 0,0:00:12.67,0:00:13.39,Cap1,,0,0,0,,U-Haul truck
+Dialogue: 0,0:00:13.90,0:00:14.47,Cap1,,0,0,0,,The plan was
+Dialogue: 0,0:00:14.47,0:00:15.53,Cap1,,0,0,0,,Allen Pace's a
+Dialogue: 0,0:00:15.53,0:00:16.27,Cap1,,0,0,0,,Dunbar safety
+Dialogue: 0,0:00:16.27,0:00:17.14,Cap1,,0,0,0,,inspector who
+Dialogue: 0,0:00:17.14,0:00:17.65,Cap1,,0,0,0,,spent months
+Dialogue: 0,0:00:17.65,0:00:18.33,Cap1,,0,0,0,,photographing it
+Dialogue: 0,0:00:18.57,0:00:18.99,Cap1,,0,0,0,,timing the
+Dialogue: 0,0:00:18.99,0:00:19.75,Cap1,,0,0,0,,cameras and
+Dialogue: 0,0:00:19.75,0:00:20.55,Cap1,,0,0,0,,mapping the vault
+Dialogue: 0,0:00:20.93,0:00:21.44,Cap8,,0,0,0,,The day before
+Dialogue: 0,0:00:21.44,0:00:22.04,Cap10,,0,0,0,,the robbery
+Dialogue: 0,0:00:22.26,0:00:23.07,Cap2,,0,0,0,,Dunbar fired him
+Dialogue: 0,0:00:23.07,0:00:23.65,Cap2,,0,0,0,,for tampering
+Dialogue: 0,0:00:23.65,0:00:24.15,Cap2,,0,0,0,,with company
+Dialogue: 0,0:00:24.15,0:00:25.03,Cap16,,0,0,0,,vehicles and he
+Dialogue: 0,0:00:25.03,0:00:25.44,Cap1,,0,0,0,,went ahead
+Dialogue: 0,0:00:25.44,0:00:25.91,Cap1,,0,0,0,,anyway
+Dialogue: 0,0:00:26.46,0:00:27.10,Cap10,,0,0,0,,That night the
+Dialogue: 0,0:00:27.10,0:00:27.68,Cap1,,0,0,0,,six met at
+Dialogue: 0,0:00:27.68,0:00:28.34,Cap1,,0,0,0,,a house party
+Dialogue: 0,0:00:28.34,0:00:29.19,Cap1,,0,0,0,,for their alibi
+Dialogue: 0,0:00:29.44,0:00:30.20,Cap1,,0,0,0,,then Pace opened
+Dialogue: 0,0:00:30.20,0:00:30.75,Cap1,,0,0,0,,the depot with
+Dialogue: 0,0:00:30.75,0:00:31.46,Cap1,,0,0,0,,his keys and
+Dialogue: 0,0:00:31.46,0:00:31.94,Cap1,,0,0,0,,waited in the
+Dialogue: 0,0:00:31.94,0:00:32.83,Cap1,,0,0,0,,cafeteria for the
+Dialogue: 0,0:00:32.83,0:00:33.35,Cap1,,0,0,0,,guards
+Dialogue: 0,0:00:33.83,0:00:34.47,Cap1,,0,0,0,,One by one
+Dialogue: 0,0:00:34.47,0:00:34.97,Cap1,,0,0,0,,the guards were
+Dialogue: 0,0:00:34.97,0:00:35.72,Cap1,,0,0,0,,tied up the
+Dialogue: 0,0:00:35.72,0:00:36.51,Cap1,,0,0,0,,vault was open
+Dialogue: 0,0:00:36.73,0:00:37.11,Cap1,,0,0,0,,and not a
+Dialogue: 0,0:00:37.11,0:00:38.09,Cap1,,0,0,0,,shot was fired
+Dialogue: 0,0:00:38.44,0:00:39.09,Cap2,,0,0,0,,They waited six
+Dialogue: 0,0:00:39.09,0:00:39.74,Cap2,,0,0,0,,months to spend
+Dialogue: 0,0:00:39.74,0:00:40.36,Cap14,,0,0,0,,it but two
+Dialogue: 0,0:00:40.36,0:00:41.19,Cap14,,0,0,0,,years later one
+Dialogue: 0,0:00:41.19,0:00:41.59,Cap1,,0,0,0,,of them paid
+Dialogue: 0,0:00:41.59,0:00:42.31,Cap1,,0,0,0,,a real estate
+Dialogue: 0,0:00:42.31,0:00:43.09,Cap1,,0,0,0,,broker with cash
+Dialogue: 0,0:00:43.09,0:00:43.56,Cap1,,0,0,0,,still in the
+Dialogue: 0,0:00:43.56,0:00:44.49,Cap1,,0,0,0,,original straps
+Dialogue: 0,0:00:44.92,0:00:45.51,Cap16,,0,0,0,,The broker went
+Dialogue: 0,0:00:45.51,0:00:46.12,Cap1,,0,0,0,,to the police
+Dialogue: 0,0:00:46.27,0:00:46.96,Cap4,,0,0,0,,he confessed and
+Dialogue: 0,0:00:46.96,0:00:47.59,Cap4,,0,0,0,,named them all
+Dialogue: 0,0:00:47.77,0:00:48.51,Cap1,,0,0,0,,in two thousand
+Dialogue: 0,0:00:48.51,0:00:49.34,Cap1,,0,0,0,,and one Pace
+Dialogue: 0,0:00:49.34,0:00:49.94,Cap1,,0,0,0,,was sentenced to
+Dialogue: 0,0:00:49.94,0:00:50.85,Cap1,,0,0,0,,twenty-four years
+Dialogue: 0,0:00:51.23,0:00:52.13,Cap1,,0,0,0,,Only five million
+Dialogue: 0,0:00:52.13,0:00:52.93,Cap1,,0,0,0,,was found and
+Dialogue: 0,0:00:52.93,0:00:53.62,Cap1,,0,0,0,,nearly fourteen
+Dialogue: 0,0:00:53.62,0:00:54.57,Cap14,,0,0,0,,million is missing
+Dialogue: 0,0:00:54.96,0:00:55.57,Cap1,,0,0,0,,Watch the full
+Dialogue: 0,0:00:55.57,0:00:56.13,Cap1,,0,0,0,,story on the
+Dialogue: 0,0:00:56.13,0:00:56.59,Cap1,,0,0,0,,channel
