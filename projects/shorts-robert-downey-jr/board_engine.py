@@ -537,8 +537,12 @@ def build():
     # (the Iron Man helmet — stamped at "suit", 39.85, while the camera
     # whips to the helmet punch; stamping it on rdj_2014a put it off-frame,
     # the camera having already left that photo by 39.85 — caught by the
-    # proof pixel check, 2026-12-06). Both persist.
-    return [(make_stamp("PRISON"), (2700, 1950), -12, 27.17, None),
+    # proof pixel check, 2026-12-06). PRISON sits at the TOP of the corcoran
+    # photo (2700, 1750), not its centre: at the 27.17 punch the 1999 year
+    # card (screen y 420-680) covers the photo's centre, and a centred stamp
+    # collided with the year digits — also caught by the proof pixel check.
+    # Both persist.
+    return [(make_stamp("PRISON"), (2700, 1750), -12, 27.17, None),
             (make_stamp("COMEBACK"), (2700, 3050), -12, 39.85, None)]
 
 SHAKE_TIMES = (27.17, 39.85)  # stamp slams: PRISON (prison) + COMEBACK (suit); shake 0.35 s, RGB split 0.2 s
