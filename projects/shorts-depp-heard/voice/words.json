@@ -1,0 +1,902 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "article",
+  "start": 0.23,
+  "end": 0.7
+ },
+ {
+  "word": "that",
+  "start": 0.7,
+  "end": 0.82
+ },
+ {
+  "word": "never",
+  "start": 0.82,
+  "end": 1.09
+ },
+ {
+  "word": "named",
+  "start": 1.09,
+  "end": 1.39
+ },
+ {
+  "word": "him",
+  "start": 1.39,
+  "end": 1.52
+ },
+ {
+  "word": "cost",
+  "start": 1.52,
+  "end": 1.86
+ },
+ {
+  "word": "Amber",
+  "start": 1.86,
+  "end": 2.12
+ },
+ {
+  "word": "Heard",
+  "start": 2.12,
+  "end": 2.43
+ },
+ {
+  "word": "ten",
+  "start": 2.43,
+  "end": 2.67
+ },
+ {
+  "word": "million",
+  "start": 2.67,
+  "end": 3.02
+ },
+ {
+  "word": "dollars",
+  "start": 3.02,
+  "end": 3.57
+ },
+ {
+  "word": "Johnny",
+  "start": 3.98,
+  "end": 4.27
+ },
+ {
+  "word": "Depp",
+  "start": 4.27,
+  "end": 4.49
+ },
+ {
+  "word": "and",
+  "start": 4.49,
+  "end": 4.58
+ },
+ {
+  "word": "Amber",
+  "start": 4.58,
+  "end": 4.87
+ },
+ {
+  "word": "Heard",
+  "start": 4.87,
+  "end": 5.14
+ },
+ {
+  "word": "married",
+  "start": 5.14,
+  "end": 5.45
+ },
+ {
+  "word": "in",
+  "start": 5.45,
+  "end": 5.54
+ },
+ {
+  "word": "twenty",
+  "start": 5.54,
+  "end": 5.78
+ },
+ {
+  "word": "fifteen",
+  "start": 5.78,
+  "end": 6.29
+ },
+ {
+  "word": "and",
+  "start": 6.56,
+  "end": 6.66
+ },
+ {
+  "word": "a",
+  "start": 6.66,
+  "end": 6.69
+ },
+ {
+  "word": "year",
+  "start": 6.69,
+  "end": 6.87
+ },
+ {
+  "word": "later",
+  "start": 6.87,
+  "end": 7.11
+ },
+ {
+  "word": "she",
+  "start": 7.11,
+  "end": 7.25
+ },
+ {
+  "word": "filed",
+  "start": 7.25,
+  "end": 7.63
+ },
+ {
+  "word": "for",
+  "start": 7.63,
+  "end": 7.77
+ },
+ {
+  "word": "divorce",
+  "start": 7.77,
+  "end": 8.33
+ },
+ {
+  "word": "accusing",
+  "start": 8.51,
+  "end": 8.93
+ },
+ {
+  "word": "him",
+  "start": 8.93,
+  "end": 9.05
+ },
+ {
+  "word": "of",
+  "start": 9.05,
+  "end": 9.14
+ },
+ {
+  "word": "abuse",
+  "start": 9.14,
+  "end": 9.55
+ },
+ {
+  "word": "which",
+  "start": 9.72,
+  "end": 9.89
+ },
+ {
+  "word": "he",
+  "start": 9.89,
+  "end": 9.97
+ },
+ {
+  "word": "denied",
+  "start": 9.97,
+  "end": 10.46
+ },
+ {
+  "word": "In",
+  "start": 11.01,
+  "end": 11.09
+ },
+ {
+  "word": "December",
+  "start": 11.09,
+  "end": 11.48
+ },
+ {
+  "word": "twenty",
+  "start": 11.48,
+  "end": 11.77
+ },
+ {
+  "word": "eighteen",
+  "start": 11.77,
+  "end": 12.15
+ },
+ {
+  "word": "she",
+  "start": 12.32,
+  "end": 12.47
+ },
+ {
+  "word": "wrote",
+  "start": 12.47,
+  "end": 12.73
+ },
+ {
+  "word": "in",
+  "start": 12.73,
+  "end": 12.8
+ },
+ {
+  "word": "the",
+  "start": 12.8,
+  "end": 12.86
+ },
+ {
+  "word": "Washington",
+  "start": 12.86,
+  "end": 13.46
+ },
+ {
+  "word": "Post",
+  "start": 13.46,
+  "end": 13.78
+ },
+ {
+  "word": "that",
+  "start": 13.78,
+  "end": 13.88
+ },
+ {
+  "word": "she",
+  "start": 13.88,
+  "end": 14.0
+ },
+ {
+  "word": "had",
+  "start": 14.0,
+  "end": 14.1
+ },
+ {
+  "word": "spoken",
+  "start": 14.1,
+  "end": 14.47
+ },
+ {
+  "word": "up",
+  "start": 14.47,
+  "end": 14.6
+ },
+ {
+  "word": "against",
+  "start": 14.6,
+  "end": 14.91
+ },
+ {
+  "word": "sexual",
+  "start": 14.91,
+  "end": 15.28
+ },
+ {
+  "word": "violence",
+  "start": 15.28,
+  "end": 15.85
+ },
+ {
+  "word": "and",
+  "start": 16.11,
+  "end": 16.25
+ },
+ {
+  "word": "Depp",
+  "start": 16.25,
+  "end": 16.43
+ },
+ {
+  "word": "sued",
+  "start": 16.43,
+  "end": 16.77
+ },
+ {
+  "word": "for",
+  "start": 16.77,
+  "end": 16.91
+ },
+ {
+  "word": "fifty",
+  "start": 16.91,
+  "end": 17.23
+ },
+ {
+  "word": "million",
+  "start": 17.23,
+  "end": 17.59
+ },
+ {
+  "word": "dollars",
+  "start": 17.59,
+  "end": 18.08
+ },
+ {
+  "word": "He",
+  "start": 18.46,
+  "end": 18.56
+ },
+ {
+  "word": "had",
+  "start": 18.56,
+  "end": 18.67
+ },
+ {
+  "word": "already",
+  "start": 18.67,
+  "end": 18.97
+ },
+ {
+  "word": "lost",
+  "start": 18.97,
+  "end": 19.32
+ },
+ {
+  "word": "in",
+  "start": 19.32,
+  "end": 19.4
+ },
+ {
+  "word": "London",
+  "start": 19.4,
+  "end": 19.79
+ },
+ {
+  "word": "where",
+  "start": 19.98,
+  "end": 20.1
+ },
+ {
+  "word": "a",
+  "start": 20.1,
+  "end": 20.14
+ },
+ {
+  "word": "judge",
+  "start": 20.14,
+  "end": 20.49
+ },
+ {
+  "word": "ruled",
+  "start": 20.49,
+  "end": 20.78
+ },
+ {
+  "word": "the",
+  "start": 20.78,
+  "end": 20.85
+ },
+ {
+  "word": "wife",
+  "start": 20.85,
+  "end": 21.12
+ },
+ {
+  "word": "beater",
+  "start": 21.12,
+  "end": 21.39
+ },
+ {
+  "word": "label",
+  "start": 21.39,
+  "end": 21.71
+ },
+ {
+  "word": "substantially",
+  "start": 21.71,
+  "end": 22.4
+ },
+ {
+  "word": "true",
+  "start": 22.4,
+  "end": 22.75
+ },
+ {
+  "word": "In",
+  "start": 23.22,
+  "end": 23.32
+ },
+ {
+  "word": "Virginia",
+  "start": 23.32,
+  "end": 23.83
+ },
+ {
+  "word": "the",
+  "start": 24.0,
+  "end": 24.1
+ },
+ {
+  "word": "trial",
+  "start": 24.1,
+  "end": 24.48
+ },
+ {
+  "word": "ran",
+  "start": 24.48,
+  "end": 24.72
+ },
+ {
+  "word": "six",
+  "start": 24.72,
+  "end": 25.0
+ },
+ {
+  "word": "weeks",
+  "start": 25.0,
+  "end": 25.29
+ },
+ {
+  "word": "in",
+  "start": 25.29,
+  "end": 25.36
+ },
+ {
+  "word": "the",
+  "start": 25.36,
+  "end": 25.42
+ },
+ {
+  "word": "spring",
+  "start": 25.42,
+  "end": 25.76
+ },
+ {
+  "word": "of",
+  "start": 25.76,
+  "end": 25.83
+ },
+ {
+  "word": "twenty",
+  "start": 25.83,
+  "end": 26.08
+ },
+ {
+  "word": "twenty-two",
+  "start": 26.08,
+  "end": 26.71
+ },
+ {
+  "word": "and",
+  "start": 26.96,
+  "end": 27.09
+ },
+ {
+  "word": "Kate",
+  "start": 27.09,
+  "end": 27.3
+ },
+ {
+  "word": "Moss",
+  "start": 27.3,
+  "end": 27.56
+ },
+ {
+  "word": "denied",
+  "start": 27.56,
+  "end": 27.94
+ },
+ {
+  "word": "by",
+  "start": 27.94,
+  "end": 28.11
+ },
+ {
+  "word": "video",
+  "start": 28.11,
+  "end": 28.5
+ },
+ {
+  "word": "that",
+  "start": 28.5,
+  "end": 28.63
+ },
+ {
+  "word": "he",
+  "start": 28.63,
+  "end": 28.73
+ },
+ {
+  "word": "had",
+  "start": 28.73,
+  "end": 28.85
+ },
+ {
+  "word": "ever",
+  "start": 28.85,
+  "end": 29.08
+ },
+ {
+  "word": "pushed",
+  "start": 29.08,
+  "end": 29.37
+ },
+ {
+  "word": "her",
+  "start": 29.37,
+  "end": 29.46
+ },
+ {
+  "word": "down",
+  "start": 29.46,
+  "end": 29.66
+ },
+ {
+  "word": "the",
+  "start": 29.66,
+  "end": 29.72
+ },
+ {
+  "word": "stairs",
+  "start": 29.72,
+  "end": 30.24
+ },
+ {
+  "word": "On",
+  "start": 30.74,
+  "end": 30.86
+ },
+ {
+  "word": "the",
+  "start": 30.86,
+  "end": 30.92
+ },
+ {
+  "word": "first",
+  "start": 30.92,
+  "end": 31.22
+ },
+ {
+  "word": "of",
+  "start": 31.22,
+  "end": 31.28
+ },
+ {
+  "word": "June",
+  "start": 31.28,
+  "end": 31.65
+ },
+ {
+  "word": "twenty",
+  "start": 31.82,
+  "end": 32.06
+ },
+ {
+  "word": "twenty-two",
+  "start": 32.06,
+  "end": 32.68
+ },
+ {
+  "word": "the",
+  "start": 32.86,
+  "end": 32.96
+ },
+ {
+  "word": "jury",
+  "start": 32.96,
+  "end": 33.29
+ },
+ {
+  "word": "found",
+  "start": 33.29,
+  "end": 33.59
+ },
+ {
+  "word": "for",
+  "start": 33.59,
+  "end": 33.72
+ },
+ {
+  "word": "Depp",
+  "start": 33.72,
+  "end": 33.97
+ },
+ {
+  "word": "on",
+  "start": 33.97,
+  "end": 34.09
+ },
+ {
+  "word": "all",
+  "start": 34.09,
+  "end": 34.31
+ },
+ {
+  "word": "three",
+  "start": 34.31,
+  "end": 34.57
+ },
+ {
+  "word": "counts",
+  "start": 34.57,
+  "end": 35.0
+ },
+ {
+  "word": "and",
+  "start": 35.22,
+  "end": 35.36
+ },
+ {
+  "word": "awarded",
+  "start": 35.36,
+  "end": 35.72
+ },
+ {
+  "word": "him",
+  "start": 35.72,
+  "end": 35.89
+ },
+ {
+  "word": "ten",
+  "start": 35.89,
+  "end": 36.18
+ },
+ {
+  "word": "point",
+  "start": 36.18,
+  "end": 36.52
+ },
+ {
+  "word": "three",
+  "start": 36.52,
+  "end": 36.71
+ },
+ {
+  "word": "five",
+  "start": 36.71,
+  "end": 37.03
+ },
+ {
+  "word": "million",
+  "start": 37.03,
+  "end": 37.4
+ },
+ {
+  "word": "dollars",
+  "start": 37.4,
+  "end": 37.88
+ },
+ {
+  "word": "The",
+  "start": 38.26,
+  "end": 38.34
+ },
+ {
+  "word": "same",
+  "start": 38.34,
+  "end": 38.69
+ },
+ {
+  "word": "jury",
+  "start": 38.69,
+  "end": 39.04
+ },
+ {
+  "word": "found",
+  "start": 39.04,
+  "end": 39.3
+ },
+ {
+  "word": "for",
+  "start": 39.3,
+  "end": 39.44
+ },
+ {
+  "word": "Heard",
+  "start": 39.44,
+  "end": 39.74
+ },
+ {
+  "word": "on",
+  "start": 39.74,
+  "end": 39.83
+ },
+ {
+  "word": "one",
+  "start": 39.83,
+  "end": 40.08
+ },
+ {
+  "word": "count",
+  "start": 40.08,
+  "end": 40.33
+ },
+ {
+  "word": "of",
+  "start": 40.33,
+  "end": 40.4
+ },
+ {
+  "word": "her",
+  "start": 40.4,
+  "end": 40.5
+ },
+ {
+  "word": "counterclaim",
+  "start": 40.5,
+  "end": 41.12
+ },
+ {
+  "word": "and",
+  "start": 41.29,
+  "end": 41.44
+ },
+ {
+  "word": "gave",
+  "start": 41.44,
+  "end": 41.68
+ },
+ {
+  "word": "her",
+  "start": 41.68,
+  "end": 41.8
+ },
+ {
+  "word": "two",
+  "start": 41.8,
+  "end": 42.09
+ },
+ {
+  "word": "million",
+  "start": 42.09,
+  "end": 42.45
+ },
+ {
+  "word": "dollars",
+  "start": 42.45,
+  "end": 43.0
+ },
+ {
+  "word": "Both",
+  "start": 43.43,
+  "end": 43.63
+ },
+ {
+  "word": "sides",
+  "start": 43.63,
+  "end": 44.02
+ },
+ {
+  "word": "appealed",
+  "start": 44.02,
+  "end": 44.56
+ },
+ {
+  "word": "then",
+  "start": 44.82,
+  "end": 45.0
+ },
+ {
+  "word": "settled",
+  "start": 45.0,
+  "end": 45.38
+ },
+ {
+  "word": "in",
+  "start": 45.38,
+  "end": 45.45
+ },
+ {
+  "word": "December",
+  "start": 45.45,
+  "end": 45.85
+ },
+ {
+  "word": "twenty",
+  "start": 45.85,
+  "end": 46.11
+ },
+ {
+  "word": "twenty-two",
+  "start": 46.11,
+  "end": 46.65
+ },
+ {
+  "word": "for",
+  "start": 46.65,
+  "end": 46.78
+ },
+ {
+  "word": "one",
+  "start": 46.78,
+  "end": 47.03
+ },
+ {
+  "word": "million",
+  "start": 47.03,
+  "end": 47.37
+ },
+ {
+  "word": "dollars",
+  "start": 47.37,
+  "end": 47.92
+ },
+ {
+  "word": "A",
+  "start": 48.31,
+  "end": 48.36
+ },
+ {
+  "word": "marriage",
+  "start": 48.36,
+  "end": 48.85
+ },
+ {
+  "word": "two",
+  "start": 49.03,
+  "end": 49.2
+ },
+ {
+  "word": "trials",
+  "start": 49.2,
+  "end": 49.64
+ },
+ {
+  "word": "and",
+  "start": 49.81,
+  "end": 49.9
+ },
+ {
+  "word": "one",
+  "start": 49.9,
+  "end": 50.12
+ },
+ {
+  "word": "article",
+  "start": 50.12,
+  "end": 50.6
+ },
+ {
+  "word": "that",
+  "start": 50.6,
+  "end": 50.75
+ },
+ {
+  "word": "never",
+  "start": 50.75,
+  "end": 51.02
+ },
+ {
+  "word": "named",
+  "start": 51.02,
+  "end": 51.34
+ },
+ {
+  "word": "a",
+  "start": 51.34,
+  "end": 51.37
+ },
+ {
+  "word": "name",
+  "start": 51.37,
+  "end": 51.73
+ },
+ {
+  "word": "Watch",
+  "start": 52.11,
+  "end": 52.4
+ },
+ {
+  "word": "the",
+  "start": 52.4,
+  "end": 52.47
+ },
+ {
+  "word": "full",
+  "start": 52.47,
+  "end": 52.69
+ },
+ {
+  "word": "story",
+  "start": 52.69,
+  "end": 53.14
+ },
+ {
+  "word": "on",
+  "start": 53.14,
+  "end": 53.25
+ },
+ {
+  "word": "the",
+  "start": 53.25,
+  "end": 53.33
+ },
+ {
+  "word": "channel",
+  "start": 53.33,
+  "end": 53.79
+ }
+]
