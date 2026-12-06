@@ -354,7 +354,7 @@ TAGS = [
         ("revolt_map", "BOUDICA \u00b7 QUEEN OF THE ICENI", 6.59, "below1", 0),
         ("iceni_coin", "PRASUTAGUS DIED", 9.45, "below1", 0),
         ("iceni_coin", "THE WILL TORN UP", 12.25, "below2", 0),
-        ("iceni_coin", "SEIZED \u00b7 FLOGGED", 16.7, "below1", 0),
+        ("iceni_coin", "SEIZED \u00b7 FLOGGED", 16.7, "below1", -30),
         ("anglesey", "60 AD \u00b7 ANGLESEY", 20.39, "below1", 0),
         ("revolt_map", "120,000 MEN", 22.64, "below1", 0),
         ("colchester", "COLCHESTER BURNS", 25.19, "below1", 0),
