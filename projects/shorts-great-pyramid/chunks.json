@@ -1,0 +1,602 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.76,
+  "text": "The Great Pyramid",
+  "width": 928.9,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.76,
+  "end": 1.35,
+  "text": "was not built",
+  "width": 652.1,
+  "slot": 10
+ },
+ {
+  "i": 2,
+  "start": 1.35,
+  "end": 2.41,
+  "text": "by slaves and",
+  "width": 665.9,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.41,
+  "end": 2.78,
+  "text": "the men who",
+  "width": 656.4,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.78,
+  "end": 3.41,
+  "text": "built it signed",
+  "width": 690.9,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.41,
+  "end": 3.91,
+  "text": "their work",
+  "width": 525.0,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.33,
+  "end": 4.59,
+  "text": "Around",
+  "width": 369.0,
+  "slot": 6
+ },
+ {
+  "i": 7,
+  "start": 4.59,
+  "end": 5.6,
+  "text": "twenty-five sixty B",
+  "width": 929.0,
+  "slot": 6
+ },
+ {
+  "i": 8,
+  "start": 5.6,
+  "end": 6.64,
+  "text": "C for Pharaoh",
+  "width": 682.0,
+  "slot": 6
+ },
+ {
+  "i": 9,
+  "start": 6.64,
+  "end": 7.72,
+  "text": "Khufu two point",
+  "width": 809.9,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.72,
+  "end": 8.25,
+  "text": "three million",
+  "width": 644.5,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.25,
+  "end": 8.87,
+  "text": "blocks rose a",
+  "width": 645.3,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 8.87,
+  "end": 9.37,
+  "text": "hundred and",
+  "width": 641.6,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 9.37,
+  "end": 10.22,
+  "text": "forty-six metres",
+  "width": 795.4,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.22,
+  "end": 10.54,
+  "text": "high",
+  "width": 225.2,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.01,
+  "end": 11.71,
+  "text": "The slave story",
+  "width": 748.6,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 11.71,
+  "end": 12.1,
+  "text": "came from",
+  "width": 537.3,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.1,
+  "end": 13.44,
+  "text": "Herodotus who",
+  "width": 764.1,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.44,
+  "end": 13.89,
+  "text": "wrote two",
+  "width": 510.3,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 13.89,
+  "end": 14.5,
+  "text": "thousand years",
+  "width": 773.3,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 14.5,
+  "end": 15.2,
+  "text": "later and claimed",
+  "width": 873.6,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.2,
+  "end": 15.57,
+  "text": "a hundred",
+  "width": 512.6,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 15.57,
+  "end": 16.19,
+  "text": "thousand men",
+  "width": 724.8,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 16.19,
+  "end": 17.0,
+  "text": "worked in gangs",
+  "width": 827.9,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 17.0,
+  "end": 17.64,
+  "text": "of three months",
+  "width": 807.9,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 18.02,
+  "end": 18.91,
+  "text": "But archaeologists",
+  "width": 933.7,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 18.91,
+  "end": 19.34,
+  "text": "dug where the",
+  "width": 725.4,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 19.34,
+  "end": 20.38,
+  "text": "workers lived and",
+  "width": 890.8,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 20.38,
+  "end": 21.05,
+  "text": "found a town",
+  "width": 662.3,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 21.23,
+  "end": 21.78,
+  "text": "not a prison",
+  "width": 599.9,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 21.78,
+  "end": 22.13,
+  "text": "camp",
+  "width": 273.3,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 22.6,
+  "end": 23.64,
+  "text": "Heit el-Ghurab the",
+  "width": 922.4,
+  "slot": 14
+ },
+ {
+  "i": 32,
+  "start": 23.64,
+  "end": 24.04,
+  "text": "Wall of the",
+  "width": 536.9,
+  "slot": 14
+ },
+ {
+  "i": 33,
+  "start": 24.04,
+  "end": 24.9,
+  "text": "Crow south of",
+  "width": 691.6,
+  "slot": 14
+ },
+ {
+  "i": 34,
+  "start": 24.9,
+  "end": 25.79,
+  "text": "the Sphinx held",
+  "width": 776.9,
+  "slot": 12
+ },
+ {
+  "i": 35,
+  "start": 25.79,
+  "end": 26.29,
+  "text": "bakeries",
+  "width": 429.5,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 26.48,
+  "end": 27.18,
+  "text": "breweries and",
+  "width": 708.6,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 27.18,
+  "end": 27.66,
+  "text": "barracks for",
+  "width": 608.0,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 27.66,
+  "end": 28.39,
+  "text": "twenty to thirty",
+  "width": 796.8,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 28.39,
+  "end": 29.29,
+  "text": "thousand workers",
+  "width": 910.9,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 29.7,
+  "end": 30.4,
+  "text": "The workers ate",
+  "width": 806.7,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 30.4,
+  "end": 31.08,
+  "text": "bread and beer",
+  "width": 757.8,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 31.08,
+  "end": 31.57,
+  "text": "and meat from",
+  "width": 744.7,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 31.57,
+  "end": 32.4,
+  "text": "the king's stores",
+  "width": 822.2,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 32.62,
+  "end": 33.26,
+  "text": "and their broken",
+  "width": 840.9,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 33.26,
+  "end": 34.0,
+  "text": "bones were set",
+  "width": 751.1,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 34.0,
+  "end": 34.96,
+  "text": "and healed In",
+  "width": 684.1,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 34.96,
+  "end": 35.96,
+  "text": "nineteen ninety a",
+  "width": 882.0,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 35.96,
+  "end": 36.73,
+  "text": "tourist's horse",
+  "width": 723.1,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 36.73,
+  "end": 37.31,
+  "text": "stumbled over a",
+  "width": 806.9,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 37.31,
+  "end": 38.46,
+  "text": "buried wall and",
+  "width": 775.7,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 38.46,
+  "end": 38.78,
+  "text": "opened the",
+  "width": 566.6,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 38.78,
+  "end": 39.7,
+  "text": "workers' cemetery",
+  "width": 934.3,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 39.88,
+  "end": 40.39,
+  "text": "six hundred",
+  "width": 590.2,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 40.39,
+  "end": 41.13,
+  "text": "graves beside the",
+  "width": 878.0,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 41.13,
+  "end": 41.67,
+  "text": "pyramid",
+  "width": 414.0,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 42.11,
+  "end": 42.57,
+  "text": "Inside the",
+  "width": 501.4,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 42.57,
+  "end": 43.48,
+  "text": "pyramid above the",
+  "width": 933.8,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 43.48,
+  "end": 44.21,
+  "text": "King's Chamber",
+  "width": 781.0,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 44.41,
+  "end": 45.14,
+  "text": "red paint names",
+  "width": 814.2,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 45.14,
+  "end": 45.8,
+  "text": "the gang the",
+  "width": 641.1,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 45.8,
+  "end": 46.62,
+  "text": "Friends of Khufu",
+  "width": 823.4,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 46.8,
+  "end": 47.31,
+  "text": "and inspector",
+  "width": 685.8,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 47.31,
+  "end": 48.07,
+  "text": "Merer kept a",
+  "width": 641.5,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 48.07,
+  "end": 48.65,
+  "text": "logbook of the",
+  "width": 725.6,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 48.65,
+  "end": 49.44,
+  "text": "stone boats from",
+  "width": 852.8,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 49.44,
+  "end": 50.72,
+  "text": "Tura Slaves do",
+  "width": 711.3,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 50.72,
+  "end": 51.35,
+  "text": "not get tombs",
+  "width": 705.3,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 51.35,
+  "end": 51.96,
+  "text": "beside a king",
+  "width": 658.9,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 52.13,
+  "end": 52.69,
+  "text": "or sign their",
+  "width": 612.6,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 52.69,
+  "end": 53.22,
+  "text": "names in his",
+  "width": 627.2,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 53.22,
+  "end": 53.74,
+  "text": "pyramid",
+  "width": 414.0,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 54.19,
+  "end": 54.77,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 5
+ },
+ {
+  "i": 73,
+  "start": 54.77,
+  "end": 55.38,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 74,
+  "start": 55.38,
+  "end": 55.83,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

@@ -1,0 +1,92 @@
+{
+ "pyramid_aerial.jpg": {
+  "title": "The Great Pyramid of Giza as Seen From Secretary Kerry's Plane (26824771360)",
+  "license": "Public domain",
+  "artist": "U.S. Department of State",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_as_Seen_From_Secretary_Kerry%27s_Plane_as_He_Travels_From_Vienna_to_Cairo_%2826824771360%29.jpg",
+  "credit_in_description": false
+ },
+ "pyramid_ground.jpg": {
+  "title": "Great Pyramid of Giza",
+  "license": "CC BY-SA 3.0",
+  "artist": "kallerna",
+  "url": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza.jpg",
+  "credit_in_description": true
+ },
+ "khufu_statuette.jpg": {
+  "title": "Ivory statuette of Khufu from Abydos, 2551-2528 BCE; Egyptian Museum, Cairo (1)",
+  "license": "CC BY 2.0",
+  "artist": "Richard Mortel",
+  "url": "https://commons.wikimedia.org/wiki/File:Ivory_statuette_of_Khufu_from_Abydos%2C_2551-2528_BCE%3B_Egyptian_Museum%2C_Cairo_%281%29.jpg",
+  "credit_in_description": true
+ },
+ "herodotus_bust.jpg": {
+  "title": "Bust of Herodotus (8590559695)",
+  "license": "CC BY 2.0",
+  "artist": "Bradley Weber",
+  "url": "https://commons.wikimedia.org/wiki/File:Bust_of_Herodotus_%288590559695%29.jpg",
+  "credit_in_description": true,
+  "note": "Later Roman-era bust, tagged as such \u2014 NOT a portrait of Herodotus himself"
+ },
+ "giza_map.png": {
+  "title": "Giza pyramid complex (map)",
+  "license": "CC BY-SA 3.0",
+  "artist": "MesserWoland",
+  "url": "https://commons.wikimedia.org/wiki/File:Giza_pyramid_complex_%28map%29.svg",
+  "credit_in_description": true
+ },
+ "sphinx.jpg": {
+  "title": "Great Sphinx of Giza and Pyramid of Cheops",
+  "license": "CC BY-SA 4.0",
+  "artist": "kallerna",
+  "url": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_and_Pyramid_of_Cheops.jpg",
+  "credit_in_description": true
+ },
+ "town_plan.jpg": {
+  "title": "Heit el-Ghurab town plan",
+  "license": "Generated illustration (diagram, labelled RECONSTRUCTION)",
+  "artist": "generated for this film",
+  "url": "",
+  "credit_in_description": false,
+  "note": "No free photo of Heit el-Ghurab exists; AERA excavation photos are copyrighted and were NOT used"
+ },
+ "meketre_model.jpg": {
+  "title": "Bakers and Brewers from Meketre's Model Bakery and Brewery MET DT234925",
+  "license": "CC0",
+  "artist": "Metropolitan Museum of Art",
+  "url": "https://commons.wikimedia.org/wiki/File:Bakers_and_Brewers_from_Meketre%27s_Model_Bakery_and_Brewery_MET_DT234925.jpg",
+  "credit_in_description": false,
+  "note": "Tomb model c.1981-1975 BC, ~600 years after Giza \u2014 tagged as a tomb model of bakers, NOT as Giza bakeries"
+ },
+ "cemetery_tombs.jpg": {
+  "title": "Schiaparelli's excavations - Giza, Western necropolis, Mastaba G 5040 of Kaemked and Bashepses, 1903, photo 1 of 6",
+  "license": "CC0",
+  "artist": "Archivio fotografico Museo Egizio, Turin",
+  "url": "https://commons.wikimedia.org/wiki/File:Schiaparelli%27s_excavations_-_Giza%2C_Western_necropolis%2C_Mastaba_G_5040_of_Kaemked_and_Bashepses%2C_1903%2C_photo_1_of_6_-_Archivio_fotografico_Museo_Egizio%2C_Turin_E00307.jpg",
+  "credit_in_description": false,
+  "note": "1903 photo of Giza mastaba tombs (Western necropolis) \u2014 tombs beside the pyramid; no free photo of the workers' cemetery itself exists. No bodies/skeletons shown."
+ },
+ "cross_section.jpg": {
+  "title": "Great Pyramid cross-section",
+  "license": "Generated illustration (diagram, labelled DIAGRAM)",
+  "artist": "generated for this film",
+  "url": "",
+  "credit_in_description": false,
+  "note": "No free photo of the relieving-chamber graffiti exists; never faked as a photo"
+ },
+ "nile_boat.jpg": {
+  "title": "FELUCCA NILE TRIP (2)",
+  "license": "CC BY-SA 4.0",
+  "artist": "Myousry6666",
+  "url": "https://commons.wikimedia.org/wiki/File:FELUCCA_NILE_TRIP_%282%29.jpg",
+  "credit_in_description": true,
+  "note": "Modern felucca on the Nile, used as the Nile boat image for the Tura stone-boat beat"
+ },
+ "pyramid_closing.jpg": {
+  "title": "Pyramids of Egypt",
+  "license": "CC BY-SA 4.0",
+  "artist": "Aya mahmoud naguib ibrahim",
+  "url": "https://commons.wikimedia.org/wiki/File:Pyramids_of_Egypt.jpg",
+  "credit_in_description": true
+ }
+}

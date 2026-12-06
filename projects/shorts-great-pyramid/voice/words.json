@@ -1,0 +1,952 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.08
+ },
+ {
+  "word": "Great",
+  "start": 0.08,
+  "end": 0.36
+ },
+ {
+  "word": "Pyramid",
+  "start": 0.36,
+  "end": 0.76
+ },
+ {
+  "word": "was",
+  "start": 0.76,
+  "end": 0.9
+ },
+ {
+  "word": "not",
+  "start": 0.9,
+  "end": 1.15
+ },
+ {
+  "word": "built",
+  "start": 1.15,
+  "end": 1.35
+ },
+ {
+  "word": "by",
+  "start": 1.35,
+  "end": 1.52
+ },
+ {
+  "word": "slaves",
+  "start": 1.52,
+  "end": 2.09
+ },
+ {
+  "word": "and",
+  "start": 2.28,
+  "end": 2.41
+ },
+ {
+  "word": "the",
+  "start": 2.41,
+  "end": 2.47
+ },
+ {
+  "word": "men",
+  "start": 2.47,
+  "end": 2.65
+ },
+ {
+  "word": "who",
+  "start": 2.65,
+  "end": 2.78
+ },
+ {
+  "word": "built",
+  "start": 2.78,
+  "end": 3.05
+ },
+ {
+  "word": "it",
+  "start": 3.05,
+  "end": 3.16
+ },
+ {
+  "word": "signed",
+  "start": 3.16,
+  "end": 3.41
+ },
+ {
+  "word": "their",
+  "start": 3.41,
+  "end": 3.51
+ },
+ {
+  "word": "work",
+  "start": 3.51,
+  "end": 3.91
+ },
+ {
+  "word": "Around",
+  "start": 4.33,
+  "end": 4.59
+ },
+ {
+  "word": "twenty-five",
+  "start": 4.59,
+  "end": 5.04
+ },
+ {
+  "word": "sixty",
+  "start": 5.04,
+  "end": 5.4
+ },
+ {
+  "word": "B",
+  "start": 5.4,
+  "end": 5.6
+ },
+ {
+  "word": "C",
+  "start": 5.6,
+  "end": 5.98
+ },
+ {
+  "word": "for",
+  "start": 6.21,
+  "end": 6.3
+ },
+ {
+  "word": "Pharaoh",
+  "start": 6.3,
+  "end": 6.64
+ },
+ {
+  "word": "Khufu",
+  "start": 6.64,
+  "end": 7.08
+ },
+ {
+  "word": "two",
+  "start": 7.28,
+  "end": 7.44
+ },
+ {
+  "word": "point",
+  "start": 7.44,
+  "end": 7.72
+ },
+ {
+  "word": "three",
+  "start": 7.72,
+  "end": 7.89
+ },
+ {
+  "word": "million",
+  "start": 7.89,
+  "end": 8.25
+ },
+ {
+  "word": "blocks",
+  "start": 8.25,
+  "end": 8.63
+ },
+ {
+  "word": "rose",
+  "start": 8.63,
+  "end": 8.83
+ },
+ {
+  "word": "a",
+  "start": 8.83,
+  "end": 8.87
+ },
+ {
+  "word": "hundred",
+  "start": 8.87,
+  "end": 9.27
+ },
+ {
+  "word": "and",
+  "start": 9.27,
+  "end": 9.37
+ },
+ {
+  "word": "forty-six",
+  "start": 9.37,
+  "end": 9.92
+ },
+ {
+  "word": "metres",
+  "start": 9.92,
+  "end": 10.22
+ },
+ {
+  "word": "high",
+  "start": 10.22,
+  "end": 10.54
+ },
+ {
+  "word": "The",
+  "start": 11.01,
+  "end": 11.07
+ },
+ {
+  "word": "slave",
+  "start": 11.07,
+  "end": 11.37
+ },
+ {
+  "word": "story",
+  "start": 11.37,
+  "end": 11.71
+ },
+ {
+  "word": "came",
+  "start": 11.71,
+  "end": 11.96
+ },
+ {
+  "word": "from",
+  "start": 11.96,
+  "end": 12.1
+ },
+ {
+  "word": "Herodotus",
+  "start": 12.1,
+  "end": 13.06
+ },
+ {
+  "word": "who",
+  "start": 13.32,
+  "end": 13.44
+ },
+ {
+  "word": "wrote",
+  "start": 13.44,
+  "end": 13.67
+ },
+ {
+  "word": "two",
+  "start": 13.67,
+  "end": 13.89
+ },
+ {
+  "word": "thousand",
+  "start": 13.89,
+  "end": 14.27
+ },
+ {
+  "word": "years",
+  "start": 14.27,
+  "end": 14.5
+ },
+ {
+  "word": "later",
+  "start": 14.5,
+  "end": 14.85
+ },
+ {
+  "word": "and",
+  "start": 14.85,
+  "end": 14.96
+ },
+ {
+  "word": "claimed",
+  "start": 14.96,
+  "end": 15.2
+ },
+ {
+  "word": "a",
+  "start": 15.2,
+  "end": 15.24
+ },
+ {
+  "word": "hundred",
+  "start": 15.24,
+  "end": 15.57
+ },
+ {
+  "word": "thousand",
+  "start": 15.57,
+  "end": 15.99
+ },
+ {
+  "word": "men",
+  "start": 15.99,
+  "end": 16.19
+ },
+ {
+  "word": "worked",
+  "start": 16.19,
+  "end": 16.51
+ },
+ {
+  "word": "in",
+  "start": 16.51,
+  "end": 16.63
+ },
+ {
+  "word": "gangs",
+  "start": 16.63,
+  "end": 17.0
+ },
+ {
+  "word": "of",
+  "start": 17.0,
+  "end": 17.08
+ },
+ {
+  "word": "three",
+  "start": 17.08,
+  "end": 17.28
+ },
+ {
+  "word": "months",
+  "start": 17.28,
+  "end": 17.64
+ },
+ {
+  "word": "But",
+  "start": 18.02,
+  "end": 18.14
+ },
+ {
+  "word": "archaeologists",
+  "start": 18.14,
+  "end": 18.91
+ },
+ {
+  "word": "dug",
+  "start": 18.91,
+  "end": 19.17
+ },
+ {
+  "word": "where",
+  "start": 19.17,
+  "end": 19.27
+ },
+ {
+  "word": "the",
+  "start": 19.27,
+  "end": 19.34
+ },
+ {
+  "word": "workers",
+  "start": 19.34,
+  "end": 19.75
+ },
+ {
+  "word": "lived",
+  "start": 19.75,
+  "end": 20.07
+ },
+ {
+  "word": "and",
+  "start": 20.28,
+  "end": 20.38
+ },
+ {
+  "word": "found",
+  "start": 20.38,
+  "end": 20.6
+ },
+ {
+  "word": "a",
+  "start": 20.6,
+  "end": 20.64
+ },
+ {
+  "word": "town",
+  "start": 20.64,
+  "end": 21.05
+ },
+ {
+  "word": "not",
+  "start": 21.23,
+  "end": 21.41
+ },
+ {
+  "word": "a",
+  "start": 21.41,
+  "end": 21.44
+ },
+ {
+  "word": "prison",
+  "start": 21.44,
+  "end": 21.78
+ },
+ {
+  "word": "camp",
+  "start": 21.78,
+  "end": 22.13
+ },
+ {
+  "word": "Heit",
+  "start": 22.6,
+  "end": 22.76
+ },
+ {
+  "word": "el-Ghurab",
+  "start": 22.76,
+  "end": 23.39
+ },
+ {
+  "word": "the",
+  "start": 23.57,
+  "end": 23.64
+ },
+ {
+  "word": "Wall",
+  "start": 23.64,
+  "end": 23.9
+ },
+ {
+  "word": "of",
+  "start": 23.9,
+  "end": 23.97
+ },
+ {
+  "word": "the",
+  "start": 23.97,
+  "end": 24.04
+ },
+ {
+  "word": "Crow",
+  "start": 24.04,
+  "end": 24.34
+ },
+ {
+  "word": "south",
+  "start": 24.51,
+  "end": 24.83
+ },
+ {
+  "word": "of",
+  "start": 24.83,
+  "end": 24.9
+ },
+ {
+  "word": "the",
+  "start": 24.9,
+  "end": 24.96
+ },
+ {
+  "word": "Sphinx",
+  "start": 24.96,
+  "end": 25.4
+ },
+ {
+  "word": "held",
+  "start": 25.55,
+  "end": 25.79
+ },
+ {
+  "word": "bakeries",
+  "start": 25.79,
+  "end": 26.29
+ },
+ {
+  "word": "breweries",
+  "start": 26.48,
+  "end": 26.88
+ },
+ {
+  "word": "and",
+  "start": 27.05,
+  "end": 27.18
+ },
+ {
+  "word": "barracks",
+  "start": 27.18,
+  "end": 27.55
+ },
+ {
+  "word": "for",
+  "start": 27.55,
+  "end": 27.66
+ },
+ {
+  "word": "twenty",
+  "start": 27.66,
+  "end": 27.96
+ },
+ {
+  "word": "to",
+  "start": 27.96,
+  "end": 28.07
+ },
+ {
+  "word": "thirty",
+  "start": 28.07,
+  "end": 28.39
+ },
+ {
+  "word": "thousand",
+  "start": 28.39,
+  "end": 28.77
+ },
+ {
+  "word": "workers",
+  "start": 28.77,
+  "end": 29.29
+ },
+ {
+  "word": "The",
+  "start": 29.7,
+  "end": 29.78
+ },
+ {
+  "word": "workers",
+  "start": 29.78,
+  "end": 30.21
+ },
+ {
+  "word": "ate",
+  "start": 30.21,
+  "end": 30.4
+ },
+ {
+  "word": "bread",
+  "start": 30.4,
+  "end": 30.67
+ },
+ {
+  "word": "and",
+  "start": 30.67,
+  "end": 30.8
+ },
+ {
+  "word": "beer",
+  "start": 30.8,
+  "end": 31.08
+ },
+ {
+  "word": "and",
+  "start": 31.08,
+  "end": 31.18
+ },
+ {
+  "word": "meat",
+  "start": 31.18,
+  "end": 31.4
+ },
+ {
+  "word": "from",
+  "start": 31.4,
+  "end": 31.57
+ },
+ {
+  "word": "the",
+  "start": 31.57,
+  "end": 31.64
+ },
+ {
+  "word": "king's",
+  "start": 31.64,
+  "end": 31.93
+ },
+ {
+  "word": "stores",
+  "start": 31.93,
+  "end": 32.4
+ },
+ {
+  "word": "and",
+  "start": 32.62,
+  "end": 32.75
+ },
+ {
+  "word": "their",
+  "start": 32.75,
+  "end": 32.85
+ },
+ {
+  "word": "broken",
+  "start": 32.85,
+  "end": 33.26
+ },
+ {
+  "word": "bones",
+  "start": 33.26,
+  "end": 33.62
+ },
+ {
+  "word": "were",
+  "start": 33.62,
+  "end": 33.73
+ },
+ {
+  "word": "set",
+  "start": 33.73,
+  "end": 34.0
+ },
+ {
+  "word": "and",
+  "start": 34.0,
+  "end": 34.12
+ },
+ {
+  "word": "healed",
+  "start": 34.12,
+  "end": 34.53
+ },
+ {
+  "word": "In",
+  "start": 34.88,
+  "end": 34.96
+ },
+ {
+  "word": "nineteen",
+  "start": 34.96,
+  "end": 35.29
+ },
+ {
+  "word": "ninety",
+  "start": 35.29,
+  "end": 35.68
+ },
+ {
+  "word": "a",
+  "start": 35.88,
+  "end": 35.96
+ },
+ {
+  "word": "tourist's",
+  "start": 35.96,
+  "end": 36.4
+ },
+ {
+  "word": "horse",
+  "start": 36.4,
+  "end": 36.73
+ },
+ {
+  "word": "stumbled",
+  "start": 36.73,
+  "end": 37.1
+ },
+ {
+  "word": "over",
+  "start": 37.1,
+  "end": 37.28
+ },
+ {
+  "word": "a",
+  "start": 37.28,
+  "end": 37.31
+ },
+ {
+  "word": "buried",
+  "start": 37.31,
+  "end": 37.66
+ },
+ {
+  "word": "wall",
+  "start": 37.66,
+  "end": 38.08
+ },
+ {
+  "word": "and",
+  "start": 38.34,
+  "end": 38.46
+ },
+ {
+  "word": "opened",
+  "start": 38.46,
+  "end": 38.72
+ },
+ {
+  "word": "the",
+  "start": 38.72,
+  "end": 38.78
+ },
+ {
+  "word": "workers'",
+  "start": 38.78,
+  "end": 39.16
+ },
+ {
+  "word": "cemetery",
+  "start": 39.16,
+  "end": 39.7
+ },
+ {
+  "word": "six",
+  "start": 39.88,
+  "end": 40.12
+ },
+ {
+  "word": "hundred",
+  "start": 40.12,
+  "end": 40.39
+ },
+ {
+  "word": "graves",
+  "start": 40.39,
+  "end": 40.75
+ },
+ {
+  "word": "beside",
+  "start": 40.75,
+  "end": 41.07
+ },
+ {
+  "word": "the",
+  "start": 41.07,
+  "end": 41.13
+ },
+ {
+  "word": "pyramid",
+  "start": 41.13,
+  "end": 41.67
+ },
+ {
+  "word": "Inside",
+  "start": 42.11,
+  "end": 42.5
+ },
+ {
+  "word": "the",
+  "start": 42.5,
+  "end": 42.57
+ },
+ {
+  "word": "pyramid",
+  "start": 42.57,
+  "end": 43.01
+ },
+ {
+  "word": "above",
+  "start": 43.18,
+  "end": 43.41
+ },
+ {
+  "word": "the",
+  "start": 43.41,
+  "end": 43.48
+ },
+ {
+  "word": "King's",
+  "start": 43.48,
+  "end": 43.75
+ },
+ {
+  "word": "Chamber",
+  "start": 43.75,
+  "end": 44.21
+ },
+ {
+  "word": "red",
+  "start": 44.41,
+  "end": 44.65
+ },
+ {
+  "word": "paint",
+  "start": 44.65,
+  "end": 44.89
+ },
+ {
+  "word": "names",
+  "start": 44.89,
+  "end": 45.14
+ },
+ {
+  "word": "the",
+  "start": 45.14,
+  "end": 45.21
+ },
+ {
+  "word": "gang",
+  "start": 45.21,
+  "end": 45.57
+ },
+ {
+  "word": "the",
+  "start": 45.73,
+  "end": 45.8
+ },
+ {
+  "word": "Friends",
+  "start": 45.8,
+  "end": 46.09
+ },
+ {
+  "word": "of",
+  "start": 46.09,
+  "end": 46.15
+ },
+ {
+  "word": "Khufu",
+  "start": 46.15,
+  "end": 46.62
+ },
+ {
+  "word": "and",
+  "start": 46.8,
+  "end": 46.89
+ },
+ {
+  "word": "inspector",
+  "start": 46.89,
+  "end": 47.31
+ },
+ {
+  "word": "Merer",
+  "start": 47.31,
+  "end": 47.76
+ },
+ {
+  "word": "kept",
+  "start": 47.76,
+  "end": 48.04
+ },
+ {
+  "word": "a",
+  "start": 48.04,
+  "end": 48.07
+ },
+ {
+  "word": "logbook",
+  "start": 48.07,
+  "end": 48.52
+ },
+ {
+  "word": "of",
+  "start": 48.52,
+  "end": 48.59
+ },
+ {
+  "word": "the",
+  "start": 48.59,
+  "end": 48.65
+ },
+ {
+  "word": "stone",
+  "start": 48.65,
+  "end": 48.99
+ },
+ {
+  "word": "boats",
+  "start": 48.99,
+  "end": 49.28
+ },
+ {
+  "word": "from",
+  "start": 49.28,
+  "end": 49.44
+ },
+ {
+  "word": "Tura",
+  "start": 49.44,
+  "end": 49.86
+ },
+ {
+  "word": "Slaves",
+  "start": 50.25,
+  "end": 50.62
+ },
+ {
+  "word": "do",
+  "start": 50.62,
+  "end": 50.72
+ },
+ {
+  "word": "not",
+  "start": 50.72,
+  "end": 50.88
+ },
+ {
+  "word": "get",
+  "start": 50.88,
+  "end": 51.05
+ },
+ {
+  "word": "tombs",
+  "start": 51.05,
+  "end": 51.35
+ },
+ {
+  "word": "beside",
+  "start": 51.35,
+  "end": 51.64
+ },
+ {
+  "word": "a",
+  "start": 51.64,
+  "end": 51.67
+ },
+ {
+  "word": "king",
+  "start": 51.67,
+  "end": 51.96
+ },
+ {
+  "word": "or",
+  "start": 52.13,
+  "end": 52.3
+ },
+ {
+  "word": "sign",
+  "start": 52.3,
+  "end": 52.59
+ },
+ {
+  "word": "their",
+  "start": 52.59,
+  "end": 52.69
+ },
+ {
+  "word": "names",
+  "start": 52.69,
+  "end": 53.0
+ },
+ {
+  "word": "in",
+  "start": 53.0,
+  "end": 53.07
+ },
+ {
+  "word": "his",
+  "start": 53.07,
+  "end": 53.22
+ },
+ {
+  "word": "pyramid",
+  "start": 53.22,
+  "end": 53.74
+ },
+ {
+  "word": "Watch",
+  "start": 54.19,
+  "end": 54.48
+ },
+ {
+  "word": "the",
+  "start": 54.48,
+  "end": 54.55
+ },
+ {
+  "word": "full",
+  "start": 54.55,
+  "end": 54.77
+ },
+ {
+  "word": "story",
+  "start": 54.77,
+  "end": 55.2
+ },
+ {
+  "word": "on",
+  "start": 55.2,
+  "end": 55.31
+ },
+ {
+  "word": "the",
+  "start": 55.31,
+  "end": 55.38
+ },
+ {
+  "word": "channel",
+  "start": 55.38,
+  "end": 55.83
+ }
+]
