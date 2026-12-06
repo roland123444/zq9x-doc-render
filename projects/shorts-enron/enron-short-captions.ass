@@ -1,0 +1,123 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.61,Cap1,,0,0,0,,Seventy-four
+Dialogue: 0,0:00:00.61,0:00:01.39,Cap1,,0,0,0,,billion dollars
+Dialogue: 0,0:00:01.39,0:00:02.21,Cap1,,0,0,0,,vanished and the
+Dialogue: 0,0:00:02.21,0:00:02.97,Cap1,,0,0,0,,workers who built
+Dialogue: 0,0:00:02.97,0:00:03.70,Cap1,,0,0,0,,the company lost
+Dialogue: 0,0:00:03.70,0:00:04.45,Cap1,,0,0,0,,their jobs and
+Dialogue: 0,0:00:04.45,0:00:05.15,Cap1,,0,0,0,,their pensions
+Dialogue: 0,0:00:05.63,0:00:06.02,Cap2,,0,0,0,,This is the
+Dialogue: 0,0:00:06.02,0:00:07.02,Cap14,,0,0,0,,story of Enron
+Dialogue: 0,0:00:07.23,0:00:07.71,Cap1,,0,0,0,,the Houston
+Dialogue: 0,0:00:07.71,0:00:08.45,Cap1,,0,0,0,,company Fortune
+Dialogue: 0,0:00:08.45,0:00:09.08,Cap1,,0,0,0,,named the most
+Dialogue: 0,0:00:09.08,0:00:09.68,Cap1,,0,0,0,,innovative in
+Dialogue: 0,0:00:09.68,0:00:10.22,Cap1,,0,0,0,,America
+Dialogue: 0,0:00:10.78,0:00:11.68,Cap1,,0,0,0,,Enron began in
+Dialogue: 0,0:00:11.68,0:00:12.04,Cap1,,0,0,0,,nineteen
+Dialogue: 0,0:00:12.04,0:00:13.09,Cap1,,0,0,0,,eighty-five when
+Dialogue: 0,0:00:13.09,0:00:13.98,Cap1,,0,0,0,,Ken Lay merged
+Dialogue: 0,0:00:13.98,0:00:14.50,Cap1,,0,0,0,,two gas
+Dialogue: 0,0:00:14.50,0:00:15.14,Cap1,,0,0,0,,companies into
+Dialogue: 0,0:00:15.14,0:00:15.95,Cap1,,0,0,0,,one in Houston
+Dialogue: 0,0:00:16.13,0:00:17.46,Cap1,,0,0,0,,Texas In nineteen
+Dialogue: 0,0:00:17.46,0:00:18.62,Cap1,,0,0,0,,ninety Lay hired
+Dialogue: 0,0:00:18.62,0:00:19.32,Cap1,,0,0,0,,Jeff Skilling from
+Dialogue: 0,0:00:19.32,0:00:20.26,Cap16,,0,0,0,,McKinsey who
+Dialogue: 0,0:00:20.26,0:00:20.85,Cap1,,0,0,0,,built the Gas
+Dialogue: 0,0:00:20.85,0:00:21.48,Cap1,,0,0,0,,Bank and turned
+Dialogue: 0,0:00:21.48,0:00:22.11,Cap2,,0,0,0,,Enron into a
+Dialogue: 0,0:00:22.11,0:00:22.77,Cap6,,0,0,0,,trading machine
+Dialogue: 0,0:00:23.29,0:00:23.71,Cap1,,0,0,0,,In nineteen
+Dialogue: 0,0:00:23.71,0:00:24.89,Cap1,,0,0,0,,ninety-two Enron
+Dialogue: 0,0:00:24.89,0:00:25.70,Cap1,,0,0,0,,began using mark
+Dialogue: 0,0:00:25.70,0:00:26.12,Cap1,,0,0,0,,to market
+Dialogue: 0,0:00:26.12,0:00:26.61,Cap1,,0,0,0,,accounting
+Dialogue: 0,0:00:26.94,0:00:27.45,Cap1,,0,0,0,,booking twenty
+Dialogue: 0,0:00:27.45,0:00:28.17,Cap1,,0,0,0,,years of profit
+Dialogue: 0,0:00:28.17,0:00:28.67,Cap1,,0,0,0,,up front
+Dialogue: 0,0:00:29.17,0:00:30.24,Cap18,,0,0,0,,Andy Fastow the
+Dialogue: 0,0:00:30.24,0:00:31.02,Cap1,,0,0,0,,chief financial
+Dialogue: 0,0:00:31.02,0:00:31.98,Cap1,,0,0,0,,officer hid the
+Dialogue: 0,0:00:31.98,0:00:32.92,Cap1,,0,0,0,,losses in hundreds
+Dialogue: 0,0:00:32.92,0:00:33.60,Cap1,,0,0,0,,of partnerships
+Dialogue: 0,0:00:33.60,0:00:34.50,Cap1,,0,0,0,,like Chewco and
+Dialogue: 0,0:00:34.50,0:00:35.71,Cap1,,0,0,0,,LJM and Raptor
+Dialogue: 0,0:00:35.90,0:00:36.39,Cap1,,0,0,0,,kept off the
+Dialogue: 0,0:00:36.39,0:00:37.50,Cap8,,0,0,0,,balance sheet The
+Dialogue: 0,0:00:37.50,0:00:38.12,Cap10,,0,0,0,,share price
+Dialogue: 0,0:00:38.12,0:00:38.83,Cap3,,0,0,0,,climbed to ninety
+Dialogue: 0,0:00:38.83,0:00:39.41,Cap3,,0,0,0,,dollars and
+Dialogue: 0,0:00:39.41,0:00:40.30,Cap12,,0,0,0,,seventy-five cents
+Dialogue: 0,0:00:40.47,0:00:41.03,Cap1,,0,0,0,,while the real
+Dialogue: 0,0:00:41.03,0:00:41.71,Cap1,,0,0,0,,business lost
+Dialogue: 0,0:00:41.71,0:00:42.06,Cap1,,0,0,0,,money
+Dialogue: 0,0:00:42.49,0:00:42.93,Cap1,,0,0,0,,On the second
+Dialogue: 0,0:00:42.93,0:00:43.75,Cap1,,0,0,0,,of December two
+Dialogue: 0,0:00:43.75,0:00:44.55,Cap18,,0,0,0,,thousand and one
+Dialogue: 0,0:00:44.78,0:00:45.68,Cap1,,0,0,0,,Enron filed for
+Dialogue: 0,0:00:45.68,0:00:46.64,Cap2,,0,0,0,,bankruptcy and
+Dialogue: 0,0:00:46.64,0:00:47.34,Cap1,,0,0,0,,one point two
+Dialogue: 0,0:00:47.34,0:00:48.08,Cap1,,0,0,0,,billion dollars of
+Dialogue: 0,0:00:48.08,0:00:48.46,Cap1,,0,0,0,,workers
+Dialogue: 0,0:00:48.46,0:00:48.99,Cap1,,0,0,0,,retirement
+Dialogue: 0,0:00:48.99,0:00:49.80,Cap1,,0,0,0,,savings was wiped
+Dialogue: 0,0:00:49.80,0:00:49.99,Cap1,,0,0,0,,out
+Dialogue: 0,0:00:50.44,0:00:51.17,Cap1,,0,0,0,,Lay died before
+Dialogue: 0,0:00:51.17,0:00:51.99,Cap1,,0,0,0,,sentencing and
+Dialogue: 0,0:00:51.99,0:00:52.51,Cap1,,0,0,0,,Skilling was
+Dialogue: 0,0:00:52.51,0:00:53.04,Cap1,,0,0,0,,sentenced to
+Dialogue: 0,0:00:53.04,0:00:53.83,Cap1,,0,0,0,,twenty-four years
+Dialogue: 0,0:00:53.83,0:00:54.35,Cap1,,0,0,0,,in prison
+Dialogue: 0,0:00:54.77,0:00:55.33,Cap5,,0,0,0,,Watch the full
+Dialogue: 0,0:00:55.33,0:00:55.91,Cap2,,0,0,0,,story on the
+Dialogue: 0,0:00:55.91,0:00:56.37,Cap1,,0,0,0,,channel
