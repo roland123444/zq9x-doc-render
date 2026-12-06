@@ -1,0 +1,554 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.81,
+  "text": "Amanda Knox was",
+  "width": 914.5,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.81,
+  "end": 1.63,
+  "text": "called a murderer",
+  "width": 885.2,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.82,
+  "end": 2.35,
+  "text": "and spent four",
+  "width": 734.3,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.35,
+  "end": 3.09,
+  "text": "years in prison",
+  "width": 736.2,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.3,
+  "end": 3.8,
+  "text": "for a crime",
+  "width": 543.0,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.8,
+  "end": 4.25,
+  "text": "she did not",
+  "width": 554.6,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.25,
+  "end": 4.61,
+  "text": "commit",
+  "width": 383.6,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.15,
+  "end": 5.63,
+  "text": "On the first",
+  "width": 573.2,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.63,
+  "end": 6.46,
+  "text": "of November two",
+  "width": 866.7,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.46,
+  "end": 7.15,
+  "text": "thousand seven",
+  "width": 790.3,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.32,
+  "end": 8.21,
+  "text": "Meredith Kercher",
+  "width": 875.3,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.41,
+  "end": 8.93,
+  "text": "a twenty one",
+  "width": 653.2,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 8.93,
+  "end": 9.48,
+  "text": "year old British",
+  "width": 761.9,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 9.48,
+  "end": 10.51,
+  "text": "student was killed",
+  "width": 913.9,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.51,
+  "end": 11.08,
+  "text": "in the Perugia",
+  "width": 703.6,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.08,
+  "end": 11.6,
+  "text": "cottage she",
+  "width": 583.4,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 11.6,
+  "end": 12.58,
+  "text": "shared with Knox",
+  "width": 868.6,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 13.03,
+  "end": 14.15,
+  "text": "Within days police",
+  "width": 911.5,
+  "slot": 72
+ },
+ {
+  "i": 18,
+  "start": 14.15,
+  "end": 14.65,
+  "text": "arrested her",
+  "width": 620.0,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.65,
+  "end": 15.06,
+  "text": "roommate",
+  "width": 526.5,
+  "slot": 3
+ },
+ {
+  "i": 20,
+  "start": 15.31,
+  "end": 16.35,
+  "text": "Amanda Knox an",
+  "width": 844.9,
+  "slot": 18
+ },
+ {
+  "i": 21,
+  "start": 16.35,
+  "end": 17.18,
+  "text": "American student",
+  "width": 896.0,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 17.35,
+  "end": 18.07,
+  "text": "and her boyfriend",
+  "width": 894.4,
+  "slot": 26
+ },
+ {
+  "i": 23,
+  "start": 18.27,
+  "end": 19.36,
+  "text": "Raffaele Sollecito",
+  "width": 863.2,
+  "slot": 26
+ },
+ {
+  "i": 24,
+  "start": 19.73,
+  "end": 20.2,
+  "text": "But the bloody",
+  "width": 734.3,
+  "slot": 38
+ },
+ {
+  "i": 25,
+  "start": 20.2,
+  "end": 20.85,
+  "text": "fingerprints at the",
+  "width": 924.7,
+  "slot": 3
+ },
+ {
+  "i": 26,
+  "start": 20.85,
+  "end": 21.65,
+  "text": "scene belonged to",
+  "width": 908.5,
+  "slot": 3
+ },
+ {
+  "i": 27,
+  "start": 21.65,
+  "end": 22.19,
+  "text": "someone else",
+  "width": 680.0,
+  "slot": 3
+ },
+ {
+  "i": 28,
+  "start": 22.38,
+  "end": 23.32,
+  "text": "Rudy Guede",
+  "width": 597.5,
+  "slot": 34
+ },
+ {
+  "i": 29,
+  "start": 23.32,
+  "end": 23.99,
+  "text": "convicted of the",
+  "width": 804.4,
+  "slot": 28
+ },
+ {
+  "i": 30,
+  "start": 23.99,
+  "end": 24.44,
+  "text": "murder",
+  "width": 375.1,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.93,
+  "end": 26.39,
+  "text": "Knox and Sollecito",
+  "width": 915.5,
+  "slot": 2
+ },
+ {
+  "i": 32,
+  "start": 26.39,
+  "end": 26.99,
+  "text": "were convicted",
+  "width": 756.8,
+  "slot": 37
+ },
+ {
+  "i": 33,
+  "start": 26.99,
+  "end": 27.84,
+  "text": "anyway in two",
+  "width": 725.0,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 27.84,
+  "end": 28.52,
+  "text": "thousand nine",
+  "width": 722.8,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 28.7,
+  "end": 29.51,
+  "text": "Knox sentenced to",
+  "width": 923.6,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 29.51,
+  "end": 30.44,
+  "text": "twenty six years",
+  "width": 815.6,
+  "slot": 55
+ },
+ {
+  "i": 37,
+  "start": 30.93,
+  "end": 31.54,
+  "text": "In two thousand",
+  "width": 823.3,
+  "slot": 18
+ },
+ {
+  "i": 38,
+  "start": 31.54,
+  "end": 32.65,
+  "text": "eleven experts",
+  "width": 730.2,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 32.65,
+  "end": 33.16,
+  "text": "called the key",
+  "width": 691.4,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 33.16,
+  "end": 34.38,
+  "text": "DNA unreliable",
+  "width": 758.5,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 34.62,
+  "end": 35.22,
+  "text": "the convictions",
+  "width": 763.2,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 35.22,
+  "end": 35.92,
+  "text": "were overturned",
+  "width": 837.1,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 36.09,
+  "end": 36.82,
+  "text": "and Knox walked",
+  "width": 852.1,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 36.82,
+  "end": 38.16,
+  "text": "free Then Italy's",
+  "width": 808.1,
+  "slot": 26
+ },
+ {
+  "i": 45,
+  "start": 38.16,
+  "end": 38.87,
+  "text": "highest court",
+  "width": 671.2,
+  "slot": 12
+ },
+ {
+  "i": 46,
+  "start": 38.87,
+  "end": 39.74,
+  "text": "ordered a retrial",
+  "width": 818.6,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 39.91,
+  "end": 40.43,
+  "text": "and Florence",
+  "width": 641.4,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 40.43,
+  "end": 41.02,
+  "text": "convicted them",
+  "width": 776.0,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 41.02,
+  "end": 41.64,
+  "text": "both again",
+  "width": 540.6,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 42.12,
+  "end": 42.53,
+  "text": "On the twenty",
+  "width": 719.6,
+  "slot": 16
+ },
+ {
+  "i": 51,
+  "start": 42.53,
+  "end": 43.19,
+  "text": "seventh of March",
+  "width": 865.4,
+  "slot": 10
+ },
+ {
+  "i": 52,
+  "start": 43.37,
+  "end": 43.87,
+  "text": "two thousand",
+  "width": 692.7,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 43.87,
+  "end": 44.58,
+  "text": "fifteen the",
+  "width": 529.4,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 44.58,
+  "end": 45.28,
+  "text": "Supreme Court",
+  "width": 750.0,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 45.28,
+  "end": 45.72,
+  "text": "acquitted them",
+  "width": 772.9,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 45.72,
+  "end": 47.03,
+  "text": "definitively citing",
+  "width": 875.9,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 47.03,
+  "end": 47.82,
+  "text": "stunning flaws",
+  "width": 740.6,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 47.99,
+  "end": 48.58,
+  "text": "and no further",
+  "width": 732.4,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 48.58,
+  "end": 49.21,
+  "text": "trial would ever",
+  "width": 787.7,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 49.21,
+  "end": 49.65,
+  "text": "be held",
+  "width": 367.0,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 50.06,
+  "end": 50.6,
+  "text": "One woman was",
+  "width": 823.9,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 50.6,
+  "end": 51.56,
+  "text": "killed one man",
+  "width": 738.9,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 51.56,
+  "end": 52.51,
+  "text": "was convicted and",
+  "width": 920.7,
+  "slot": 20
+ },
+ {
+  "i": 64,
+  "start": 52.51,
+  "end": 52.96,
+  "text": "an innocent",
+  "width": 595.5,
+  "slot": 3
+ },
+ {
+  "i": 65,
+  "start": 52.96,
+  "end": 53.84,
+  "text": "student lost four",
+  "width": 839.5,
+  "slot": 3
+ },
+ {
+  "i": 66,
+  "start": 53.84,
+  "end": 55.01,
+  "text": "years Watch the",
+  "width": 807.3,
+  "slot": 42
+ },
+ {
+  "i": 67,
+  "start": 55.01,
+  "end": 55.74,
+  "text": "full story on",
+  "width": 602.3,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 55.74,
+  "end": 56.27,
+  "text": "the channel",
+  "width": 592.7,
+  "slot": 1
+ }
+]

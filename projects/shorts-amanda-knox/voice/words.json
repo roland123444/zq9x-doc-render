@@ -1,0 +1,872 @@
+[
+ {
+  "word": "Amanda",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "Knox",
+  "start": 0.32,
+  "end": 0.69
+ },
+ {
+  "word": "was",
+  "start": 0.69,
+  "end": 0.81
+ },
+ {
+  "word": "called",
+  "start": 0.81,
+  "end": 1.08
+ },
+ {
+  "word": "a",
+  "start": 1.08,
+  "end": 1.11
+ },
+ {
+  "word": "murderer",
+  "start": 1.11,
+  "end": 1.63
+ },
+ {
+  "word": "and",
+  "start": 1.82,
+  "end": 1.92
+ },
+ {
+  "word": "spent",
+  "start": 1.92,
+  "end": 2.14
+ },
+ {
+  "word": "four",
+  "start": 2.14,
+  "end": 2.35
+ },
+ {
+  "word": "years",
+  "start": 2.35,
+  "end": 2.59
+ },
+ {
+  "word": "in",
+  "start": 2.59,
+  "end": 2.68
+ },
+ {
+  "word": "prison",
+  "start": 2.68,
+  "end": 3.09
+ },
+ {
+  "word": "for",
+  "start": 3.3,
+  "end": 3.44
+ },
+ {
+  "word": "a",
+  "start": 3.44,
+  "end": 3.47
+ },
+ {
+  "word": "crime",
+  "start": 3.47,
+  "end": 3.8
+ },
+ {
+  "word": "she",
+  "start": 3.8,
+  "end": 3.95
+ },
+ {
+  "word": "did",
+  "start": 3.95,
+  "end": 4.07
+ },
+ {
+  "word": "not",
+  "start": 4.07,
+  "end": 4.25
+ },
+ {
+  "word": "commit",
+  "start": 4.25,
+  "end": 4.61
+ },
+ {
+  "word": "On",
+  "start": 5.15,
+  "end": 5.28
+ },
+ {
+  "word": "the",
+  "start": 5.28,
+  "end": 5.34
+ },
+ {
+  "word": "first",
+  "start": 5.34,
+  "end": 5.63
+ },
+ {
+  "word": "of",
+  "start": 5.63,
+  "end": 5.69
+ },
+ {
+  "word": "November",
+  "start": 5.69,
+  "end": 6.12
+ },
+ {
+  "word": "two",
+  "start": 6.3,
+  "end": 6.46
+ },
+ {
+  "word": "thousand",
+  "start": 6.46,
+  "end": 6.82
+ },
+ {
+  "word": "seven",
+  "start": 6.82,
+  "end": 7.15
+ },
+ {
+  "word": "Meredith",
+  "start": 7.32,
+  "end": 7.77
+ },
+ {
+  "word": "Kercher",
+  "start": 7.77,
+  "end": 8.21
+ },
+ {
+  "word": "a",
+  "start": 8.41,
+  "end": 8.47
+ },
+ {
+  "word": "twenty",
+  "start": 8.47,
+  "end": 8.76
+ },
+ {
+  "word": "one",
+  "start": 8.76,
+  "end": 8.93
+ },
+ {
+  "word": "year",
+  "start": 8.93,
+  "end": 9.07
+ },
+ {
+  "word": "old",
+  "start": 9.07,
+  "end": 9.2
+ },
+ {
+  "word": "British",
+  "start": 9.2,
+  "end": 9.48
+ },
+ {
+  "word": "student",
+  "start": 9.48,
+  "end": 9.85
+ },
+ {
+  "word": "was",
+  "start": 10.01,
+  "end": 10.18
+ },
+ {
+  "word": "killed",
+  "start": 10.18,
+  "end": 10.51
+ },
+ {
+  "word": "in",
+  "start": 10.51,
+  "end": 10.58
+ },
+ {
+  "word": "the",
+  "start": 10.58,
+  "end": 10.64
+ },
+ {
+  "word": "Perugia",
+  "start": 10.64,
+  "end": 11.08
+ },
+ {
+  "word": "cottage",
+  "start": 11.08,
+  "end": 11.45
+ },
+ {
+  "word": "she",
+  "start": 11.45,
+  "end": 11.6
+ },
+ {
+  "word": "shared",
+  "start": 11.6,
+  "end": 11.9
+ },
+ {
+  "word": "with",
+  "start": 11.9,
+  "end": 12.04
+ },
+ {
+  "word": "Knox",
+  "start": 12.04,
+  "end": 12.58
+ },
+ {
+  "word": "Within",
+  "start": 13.03,
+  "end": 13.27
+ },
+ {
+  "word": "days",
+  "start": 13.27,
+  "end": 13.59
+ },
+ {
+  "word": "police",
+  "start": 13.78,
+  "end": 14.15
+ },
+ {
+  "word": "arrested",
+  "start": 14.15,
+  "end": 14.55
+ },
+ {
+  "word": "her",
+  "start": 14.55,
+  "end": 14.65
+ },
+ {
+  "word": "roommate",
+  "start": 14.65,
+  "end": 15.06
+ },
+ {
+  "word": "Amanda",
+  "start": 15.31,
+  "end": 15.67
+ },
+ {
+  "word": "Knox",
+  "start": 15.67,
+  "end": 16.08
+ },
+ {
+  "word": "an",
+  "start": 16.26,
+  "end": 16.35
+ },
+ {
+  "word": "American",
+  "start": 16.35,
+  "end": 16.78
+ },
+ {
+  "word": "student",
+  "start": 16.78,
+  "end": 17.18
+ },
+ {
+  "word": "and",
+  "start": 17.35,
+  "end": 17.45
+ },
+ {
+  "word": "her",
+  "start": 17.45,
+  "end": 17.54
+ },
+ {
+  "word": "boyfriend",
+  "start": 17.54,
+  "end": 18.07
+ },
+ {
+  "word": "Raffaele",
+  "start": 18.27,
+  "end": 18.65
+ },
+ {
+  "word": "Sollecito",
+  "start": 18.65,
+  "end": 19.36
+ },
+ {
+  "word": "But",
+  "start": 19.73,
+  "end": 19.84
+ },
+ {
+  "word": "the",
+  "start": 19.84,
+  "end": 19.91
+ },
+ {
+  "word": "bloody",
+  "start": 19.91,
+  "end": 20.2
+ },
+ {
+  "word": "fingerprints",
+  "start": 20.2,
+  "end": 20.72
+ },
+ {
+  "word": "at",
+  "start": 20.72,
+  "end": 20.79
+ },
+ {
+  "word": "the",
+  "start": 20.79,
+  "end": 20.85
+ },
+ {
+  "word": "scene",
+  "start": 20.85,
+  "end": 21.19
+ },
+ {
+  "word": "belonged",
+  "start": 21.19,
+  "end": 21.57
+ },
+ {
+  "word": "to",
+  "start": 21.57,
+  "end": 21.65
+ },
+ {
+  "word": "someone",
+  "start": 21.65,
+  "end": 21.93
+ },
+ {
+  "word": "else",
+  "start": 21.93,
+  "end": 22.19
+ },
+ {
+  "word": "Rudy",
+  "start": 22.38,
+  "end": 22.63
+ },
+ {
+  "word": "Guede",
+  "start": 22.63,
+  "end": 23.32
+ },
+ {
+  "word": "convicted",
+  "start": 23.32,
+  "end": 23.83
+ },
+ {
+  "word": "of",
+  "start": 23.83,
+  "end": 23.92
+ },
+ {
+  "word": "the",
+  "start": 23.92,
+  "end": 23.99
+ },
+ {
+  "word": "murder",
+  "start": 23.99,
+  "end": 24.44
+ },
+ {
+  "word": "Knox",
+  "start": 24.93,
+  "end": 25.3
+ },
+ {
+  "word": "and",
+  "start": 25.3,
+  "end": 25.41
+ },
+ {
+  "word": "Sollecito",
+  "start": 25.41,
+  "end": 26.39
+ },
+ {
+  "word": "were",
+  "start": 26.39,
+  "end": 26.5
+ },
+ {
+  "word": "convicted",
+  "start": 26.5,
+  "end": 26.99
+ },
+ {
+  "word": "anyway",
+  "start": 26.99,
+  "end": 27.41
+ },
+ {
+  "word": "in",
+  "start": 27.59,
+  "end": 27.68
+ },
+ {
+  "word": "two",
+  "start": 27.68,
+  "end": 27.84
+ },
+ {
+  "word": "thousand",
+  "start": 27.84,
+  "end": 28.22
+ },
+ {
+  "word": "nine",
+  "start": 28.22,
+  "end": 28.52
+ },
+ {
+  "word": "Knox",
+  "start": 28.7,
+  "end": 29.06
+ },
+ {
+  "word": "sentenced",
+  "start": 29.06,
+  "end": 29.44
+ },
+ {
+  "word": "to",
+  "start": 29.44,
+  "end": 29.51
+ },
+ {
+  "word": "twenty",
+  "start": 29.51,
+  "end": 29.79
+ },
+ {
+  "word": "six",
+  "start": 29.79,
+  "end": 30.07
+ },
+ {
+  "word": "years",
+  "start": 30.07,
+  "end": 30.44
+ },
+ {
+  "word": "In",
+  "start": 30.93,
+  "end": 31.04
+ },
+ {
+  "word": "two",
+  "start": 31.04,
+  "end": 31.19
+ },
+ {
+  "word": "thousand",
+  "start": 31.19,
+  "end": 31.54
+ },
+ {
+  "word": "eleven",
+  "start": 31.54,
+  "end": 31.92
+ },
+ {
+  "word": "experts",
+  "start": 32.16,
+  "end": 32.65
+ },
+ {
+  "word": "called",
+  "start": 32.65,
+  "end": 32.86
+ },
+ {
+  "word": "the",
+  "start": 32.86,
+  "end": 32.93
+ },
+ {
+  "word": "key",
+  "start": 32.93,
+  "end": 33.16
+ },
+ {
+  "word": "DNA",
+  "start": 33.16,
+  "end": 33.65
+ },
+ {
+  "word": "unreliable",
+  "start": 33.65,
+  "end": 34.38
+ },
+ {
+  "word": "the",
+  "start": 34.62,
+  "end": 34.69
+ },
+ {
+  "word": "convictions",
+  "start": 34.69,
+  "end": 35.22
+ },
+ {
+  "word": "were",
+  "start": 35.22,
+  "end": 35.36
+ },
+ {
+  "word": "overturned",
+  "start": 35.36,
+  "end": 35.92
+ },
+ {
+  "word": "and",
+  "start": 36.09,
+  "end": 36.2
+ },
+ {
+  "word": "Knox",
+  "start": 36.2,
+  "end": 36.52
+ },
+ {
+  "word": "walked",
+  "start": 36.52,
+  "end": 36.82
+ },
+ {
+  "word": "free",
+  "start": 36.82,
+  "end": 37.13
+ },
+ {
+  "word": "Then",
+  "start": 37.5,
+  "end": 37.69
+ },
+ {
+  "word": "Italy's",
+  "start": 37.69,
+  "end": 38.16
+ },
+ {
+  "word": "highest",
+  "start": 38.16,
+  "end": 38.56
+ },
+ {
+  "word": "court",
+  "start": 38.56,
+  "end": 38.87
+ },
+ {
+  "word": "ordered",
+  "start": 38.87,
+  "end": 39.14
+ },
+ {
+  "word": "a",
+  "start": 39.14,
+  "end": 39.17
+ },
+ {
+  "word": "retrial",
+  "start": 39.17,
+  "end": 39.74
+ },
+ {
+  "word": "and",
+  "start": 39.91,
+  "end": 40.01
+ },
+ {
+  "word": "Florence",
+  "start": 40.01,
+  "end": 40.43
+ },
+ {
+  "word": "convicted",
+  "start": 40.43,
+  "end": 40.87
+ },
+ {
+  "word": "them",
+  "start": 40.87,
+  "end": 41.02
+ },
+ {
+  "word": "both",
+  "start": 41.02,
+  "end": 41.28
+ },
+ {
+  "word": "again",
+  "start": 41.28,
+  "end": 41.64
+ },
+ {
+  "word": "On",
+  "start": 42.12,
+  "end": 42.2
+ },
+ {
+  "word": "the",
+  "start": 42.2,
+  "end": 42.27
+ },
+ {
+  "word": "twenty",
+  "start": 42.27,
+  "end": 42.53
+ },
+ {
+  "word": "seventh",
+  "start": 42.53,
+  "end": 42.79
+ },
+ {
+  "word": "of",
+  "start": 42.79,
+  "end": 42.86
+ },
+ {
+  "word": "March",
+  "start": 42.86,
+  "end": 43.19
+ },
+ {
+  "word": "two",
+  "start": 43.37,
+  "end": 43.52
+ },
+ {
+  "word": "thousand",
+  "start": 43.52,
+  "end": 43.87
+ },
+ {
+  "word": "fifteen",
+  "start": 43.87,
+  "end": 44.35
+ },
+ {
+  "word": "the",
+  "start": 44.51,
+  "end": 44.58
+ },
+ {
+  "word": "Supreme",
+  "start": 44.58,
+  "end": 45.01
+ },
+ {
+  "word": "Court",
+  "start": 45.01,
+  "end": 45.28
+ },
+ {
+  "word": "acquitted",
+  "start": 45.28,
+  "end": 45.6
+ },
+ {
+  "word": "them",
+  "start": 45.6,
+  "end": 45.72
+ },
+ {
+  "word": "definitively",
+  "start": 45.72,
+  "end": 46.44
+ },
+ {
+  "word": "citing",
+  "start": 46.67,
+  "end": 47.03
+ },
+ {
+  "word": "stunning",
+  "start": 47.03,
+  "end": 47.38
+ },
+ {
+  "word": "flaws",
+  "start": 47.38,
+  "end": 47.82
+ },
+ {
+  "word": "and",
+  "start": 47.99,
+  "end": 48.1
+ },
+ {
+  "word": "no",
+  "start": 48.1,
+  "end": 48.29
+ },
+ {
+  "word": "further",
+  "start": 48.29,
+  "end": 48.58
+ },
+ {
+  "word": "trial",
+  "start": 48.58,
+  "end": 48.95
+ },
+ {
+  "word": "would",
+  "start": 48.95,
+  "end": 49.08
+ },
+ {
+  "word": "ever",
+  "start": 49.08,
+  "end": 49.21
+ },
+ {
+  "word": "be",
+  "start": 49.21,
+  "end": 49.31
+ },
+ {
+  "word": "held",
+  "start": 49.31,
+  "end": 49.65
+ },
+ {
+  "word": "One",
+  "start": 50.06,
+  "end": 50.23
+ },
+ {
+  "word": "woman",
+  "start": 50.23,
+  "end": 50.44
+ },
+ {
+  "word": "was",
+  "start": 50.44,
+  "end": 50.6
+ },
+ {
+  "word": "killed",
+  "start": 50.6,
+  "end": 50.96
+ },
+ {
+  "word": "one",
+  "start": 51.14,
+  "end": 51.35
+ },
+ {
+  "word": "man",
+  "start": 51.35,
+  "end": 51.56
+ },
+ {
+  "word": "was",
+  "start": 51.56,
+  "end": 51.7
+ },
+ {
+  "word": "convicted",
+  "start": 51.7,
+  "end": 52.23
+ },
+ {
+  "word": "and",
+  "start": 52.4,
+  "end": 52.51
+ },
+ {
+  "word": "an",
+  "start": 52.51,
+  "end": 52.61
+ },
+ {
+  "word": "innocent",
+  "start": 52.61,
+  "end": 52.96
+ },
+ {
+  "word": "student",
+  "start": 52.96,
+  "end": 53.32
+ },
+ {
+  "word": "lost",
+  "start": 53.32,
+  "end": 53.66
+ },
+ {
+  "word": "four",
+  "start": 53.66,
+  "end": 53.84
+ },
+ {
+  "word": "years",
+  "start": 53.84,
+  "end": 54.24
+ },
+ {
+  "word": "Watch",
+  "start": 54.61,
+  "end": 54.93
+ },
+ {
+  "word": "the",
+  "start": 54.93,
+  "end": 55.01
+ },
+ {
+  "word": "full",
+  "start": 55.01,
+  "end": 55.22
+ },
+ {
+  "word": "story",
+  "start": 55.22,
+  "end": 55.62
+ },
+ {
+  "word": "on",
+  "start": 55.62,
+  "end": 55.74
+ },
+ {
+  "word": "the",
+  "start": 55.74,
+  "end": 55.81
+ },
+ {
+  "word": "channel",
+  "start": 55.81,
+  "end": 56.27
+ }
+]
