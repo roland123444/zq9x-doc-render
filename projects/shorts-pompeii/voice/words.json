@@ -1,0 +1,947 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.06
+ },
+ {
+  "word": "mountain",
+  "start": 0.06,
+  "end": 0.51
+ },
+ {
+  "word": "no",
+  "start": 0.51,
+  "end": 0.68
+ },
+ {
+  "word": "one",
+  "start": 0.68,
+  "end": 0.86
+ },
+ {
+  "word": "alive",
+  "start": 0.86,
+  "end": 1.27
+ },
+ {
+  "word": "had",
+  "start": 1.27,
+  "end": 1.39
+ },
+ {
+  "word": "ever",
+  "start": 1.39,
+  "end": 1.61
+ },
+ {
+  "word": "seen",
+  "start": 1.61,
+  "end": 1.83
+ },
+ {
+  "word": "erupt",
+  "start": 1.83,
+  "end": 2.19
+ },
+ {
+  "word": "woke",
+  "start": 2.19,
+  "end": 2.46
+ },
+ {
+  "word": "up",
+  "start": 2.46,
+  "end": 2.6
+ },
+ {
+  "word": "at",
+  "start": 2.6,
+  "end": 2.67
+ },
+ {
+  "word": "one",
+  "start": 2.67,
+  "end": 2.88
+ },
+ {
+  "word": "in",
+  "start": 2.88,
+  "end": 2.96
+ },
+ {
+  "word": "the",
+  "start": 2.96,
+  "end": 3.09
+ },
+ {
+  "word": "afternoon",
+  "start": 3.09,
+  "end": 3.65
+ },
+ {
+  "word": "and",
+  "start": 3.83,
+  "end": 4.14
+ },
+ {
+  "word": "by",
+  "start": 4.14,
+  "end": 4.27
+ },
+ {
+  "word": "morning",
+  "start": 4.27,
+  "end": 4.66
+ },
+ {
+  "word": "a",
+  "start": 4.66,
+  "end": 4.72
+ },
+ {
+  "word": "city",
+  "start": 4.72,
+  "end": 5.08
+ },
+ {
+  "word": "was",
+  "start": 5.08,
+  "end": 5.27
+ },
+ {
+  "word": "gone",
+  "start": 5.27,
+  "end": 5.68
+ },
+ {
+  "word": "The",
+  "start": 6.1,
+  "end": 6.16
+ },
+ {
+  "word": "city",
+  "start": 6.16,
+  "end": 6.51
+ },
+ {
+  "word": "was",
+  "start": 6.51,
+  "end": 6.71
+ },
+ {
+  "word": "Pompeii",
+  "start": 6.71,
+  "end": 7.41
+ },
+ {
+  "word": "a",
+  "start": 7.55,
+  "end": 7.6
+ },
+ {
+  "word": "busy",
+  "start": 7.6,
+  "end": 7.92
+ },
+ {
+  "word": "Roman",
+  "start": 7.92,
+  "end": 8.31
+ },
+ {
+  "word": "port",
+  "start": 8.31,
+  "end": 8.57
+ },
+ {
+  "word": "on",
+  "start": 8.57,
+  "end": 8.65
+ },
+ {
+  "word": "the",
+  "start": 8.65,
+  "end": 8.73
+ },
+ {
+  "word": "Bay",
+  "start": 8.73,
+  "end": 8.92
+ },
+ {
+  "word": "of",
+  "start": 8.92,
+  "end": 9.0
+ },
+ {
+  "word": "Naples",
+  "start": 9.0,
+  "end": 9.5
+ },
+ {
+  "word": "with",
+  "start": 9.68,
+  "end": 9.86
+ },
+ {
+  "word": "fifteen",
+  "start": 9.86,
+  "end": 10.22
+ },
+ {
+  "word": "thousand",
+  "start": 10.22,
+  "end": 10.64
+ },
+ {
+  "word": "people",
+  "start": 10.64,
+  "end": 11.01
+ },
+ {
+  "word": "inside",
+  "start": 11.01,
+  "end": 11.4
+ },
+ {
+  "word": "its",
+  "start": 11.4,
+  "end": 11.51
+ },
+ {
+  "word": "walls",
+  "start": 11.51,
+  "end": 11.97
+ },
+ {
+  "word": "The",
+  "start": 12.43,
+  "end": 12.51
+ },
+ {
+  "word": "Romans",
+  "start": 12.51,
+  "end": 12.97
+ },
+ {
+  "word": "farmed",
+  "start": 12.97,
+  "end": 13.29
+ },
+ {
+  "word": "the",
+  "start": 13.29,
+  "end": 13.36
+ },
+ {
+  "word": "slopes",
+  "start": 13.36,
+  "end": 13.78
+ },
+ {
+  "word": "of",
+  "start": 13.78,
+  "end": 13.86
+ },
+ {
+  "word": "Vesuvius",
+  "start": 13.86,
+  "end": 14.51
+ },
+ {
+  "word": "because",
+  "start": 14.72,
+  "end": 14.98
+ },
+ {
+  "word": "to",
+  "start": 14.98,
+  "end": 15.1
+ },
+ {
+  "word": "them",
+  "start": 15.1,
+  "end": 15.32
+ },
+ {
+  "word": "it",
+  "start": 15.32,
+  "end": 15.42
+ },
+ {
+  "word": "was",
+  "start": 15.42,
+  "end": 15.55
+ },
+ {
+  "word": "just",
+  "start": 15.55,
+  "end": 15.76
+ },
+ {
+  "word": "a",
+  "start": 15.76,
+  "end": 15.8
+ },
+ {
+  "word": "mountain",
+  "start": 15.8,
+  "end": 16.27
+ },
+ {
+  "word": "with",
+  "start": 16.27,
+  "end": 16.4
+ },
+ {
+  "word": "a",
+  "start": 16.4,
+  "end": 16.44
+ },
+ {
+  "word": "hollow",
+  "start": 16.44,
+  "end": 16.8
+ },
+ {
+  "word": "top",
+  "start": 16.8,
+  "end": 17.21
+ },
+ {
+  "word": "Across",
+  "start": 17.58,
+  "end": 17.9
+ },
+ {
+  "word": "the",
+  "start": 17.9,
+  "end": 17.98
+ },
+ {
+  "word": "bay",
+  "start": 17.98,
+  "end": 18.2
+ },
+ {
+  "word": "at",
+  "start": 18.2,
+  "end": 18.27
+ },
+ {
+  "word": "Misenum",
+  "start": 18.27,
+  "end": 18.95
+ },
+ {
+  "word": "a",
+  "start": 19.16,
+  "end": 19.19
+ },
+ {
+  "word": "seventeen",
+  "start": 19.19,
+  "end": 19.63
+ },
+ {
+  "word": "year",
+  "start": 19.63,
+  "end": 19.78
+ },
+ {
+  "word": "old",
+  "start": 19.78,
+  "end": 19.9
+ },
+ {
+  "word": "boy",
+  "start": 19.9,
+  "end": 20.13
+ },
+ {
+  "word": "Pliny",
+  "start": 20.31,
+  "end": 20.67
+ },
+ {
+  "word": "was",
+  "start": 20.85,
+  "end": 20.98
+ },
+ {
+  "word": "staying",
+  "start": 20.98,
+  "end": 21.3
+ },
+ {
+  "word": "with",
+  "start": 21.3,
+  "end": 21.43
+ },
+ {
+  "word": "his",
+  "start": 21.43,
+  "end": 21.58
+ },
+ {
+  "word": "mother",
+  "start": 21.58,
+  "end": 21.91
+ },
+ {
+  "word": "and",
+  "start": 21.91,
+  "end": 22.0
+ },
+ {
+  "word": "his",
+  "start": 22.0,
+  "end": 22.16
+ },
+ {
+  "word": "uncle",
+  "start": 22.16,
+  "end": 22.51
+ },
+ {
+  "word": "Pliny",
+  "start": 22.7,
+  "end": 23.08
+ },
+ {
+  "word": "the",
+  "start": 23.08,
+  "end": 23.22
+ },
+ {
+  "word": "Elder",
+  "start": 23.22,
+  "end": 23.62
+ },
+ {
+  "word": "At",
+  "start": 24.16,
+  "end": 24.25
+ },
+ {
+  "word": "about",
+  "start": 24.25,
+  "end": 24.47
+ },
+ {
+  "word": "one",
+  "start": 24.47,
+  "end": 24.65
+ },
+ {
+  "word": "in",
+  "start": 24.65,
+  "end": 24.71
+ },
+ {
+  "word": "the",
+  "start": 24.71,
+  "end": 24.82
+ },
+ {
+  "word": "afternoon",
+  "start": 24.82,
+  "end": 25.32
+ },
+ {
+  "word": "his",
+  "start": 25.32,
+  "end": 25.51
+ },
+ {
+  "word": "mother",
+  "start": 25.51,
+  "end": 25.72
+ },
+ {
+  "word": "pointed",
+  "start": 25.72,
+  "end": 26.05
+ },
+ {
+  "word": "out",
+  "start": 26.05,
+  "end": 26.15
+ },
+ {
+  "word": "a",
+  "start": 26.15,
+  "end": 26.18
+ },
+ {
+  "word": "cloud",
+  "start": 26.18,
+  "end": 26.59
+ },
+ {
+  "word": "rising",
+  "start": 26.59,
+  "end": 27.0
+ },
+ {
+  "word": "across",
+  "start": 27.0,
+  "end": 27.34
+ },
+ {
+  "word": "the",
+  "start": 27.34,
+  "end": 27.42
+ },
+ {
+  "word": "bay",
+  "start": 27.42,
+  "end": 27.72
+ },
+ {
+  "word": "more",
+  "start": 27.97,
+  "end": 28.12
+ },
+ {
+  "word": "like",
+  "start": 28.12,
+  "end": 28.29
+ },
+ {
+  "word": "an",
+  "start": 28.29,
+  "end": 28.36
+ },
+ {
+  "word": "umbrella",
+  "start": 28.36,
+  "end": 28.78
+ },
+ {
+  "word": "pine",
+  "start": 28.78,
+  "end": 29.13
+ },
+ {
+  "word": "than",
+  "start": 29.13,
+  "end": 29.24
+ },
+ {
+  "word": "any",
+  "start": 29.24,
+  "end": 29.41
+ },
+ {
+  "word": "other",
+  "start": 29.41,
+  "end": 29.59
+ },
+ {
+  "word": "tree",
+  "start": 29.59,
+  "end": 29.92
+ },
+ {
+  "word": "That",
+  "start": 30.37,
+  "end": 30.52
+ },
+ {
+  "word": "cloud",
+  "start": 30.52,
+  "end": 30.87
+ },
+ {
+  "word": "was",
+  "start": 30.87,
+  "end": 31.0
+ },
+ {
+  "word": "the",
+  "start": 31.0,
+  "end": 31.07
+ },
+ {
+  "word": "eruption",
+  "start": 31.07,
+  "end": 31.54
+ },
+ {
+  "word": "column",
+  "start": 31.54,
+  "end": 31.91
+ },
+ {
+  "word": "of",
+  "start": 31.91,
+  "end": 31.98
+ },
+ {
+  "word": "Vesuvius",
+  "start": 31.98,
+  "end": 32.64
+ },
+ {
+  "word": "thirty",
+  "start": 32.87,
+  "end": 33.14
+ },
+ {
+  "word": "three",
+  "start": 33.14,
+  "end": 33.35
+ },
+ {
+  "word": "kilometres",
+  "start": 33.35,
+  "end": 33.88
+ },
+ {
+  "word": "high",
+  "start": 33.88,
+  "end": 34.12
+ },
+ {
+  "word": "and",
+  "start": 34.43,
+  "end": 34.54
+ },
+ {
+  "word": "then",
+  "start": 34.54,
+  "end": 34.65
+ },
+ {
+  "word": "the",
+  "start": 34.65,
+  "end": 34.72
+ },
+ {
+  "word": "pumice",
+  "start": 34.72,
+  "end": 35.09
+ },
+ {
+  "word": "began",
+  "start": 35.09,
+  "end": 35.4
+ },
+ {
+  "word": "to",
+  "start": 35.4,
+  "end": 35.48
+ },
+ {
+  "word": "fall",
+  "start": 35.48,
+  "end": 35.71
+ },
+ {
+  "word": "on",
+  "start": 35.71,
+  "end": 35.84
+ },
+ {
+  "word": "Pompeii",
+  "start": 35.84,
+  "end": 36.43
+ },
+ {
+  "word": "The",
+  "start": 36.8,
+  "end": 36.87
+ },
+ {
+  "word": "pumice",
+  "start": 36.87,
+  "end": 37.23
+ },
+ {
+  "word": "fell",
+  "start": 37.23,
+  "end": 37.48
+ },
+ {
+  "word": "all",
+  "start": 37.48,
+  "end": 37.76
+ },
+ {
+  "word": "afternoon",
+  "start": 37.76,
+  "end": 38.32
+ },
+ {
+  "word": "and",
+  "start": 38.32,
+  "end": 38.45
+ },
+ {
+  "word": "into",
+  "start": 38.45,
+  "end": 38.61
+ },
+ {
+  "word": "the",
+  "start": 38.61,
+  "end": 38.69
+ },
+ {
+  "word": "night",
+  "start": 38.69,
+  "end": 39.02
+ },
+ {
+  "word": "and",
+  "start": 39.31,
+  "end": 39.45
+ },
+ {
+  "word": "by",
+  "start": 39.45,
+  "end": 39.57
+ },
+ {
+  "word": "nightfall",
+  "start": 39.57,
+  "end": 40.13
+ },
+ {
+  "word": "the",
+  "start": 40.13,
+  "end": 40.21
+ },
+ {
+  "word": "city",
+  "start": 40.21,
+  "end": 40.48
+ },
+ {
+  "word": "lay",
+  "start": 40.48,
+  "end": 40.71
+ },
+ {
+  "word": "under",
+  "start": 40.71,
+  "end": 40.87
+ },
+ {
+  "word": "three",
+  "start": 40.87,
+  "end": 41.13
+ },
+ {
+  "word": "metres",
+  "start": 41.13,
+  "end": 41.52
+ },
+ {
+  "word": "of",
+  "start": 41.52,
+  "end": 41.6
+ },
+ {
+  "word": "it",
+  "start": 41.6,
+  "end": 41.74
+ },
+ {
+  "word": "But",
+  "start": 42.13,
+  "end": 42.24
+ },
+ {
+  "word": "most",
+  "start": 42.24,
+  "end": 42.45
+ },
+ {
+  "word": "people",
+  "start": 42.45,
+  "end": 42.78
+ },
+ {
+  "word": "ran",
+  "start": 42.78,
+  "end": 43.11
+ },
+ {
+  "word": "because",
+  "start": 43.28,
+  "end": 43.56
+ },
+ {
+  "word": "the",
+  "start": 43.56,
+  "end": 43.64
+ },
+ {
+  "word": "pumice",
+  "start": 43.64,
+  "end": 43.99
+ },
+ {
+  "word": "gave",
+  "start": 43.99,
+  "end": 44.21
+ },
+ {
+  "word": "them",
+  "start": 44.21,
+  "end": 44.38
+ },
+ {
+  "word": "hours",
+  "start": 44.38,
+  "end": 44.87
+ },
+ {
+  "word": "and",
+  "start": 45.05,
+  "end": 45.14
+ },
+ {
+  "word": "the",
+  "start": 45.14,
+  "end": 45.21
+ },
+ {
+  "word": "great",
+  "start": 45.21,
+  "end": 45.51
+ },
+ {
+  "word": "majority",
+  "start": 45.51,
+  "end": 46.03
+ },
+ {
+  "word": "of",
+  "start": 46.03,
+  "end": 46.1
+ },
+ {
+  "word": "Pompeii's",
+  "start": 46.1,
+  "end": 46.77
+ },
+ {
+  "word": "people",
+  "start": 46.77,
+  "end": 47.12
+ },
+ {
+  "word": "got",
+  "start": 47.12,
+  "end": 47.33
+ },
+ {
+  "word": "out",
+  "start": 47.33,
+  "end": 47.46
+ },
+ {
+  "word": "alive",
+  "start": 47.46,
+  "end": 47.97
+ },
+ {
+  "word": "When",
+  "start": 48.46,
+  "end": 48.57
+ },
+ {
+  "word": "morning",
+  "start": 48.57,
+  "end": 48.91
+ },
+ {
+  "word": "came",
+  "start": 48.91,
+  "end": 49.28
+ },
+ {
+  "word": "the",
+  "start": 49.51,
+  "end": 49.59
+ },
+ {
+  "word": "second",
+  "start": 49.59,
+  "end": 49.97
+ },
+ {
+  "word": "and",
+  "start": 49.97,
+  "end": 50.09
+ },
+ {
+  "word": "deadlier",
+  "start": 50.09,
+  "end": 50.45
+ },
+ {
+  "word": "phase",
+  "start": 50.45,
+  "end": 50.82
+ },
+ {
+  "word": "was",
+  "start": 50.82,
+  "end": 50.96
+ },
+ {
+  "word": "about",
+  "start": 50.96,
+  "end": 51.22
+ },
+ {
+  "word": "to",
+  "start": 51.22,
+  "end": 51.31
+ },
+ {
+  "word": "begin",
+  "start": 51.31,
+  "end": 51.75
+ },
+ {
+  "word": "Watch",
+  "start": 52.14,
+  "end": 52.46
+ },
+ {
+  "word": "the",
+  "start": 52.46,
+  "end": 52.53
+ },
+ {
+  "word": "full",
+  "start": 52.53,
+  "end": 52.75
+ },
+ {
+  "word": "story",
+  "start": 52.75,
+  "end": 53.14
+ },
+ {
+  "word": "on",
+  "start": 53.14,
+  "end": 53.26
+ },
+ {
+  "word": "the",
+  "start": 53.26,
+  "end": 53.33
+ },
+ {
+  "word": "channel",
+  "start": 53.33,
+  "end": 53.8
+ }
+]

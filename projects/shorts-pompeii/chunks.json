@@ -1,0 +1,562 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.68,
+  "text": "A mountain no",
+  "width": 740.1,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.68,
+  "end": 1.39,
+  "text": "one alive had",
+  "width": 665.5,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.39,
+  "end": 2.19,
+  "text": "ever seen erupt",
+  "width": 781.0,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.19,
+  "end": 2.67,
+  "text": "woke up at",
+  "width": 553.4,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.67,
+  "end": 3.09,
+  "text": "one in the",
+  "width": 503.1,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.09,
+  "end": 4.27,
+  "text": "afternoon and by",
+  "width": 861.8,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.27,
+  "end": 5.08,
+  "text": "morning a city",
+  "width": 725.3,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.08,
+  "end": 5.68,
+  "text": "was gone",
+  "width": 471.7,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 6.1,
+  "end": 6.71,
+  "text": "The city was",
+  "width": 612.6,
+  "slot": 14
+ },
+ {
+  "i": 9,
+  "start": 6.71,
+  "end": 7.92,
+  "text": "Pompeii a busy",
+  "width": 754.3,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.92,
+  "end": 8.65,
+  "text": "Roman port on",
+  "width": 745.8,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.65,
+  "end": 9.0,
+  "text": "the Bay of",
+  "width": 505.3,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 9.0,
+  "end": 9.86,
+  "text": "Naples with",
+  "width": 595.5,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 9.86,
+  "end": 10.64,
+  "text": "fifteen thousand",
+  "width": 837.0,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.64,
+  "end": 11.51,
+  "text": "people inside its",
+  "width": 811.6,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.51,
+  "end": 11.97,
+  "text": "walls",
+  "width": 256.7,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.43,
+  "end": 12.97,
+  "text": "The Romans",
+  "width": 610.6,
+  "slot": 8
+ },
+ {
+  "i": 17,
+  "start": 12.97,
+  "end": 13.78,
+  "text": "farmed the slopes",
+  "width": 899.5,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.78,
+  "end": 14.51,
+  "text": "of Vesuvius",
+  "width": 566.9,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.72,
+  "end": 15.32,
+  "text": "because to them",
+  "width": 832.4,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.32,
+  "end": 15.76,
+  "text": "it was just",
+  "width": 510.9,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.76,
+  "end": 16.4,
+  "text": "a mountain with",
+  "width": 829.1,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.4,
+  "end": 17.21,
+  "text": "a hollow top",
+  "width": 615.1,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.58,
+  "end": 18.2,
+  "text": "Across the bay",
+  "width": 725.9,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 18.2,
+  "end": 19.19,
+  "text": "at Misenum a",
+  "width": 679.4,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.19,
+  "end": 19.78,
+  "text": "seventeen year",
+  "width": 763.6,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.78,
+  "end": 20.67,
+  "text": "old boy Pliny",
+  "width": 634.2,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 20.85,
+  "end": 21.43,
+  "text": "was staying with",
+  "width": 842.8,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 21.43,
+  "end": 22.0,
+  "text": "his mother and",
+  "width": 761.0,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 22.0,
+  "end": 23.08,
+  "text": "his uncle Pliny",
+  "width": 716.7,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 23.08,
+  "end": 23.62,
+  "text": "the Elder",
+  "width": 448.5,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.16,
+  "end": 24.65,
+  "text": "At about one",
+  "width": 645.8,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.65,
+  "end": 25.32,
+  "text": "in the afternoon",
+  "width": 818.6,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 25.32,
+  "end": 25.72,
+  "text": "his mother",
+  "width": 545.6,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 25.72,
+  "end": 26.18,
+  "text": "pointed out a",
+  "width": 670.6,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 26.18,
+  "end": 27.34,
+  "text": "cloud rising across",
+  "width": 926.5,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 27.34,
+  "end": 28.12,
+  "text": "the bay more",
+  "width": 663.4,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 28.12,
+  "end": 28.78,
+  "text": "like an umbrella",
+  "width": 811.3,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 28.78,
+  "end": 29.41,
+  "text": "pine than any",
+  "width": 688.8,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 29.41,
+  "end": 29.92,
+  "text": "other tree",
+  "width": 506.5,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 30.37,
+  "end": 31.0,
+  "text": "That cloud was",
+  "width": 747.9,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 31.0,
+  "end": 31.54,
+  "text": "the eruption",
+  "width": 629.2,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 31.54,
+  "end": 31.98,
+  "text": "column of",
+  "width": 500.0,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 31.98,
+  "end": 33.14,
+  "text": "Vesuvius thirty",
+  "width": 751.6,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 33.14,
+  "end": 33.88,
+  "text": "three kilometres",
+  "width": 834.5,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 33.88,
+  "end": 34.65,
+  "text": "high and then",
+  "width": 700.5,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 34.65,
+  "end": 35.4,
+  "text": "the pumice began",
+  "width": 900.2,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 35.4,
+  "end": 35.84,
+  "text": "to fall on",
+  "width": 445.0,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 35.84,
+  "end": 36.87,
+  "text": "Pompeii The",
+  "width": 615.0,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 36.87,
+  "end": 37.76,
+  "text": "pumice fell all",
+  "width": 700.4,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 37.76,
+  "end": 38.45,
+  "text": "afternoon and",
+  "width": 717.6,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 38.45,
+  "end": 39.02,
+  "text": "into the night",
+  "width": 690.3,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 39.31,
+  "end": 40.13,
+  "text": "and by nightfall",
+  "width": 788.3,
+  "slot": 3
+ },
+ {
+  "i": 53,
+  "start": 40.13,
+  "end": 40.71,
+  "text": "the city lay",
+  "width": 550.2,
+  "slot": 3
+ },
+ {
+  "i": 54,
+  "start": 40.71,
+  "end": 41.13,
+  "text": "under three",
+  "width": 595.9,
+  "slot": 3
+ },
+ {
+  "i": 55,
+  "start": 41.13,
+  "end": 41.74,
+  "text": "metres of it",
+  "width": 579.4,
+  "slot": 3
+ },
+ {
+  "i": 56,
+  "start": 42.13,
+  "end": 42.78,
+  "text": "But most people",
+  "width": 818.7,
+  "slot": 10
+ },
+ {
+  "i": 57,
+  "start": 42.78,
+  "end": 43.64,
+  "text": "ran because the",
+  "width": 798.4,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 43.64,
+  "end": 44.38,
+  "text": "pumice gave them",
+  "width": 926.3,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 44.38,
+  "end": 45.21,
+  "text": "hours and the",
+  "width": 698.0,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 45.21,
+  "end": 46.1,
+  "text": "great majority of",
+  "width": 849.5,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 46.1,
+  "end": 47.12,
+  "text": "Pompeii's people",
+  "width": 842.8,
+  "slot": 8
+ },
+ {
+  "i": 62,
+  "start": 47.12,
+  "end": 47.97,
+  "text": "got out alive",
+  "width": 629.0,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 48.46,
+  "end": 48.91,
+  "text": "When morning",
+  "width": 743.9,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 48.91,
+  "end": 49.97,
+  "text": "came the second",
+  "width": 840.4,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 49.97,
+  "end": 50.45,
+  "text": "and deadlier",
+  "width": 627.0,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 50.45,
+  "end": 51.22,
+  "text": "phase was about",
+  "width": 840.6,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 51.22,
+  "end": 52.46,
+  "text": "to begin Watch",
+  "width": 754.8,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 52.46,
+  "end": 53.14,
+  "text": "the full story",
+  "width": 642.9,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 53.14,
+  "end": 53.8,
+  "text": "on the channel",
+  "width": 746.3,
+  "slot": 1
+ }
+]

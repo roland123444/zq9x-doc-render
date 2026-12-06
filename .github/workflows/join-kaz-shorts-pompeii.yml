@@ -1,0 +1,108 @@
+name: Join Kaz film + captions (Pompeii short)
+
+# Join for the Pompeii SHORT (vertical 9:16 pilot). Takes the 3 board chunk
+# artifacts from a render-kaz-shorts-pompeii-full run, concats them (dropping
+# any stray audio with -an), muxes the voice + SFX bed (amix, duration=longest,
+# then loudnorm -15) and burns pompeii-short-captions.ass, CRF-30.
+# No vintage inserts, no splice — the shorts are board-only.
+#
+# Frame budget: 1,674 frames = 55.8 s at 30 fps (53.80 s narration + tail).
+# Board chunks are silent; voice comes only from voice/voice.wav + the SFX
+# bed from voice/sfx_bed.wav here, with explicit -map 0:v:0 -map "[aout]".
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run ID of the render-kaz-shorts-pompeii-full run holding the shorts-pompeii-part-* artifacts"
+        required: true
+        type: string
+
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          sudo mkdir -p /usr/share/fonts/truetype/noto
+          sudo cp fonts/NotoSans-Bold.ttf /usr/share/fonts/truetype/noto/
+          sudo fc-cache -f
+          ffmpeg -version | head -1
+          fc-list | grep -i "Noto Sans" | head -3
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p .doc-cache/fonts
+          cp fonts/*.ttf .doc-cache/fonts/
+
+      - name: Download part artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: shorts-pompeii-part-*
+          path: parts
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+
+      - name: Verify parts + concat board master
+        run: |
+          ls -la parts/
+          for i in 0 1 2; do
+            F=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 parts/shorts-pompeii-part-$i/part-$i.mp4)
+            echo "part $i frames: $F (expected 558)"
+            test "$F" = "558"
+          done
+          for i in 0 1 2; do echo "file '$PWD/parts/shorts-pompeii-part-$i/part-$i.mp4'"; done > join-list.txt
+          cat join-list.txt
+          ffmpeg -y -f concat -safe 0 -i join-list.txt -an -c copy board-master.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 board-master.mp4)
+          echo "board master frames: $FRAMES (expected 1674)"
+          test "$FRAMES" = "1674"
+
+      - name: Burn captions + mux voice and SFX bed (CRF-30 final)
+        run: |
+          ffmpeg -y -i board-master.mp4 -i projects/shorts-pompeii/voice/voice.wav -i projects/shorts-pompeii/voice/sfx_bed.wav \
+            -vf "ass=projects/shorts-pompeii/pompeii-short-captions.ass" \
+            -filter_complex "[1:a][2:a]amix=inputs=2:duration=longest,loudnorm=I=-15:TP=-1.5:LRA=11[aout]" \
+            -map 0:v:0 -map "[aout]" \
+            -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart pompeii-short.mp4
+          ls -la pompeii-short.mp4
+
+      - name: Verify final
+        run: |
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -show_entries format=duration,size -of default=nw=1 pompeii-short.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 pompeii-short.mp4)
+          echo "final frames: $FRAMES (expected 1674)"
+          test "$FRAMES" = "1674"
+          SIZE=$(stat -c%s pompeii-short.mp4)
+          echo "final size: $SIZE bytes (must be < 100000000)"
+          test "$SIZE" -lt 100000000
+          ffmpeg -i pompeii-short.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload final
+        uses: actions/upload-artifact@v4
+        with:
+          name: shorts-pompeii-final
+          path: pompeii-short.mp4
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload board master (CRF-18, for caption re-burns)
+        uses: actions/upload-artifact@v4
+        with:
+          name: shorts-pompeii-master
+          path: board-master.mp4
+          if-no-files-found: error
+          retention-days: 30
