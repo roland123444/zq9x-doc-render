@@ -1,0 +1,586 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.37,
+  "text": "The King of",
+  "width": 561.2,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.37,
+  "end": 1.05,
+  "text": "Pop died at",
+  "width": 560.0,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.05,
+  "end": 2.12,
+  "text": "fifty rehearsing",
+  "width": 776.5,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.12,
+  "end": 3.31,
+  "text": "his comeback This",
+  "width": 909.4,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.31,
+  "end": 4.35,
+  "text": "is Michael Jackson",
+  "width": 908.3,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 4.73,
+  "end": 5.35,
+  "text": "Born in nineteen",
+  "width": 836.7,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 5.35,
+  "end": 6.36,
+  "text": "fifty-eight in Gary",
+  "width": 885.8,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 6.54,
+  "end": 7.45,
+  "text": "Indiana he was",
+  "width": 757.4,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 7.45,
+  "end": 8.01,
+  "text": "singing with his",
+  "width": 791.8,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 8.01,
+  "end": 9.0,
+  "text": "brothers by eleven",
+  "width": 930.5,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 9.17,
+  "end": 9.83,
+  "text": "and the Jackson",
+  "width": 793.8,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 9.83,
+  "end": 10.55,
+  "text": "Five topped the",
+  "width": 775.9,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 10.55,
+  "end": 11.05,
+  "text": "charts",
+  "width": 316.0,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 11.55,
+  "end": 12.01,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 21
+ },
+ {
+  "i": 14,
+  "start": 12.01,
+  "end": 12.69,
+  "text": "eighty-two came",
+  "width": 837.1,
+  "slot": 3
+ },
+ {
+  "i": 15,
+  "start": 12.69,
+  "end": 13.42,
+  "text": "Thriller the",
+  "width": 559.2,
+  "slot": 3
+ },
+ {
+  "i": 16,
+  "start": 13.42,
+  "end": 14.37,
+  "text": "best-selling album",
+  "width": 921.1,
+  "slot": 12
+ },
+ {
+  "i": 17,
+  "start": 14.37,
+  "end": 15.04,
+  "text": "of all time",
+  "width": 505.2,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 15.21,
+  "end": 15.62,
+  "text": "and in one",
+  "width": 524.3,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 15.62,
+  "end": 16.17,
+  "text": "night he took",
+  "width": 674.6,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 16.17,
+  "end": 16.68,
+  "text": "home eight",
+  "width": 572.9,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 16.68,
+  "end": 17.56,
+  "text": "Grammy Awards",
+  "width": 826.9,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 17.93,
+  "end": 18.39,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 18.39,
+  "end": 18.96,
+  "text": "eighty-three he",
+  "width": 772.6,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 18.96,
+  "end": 20.03,
+  "text": "moonwalked and",
+  "width": 864.0,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 20.03,
+  "end": 20.49,
+  "text": "the world had",
+  "width": 696.3,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 20.49,
+  "end": 20.97,
+  "text": "never seen",
+  "width": 543.8,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 20.97,
+  "end": 21.81,
+  "text": "anything like it",
+  "width": 759.6,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 22.3,
+  "end": 22.76,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 22.76,
+  "end": 23.3,
+  "text": "eighty-eight he",
+  "width": 763.9,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 23.3,
+  "end": 23.53,
+  "text": "bought a",
+  "width": 449.7,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 23.53,
+  "end": 24.51,
+  "text": "California ranch",
+  "width": 800.4,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.51,
+  "end": 24.94,
+  "text": "and turned it",
+  "width": 657.9,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 24.94,
+  "end": 26.2,
+  "text": "into Neverland a",
+  "width": 833.6,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 26.2,
+  "end": 26.9,
+  "text": "fairground named",
+  "width": 910.0,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 26.9,
+  "end": 27.41,
+  "text": "for the boy",
+  "width": 546.3,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 27.41,
+  "end": 28.1,
+  "text": "who never grew",
+  "width": 798.8,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 28.1,
+  "end": 28.31,
+  "text": "up",
+  "width": 129.0,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 28.86,
+  "end": 29.3,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 29.3,
+  "end": 29.99,
+  "text": "ninety-three he",
+  "width": 775.0,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 29.99,
+  "end": 30.6,
+  "text": "was accused of",
+  "width": 749.3,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 30.6,
+  "end": 31.39,
+  "text": "abusing a boy",
+  "width": 691.1,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 31.65,
+  "end": 32.13,
+  "text": "and the case",
+  "width": 630.2,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 32.13,
+  "end": 32.71,
+  "text": "was settled out",
+  "width": 767.2,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 32.71,
+  "end": 33.54,
+  "text": "of court no",
+  "width": 548.0,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 33.54,
+  "end": 34.78,
+  "text": "charges ever filed",
+  "width": 886.6,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 35.13,
+  "end": 35.74,
+  "text": "In two thousand",
+  "width": 823.3,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 35.74,
+  "end": 36.31,
+  "text": "and five he",
+  "width": 551.4,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 36.31,
+  "end": 37.18,
+  "text": "faced ten counts",
+  "width": 830.9,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 37.18,
+  "end": 38.0,
+  "text": "in court and",
+  "width": 605.4,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 38.0,
+  "end": 38.67,
+  "text": "the jury found",
+  "width": 714.0,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 38.67,
+  "end": 39.37,
+  "text": "him not guilty",
+  "width": 707.7,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 39.37,
+  "end": 39.98,
+  "text": "on every one",
+  "width": 641.7,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 40.38,
+  "end": 40.82,
+  "text": "He died in",
+  "width": 500.0,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 40.82,
+  "end": 41.61,
+  "text": "Los Angeles on",
+  "width": 744.1,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 41.61,
+  "end": 42.25,
+  "text": "the twenty-fifth of",
+  "width": 924.1,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 42.25,
+  "end": 42.88,
+  "text": "June two",
+  "width": 440.5,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 42.88,
+  "end": 43.66,
+  "text": "thousand and nine",
+  "width": 938.2,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 43.83,
+  "end": 44.8,
+  "text": "at fifty and",
+  "width": 553.4,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 44.8,
+  "end": 45.45,
+  "text": "his doctor was",
+  "width": 720.9,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 45.45,
+  "end": 46.26,
+  "text": "later convicted of",
+  "width": 875.0,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 46.26,
+  "end": 46.9,
+  "text": "involuntary",
+  "width": 583.0,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 46.9,
+  "end": 48.05,
+  "text": "manslaughter In",
+  "width": 838.1,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 48.05,
+  "end": 48.69,
+  "text": "two thousand and",
+  "width": 908.1,
+  "slot": 8
+ },
+ {
+  "i": 64,
+  "start": 48.69,
+  "end": 49.67,
+  "text": "sixteen his estate",
+  "width": 878.3,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 49.67,
+  "end": 50.19,
+  "text": "took in eight",
+  "width": 639.4,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 50.19,
+  "end": 50.59,
+  "text": "hundred and",
+  "width": 641.6,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 50.59,
+  "end": 51.1,
+  "text": "twenty-five",
+  "width": 571.5,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 51.1,
+  "end": 51.97,
+  "text": "million dollars in",
+  "width": 837.7,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 51.97,
+  "end": 52.74,
+  "text": "a single year",
+  "width": 633.0,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 53.1,
+  "end": 53.7,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 53.7,
+  "end": 54.29,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 54.29,
+  "end": 54.74,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

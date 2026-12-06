@@ -1,0 +1,942 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.07
+ },
+ {
+  "word": "King",
+  "start": 0.07,
+  "end": 0.3
+ },
+ {
+  "word": "of",
+  "start": 0.3,
+  "end": 0.37
+ },
+ {
+  "word": "Pop",
+  "start": 0.37,
+  "end": 0.7
+ },
+ {
+  "word": "died",
+  "start": 0.7,
+  "end": 0.95
+ },
+ {
+  "word": "at",
+  "start": 0.95,
+  "end": 1.05
+ },
+ {
+  "word": "fifty",
+  "start": 1.05,
+  "end": 1.46
+ },
+ {
+  "word": "rehearsing",
+  "start": 1.64,
+  "end": 2.12
+ },
+ {
+  "word": "his",
+  "start": 2.12,
+  "end": 2.27
+ },
+ {
+  "word": "comeback",
+  "start": 2.27,
+  "end": 2.8
+ },
+ {
+  "word": "This",
+  "start": 3.15,
+  "end": 3.31
+ },
+ {
+  "word": "is",
+  "start": 3.31,
+  "end": 3.45
+ },
+ {
+  "word": "Michael",
+  "start": 3.45,
+  "end": 3.79
+ },
+ {
+  "word": "Jackson",
+  "start": 3.79,
+  "end": 4.35
+ },
+ {
+  "word": "Born",
+  "start": 4.73,
+  "end": 4.93
+ },
+ {
+  "word": "in",
+  "start": 4.93,
+  "end": 5.01
+ },
+ {
+  "word": "nineteen",
+  "start": 5.01,
+  "end": 5.35
+ },
+ {
+  "word": "fifty-eight",
+  "start": 5.35,
+  "end": 5.88
+ },
+ {
+  "word": "in",
+  "start": 5.88,
+  "end": 6.01
+ },
+ {
+  "word": "Gary",
+  "start": 6.01,
+  "end": 6.36
+ },
+ {
+  "word": "Indiana",
+  "start": 6.54,
+  "end": 7.02
+ },
+ {
+  "word": "he",
+  "start": 7.2,
+  "end": 7.33
+ },
+ {
+  "word": "was",
+  "start": 7.33,
+  "end": 7.45
+ },
+ {
+  "word": "singing",
+  "start": 7.45,
+  "end": 7.74
+ },
+ {
+  "word": "with",
+  "start": 7.74,
+  "end": 7.86
+ },
+ {
+  "word": "his",
+  "start": 7.86,
+  "end": 8.01
+ },
+ {
+  "word": "brothers",
+  "start": 8.01,
+  "end": 8.41
+ },
+ {
+  "word": "by",
+  "start": 8.41,
+  "end": 8.55
+ },
+ {
+  "word": "eleven",
+  "start": 8.55,
+  "end": 9.0
+ },
+ {
+  "word": "and",
+  "start": 9.17,
+  "end": 9.3
+ },
+ {
+  "word": "the",
+  "start": 9.3,
+  "end": 9.37
+ },
+ {
+  "word": "Jackson",
+  "start": 9.37,
+  "end": 9.83
+ },
+ {
+  "word": "Five",
+  "start": 9.83,
+  "end": 10.19
+ },
+ {
+  "word": "topped",
+  "start": 10.19,
+  "end": 10.47
+ },
+ {
+  "word": "the",
+  "start": 10.47,
+  "end": 10.55
+ },
+ {
+  "word": "charts",
+  "start": 10.55,
+  "end": 11.05
+ },
+ {
+  "word": "In",
+  "start": 11.55,
+  "end": 11.65
+ },
+ {
+  "word": "nineteen",
+  "start": 11.65,
+  "end": 12.01
+ },
+ {
+  "word": "eighty-two",
+  "start": 12.01,
+  "end": 12.46
+ },
+ {
+  "word": "came",
+  "start": 12.46,
+  "end": 12.69
+ },
+ {
+  "word": "Thriller",
+  "start": 12.69,
+  "end": 13.12
+ },
+ {
+  "word": "the",
+  "start": 13.32,
+  "end": 13.42
+ },
+ {
+  "word": "best-selling",
+  "start": 13.42,
+  "end": 14.05
+ },
+ {
+  "word": "album",
+  "start": 14.05,
+  "end": 14.37
+ },
+ {
+  "word": "of",
+  "start": 14.37,
+  "end": 14.46
+ },
+ {
+  "word": "all",
+  "start": 14.46,
+  "end": 14.66
+ },
+ {
+  "word": "time",
+  "start": 14.66,
+  "end": 15.04
+ },
+ {
+  "word": "and",
+  "start": 15.21,
+  "end": 15.34
+ },
+ {
+  "word": "in",
+  "start": 15.34,
+  "end": 15.41
+ },
+ {
+  "word": "one",
+  "start": 15.41,
+  "end": 15.62
+ },
+ {
+  "word": "night",
+  "start": 15.62,
+  "end": 15.85
+ },
+ {
+  "word": "he",
+  "start": 15.85,
+  "end": 15.95
+ },
+ {
+  "word": "took",
+  "start": 15.95,
+  "end": 16.17
+ },
+ {
+  "word": "home",
+  "start": 16.17,
+  "end": 16.42
+ },
+ {
+  "word": "eight",
+  "start": 16.53,
+  "end": 16.68
+ },
+ {
+  "word": "Grammy",
+  "start": 16.68,
+  "end": 17.11
+ },
+ {
+  "word": "Awards",
+  "start": 17.11,
+  "end": 17.56
+ },
+ {
+  "word": "In",
+  "start": 17.93,
+  "end": 18.03
+ },
+ {
+  "word": "nineteen",
+  "start": 18.03,
+  "end": 18.39
+ },
+ {
+  "word": "eighty-three",
+  "start": 18.39,
+  "end": 18.83
+ },
+ {
+  "word": "he",
+  "start": 18.83,
+  "end": 18.96
+ },
+ {
+  "word": "moonwalked",
+  "start": 18.96,
+  "end": 19.68
+ },
+ {
+  "word": "and",
+  "start": 19.92,
+  "end": 20.03
+ },
+ {
+  "word": "the",
+  "start": 20.03,
+  "end": 20.09
+ },
+ {
+  "word": "world",
+  "start": 20.09,
+  "end": 20.37
+ },
+ {
+  "word": "had",
+  "start": 20.37,
+  "end": 20.49
+ },
+ {
+  "word": "never",
+  "start": 20.49,
+  "end": 20.75
+ },
+ {
+  "word": "seen",
+  "start": 20.75,
+  "end": 20.97
+ },
+ {
+  "word": "anything",
+  "start": 20.97,
+  "end": 21.36
+ },
+ {
+  "word": "like",
+  "start": 21.36,
+  "end": 21.62
+ },
+ {
+  "word": "it",
+  "start": 21.62,
+  "end": 21.81
+ },
+ {
+  "word": "In",
+  "start": 22.3,
+  "end": 22.4
+ },
+ {
+  "word": "nineteen",
+  "start": 22.4,
+  "end": 22.76
+ },
+ {
+  "word": "eighty-eight",
+  "start": 22.76,
+  "end": 23.19
+ },
+ {
+  "word": "he",
+  "start": 23.19,
+  "end": 23.3
+ },
+ {
+  "word": "bought",
+  "start": 23.3,
+  "end": 23.5
+ },
+ {
+  "word": "a",
+  "start": 23.5,
+  "end": 23.53
+ },
+ {
+  "word": "California",
+  "start": 23.53,
+  "end": 24.19
+ },
+ {
+  "word": "ranch",
+  "start": 24.19,
+  "end": 24.51
+ },
+ {
+  "word": "and",
+  "start": 24.51,
+  "end": 24.63
+ },
+ {
+  "word": "turned",
+  "start": 24.63,
+  "end": 24.86
+ },
+ {
+  "word": "it",
+  "start": 24.86,
+  "end": 24.94
+ },
+ {
+  "word": "into",
+  "start": 24.94,
+  "end": 25.11
+ },
+ {
+  "word": "Neverland",
+  "start": 25.11,
+  "end": 25.77
+ },
+ {
+  "word": "a",
+  "start": 26.16,
+  "end": 26.2
+ },
+ {
+  "word": "fairground",
+  "start": 26.2,
+  "end": 26.73
+ },
+ {
+  "word": "named",
+  "start": 26.73,
+  "end": 26.9
+ },
+ {
+  "word": "for",
+  "start": 26.9,
+  "end": 27.02
+ },
+ {
+  "word": "the",
+  "start": 27.02,
+  "end": 27.1
+ },
+ {
+  "word": "boy",
+  "start": 27.1,
+  "end": 27.41
+ },
+ {
+  "word": "who",
+  "start": 27.41,
+  "end": 27.54
+ },
+ {
+  "word": "never",
+  "start": 27.54,
+  "end": 27.81
+ },
+ {
+  "word": "grew",
+  "start": 27.81,
+  "end": 28.1
+ },
+ {
+  "word": "up",
+  "start": 28.1,
+  "end": 28.31
+ },
+ {
+  "word": "In",
+  "start": 28.86,
+  "end": 28.95
+ },
+ {
+  "word": "nineteen",
+  "start": 28.95,
+  "end": 29.3
+ },
+ {
+  "word": "ninety-three",
+  "start": 29.3,
+  "end": 29.86
+ },
+ {
+  "word": "he",
+  "start": 29.86,
+  "end": 29.99
+ },
+ {
+  "word": "was",
+  "start": 29.99,
+  "end": 30.12
+ },
+ {
+  "word": "accused",
+  "start": 30.12,
+  "end": 30.53
+ },
+ {
+  "word": "of",
+  "start": 30.53,
+  "end": 30.6
+ },
+ {
+  "word": "abusing",
+  "start": 30.6,
+  "end": 31.0
+ },
+ {
+  "word": "a",
+  "start": 31.0,
+  "end": 31.04
+ },
+ {
+  "word": "boy",
+  "start": 31.04,
+  "end": 31.39
+ },
+ {
+  "word": "and",
+  "start": 31.65,
+  "end": 31.76
+ },
+ {
+  "word": "the",
+  "start": 31.76,
+  "end": 31.82
+ },
+ {
+  "word": "case",
+  "start": 31.82,
+  "end": 32.13
+ },
+ {
+  "word": "was",
+  "start": 32.13,
+  "end": 32.25
+ },
+ {
+  "word": "settled",
+  "start": 32.25,
+  "end": 32.62
+ },
+ {
+  "word": "out",
+  "start": 32.62,
+  "end": 32.71
+ },
+ {
+  "word": "of",
+  "start": 32.71,
+  "end": 32.79
+ },
+ {
+  "word": "court",
+  "start": 32.79,
+  "end": 33.2
+ },
+ {
+  "word": "no",
+  "start": 33.34,
+  "end": 33.54
+ },
+ {
+  "word": "charges",
+  "start": 33.54,
+  "end": 34.08
+ },
+ {
+  "word": "ever",
+  "start": 34.08,
+  "end": 34.28
+ },
+ {
+  "word": "filed",
+  "start": 34.28,
+  "end": 34.78
+ },
+ {
+  "word": "In",
+  "start": 35.13,
+  "end": 35.22
+ },
+ {
+  "word": "two",
+  "start": 35.22,
+  "end": 35.38
+ },
+ {
+  "word": "thousand",
+  "start": 35.38,
+  "end": 35.74
+ },
+ {
+  "word": "and",
+  "start": 35.74,
+  "end": 35.84
+ },
+ {
+  "word": "five",
+  "start": 35.84,
+  "end": 36.2
+ },
+ {
+  "word": "he",
+  "start": 36.2,
+  "end": 36.31
+ },
+ {
+  "word": "faced",
+  "start": 36.31,
+  "end": 36.63
+ },
+ {
+  "word": "ten",
+  "start": 36.63,
+  "end": 36.87
+ },
+ {
+  "word": "counts",
+  "start": 36.87,
+  "end": 37.18
+ },
+ {
+  "word": "in",
+  "start": 37.18,
+  "end": 37.28
+ },
+ {
+  "word": "court",
+  "start": 37.28,
+  "end": 37.67
+ },
+ {
+  "word": "and",
+  "start": 37.88,
+  "end": 38.0
+ },
+ {
+  "word": "the",
+  "start": 38.0,
+  "end": 38.07
+ },
+ {
+  "word": "jury",
+  "start": 38.07,
+  "end": 38.4
+ },
+ {
+  "word": "found",
+  "start": 38.4,
+  "end": 38.67
+ },
+ {
+  "word": "him",
+  "start": 38.67,
+  "end": 38.78
+ },
+ {
+  "word": "not",
+  "start": 38.78,
+  "end": 39.0
+ },
+ {
+  "word": "guilty",
+  "start": 39.0,
+  "end": 39.37
+ },
+ {
+  "word": "on",
+  "start": 39.37,
+  "end": 39.49
+ },
+ {
+  "word": "every",
+  "start": 39.49,
+  "end": 39.76
+ },
+ {
+  "word": "one",
+  "start": 39.76,
+  "end": 39.98
+ },
+ {
+  "word": "He",
+  "start": 40.38,
+  "end": 40.47
+ },
+ {
+  "word": "died",
+  "start": 40.47,
+  "end": 40.76
+ },
+ {
+  "word": "in",
+  "start": 40.76,
+  "end": 40.82
+ },
+ {
+  "word": "Los",
+  "start": 40.82,
+  "end": 41.1
+ },
+ {
+  "word": "Angeles",
+  "start": 41.1,
+  "end": 41.53
+ },
+ {
+  "word": "on",
+  "start": 41.53,
+  "end": 41.61
+ },
+ {
+  "word": "the",
+  "start": 41.61,
+  "end": 41.67
+ },
+ {
+  "word": "twenty-fifth",
+  "start": 41.67,
+  "end": 42.17
+ },
+ {
+  "word": "of",
+  "start": 42.17,
+  "end": 42.25
+ },
+ {
+  "word": "June",
+  "start": 42.25,
+  "end": 42.55
+ },
+ {
+  "word": "two",
+  "start": 42.72,
+  "end": 42.88
+ },
+ {
+  "word": "thousand",
+  "start": 42.88,
+  "end": 43.27
+ },
+ {
+  "word": "and",
+  "start": 43.27,
+  "end": 43.38
+ },
+ {
+  "word": "nine",
+  "start": 43.38,
+  "end": 43.66
+ },
+ {
+  "word": "at",
+  "start": 43.83,
+  "end": 43.97
+ },
+ {
+  "word": "fifty",
+  "start": 43.97,
+  "end": 44.4
+ },
+ {
+  "word": "and",
+  "start": 44.7,
+  "end": 44.8
+ },
+ {
+  "word": "his",
+  "start": 44.8,
+  "end": 44.95
+ },
+ {
+  "word": "doctor",
+  "start": 44.95,
+  "end": 45.29
+ },
+ {
+  "word": "was",
+  "start": 45.29,
+  "end": 45.45
+ },
+ {
+  "word": "later",
+  "start": 45.45,
+  "end": 45.69
+ },
+ {
+  "word": "convicted",
+  "start": 45.69,
+  "end": 46.17
+ },
+ {
+  "word": "of",
+  "start": 46.17,
+  "end": 46.26
+ },
+ {
+  "word": "involuntary",
+  "start": 46.26,
+  "end": 46.9
+ },
+ {
+  "word": "manslaughter",
+  "start": 46.9,
+  "end": 47.58
+ },
+ {
+  "word": "In",
+  "start": 47.95,
+  "end": 48.05
+ },
+ {
+  "word": "two",
+  "start": 48.05,
+  "end": 48.21
+ },
+ {
+  "word": "thousand",
+  "start": 48.21,
+  "end": 48.59
+ },
+ {
+  "word": "and",
+  "start": 48.59,
+  "end": 48.69
+ },
+ {
+  "word": "sixteen",
+  "start": 48.69,
+  "end": 49.12
+ },
+ {
+  "word": "his",
+  "start": 49.12,
+  "end": 49.29
+ },
+ {
+  "word": "estate",
+  "start": 49.29,
+  "end": 49.67
+ },
+ {
+  "word": "took",
+  "start": 49.67,
+  "end": 49.85
+ },
+ {
+  "word": "in",
+  "start": 49.85,
+  "end": 50.02
+ },
+ {
+  "word": "eight",
+  "start": 50.02,
+  "end": 50.19
+ },
+ {
+  "word": "hundred",
+  "start": 50.19,
+  "end": 50.48
+ },
+ {
+  "word": "and",
+  "start": 50.48,
+  "end": 50.59
+ },
+ {
+  "word": "twenty-five",
+  "start": 50.59,
+  "end": 51.1
+ },
+ {
+  "word": "million",
+  "start": 51.1,
+  "end": 51.44
+ },
+ {
+  "word": "dollars",
+  "start": 51.44,
+  "end": 51.88
+ },
+ {
+  "word": "in",
+  "start": 51.88,
+  "end": 51.97
+ },
+ {
+  "word": "a",
+  "start": 51.97,
+  "end": 52.0
+ },
+ {
+  "word": "single",
+  "start": 52.0,
+  "end": 52.41
+ },
+ {
+  "word": "year",
+  "start": 52.41,
+  "end": 52.74
+ },
+ {
+  "word": "Watch",
+  "start": 53.1,
+  "end": 53.41
+ },
+ {
+  "word": "the",
+  "start": 53.41,
+  "end": 53.48
+ },
+ {
+  "word": "full",
+  "start": 53.48,
+  "end": 53.7
+ },
+ {
+  "word": "story",
+  "start": 53.7,
+  "end": 54.1
+ },
+ {
+  "word": "on",
+  "start": 54.1,
+  "end": 54.22
+ },
+ {
+  "word": "the",
+  "start": 54.22,
+  "end": 54.29
+ },
+ {
+  "word": "channel",
+  "start": 54.29,
+  "end": 54.74
+ }
+]
