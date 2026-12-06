@@ -1,0 +1,118 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.61,Cap1,,0,0,0,,Rejected by
+Dialogue: 0,0:00:00.61,0:00:01.48,Cap1,,0,0,0,,Kentucky Fried
+Dialogue: 0,0:00:01.48,0:00:02.52,Cap2,,0,0,0,,Chicken rejected
+Dialogue: 0,0:00:02.52,0:00:03.27,Cap12,,0,0,0,,ten times by
+Dialogue: 0,0:00:03.27,0:00:04.15,Cap1,,0,0,0,,Harvard then he
+Dialogue: 0,0:00:04.15,0:00:05.09,Cap1,,0,0,0,,built an empire
+Dialogue: 0,0:00:05.56,0:00:05.95,Cap2,,0,0,0,,This is the
+Dialogue: 0,0:00:05.95,0:00:06.74,Cap3,,0,0,0,,story of Jack
+Dialogue: 0,0:00:06.74,0:00:07.62,Cap3,,0,0,0,,Ma an English
+Dialogue: 0,0:00:07.62,0:00:08.16,Cap3,,0,0,0,,teacher from
+Dialogue: 0,0:00:08.16,0:00:08.83,Cap3,,0,0,0,,Hangzhou who
+Dialogue: 0,0:00:08.83,0:00:10.15,Cap12,,0,0,0,,built Alibaba from
+Dialogue: 0,0:00:10.15,0:00:10.53,Cap1,,0,0,0,,nothing
+Dialogue: 0,0:00:11.07,0:00:11.68,Cap1,,0,0,0,,Jack Ma was
+Dialogue: 0,0:00:11.68,0:00:12.38,Cap1,,0,0,0,,born Ma Yun
+Dialogue: 0,0:00:12.56,0:00:13.34,Cap1,,0,0,0,,in nineteen sixty
+Dialogue: 0,0:00:13.34,0:00:14.56,Cap1,,0,0,0,,four in Hangzhou
+Dialogue: 0,0:00:14.83,0:00:15.59,Cap1,,0,0,0,,a skinny boy
+Dialogue: 0,0:00:15.59,0:00:16.12,Cap1,,0,0,0,,who learned
+Dialogue: 0,0:00:16.12,0:00:16.64,Cap1,,0,0,0,,English as a
+Dialogue: 0,0:00:16.64,0:00:17.73,Cap8,,0,0,0,,tour guide He
+Dialogue: 0,0:00:17.73,0:00:18.48,Cap1,,0,0,0,,failed the college
+Dialogue: 0,0:00:18.48,0:00:19.18,Cap1,,0,0,0,,entrance exam
+Dialogue: 0,0:00:19.18,0:00:20.28,Cap1,,0,0,0,,twice passed on
+Dialogue: 0,0:00:20.28,0:00:20.93,Cap1,,0,0,0,,the third try
+Dialogue: 0,0:00:21.12,0:00:21.68,Cap1,,0,0,0,,and was turned
+Dialogue: 0,0:00:21.68,0:00:22.76,Cap1,,0,0,0,,down thirty times
+Dialogue: 0,0:00:23.31,0:00:24.28,Cap1,,0,0,0,,At Kentucky Fried
+Dialogue: 0,0:00:24.28,0:00:24.69,Cap1,,0,0,0,,Chicken
+Dialogue: 0,0:00:24.96,0:00:25.48,Cap1,,0,0,0,,twenty-four
+Dialogue: 0,0:00:25.48,0:00:25.88,Cap1,,0,0,0,,applied
+Dialogue: 0,0:00:26.08,0:00:26.68,Cap1,,0,0,0,,twenty-three were
+Dialogue: 0,0:00:26.68,0:00:27.50,Cap1,,0,0,0,,hired and he
+Dialogue: 0,0:00:27.50,0:00:28.09,Cap1,,0,0,0,,was the only
+Dialogue: 0,0:00:28.09,0:00:28.86,Cap1,,0,0,0,,one rejected
+Dialogue: 0,0:00:29.34,0:00:30.04,Cap1,,0,0,0,,In nineteen ninety
+Dialogue: 0,0:00:30.04,0:00:30.73,Cap1,,0,0,0,,five in the
+Dialogue: 0,0:00:30.73,0:00:31.71,Cap1,,0,0,0,,United States he
+Dialogue: 0,0:00:31.71,0:00:32.45,Cap1,,0,0,0,,saw the internet
+Dialogue: 0,0:00:32.45,0:00:32.98,Cap1,,0,0,0,,for the first
+Dialogue: 0,0:00:32.98,0:00:33.83,Cap1,,0,0,0,,time and he
+Dialogue: 0,0:00:33.83,0:00:34.47,Cap1,,0,0,0,,understood what
+Dialogue: 0,0:00:34.47,0:00:35.09,Cap1,,0,0,0,,it could become
+Dialogue: 0,0:00:35.45,0:00:35.60,Cap2,,0,0,0,,On the
+Dialogue: 0,0:00:35.60,0:00:36.09,Cap2,,0,0,0,,twenty-eighth of
+Dialogue: 0,0:00:36.09,0:00:36.92,Cap2,,0,0,0,,June nineteen
+Dialogue: 0,0:00:36.92,0:00:37.85,Cap2,,0,0,0,,ninety-nine in his
+Dialogue: 0,0:00:37.85,0:00:38.33,Cap2,,0,0,0,,Hangzhou
+Dialogue: 0,0:00:38.33,0:00:39.12,Cap2,,0,0,0,,apartment he
+Dialogue: 0,0:00:39.12,0:00:39.48,Cap2,,0,0,0,,gathered
+Dialogue: 0,0:00:39.48,0:00:40.28,Cap1,,0,0,0,,seventeen friends
+Dialogue: 0,0:00:40.28,0:00:40.73,Cap1,,0,0,0,,and founded
+Dialogue: 0,0:00:40.73,0:00:41.25,Cap1,,0,0,0,,Alibaba
+Dialogue: 0,0:00:41.78,0:00:42.37,Cap2,,0,0,0,,In two thousand
+Dialogue: 0,0:00:42.37,0:00:43.74,Cap2,,0,0,0,,and three Alibaba
+Dialogue: 0,0:00:43.74,0:00:44.53,Cap1,,0,0,0,,built Taobao to
+Dialogue: 0,0:00:44.53,0:00:45.55,Cap1,,0,0,0,,beat eBay and
+Dialogue: 0,0:00:45.55,0:00:46.31,Cap1,,0,0,0,,within three years
+Dialogue: 0,0:00:46.31,0:00:46.89,Cap1,,0,0,0,,Taobao had
+Dialogue: 0,0:00:46.89,0:00:47.70,Cap3,,0,0,0,,passed eBay
+Dialogue: 0,0:00:48.13,0:00:48.77,Cap8,,0,0,0,,In two thousand
+Dialogue: 0,0:00:48.77,0:00:49.35,Cap10,,0,0,0,,and fourteen
+Dialogue: 0,0:00:49.57,0:00:50.73,Cap1,,0,0,0,,Alibaba listed in
+Dialogue: 0,0:00:50.73,0:00:51.79,Cap9,,0,0,0,,New York raising
+Dialogue: 0,0:00:51.79,0:00:52.74,Cap14,,0,0,0,,twenty-five billion
+Dialogue: 0,0:00:52.74,0:00:54.01,Cap14,,0,0,0,,dollars Watch the
+Dialogue: 0,0:00:54.01,0:00:54.72,Cap5,,0,0,0,,full story on
+Dialogue: 0,0:00:54.72,0:00:55.25,Cap1,,0,0,0,,the channel

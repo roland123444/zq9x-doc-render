@@ -1,0 +1,546 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.61,
+  "text": "Rejected by",
+  "width": 576.1,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.61,
+  "end": 1.48,
+  "text": "Kentucky Fried",
+  "width": 749.8,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.48,
+  "end": 2.52,
+  "text": "Chicken rejected",
+  "width": 833.4,
+  "slot": 2
+ },
+ {
+  "i": 3,
+  "start": 2.52,
+  "end": 3.27,
+  "text": "ten times by",
+  "width": 619.3,
+  "slot": 12
+ },
+ {
+  "i": 4,
+  "start": 3.27,
+  "end": 4.15,
+  "text": "Harvard then he",
+  "width": 817.0,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 4.15,
+  "end": 5.09,
+  "text": "built an empire",
+  "width": 765.1,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 5.56,
+  "end": 5.95,
+  "text": "This is the",
+  "width": 504.2,
+  "slot": 2
+ },
+ {
+  "i": 7,
+  "start": 5.95,
+  "end": 6.74,
+  "text": "story of Jack",
+  "width": 616.8,
+  "slot": 3
+ },
+ {
+  "i": 8,
+  "start": 6.74,
+  "end": 7.62,
+  "text": "Ma an English",
+  "width": 694.2,
+  "slot": 3
+ },
+ {
+  "i": 9,
+  "start": 7.62,
+  "end": 8.16,
+  "text": "teacher from",
+  "width": 652.7,
+  "slot": 3
+ },
+ {
+  "i": 10,
+  "start": 8.16,
+  "end": 8.83,
+  "text": "Hangzhou who",
+  "width": 747.2,
+  "slot": 3
+ },
+ {
+  "i": 11,
+  "start": 8.83,
+  "end": 10.15,
+  "text": "built Alibaba from",
+  "width": 905.0,
+  "slot": 12
+ },
+ {
+  "i": 12,
+  "start": 10.15,
+  "end": 10.53,
+  "text": "nothing",
+  "width": 396.2,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 11.07,
+  "end": 11.68,
+  "text": "Jack Ma was",
+  "width": 609.3,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 11.68,
+  "end": 12.38,
+  "text": "born Ma Yun",
+  "width": 633.8,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 12.56,
+  "end": 13.34,
+  "text": "in nineteen sixty",
+  "width": 834.8,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 13.34,
+  "end": 14.56,
+  "text": "four in Hangzhou",
+  "width": 867.9,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 14.83,
+  "end": 15.59,
+  "text": "a skinny boy",
+  "width": 623.0,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 15.59,
+  "end": 16.12,
+  "text": "who learned",
+  "width": 622.7,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 16.12,
+  "end": 16.64,
+  "text": "English as a",
+  "width": 583.9,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 16.64,
+  "end": 17.73,
+  "text": "tour guide He",
+  "width": 685.9,
+  "slot": 8
+ },
+ {
+  "i": 21,
+  "start": 17.73,
+  "end": 18.48,
+  "text": "failed the college",
+  "width": 858.5,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 18.48,
+  "end": 19.18,
+  "text": "entrance exam",
+  "width": 747.7,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 19.18,
+  "end": 20.28,
+  "text": "twice passed on",
+  "width": 795.1,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 20.28,
+  "end": 20.93,
+  "text": "the third try",
+  "width": 612.2,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 21.12,
+  "end": 21.68,
+  "text": "and was turned",
+  "width": 779.7,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 21.68,
+  "end": 22.76,
+  "text": "down thirty times",
+  "width": 892.7,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 23.31,
+  "end": 24.28,
+  "text": "At Kentucky Fried",
+  "width": 888.2,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 24.28,
+  "end": 24.69,
+  "text": "Chicken",
+  "width": 398.1,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 24.96,
+  "end": 25.48,
+  "text": "twenty-four",
+  "width": 598.0,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 25.48,
+  "end": 25.88,
+  "text": "applied",
+  "width": 370.4,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 26.08,
+  "end": 26.68,
+  "text": "twenty-three were",
+  "width": 930.2,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 26.68,
+  "end": 27.5,
+  "text": "hired and he",
+  "width": 628.2,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 27.5,
+  "end": 28.09,
+  "text": "was the only",
+  "width": 630.9,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 28.09,
+  "end": 28.86,
+  "text": "one rejected",
+  "width": 622.0,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 29.34,
+  "end": 30.04,
+  "text": "In nineteen ninety",
+  "width": 926.2,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 30.04,
+  "end": 30.73,
+  "text": "five in the",
+  "width": 501.6,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 30.73,
+  "end": 31.71,
+  "text": "United States he",
+  "width": 825.5,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 31.71,
+  "end": 32.45,
+  "text": "saw the internet",
+  "width": 828.2,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 32.45,
+  "end": 32.98,
+  "text": "for the first",
+  "width": 573.9,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 32.98,
+  "end": 33.83,
+  "text": "time and he",
+  "width": 597.4,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 33.83,
+  "end": 34.47,
+  "text": "understood what",
+  "width": 860.5,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 34.47,
+  "end": 35.09,
+  "text": "it could become",
+  "width": 791.7,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 35.45,
+  "end": 35.6,
+  "text": "On the",
+  "width": 339.5,
+  "slot": 2
+ },
+ {
+  "i": 44,
+  "start": 35.6,
+  "end": 36.09,
+  "text": "twenty-eighth of",
+  "width": 840.6,
+  "slot": 2
+ },
+ {
+  "i": 45,
+  "start": 36.09,
+  "end": 36.92,
+  "text": "June nineteen",
+  "width": 697.9,
+  "slot": 2
+ },
+ {
+  "i": 46,
+  "start": 36.92,
+  "end": 37.85,
+  "text": "ninety-nine in his",
+  "width": 868.6,
+  "slot": 2
+ },
+ {
+  "i": 47,
+  "start": 37.85,
+  "end": 38.33,
+  "text": "Hangzhou",
+  "width": 508.0,
+  "slot": 2
+ },
+ {
+  "i": 48,
+  "start": 38.33,
+  "end": 39.12,
+  "text": "apartment he",
+  "width": 690.1,
+  "slot": 2
+ },
+ {
+  "i": 49,
+  "start": 39.12,
+  "end": 39.48,
+  "text": "gathered",
+  "width": 457.7,
+  "slot": 2
+ },
+ {
+  "i": 50,
+  "start": 39.48,
+  "end": 40.28,
+  "text": "seventeen friends",
+  "width": 894.2,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 40.28,
+  "end": 40.73,
+  "text": "and founded",
+  "width": 633.1,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 40.73,
+  "end": 41.25,
+  "text": "Alibaba",
+  "width": 377.4,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 41.78,
+  "end": 42.37,
+  "text": "In two thousand",
+  "width": 823.3,
+  "slot": 2
+ },
+ {
+  "i": 54,
+  "start": 42.37,
+  "end": 43.74,
+  "text": "and three Alibaba",
+  "width": 889.5,
+  "slot": 2
+ },
+ {
+  "i": 55,
+  "start": 43.74,
+  "end": 44.53,
+  "text": "built Taobao to",
+  "width": 748.5,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 44.53,
+  "end": 45.55,
+  "text": "beat eBay and",
+  "width": 711.2,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 45.55,
+  "end": 46.31,
+  "text": "within three years",
+  "width": 915.6,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 46.31,
+  "end": 46.89,
+  "text": "Taobao had",
+  "width": 573.2,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 46.89,
+  "end": 47.7,
+  "text": "passed eBay",
+  "width": 615.1,
+  "slot": 3
+ },
+ {
+  "i": 60,
+  "start": 48.13,
+  "end": 48.77,
+  "text": "In two thousand",
+  "width": 823.3,
+  "slot": 8
+ },
+ {
+  "i": 61,
+  "start": 48.77,
+  "end": 49.35,
+  "text": "and fourteen",
+  "width": 654.4,
+  "slot": 10
+ },
+ {
+  "i": 62,
+  "start": 49.57,
+  "end": 50.73,
+  "text": "Alibaba listed in",
+  "width": 802.1,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 50.73,
+  "end": 51.79,
+  "text": "New York raising",
+  "width": 846.2,
+  "slot": 9
+ },
+ {
+  "i": 64,
+  "start": 51.79,
+  "end": 52.74,
+  "text": "twenty-five billion",
+  "width": 910.4,
+  "slot": 14
+ },
+ {
+  "i": 65,
+  "start": 52.74,
+  "end": 54.01,
+  "text": "dollars Watch the",
+  "width": 877.5,
+  "slot": 14
+ },
+ {
+  "i": 66,
+  "start": 54.01,
+  "end": 54.72,
+  "text": "full story on",
+  "width": 602.3,
+  "slot": 5
+ },
+ {
+  "i": 67,
+  "start": 54.72,
+  "end": 55.25,
+  "text": "the channel",
+  "width": 592.7,
+  "slot": 1
+ }
+]
