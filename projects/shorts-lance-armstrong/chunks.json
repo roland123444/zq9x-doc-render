@@ -1,0 +1,562 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.98,
+  "text": "Seven Tour wins",
+  "width": 801.3,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 1.15,
+  "end": 1.65,
+  "text": "and every one",
+  "width": 703.5,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.65,
+  "end": 2.01,
+  "text": "of them was",
+  "width": 614.7,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.01,
+  "end": 2.42,
+  "text": "a lie",
+  "width": 206.5,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.9,
+  "end": 3.49,
+  "text": "This is Lance",
+  "width": 629.1,
+  "slot": 2
+ },
+ {
+  "i": 5,
+  "start": 3.49,
+  "end": 4.53,
+  "text": "Armstrong born in",
+  "width": 924.5,
+  "slot": 6
+ },
+ {
+  "i": 6,
+  "start": 4.53,
+  "end": 5.39,
+  "text": "Texas in nineteen",
+  "width": 872.4,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.39,
+  "end": 6.27,
+  "text": "seventy-one who",
+  "width": 846.9,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 6.27,
+  "end": 6.95,
+  "text": "became a world",
+  "width": 790.6,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.95,
+  "end": 7.52,
+  "text": "champion in",
+  "width": 619.3,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.52,
+  "end": 7.87,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 7.87,
+  "end": 8.94,
+  "text": "ninety-three In",
+  "width": 754.8,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 8.94,
+  "end": 9.39,
+  "text": "October of",
+  "width": 530.7,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 9.39,
+  "end": 9.72,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 9.72,
+  "end": 10.87,
+  "text": "ninety-six doctors",
+  "width": 894.5,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 10.87,
+  "end": 11.58,
+  "text": "found testicular",
+  "width": 800.8,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 11.58,
+  "end": 12.61,
+  "text": "cancer spread to",
+  "width": 829.9,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.61,
+  "end": 13.25,
+  "text": "his lungs and",
+  "width": 662.2,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.25,
+  "end": 13.81,
+  "text": "his brain",
+  "width": 435.2,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.25,
+  "end": 15.09,
+  "text": "Cancer free he",
+  "width": 722.8,
+  "slot": 16
+ },
+ {
+  "i": 20,
+  "start": 15.09,
+  "end": 15.95,
+  "text": "came back and",
+  "width": 747.6,
+  "slot": 16
+ },
+ {
+  "i": 21,
+  "start": 15.95,
+  "end": 16.37,
+  "text": "in nineteen",
+  "width": 570.5,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.37,
+  "end": 16.96,
+  "text": "ninety-nine he",
+  "width": 725.3,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 16.96,
+  "end": 17.45,
+  "text": "won the Tour",
+  "width": 657.3,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 17.45,
+  "end": 18.26,
+  "text": "de France the",
+  "width": 677.5,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 18.26,
+  "end": 19.04,
+  "text": "first American",
+  "width": 713.4,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.04,
+  "end": 19.56,
+  "text": "since Greg",
+  "width": 520.6,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 19.56,
+  "end": 20.62,
+  "text": "LeMond Seven",
+  "width": 720.7,
+  "slot": 3
+ },
+ {
+  "i": 28,
+  "start": 20.62,
+  "end": 21.09,
+  "text": "times in a",
+  "width": 489.5,
+  "slot": 3
+ },
+ {
+  "i": 29,
+  "start": 21.09,
+  "end": 22.11,
+  "text": "row from nineteen",
+  "width": 931.4,
+  "slot": 3
+ },
+ {
+  "i": 30,
+  "start": 22.11,
+  "end": 22.89,
+  "text": "ninety-nine to two",
+  "width": 922.7,
+  "slot": 14
+ },
+ {
+  "i": 31,
+  "start": 22.89,
+  "end": 23.76,
+  "text": "thousand and five",
+  "width": 902.4,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.01,
+  "end": 24.69,
+  "text": "a record never",
+  "width": 719.1,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 24.69,
+  "end": 25.81,
+  "text": "matched But the",
+  "width": 838.0,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 25.81,
+  "end": 26.63,
+  "text": "anti-doping",
+  "width": 580.2,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 26.63,
+  "end": 27.36,
+  "text": "agency said he",
+  "width": 737.5,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 27.36,
+  "end": 28.1,
+  "text": "was using banned",
+  "width": 900.1,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 28.1,
+  "end": 29.5,
+  "text": "drugs EPO and",
+  "width": 727.2,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 29.5,
+  "end": 30.53,
+  "text": "blood transfusions",
+  "width": 931.5,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 30.73,
+  "end": 31.08,
+  "text": "in the most",
+  "width": 569.6,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 31.08,
+  "end": 31.8,
+  "text": "sophisticated",
+  "width": 672.3,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 31.8,
+  "end": 32.25,
+  "text": "doping",
+  "width": 348.0,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 32.25,
+  "end": 32.91,
+  "text": "programme ever",
+  "width": 835.7,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 32.91,
+  "end": 33.28,
+  "text": "seen",
+  "width": 233.6,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 33.79,
+  "end": 34.43,
+  "text": "In two thousand",
+  "width": 823.3,
+  "slot": 16
+ },
+ {
+  "i": 45,
+  "start": 34.43,
+  "end": 35.01,
+  "text": "and twelve he",
+  "width": 700.8,
+  "slot": 14
+ },
+ {
+  "i": 46,
+  "start": 35.01,
+  "end": 35.62,
+  "text": "stopped fighting",
+  "width": 831.1,
+  "slot": 14
+ },
+ {
+  "i": 47,
+  "start": 35.62,
+  "end": 36.66,
+  "text": "the charges and",
+  "width": 803.6,
+  "slot": 18
+ },
+ {
+  "i": 48,
+  "start": 36.66,
+  "end": 37.22,
+  "text": "was banned for",
+  "width": 771.2,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 37.22,
+  "end": 38.06,
+  "text": "life and stripped",
+  "width": 818.2,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 38.06,
+  "end": 38.79,
+  "text": "of all seven",
+  "width": 562.5,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 38.79,
+  "end": 39.61,
+  "text": "Tour titles and",
+  "width": 721.9,
+  "slot": 10
+ },
+ {
+  "i": 52,
+  "start": 39.61,
+  "end": 40.51,
+  "text": "his Olympic medal",
+  "width": 919.8,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 40.84,
+  "end": 41.49,
+  "text": "In January of",
+  "width": 644.8,
+  "slot": 6
+ },
+ {
+  "i": 54,
+  "start": 41.49,
+  "end": 42.19,
+  "text": "two thousand and",
+  "width": 908.1,
+  "slot": 16
+ },
+ {
+  "i": 55,
+  "start": 42.19,
+  "end": 43.06,
+  "text": "thirteen on",
+  "width": 565.9,
+  "slot": 20
+ },
+ {
+  "i": 56,
+  "start": 43.06,
+  "end": 43.72,
+  "text": "television with",
+  "width": 736.5,
+  "slot": 10
+ },
+ {
+  "i": 57,
+  "start": 43.72,
+  "end": 44.88,
+  "text": "Oprah Winfrey he",
+  "width": 878.2,
+  "slot": 10
+ },
+ {
+  "i": 58,
+  "start": 44.88,
+  "end": 45.88,
+  "text": "finally admitted it",
+  "width": 900.7,
+  "slot": 12
+ },
+ {
+  "i": 59,
+  "start": 46.19,
+  "end": 47.23,
+  "text": "yes to EPO",
+  "width": 521.4,
+  "slot": 12
+ },
+ {
+  "i": 60,
+  "start": 47.41,
+  "end": 48.04,
+  "text": "yes to blood",
+  "width": 603.9,
+  "slot": 12
+ },
+ {
+  "i": 61,
+  "start": 48.04,
+  "end": 49.17,
+  "text": "transfusions yes",
+  "width": 816.2,
+  "slot": 12
+ },
+ {
+  "i": 62,
+  "start": 49.17,
+  "end": 49.92,
+  "text": "to all seven",
+  "width": 567.2,
+  "slot": 12
+ },
+ {
+  "i": 63,
+  "start": 49.92,
+  "end": 51.35,
+  "text": "Tour wins Seven",
+  "width": 801.3,
+  "slot": 16
+ },
+ {
+  "i": 64,
+  "start": 51.35,
+  "end": 52.66,
+  "text": "Tours seven lies",
+  "width": 783.9,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 52.82,
+  "end": 53.14,
+  "text": "and one",
+  "width": 402.1,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 53.14,
+  "end": 53.76,
+  "text": "confession",
+  "width": 534.3,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 54.18,
+  "end": 54.78,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 54.78,
+  "end": 55.37,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 2
+ },
+ {
+  "i": 69,
+  "start": 55.37,
+  "end": 55.84,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

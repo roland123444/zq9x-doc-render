@@ -1,0 +1,872 @@
+[
+ {
+  "word": "Seven",
+  "start": 0.0,
+  "end": 0.38
+ },
+ {
+  "word": "Tour",
+  "start": 0.38,
+  "end": 0.6
+ },
+ {
+  "word": "wins",
+  "start": 0.6,
+  "end": 0.98
+ },
+ {
+  "word": "and",
+  "start": 1.15,
+  "end": 1.26
+ },
+ {
+  "word": "every",
+  "start": 1.26,
+  "end": 1.51
+ },
+ {
+  "word": "one",
+  "start": 1.51,
+  "end": 1.65
+ },
+ {
+  "word": "of",
+  "start": 1.65,
+  "end": 1.73
+ },
+ {
+  "word": "them",
+  "start": 1.73,
+  "end": 1.86
+ },
+ {
+  "word": "was",
+  "start": 1.86,
+  "end": 2.01
+ },
+ {
+  "word": "a",
+  "start": 2.01,
+  "end": 2.04
+ },
+ {
+  "word": "lie",
+  "start": 2.04,
+  "end": 2.42
+ },
+ {
+  "word": "This",
+  "start": 2.9,
+  "end": 3.06
+ },
+ {
+  "word": "is",
+  "start": 3.06,
+  "end": 3.19
+ },
+ {
+  "word": "Lance",
+  "start": 3.19,
+  "end": 3.49
+ },
+ {
+  "word": "Armstrong",
+  "start": 3.49,
+  "end": 4.07
+ },
+ {
+  "word": "born",
+  "start": 4.25,
+  "end": 4.45
+ },
+ {
+  "word": "in",
+  "start": 4.45,
+  "end": 4.53
+ },
+ {
+  "word": "Texas",
+  "start": 4.53,
+  "end": 4.96
+ },
+ {
+  "word": "in",
+  "start": 4.96,
+  "end": 5.05
+ },
+ {
+  "word": "nineteen",
+  "start": 5.05,
+  "end": 5.39
+ },
+ {
+  "word": "seventy-one",
+  "start": 5.39,
+  "end": 5.96
+ },
+ {
+  "word": "who",
+  "start": 6.14,
+  "end": 6.27
+ },
+ {
+  "word": "became",
+  "start": 6.27,
+  "end": 6.6
+ },
+ {
+  "word": "a",
+  "start": 6.6,
+  "end": 6.63
+ },
+ {
+  "word": "world",
+  "start": 6.63,
+  "end": 6.95
+ },
+ {
+  "word": "champion",
+  "start": 6.95,
+  "end": 7.44
+ },
+ {
+  "word": "in",
+  "start": 7.44,
+  "end": 7.52
+ },
+ {
+  "word": "nineteen",
+  "start": 7.52,
+  "end": 7.87
+ },
+ {
+  "word": "ninety-three",
+  "start": 7.87,
+  "end": 8.47
+ },
+ {
+  "word": "In",
+  "start": 8.87,
+  "end": 8.94
+ },
+ {
+  "word": "October",
+  "start": 8.94,
+  "end": 9.33
+ },
+ {
+  "word": "of",
+  "start": 9.33,
+  "end": 9.39
+ },
+ {
+  "word": "nineteen",
+  "start": 9.39,
+  "end": 9.72
+ },
+ {
+  "word": "ninety-six",
+  "start": 9.72,
+  "end": 10.28
+ },
+ {
+  "word": "doctors",
+  "start": 10.46,
+  "end": 10.87
+ },
+ {
+  "word": "found",
+  "start": 10.87,
+  "end": 11.09
+ },
+ {
+  "word": "testicular",
+  "start": 11.09,
+  "end": 11.58
+ },
+ {
+  "word": "cancer",
+  "start": 11.58,
+  "end": 12.03
+ },
+ {
+  "word": "spread",
+  "start": 12.21,
+  "end": 12.51
+ },
+ {
+  "word": "to",
+  "start": 12.51,
+  "end": 12.61
+ },
+ {
+  "word": "his",
+  "start": 12.61,
+  "end": 12.74
+ },
+ {
+  "word": "lungs",
+  "start": 12.74,
+  "end": 13.15
+ },
+ {
+  "word": "and",
+  "start": 13.15,
+  "end": 13.25
+ },
+ {
+  "word": "his",
+  "start": 13.25,
+  "end": 13.4
+ },
+ {
+  "word": "brain",
+  "start": 13.4,
+  "end": 13.81
+ },
+ {
+  "word": "Cancer",
+  "start": 14.25,
+  "end": 14.56
+ },
+ {
+  "word": "free",
+  "start": 14.56,
+  "end": 14.81
+ },
+ {
+  "word": "he",
+  "start": 14.99,
+  "end": 15.09
+ },
+ {
+  "word": "came",
+  "start": 15.09,
+  "end": 15.37
+ },
+ {
+  "word": "back",
+  "start": 15.37,
+  "end": 15.66
+ },
+ {
+  "word": "and",
+  "start": 15.84,
+  "end": 15.95
+ },
+ {
+  "word": "in",
+  "start": 15.95,
+  "end": 16.03
+ },
+ {
+  "word": "nineteen",
+  "start": 16.03,
+  "end": 16.37
+ },
+ {
+  "word": "ninety-nine",
+  "start": 16.37,
+  "end": 16.85
+ },
+ {
+  "word": "he",
+  "start": 16.85,
+  "end": 16.96
+ },
+ {
+  "word": "won",
+  "start": 16.96,
+  "end": 17.12
+ },
+ {
+  "word": "the",
+  "start": 17.12,
+  "end": 17.2
+ },
+ {
+  "word": "Tour",
+  "start": 17.2,
+  "end": 17.45
+ },
+ {
+  "word": "de",
+  "start": 17.45,
+  "end": 17.54
+ },
+ {
+  "word": "France",
+  "start": 17.54,
+  "end": 18.01
+ },
+ {
+  "word": "the",
+  "start": 18.18,
+  "end": 18.26
+ },
+ {
+  "word": "first",
+  "start": 18.26,
+  "end": 18.6
+ },
+ {
+  "word": "American",
+  "start": 18.6,
+  "end": 19.04
+ },
+ {
+  "word": "since",
+  "start": 19.04,
+  "end": 19.28
+ },
+ {
+  "word": "Greg",
+  "start": 19.28,
+  "end": 19.56
+ },
+ {
+  "word": "LeMond",
+  "start": 19.56,
+  "end": 19.9
+ },
+ {
+  "word": "Seven",
+  "start": 20.29,
+  "end": 20.62
+ },
+ {
+  "word": "times",
+  "start": 20.62,
+  "end": 20.98
+ },
+ {
+  "word": "in",
+  "start": 20.98,
+  "end": 21.06
+ },
+ {
+  "word": "a",
+  "start": 21.06,
+  "end": 21.09
+ },
+ {
+  "word": "row",
+  "start": 21.09,
+  "end": 21.42
+ },
+ {
+  "word": "from",
+  "start": 21.6,
+  "end": 21.78
+ },
+ {
+  "word": "nineteen",
+  "start": 21.78,
+  "end": 22.11
+ },
+ {
+  "word": "ninety-nine",
+  "start": 22.11,
+  "end": 22.62
+ },
+ {
+  "word": "to",
+  "start": 22.62,
+  "end": 22.72
+ },
+ {
+  "word": "two",
+  "start": 22.72,
+  "end": 22.89
+ },
+ {
+  "word": "thousand",
+  "start": 22.89,
+  "end": 23.28
+ },
+ {
+  "word": "and",
+  "start": 23.28,
+  "end": 23.38
+ },
+ {
+  "word": "five",
+  "start": 23.38,
+  "end": 23.76
+ },
+ {
+  "word": "a",
+  "start": 24.01,
+  "end": 24.06
+ },
+ {
+  "word": "record",
+  "start": 24.06,
+  "end": 24.43
+ },
+ {
+  "word": "never",
+  "start": 24.43,
+  "end": 24.69
+ },
+ {
+  "word": "matched",
+  "start": 24.69,
+  "end": 25.18
+ },
+ {
+  "word": "But",
+  "start": 25.58,
+  "end": 25.69
+ },
+ {
+  "word": "the",
+  "start": 25.69,
+  "end": 25.81
+ },
+ {
+  "word": "anti-doping",
+  "start": 25.81,
+  "end": 26.63
+ },
+ {
+  "word": "agency",
+  "start": 26.63,
+  "end": 27.1
+ },
+ {
+  "word": "said",
+  "start": 27.1,
+  "end": 27.29
+ },
+ {
+  "word": "he",
+  "start": 27.29,
+  "end": 27.36
+ },
+ {
+  "word": "was",
+  "start": 27.36,
+  "end": 27.52
+ },
+ {
+  "word": "using",
+  "start": 27.52,
+  "end": 27.81
+ },
+ {
+  "word": "banned",
+  "start": 27.81,
+  "end": 28.1
+ },
+ {
+  "word": "drugs",
+  "start": 28.1,
+  "end": 28.52
+ },
+ {
+  "word": "EPO",
+  "start": 28.75,
+  "end": 29.38
+ },
+ {
+  "word": "and",
+  "start": 29.38,
+  "end": 29.5
+ },
+ {
+  "word": "blood",
+  "start": 29.5,
+  "end": 29.75
+ },
+ {
+  "word": "transfusions",
+  "start": 29.75,
+  "end": 30.53
+ },
+ {
+  "word": "in",
+  "start": 30.73,
+  "end": 30.81
+ },
+ {
+  "word": "the",
+  "start": 30.81,
+  "end": 30.87
+ },
+ {
+  "word": "most",
+  "start": 30.87,
+  "end": 31.08
+ },
+ {
+  "word": "sophisticated",
+  "start": 31.08,
+  "end": 31.8
+ },
+ {
+  "word": "doping",
+  "start": 31.8,
+  "end": 32.25
+ },
+ {
+  "word": "programme",
+  "start": 32.25,
+  "end": 32.69
+ },
+ {
+  "word": "ever",
+  "start": 32.69,
+  "end": 32.91
+ },
+ {
+  "word": "seen",
+  "start": 32.91,
+  "end": 33.28
+ },
+ {
+  "word": "In",
+  "start": 33.79,
+  "end": 33.89
+ },
+ {
+  "word": "two",
+  "start": 33.89,
+  "end": 34.05
+ },
+ {
+  "word": "thousand",
+  "start": 34.05,
+  "end": 34.43
+ },
+ {
+  "word": "and",
+  "start": 34.43,
+  "end": 34.55
+ },
+ {
+  "word": "twelve",
+  "start": 34.55,
+  "end": 34.92
+ },
+ {
+  "word": "he",
+  "start": 34.92,
+  "end": 35.01
+ },
+ {
+  "word": "stopped",
+  "start": 35.01,
+  "end": 35.29
+ },
+ {
+  "word": "fighting",
+  "start": 35.29,
+  "end": 35.62
+ },
+ {
+  "word": "the",
+  "start": 35.62,
+  "end": 35.68
+ },
+ {
+  "word": "charges",
+  "start": 35.68,
+  "end": 36.29
+ },
+ {
+  "word": "and",
+  "start": 36.52,
+  "end": 36.66
+ },
+ {
+  "word": "was",
+  "start": 36.66,
+  "end": 36.8
+ },
+ {
+  "word": "banned",
+  "start": 36.8,
+  "end": 37.09
+ },
+ {
+  "word": "for",
+  "start": 37.09,
+  "end": 37.22
+ },
+ {
+  "word": "life",
+  "start": 37.22,
+  "end": 37.59
+ },
+ {
+  "word": "and",
+  "start": 37.59,
+  "end": 37.71
+ },
+ {
+  "word": "stripped",
+  "start": 37.71,
+  "end": 38.06
+ },
+ {
+  "word": "of",
+  "start": 38.06,
+  "end": 38.14
+ },
+ {
+  "word": "all",
+  "start": 38.14,
+  "end": 38.39
+ },
+ {
+  "word": "seven",
+  "start": 38.39,
+  "end": 38.79
+ },
+ {
+  "word": "Tour",
+  "start": 38.79,
+  "end": 39.0
+ },
+ {
+  "word": "titles",
+  "start": 39.0,
+  "end": 39.49
+ },
+ {
+  "word": "and",
+  "start": 39.49,
+  "end": 39.61
+ },
+ {
+  "word": "his",
+  "start": 39.61,
+  "end": 39.78
+ },
+ {
+  "word": "Olympic",
+  "start": 39.78,
+  "end": 40.12
+ },
+ {
+  "word": "medal",
+  "start": 40.12,
+  "end": 40.51
+ },
+ {
+  "word": "In",
+  "start": 40.84,
+  "end": 40.94
+ },
+ {
+  "word": "January",
+  "start": 40.94,
+  "end": 41.42
+ },
+ {
+  "word": "of",
+  "start": 41.42,
+  "end": 41.49
+ },
+ {
+  "word": "two",
+  "start": 41.49,
+  "end": 41.66
+ },
+ {
+  "word": "thousand",
+  "start": 41.66,
+  "end": 42.05
+ },
+ {
+  "word": "and",
+  "start": 42.05,
+  "end": 42.19
+ },
+ {
+  "word": "thirteen",
+  "start": 42.19,
+  "end": 42.63
+ },
+ {
+  "word": "on",
+  "start": 42.86,
+  "end": 43.06
+ },
+ {
+  "word": "television",
+  "start": 43.06,
+  "end": 43.6
+ },
+ {
+  "word": "with",
+  "start": 43.6,
+  "end": 43.72
+ },
+ {
+  "word": "Oprah",
+  "start": 43.72,
+  "end": 44.03
+ },
+ {
+  "word": "Winfrey",
+  "start": 44.03,
+  "end": 44.57
+ },
+ {
+  "word": "he",
+  "start": 44.74,
+  "end": 44.88
+ },
+ {
+  "word": "finally",
+  "start": 44.88,
+  "end": 45.4
+ },
+ {
+  "word": "admitted",
+  "start": 45.4,
+  "end": 45.74
+ },
+ {
+  "word": "it",
+  "start": 45.74,
+  "end": 45.88
+ },
+ {
+  "word": "yes",
+  "start": 46.19,
+  "end": 46.45
+ },
+ {
+  "word": "to",
+  "start": 46.45,
+  "end": 46.6
+ },
+ {
+  "word": "EPO",
+  "start": 46.6,
+  "end": 47.23
+ },
+ {
+  "word": "yes",
+  "start": 47.41,
+  "end": 47.65
+ },
+ {
+  "word": "to",
+  "start": 47.65,
+  "end": 47.75
+ },
+ {
+  "word": "blood",
+  "start": 47.75,
+  "end": 48.04
+ },
+ {
+  "word": "transfusions",
+  "start": 48.04,
+  "end": 48.78
+ },
+ {
+  "word": "yes",
+  "start": 48.96,
+  "end": 49.17
+ },
+ {
+  "word": "to",
+  "start": 49.17,
+  "end": 49.27
+ },
+ {
+  "word": "all",
+  "start": 49.27,
+  "end": 49.53
+ },
+ {
+  "word": "seven",
+  "start": 49.53,
+  "end": 49.92
+ },
+ {
+  "word": "Tour",
+  "start": 49.92,
+  "end": 50.12
+ },
+ {
+  "word": "wins",
+  "start": 50.12,
+  "end": 50.58
+ },
+ {
+  "word": "Seven",
+  "start": 50.98,
+  "end": 51.35
+ },
+ {
+  "word": "Tours",
+  "start": 51.35,
+  "end": 51.74
+ },
+ {
+  "word": "seven",
+  "start": 51.9,
+  "end": 52.25
+ },
+ {
+  "word": "lies",
+  "start": 52.25,
+  "end": 52.66
+ },
+ {
+  "word": "and",
+  "start": 52.82,
+  "end": 52.92
+ },
+ {
+  "word": "one",
+  "start": 52.92,
+  "end": 53.14
+ },
+ {
+  "word": "confession",
+  "start": 53.14,
+  "end": 53.76
+ },
+ {
+  "word": "Watch",
+  "start": 54.18,
+  "end": 54.49
+ },
+ {
+  "word": "the",
+  "start": 54.49,
+  "end": 54.57
+ },
+ {
+  "word": "full",
+  "start": 54.57,
+  "end": 54.78
+ },
+ {
+  "word": "story",
+  "start": 54.78,
+  "end": 55.18
+ },
+ {
+  "word": "on",
+  "start": 55.18,
+  "end": 55.3
+ },
+ {
+  "word": "the",
+  "start": 55.3,
+  "end": 55.37
+ },
+ {
+  "word": "channel",
+  "start": 55.37,
+  "end": 55.84
+ }
+]
