@@ -1,0 +1,586 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.5,
+  "text": "A queen was",
+  "width": 629.6,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.5,
+  "end": 1.36,
+  "text": "flogged her",
+  "width": 576.3,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.36,
+  "end": 1.76,
+  "text": "daughters were",
+  "width": 789.2,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 1.76,
+  "end": 2.44,
+  "text": "raped and her",
+  "width": 701.1,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.44,
+  "end": 2.87,
+  "text": "kingdom was",
+  "width": 666.6,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 2.87,
+  "end": 3.72,
+  "text": "stolen so she",
+  "width": 648.4,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 3.72,
+  "end": 4.33,
+  "text": "burned three",
+  "width": 659.2,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 4.33,
+  "end": 5.07,
+  "text": "Roman cities to",
+  "width": 774.1,
+  "slot": 14
+ },
+ {
+  "i": 8,
+  "start": 5.07,
+  "end": 5.58,
+  "text": "the ground",
+  "width": 557.5,
+  "slot": 6
+ },
+ {
+  "i": 9,
+  "start": 6.1,
+  "end": 6.59,
+  "text": "Her name was",
+  "width": 712.1,
+  "slot": 6
+ },
+ {
+  "i": 10,
+  "start": 6.59,
+  "end": 7.76,
+  "text": "Boudica queen of",
+  "width": 865.9,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 7.76,
+  "end": 8.86,
+  "text": "the Iceni and",
+  "width": 655.2,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 8.86,
+  "end": 9.45,
+  "text": "when her husband",
+  "width": 932.1,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 9.45,
+  "end": 10.55,
+  "text": "Prasutagus died",
+  "width": 806.7,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.76,
+  "end": 11.38,
+  "text": "Rome tore up",
+  "width": 674.0,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.38,
+  "end": 11.81,
+  "text": "his will",
+  "width": 349.0,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.25,
+  "end": 12.72,
+  "text": "He left his",
+  "width": 505.2,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.72,
+  "end": 13.28,
+  "text": "kingdom to his",
+  "width": 748.1,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.28,
+  "end": 13.94,
+  "text": "daughters and the",
+  "width": 925.6,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 13.94,
+  "end": 14.95,
+  "text": "emperor Nero but",
+  "width": 900.5,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 14.95,
+  "end": 15.65,
+  "text": "Rome seized it",
+  "width": 721.6,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.65,
+  "end": 16.27,
+  "text": "all and the",
+  "width": 531.0,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.27,
+  "end": 16.7,
+  "text": "queen was",
+  "width": 534.6,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 16.7,
+  "end": 17.71,
+  "text": "flogged In the",
+  "width": 704.9,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 17.71,
+  "end": 18.66,
+  "text": "year sixty while",
+  "width": 783.5,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 18.66,
+  "end": 19.07,
+  "text": "the Roman",
+  "width": 546.4,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.07,
+  "end": 19.57,
+  "text": "governor was",
+  "width": 679.3,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 19.57,
+  "end": 20.39,
+  "text": "away fighting on",
+  "width": 844.0,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 20.39,
+  "end": 21.8,
+  "text": "Anglesey Boudica",
+  "width": 877.7,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 21.8,
+  "end": 22.52,
+  "text": "raised an army",
+  "width": 745.4,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 22.52,
+  "end": 23.04,
+  "text": "of a hundred",
+  "width": 639.2,
+  "slot": 14
+ },
+ {
+  "i": 31,
+  "start": 23.04,
+  "end": 23.42,
+  "text": "and twenty",
+  "width": 569.5,
+  "slot": 6
+ },
+ {
+  "i": 32,
+  "start": 23.42,
+  "end": 23.91,
+  "text": "thousand",
+  "width": 475.8,
+  "slot": 6
+ },
+ {
+  "i": 33,
+  "start": 24.41,
+  "end": 25.06,
+  "text": "Her first target",
+  "width": 754.7,
+  "slot": 10
+ },
+ {
+  "i": 34,
+  "start": 25.06,
+  "end": 26.36,
+  "text": "was Colchester a",
+  "width": 838.0,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 26.36,
+  "end": 27.24,
+  "text": "town of retired",
+  "width": 749.4,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 27.24,
+  "end": 28.14,
+  "text": "Roman soldiers",
+  "width": 768.3,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 28.32,
+  "end": 28.81,
+  "text": "and she burned",
+  "width": 778.4,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 28.81,
+  "end": 29.84,
+  "text": "it down temple",
+  "width": 754.0,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 29.84,
+  "end": 30.24,
+  "text": "and all",
+  "width": 336.8,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 30.74,
+  "end": 31.67,
+  "text": "Then London then",
+  "width": 909.3,
+  "slot": 12
+ },
+ {
+  "i": 41,
+  "start": 31.67,
+  "end": 32.67,
+  "text": "Saint Albans and",
+  "width": 835.1,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 32.67,
+  "end": 33.57,
+  "text": "the historians say",
+  "width": 890.2,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 33.57,
+  "end": 34.15,
+  "text": "around eighty",
+  "width": 705.3,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 34.15,
+  "end": 34.9,
+  "text": "thousand people",
+  "width": 839.0,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 34.9,
+  "end": 35.4,
+  "text": "were killed in",
+  "width": 671.3,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 35.4,
+  "end": 36.16,
+  "text": "the three cities",
+  "width": 755.5,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 36.53,
+  "end": 37.38,
+  "text": "Suetonius",
+  "width": 496.8,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 37.38,
+  "end": 38.47,
+  "text": "Paulinus gathered",
+  "width": 914.7,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 38.47,
+  "end": 39.28,
+  "text": "ten thousand men",
+  "width": 919.0,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 39.28,
+  "end": 39.77,
+  "text": "in a narrow",
+  "width": 569.0,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 39.77,
+  "end": 40.81,
+  "text": "valley and waited",
+  "width": 876.0,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 40.81,
+  "end": 41.33,
+  "text": "for an army",
+  "width": 585.0,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 41.33,
+  "end": 41.92,
+  "text": "of two hundred",
+  "width": 769.7,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 41.92,
+  "end": 42.27,
+  "text": "and thirty",
+  "width": 500.7,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 42.27,
+  "end": 42.77,
+  "text": "thousand",
+  "width": 475.8,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 43.22,
+  "end": 43.99,
+  "text": "His ten thousand",
+  "width": 852.7,
+  "slot": 3
+ },
+ {
+  "i": 57,
+  "start": 43.99,
+  "end": 44.92,
+  "text": "stood the revolt",
+  "width": 793.6,
+  "slot": 3
+ },
+ {
+  "i": 58,
+  "start": 44.92,
+  "end": 45.84,
+  "text": "was crushed and",
+  "width": 837.4,
+  "slot": 12
+ },
+ {
+  "i": 59,
+  "start": 45.84,
+  "end": 46.94,
+  "text": "Boudica died soon",
+  "width": 907.8,
+  "slot": 6
+ },
+ {
+  "i": 60,
+  "start": 46.94,
+  "end": 47.73,
+  "text": "after by her",
+  "width": 587.4,
+  "slot": 6
+ },
+ {
+  "i": 61,
+  "start": 47.73,
+  "end": 48.35,
+  "text": "own hand or",
+  "width": 625.6,
+  "slot": 6
+ },
+ {
+  "i": 62,
+  "start": 48.35,
+  "end": 49.21,
+  "text": "by sickness the",
+  "width": 756.2,
+  "slot": 6
+ },
+ {
+  "i": 63,
+  "start": 49.21,
+  "end": 50.21,
+  "text": "histories disagree",
+  "width": 890.7,
+  "slot": 6
+ },
+ {
+  "i": 64,
+  "start": 50.62,
+  "end": 51.17,
+  "text": "It shook Rome",
+  "width": 720.7,
+  "slot": 6
+ },
+ {
+  "i": 65,
+  "start": 51.17,
+  "end": 51.92,
+  "text": "so hard that",
+  "width": 609.3,
+  "slot": 6
+ },
+ {
+  "i": 66,
+  "start": 51.92,
+  "end": 52.7,
+  "text": "the emperor Nero",
+  "width": 896.3,
+  "slot": 12
+ },
+ {
+  "i": 67,
+  "start": 52.7,
+  "end": 53.01,
+  "text": "thought of",
+  "width": 535.7,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 53.01,
+  "end": 53.52,
+  "text": "abandoning",
+  "width": 600.2,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 53.52,
+  "end": 53.84,
+  "text": "Britain",
+  "width": 343.1,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 54.27,
+  "end": 54.87,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 5
+ },
+ {
+  "i": 71,
+  "start": 54.87,
+  "end": 55.48,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 55.48,
+  "end": 55.94,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

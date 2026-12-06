@@ -1,0 +1,937 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.06
+ },
+ {
+  "word": "queen",
+  "start": 0.06,
+  "end": 0.34
+ },
+ {
+  "word": "was",
+  "start": 0.34,
+  "end": 0.5
+ },
+ {
+  "word": "flogged",
+  "start": 0.5,
+  "end": 1.03
+ },
+ {
+  "word": "her",
+  "start": 1.2,
+  "end": 1.36
+ },
+ {
+  "word": "daughters",
+  "start": 1.36,
+  "end": 1.67
+ },
+ {
+  "word": "were",
+  "start": 1.67,
+  "end": 1.76
+ },
+ {
+  "word": "raped",
+  "start": 1.76,
+  "end": 2.09
+ },
+ {
+  "word": "and",
+  "start": 2.26,
+  "end": 2.35
+ },
+ {
+  "word": "her",
+  "start": 2.35,
+  "end": 2.44
+ },
+ {
+  "word": "kingdom",
+  "start": 2.44,
+  "end": 2.77
+ },
+ {
+  "word": "was",
+  "start": 2.77,
+  "end": 2.87
+ },
+ {
+  "word": "stolen",
+  "start": 2.87,
+  "end": 3.27
+ },
+ {
+  "word": "so",
+  "start": 3.44,
+  "end": 3.59
+ },
+ {
+  "word": "she",
+  "start": 3.59,
+  "end": 3.72
+ },
+ {
+  "word": "burned",
+  "start": 3.72,
+  "end": 4.04
+ },
+ {
+  "word": "three",
+  "start": 4.04,
+  "end": 4.33
+ },
+ {
+  "word": "Roman",
+  "start": 4.33,
+  "end": 4.68
+ },
+ {
+  "word": "cities",
+  "start": 4.68,
+  "end": 4.97
+ },
+ {
+  "word": "to",
+  "start": 4.97,
+  "end": 5.07
+ },
+ {
+  "word": "the",
+  "start": 5.07,
+  "end": 5.15
+ },
+ {
+  "word": "ground",
+  "start": 5.15,
+  "end": 5.58
+ },
+ {
+  "word": "Her",
+  "start": 6.1,
+  "end": 6.18
+ },
+ {
+  "word": "name",
+  "start": 6.18,
+  "end": 6.42
+ },
+ {
+  "word": "was",
+  "start": 6.42,
+  "end": 6.59
+ },
+ {
+  "word": "Boudica",
+  "start": 6.59,
+  "end": 7.2
+ },
+ {
+  "word": "queen",
+  "start": 7.38,
+  "end": 7.68
+ },
+ {
+  "word": "of",
+  "start": 7.68,
+  "end": 7.76
+ },
+ {
+  "word": "the",
+  "start": 7.76,
+  "end": 7.9
+ },
+ {
+  "word": "Iceni",
+  "start": 7.9,
+  "end": 8.54
+ },
+ {
+  "word": "and",
+  "start": 8.76,
+  "end": 8.86
+ },
+ {
+  "word": "when",
+  "start": 8.86,
+  "end": 8.96
+ },
+ {
+  "word": "her",
+  "start": 8.96,
+  "end": 9.05
+ },
+ {
+  "word": "husband",
+  "start": 9.05,
+  "end": 9.45
+ },
+ {
+  "word": "Prasutagus",
+  "start": 9.45,
+  "end": 10.21
+ },
+ {
+  "word": "died",
+  "start": 10.21,
+  "end": 10.55
+ },
+ {
+  "word": "Rome",
+  "start": 10.76,
+  "end": 11.02
+ },
+ {
+  "word": "tore",
+  "start": 11.02,
+  "end": 11.28
+ },
+ {
+  "word": "up",
+  "start": 11.28,
+  "end": 11.38
+ },
+ {
+  "word": "his",
+  "start": 11.38,
+  "end": 11.53
+ },
+ {
+  "word": "will",
+  "start": 11.53,
+  "end": 11.81
+ },
+ {
+  "word": "He",
+  "start": 12.25,
+  "end": 12.32
+ },
+ {
+  "word": "left",
+  "start": 12.32,
+  "end": 12.59
+ },
+ {
+  "word": "his",
+  "start": 12.59,
+  "end": 12.72
+ },
+ {
+  "word": "kingdom",
+  "start": 12.72,
+  "end": 13.03
+ },
+ {
+  "word": "to",
+  "start": 13.03,
+  "end": 13.13
+ },
+ {
+  "word": "his",
+  "start": 13.13,
+  "end": 13.28
+ },
+ {
+  "word": "daughters",
+  "start": 13.28,
+  "end": 13.73
+ },
+ {
+  "word": "and",
+  "start": 13.73,
+  "end": 13.83
+ },
+ {
+  "word": "the",
+  "start": 13.83,
+  "end": 13.94
+ },
+ {
+  "word": "emperor",
+  "start": 13.94,
+  "end": 14.21
+ },
+ {
+  "word": "Nero",
+  "start": 14.21,
+  "end": 14.63
+ },
+ {
+  "word": "but",
+  "start": 14.81,
+  "end": 14.95
+ },
+ {
+  "word": "Rome",
+  "start": 14.95,
+  "end": 15.21
+ },
+ {
+  "word": "seized",
+  "start": 15.21,
+  "end": 15.58
+ },
+ {
+  "word": "it",
+  "start": 15.58,
+  "end": 15.65
+ },
+ {
+  "word": "all",
+  "start": 15.65,
+  "end": 15.93
+ },
+ {
+  "word": "and",
+  "start": 16.1,
+  "end": 16.21
+ },
+ {
+  "word": "the",
+  "start": 16.21,
+  "end": 16.27
+ },
+ {
+  "word": "queen",
+  "start": 16.27,
+  "end": 16.54
+ },
+ {
+  "word": "was",
+  "start": 16.54,
+  "end": 16.7
+ },
+ {
+  "word": "flogged",
+  "start": 16.7,
+  "end": 17.2
+ },
+ {
+  "word": "In",
+  "start": 17.55,
+  "end": 17.64
+ },
+ {
+  "word": "the",
+  "start": 17.64,
+  "end": 17.71
+ },
+ {
+  "word": "year",
+  "start": 17.71,
+  "end": 17.9
+ },
+ {
+  "word": "sixty",
+  "start": 17.9,
+  "end": 18.39
+ },
+ {
+  "word": "while",
+  "start": 18.54,
+  "end": 18.66
+ },
+ {
+  "word": "the",
+  "start": 18.66,
+  "end": 18.74
+ },
+ {
+  "word": "Roman",
+  "start": 18.74,
+  "end": 19.07
+ },
+ {
+  "word": "governor",
+  "start": 19.07,
+  "end": 19.4
+ },
+ {
+  "word": "was",
+  "start": 19.4,
+  "end": 19.57
+ },
+ {
+  "word": "away",
+  "start": 19.57,
+  "end": 19.84
+ },
+ {
+  "word": "fighting",
+  "start": 19.84,
+  "end": 20.27
+ },
+ {
+  "word": "on",
+  "start": 20.27,
+  "end": 20.39
+ },
+ {
+  "word": "Anglesey",
+  "start": 20.39,
+  "end": 20.96
+ },
+ {
+  "word": "Boudica",
+  "start": 21.14,
+  "end": 21.8
+ },
+ {
+  "word": "raised",
+  "start": 21.8,
+  "end": 22.14
+ },
+ {
+  "word": "an",
+  "start": 22.14,
+  "end": 22.23
+ },
+ {
+  "word": "army",
+  "start": 22.23,
+  "end": 22.52
+ },
+ {
+  "word": "of",
+  "start": 22.52,
+  "end": 22.6
+ },
+ {
+  "word": "a",
+  "start": 22.6,
+  "end": 22.64
+ },
+ {
+  "word": "hundred",
+  "start": 22.64,
+  "end": 23.04
+ },
+ {
+  "word": "and",
+  "start": 23.04,
+  "end": 23.16
+ },
+ {
+  "word": "twenty",
+  "start": 23.16,
+  "end": 23.42
+ },
+ {
+  "word": "thousand",
+  "start": 23.42,
+  "end": 23.91
+ },
+ {
+  "word": "Her",
+  "start": 24.41,
+  "end": 24.48
+ },
+ {
+  "word": "first",
+  "start": 24.48,
+  "end": 24.76
+ },
+ {
+  "word": "target",
+  "start": 24.76,
+  "end": 25.06
+ },
+ {
+  "word": "was",
+  "start": 25.06,
+  "end": 25.19
+ },
+ {
+  "word": "Colchester",
+  "start": 25.19,
+  "end": 26.12
+ },
+ {
+  "word": "a",
+  "start": 26.3,
+  "end": 26.36
+ },
+ {
+  "word": "town",
+  "start": 26.36,
+  "end": 26.66
+ },
+ {
+  "word": "of",
+  "start": 26.66,
+  "end": 26.76
+ },
+ {
+  "word": "retired",
+  "start": 26.76,
+  "end": 27.24
+ },
+ {
+  "word": "Roman",
+  "start": 27.24,
+  "end": 27.56
+ },
+ {
+  "word": "soldiers",
+  "start": 27.56,
+  "end": 28.14
+ },
+ {
+  "word": "and",
+  "start": 28.32,
+  "end": 28.44
+ },
+ {
+  "word": "she",
+  "start": 28.44,
+  "end": 28.56
+ },
+ {
+  "word": "burned",
+  "start": 28.56,
+  "end": 28.81
+ },
+ {
+  "word": "it",
+  "start": 28.81,
+  "end": 28.91
+ },
+ {
+  "word": "down",
+  "start": 28.91,
+  "end": 29.26
+ },
+ {
+  "word": "temple",
+  "start": 29.44,
+  "end": 29.84
+ },
+ {
+  "word": "and",
+  "start": 29.84,
+  "end": 29.94
+ },
+ {
+  "word": "all",
+  "start": 29.94,
+  "end": 30.24
+ },
+ {
+  "word": "Then",
+  "start": 30.74,
+  "end": 30.93
+ },
+ {
+  "word": "London",
+  "start": 30.93,
+  "end": 31.34
+ },
+ {
+  "word": "then",
+  "start": 31.52,
+  "end": 31.67
+ },
+ {
+  "word": "Saint",
+  "start": 31.67,
+  "end": 31.9
+ },
+ {
+  "word": "Albans",
+  "start": 31.9,
+  "end": 32.39
+ },
+ {
+  "word": "and",
+  "start": 32.56,
+  "end": 32.67
+ },
+ {
+  "word": "the",
+  "start": 32.67,
+  "end": 32.73
+ },
+ {
+  "word": "historians",
+  "start": 32.73,
+  "end": 33.34
+ },
+ {
+  "word": "say",
+  "start": 33.34,
+  "end": 33.57
+ },
+ {
+  "word": "around",
+  "start": 33.57,
+  "end": 33.9
+ },
+ {
+  "word": "eighty",
+  "start": 33.9,
+  "end": 34.15
+ },
+ {
+  "word": "thousand",
+  "start": 34.15,
+  "end": 34.58
+ },
+ {
+  "word": "people",
+  "start": 34.58,
+  "end": 34.9
+ },
+ {
+  "word": "were",
+  "start": 34.9,
+  "end": 35.0
+ },
+ {
+  "word": "killed",
+  "start": 35.0,
+  "end": 35.32
+ },
+ {
+  "word": "in",
+  "start": 35.32,
+  "end": 35.4
+ },
+ {
+  "word": "the",
+  "start": 35.4,
+  "end": 35.47
+ },
+ {
+  "word": "three",
+  "start": 35.47,
+  "end": 35.72
+ },
+ {
+  "word": "cities",
+  "start": 35.72,
+  "end": 36.16
+ },
+ {
+  "word": "Suetonius",
+  "start": 36.53,
+  "end": 37.38
+ },
+ {
+  "word": "Paulinus",
+  "start": 37.38,
+  "end": 38.14
+ },
+ {
+  "word": "gathered",
+  "start": 38.14,
+  "end": 38.47
+ },
+ {
+  "word": "ten",
+  "start": 38.47,
+  "end": 38.69
+ },
+ {
+  "word": "thousand",
+  "start": 38.69,
+  "end": 39.09
+ },
+ {
+  "word": "men",
+  "start": 39.09,
+  "end": 39.28
+ },
+ {
+  "word": "in",
+  "start": 39.28,
+  "end": 39.37
+ },
+ {
+  "word": "a",
+  "start": 39.37,
+  "end": 39.4
+ },
+ {
+  "word": "narrow",
+  "start": 39.4,
+  "end": 39.77
+ },
+ {
+  "word": "valley",
+  "start": 39.77,
+  "end": 40.18
+ },
+ {
+  "word": "and",
+  "start": 40.43,
+  "end": 40.54
+ },
+ {
+  "word": "waited",
+  "start": 40.54,
+  "end": 40.81
+ },
+ {
+  "word": "for",
+  "start": 40.81,
+  "end": 40.93
+ },
+ {
+  "word": "an",
+  "start": 40.93,
+  "end": 41.01
+ },
+ {
+  "word": "army",
+  "start": 41.01,
+  "end": 41.33
+ },
+ {
+  "word": "of",
+  "start": 41.33,
+  "end": 41.42
+ },
+ {
+  "word": "two",
+  "start": 41.42,
+  "end": 41.68
+ },
+ {
+  "word": "hundred",
+  "start": 41.68,
+  "end": 41.92
+ },
+ {
+  "word": "and",
+  "start": 41.92,
+  "end": 42.05
+ },
+ {
+  "word": "thirty",
+  "start": 42.05,
+  "end": 42.27
+ },
+ {
+  "word": "thousand",
+  "start": 42.27,
+  "end": 42.77
+ },
+ {
+  "word": "His",
+  "start": 43.22,
+  "end": 43.37
+ },
+ {
+  "word": "ten",
+  "start": 43.37,
+  "end": 43.62
+ },
+ {
+  "word": "thousand",
+  "start": 43.62,
+  "end": 43.99
+ },
+ {
+  "word": "stood",
+  "start": 43.99,
+  "end": 44.31
+ },
+ {
+  "word": "the",
+  "start": 44.47,
+  "end": 44.54
+ },
+ {
+  "word": "revolt",
+  "start": 44.54,
+  "end": 44.92
+ },
+ {
+  "word": "was",
+  "start": 44.92,
+  "end": 45.04
+ },
+ {
+  "word": "crushed",
+  "start": 45.04,
+  "end": 45.46
+ },
+ {
+  "word": "and",
+  "start": 45.7,
+  "end": 45.84
+ },
+ {
+  "word": "Boudica",
+  "start": 45.84,
+  "end": 46.35
+ },
+ {
+  "word": "died",
+  "start": 46.35,
+  "end": 46.66
+ },
+ {
+  "word": "soon",
+  "start": 46.66,
+  "end": 46.94
+ },
+ {
+  "word": "after",
+  "start": 46.94,
+  "end": 47.23
+ },
+ {
+  "word": "by",
+  "start": 47.4,
+  "end": 47.55
+ },
+ {
+  "word": "her",
+  "start": 47.55,
+  "end": 47.73
+ },
+ {
+  "word": "own",
+  "start": 47.73,
+  "end": 47.9
+ },
+ {
+  "word": "hand",
+  "start": 47.9,
+  "end": 48.22
+ },
+ {
+  "word": "or",
+  "start": 48.22,
+  "end": 48.35
+ },
+ {
+  "word": "by",
+  "start": 48.35,
+  "end": 48.51
+ },
+ {
+  "word": "sickness",
+  "start": 48.51,
+  "end": 48.95
+ },
+ {
+  "word": "the",
+  "start": 49.13,
+  "end": 49.21
+ },
+ {
+  "word": "histories",
+  "start": 49.21,
+  "end": 49.65
+ },
+ {
+  "word": "disagree",
+  "start": 49.65,
+  "end": 50.21
+ },
+ {
+  "word": "It",
+  "start": 50.62,
+  "end": 50.71
+ },
+ {
+  "word": "shook",
+  "start": 50.71,
+  "end": 50.93
+ },
+ {
+  "word": "Rome",
+  "start": 50.93,
+  "end": 51.17
+ },
+ {
+  "word": "so",
+  "start": 51.17,
+  "end": 51.45
+ },
+ {
+  "word": "hard",
+  "start": 51.45,
+  "end": 51.8
+ },
+ {
+  "word": "that",
+  "start": 51.8,
+  "end": 51.92
+ },
+ {
+  "word": "the",
+  "start": 51.92,
+  "end": 52.05
+ },
+ {
+  "word": "emperor",
+  "start": 52.05,
+  "end": 52.32
+ },
+ {
+  "word": "Nero",
+  "start": 52.32,
+  "end": 52.7
+ },
+ {
+  "word": "thought",
+  "start": 52.7,
+  "end": 52.93
+ },
+ {
+  "word": "of",
+  "start": 52.93,
+  "end": 53.01
+ },
+ {
+  "word": "abandoning",
+  "start": 53.01,
+  "end": 53.52
+ },
+ {
+  "word": "Britain",
+  "start": 53.52,
+  "end": 53.84
+ },
+ {
+  "word": "Watch",
+  "start": 54.27,
+  "end": 54.58
+ },
+ {
+  "word": "the",
+  "start": 54.58,
+  "end": 54.66
+ },
+ {
+  "word": "full",
+  "start": 54.66,
+  "end": 54.87
+ },
+ {
+  "word": "story",
+  "start": 54.87,
+  "end": 55.3
+ },
+ {
+  "word": "on",
+  "start": 55.3,
+  "end": 55.41
+ },
+ {
+  "word": "the",
+  "start": 55.41,
+  "end": 55.48
+ },
+ {
+  "word": "channel",
+  "start": 55.48,
+  "end": 55.94
+ }
+]
