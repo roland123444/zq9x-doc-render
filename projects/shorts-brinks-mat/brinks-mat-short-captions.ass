@@ -1,0 +1,124 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+Style: Cap39,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1760,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.81,Cap1,,0,0,0,,Six armed men
+Dialogue: 0,0:00:00.81,0:00:01.35,Cap1,,0,0,0,,walked into a
+Dialogue: 0,0:00:01.35,0:00:02.19,Cap1,,0,0,0,,warehouse beside
+Dialogue: 0,0:00:02.19,0:00:02.98,Cap1,,0,0,0,,Heathrow Airport
+Dialogue: 0,0:00:02.98,0:00:03.74,Cap1,,0,0,0,,expecting three
+Dialogue: 0,0:00:03.74,0:00:04.54,Cap1,,0,0,0,,million pounds
+Dialogue: 0,0:00:04.91,0:00:05.44,Cap1,,0,0,0,,and instead they
+Dialogue: 0,0:00:05.44,0:00:06.00,Cap1,,0,0,0,,found three
+Dialogue: 0,0:00:06.00,0:00:06.80,Cap1,,0,0,0,,tonnes of gold
+Dialogue: 0,0:00:07.31,0:00:07.57,Cap1,,0,0,0,,It was the
+Dialogue: 0,0:00:07.57,0:00:08.22,Cap1,,0,0,0,,twenty sixth of
+Dialogue: 0,0:00:08.22,0:00:08.72,Cap1,,0,0,0,,November
+Dialogue: 0,0:00:08.89,0:00:09.44,Cap1,,0,0,0,,nineteen eighty
+Dialogue: 0,0:00:09.44,0:00:10.33,Cap1,,0,0,0,,three at Unit
+Dialogue: 0,0:00:10.33,0:00:10.87,Cap1,,0,0,0,,Seven of the
+Dialogue: 0,0:00:10.87,0:00:11.30,Cap1,,0,0,0,,Heathrow
+Dialogue: 0,0:00:11.30,0:00:11.84,Cap1,,0,0,0,,International
+Dialogue: 0,0:00:11.84,0:00:12.65,Cap1,,0,0,0,,Trading Estate
+Dialogue: 0,0:00:13.12,0:00:13.63,Cap1,,0,0,0,,The gang had
+Dialogue: 0,0:00:13.63,0:00:14.11,Cap1,,0,0,0,,a man on
+Dialogue: 0,0:00:14.11,0:00:15.19,Cap1,,0,0,0,,the inside a
+Dialogue: 0,0:00:15.19,0:00:15.75,Cap1,,0,0,0,,guard named
+Dialogue: 0,0:00:15.75,0:00:16.53,Cap1,,0,0,0,,Anthony Black
+Dialogue: 0,0:00:16.67,0:00:17.13,Cap1,,0,0,0,,who had given
+Dialogue: 0,0:00:17.13,0:00:17.32,Cap1,,0,0,0,,them an
+Dialogue: 0,0:00:17.32,0:00:17.97,Cap1,,0,0,0,,impression of the
+Dialogue: 0,0:00:17.97,0:00:19.25,Cap2,,0,0,0,,key Just after
+Dialogue: 0,0:00:19.25,0:00:20.02,Cap2,,0,0,0,,twenty to seven
+Dialogue: 0,0:00:20.21,0:00:20.85,Cap2,,0,0,0,,Black opened the
+Dialogue: 0,0:00:20.85,0:00:21.58,Cap6,,0,0,0,,door and waved
+Dialogue: 0,0:00:21.58,0:00:22.18,Cap6,,0,0,0,,them in and
+Dialogue: 0,0:00:22.18,0:00:22.76,Cap6,,0,0,0,,the six men
+Dialogue: 0,0:00:22.76,0:00:23.18,Cap6,,0,0,0,,tied up the
+Dialogue: 0,0:00:23.18,0:00:24.21,Cap2,,0,0,0,,guards They
+Dialogue: 0,0:00:24.21,0:00:25.05,Cap2,,0,0,0,,poured petrol over
+Dialogue: 0,0:00:25.05,0:00:25.81,Cap2,,0,0,0,,two guards and
+Dialogue: 0,0:00:25.81,0:00:26.42,Cap8,,0,0,0,,threatened to set
+Dialogue: 0,0:00:26.42,0:00:27.24,Cap6,,0,0,0,,them alight but
+Dialogue: 0,0:00:27.24,0:00:27.89,Cap8,,0,0,0,,one guard could
+Dialogue: 0,0:00:27.89,0:00:28.62,Cap8,,0,0,0,,not remember his
+Dialogue: 0,0:00:28.62,0:00:28.97,Cap1,,0,0,0,,half of the
+Dialogue: 0,0:00:28.97,0:00:29.39,Cap1,,0,0,0,,code
+Dialogue: 0,0:00:29.92,0:00:30.33,Cap1,,0,0,0,,The gang were
+Dialogue: 0,0:00:30.33,0:00:30.65,Cap1,,0,0,0,,leaving
+Dialogue: 0,0:00:30.65,0:00:31.39,Cap1,,0,0,0,,empty-handed
+Dialogue: 0,0:00:31.54,0:00:31.86,Cap1,,0,0,0,,when one of
+Dialogue: 0,0:00:31.86,0:00:32.53,Cap1,,0,0,0,,them pulled back
+Dialogue: 0,0:00:32.53,0:00:33.04,Cap1,,0,0,0,,a pile of
+Dialogue: 0,0:00:33.04,0:00:34.09,Cap1,,0,0,0,,cardboard boxes
+Dialogue: 0,0:00:34.29,0:00:34.91,Cap1,,0,0,0,,and underneath
+Dialogue: 0,0:00:34.91,0:00:35.38,Cap1,,0,0,0,,was the glint
+Dialogue: 0,0:00:35.38,0:00:36.50,Cap2,,0,0,0,,of gold Six
+Dialogue: 0,0:00:36.50,0:00:36.99,Cap2,,0,0,0,,thousand eight
+Dialogue: 0,0:00:36.99,0:00:37.95,Cap2,,0,0,0,,hundred gold bars
+Dialogue: 0,0:00:38.13,0:00:38.70,Cap2,,0,0,0,,three tonnes of
+Dialogue: 0,0:00:38.70,0:00:39.84,Cap2,,0,0,0,,pure gold waiting
+Dialogue: 0,0:00:39.84,0:00:40.37,Cap2,,0,0,0,,to be flown
+Dialogue: 0,0:00:40.37,0:00:41.05,Cap6,,0,0,0,,to Hong Kong
+Dialogue: 0,0:00:41.05,0:00:41.66,Cap18,,0,0,0,,the next day
+Dialogue: 0,0:00:42.04,0:00:42.59,Cap18,,0,0,0,,The haul was
+Dialogue: 0,0:00:42.59,0:00:43.38,Cap18,,0,0,0,,worth twenty six
+Dialogue: 0,0:00:43.38,0:00:44.55,Cap18,,0,0,0,,million pounds the
+Dialogue: 0,0:00:44.55,0:00:45.46,Cap18,,0,0,0,,biggest robbery in
+Dialogue: 0,0:00:45.46,0:00:46.20,Cap18,,0,0,0,,British history
+Dialogue: 0,0:00:46.61,0:00:47.10,Cap26,,0,0,0,,By a quarter
+Dialogue: 0,0:00:47.10,0:00:47.80,Cap26,,0,0,0,,past eight the
+Dialogue: 0,0:00:47.80,0:00:48.51,Cap9,,0,0,0,,gang were gone
+Dialogue: 0,0:00:48.68,0:00:49.14,Cap9,,0,0,0,,and they wished
+Dialogue: 0,0:00:49.14,0:00:49.62,Cap9,,0,0,0,,the guards a
+Dialogue: 0,0:00:49.62,0:00:50.44,Cap9,,0,0,0,,merry Christmas
+Dialogue: 0,0:00:50.81,0:00:51.42,Cap1,,0,0,0,,Watch the full
+Dialogue: 0,0:00:51.42,0:00:52.03,Cap1,,0,0,0,,story on the
+Dialogue: 0,0:00:52.03,0:00:52.49,Cap1,,0,0,0,,channel

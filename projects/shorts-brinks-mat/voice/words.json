@@ -1,0 +1,947 @@
+[
+ {
+  "word": "Six",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "word": "armed",
+  "start": 0.3,
+  "end": 0.6
+ },
+ {
+  "word": "men",
+  "start": 0.6,
+  "end": 0.81
+ },
+ {
+  "word": "walked",
+  "start": 0.81,
+  "end": 1.14
+ },
+ {
+  "word": "into",
+  "start": 1.14,
+  "end": 1.32
+ },
+ {
+  "word": "a",
+  "start": 1.32,
+  "end": 1.35
+ },
+ {
+  "word": "warehouse",
+  "start": 1.35,
+  "end": 1.85
+ },
+ {
+  "word": "beside",
+  "start": 1.85,
+  "end": 2.19
+ },
+ {
+  "word": "Heathrow",
+  "start": 2.19,
+  "end": 2.61
+ },
+ {
+  "word": "Airport",
+  "start": 2.61,
+  "end": 2.98
+ },
+ {
+  "word": "expecting",
+  "start": 2.98,
+  "end": 3.52
+ },
+ {
+  "word": "three",
+  "start": 3.52,
+  "end": 3.74
+ },
+ {
+  "word": "million",
+  "start": 3.74,
+  "end": 4.08
+ },
+ {
+  "word": "pounds",
+  "start": 4.08,
+  "end": 4.54
+ },
+ {
+  "word": "and",
+  "start": 4.91,
+  "end": 5.03
+ },
+ {
+  "word": "instead",
+  "start": 5.03,
+  "end": 5.35
+ },
+ {
+  "word": "they",
+  "start": 5.35,
+  "end": 5.44
+ },
+ {
+  "word": "found",
+  "start": 5.44,
+  "end": 5.73
+ },
+ {
+  "word": "three",
+  "start": 5.73,
+  "end": 6.0
+ },
+ {
+  "word": "tonnes",
+  "start": 6.0,
+  "end": 6.27
+ },
+ {
+  "word": "of",
+  "start": 6.27,
+  "end": 6.35
+ },
+ {
+  "word": "gold",
+  "start": 6.35,
+  "end": 6.8
+ },
+ {
+  "word": "It",
+  "start": 7.31,
+  "end": 7.37
+ },
+ {
+  "word": "was",
+  "start": 7.37,
+  "end": 7.5
+ },
+ {
+  "word": "the",
+  "start": 7.5,
+  "end": 7.57
+ },
+ {
+  "word": "twenty",
+  "start": 7.57,
+  "end": 7.86
+ },
+ {
+  "word": "sixth",
+  "start": 7.86,
+  "end": 8.15
+ },
+ {
+  "word": "of",
+  "start": 8.15,
+  "end": 8.22
+ },
+ {
+  "word": "November",
+  "start": 8.22,
+  "end": 8.72
+ },
+ {
+  "word": "nineteen",
+  "start": 8.89,
+  "end": 9.27
+ },
+ {
+  "word": "eighty",
+  "start": 9.27,
+  "end": 9.44
+ },
+ {
+  "word": "three",
+  "start": 9.44,
+  "end": 9.92
+ },
+ {
+  "word": "at",
+  "start": 9.92,
+  "end": 10.04
+ },
+ {
+  "word": "Unit",
+  "start": 10.04,
+  "end": 10.33
+ },
+ {
+  "word": "Seven",
+  "start": 10.33,
+  "end": 10.72
+ },
+ {
+  "word": "of",
+  "start": 10.72,
+  "end": 10.8
+ },
+ {
+  "word": "the",
+  "start": 10.8,
+  "end": 10.87
+ },
+ {
+  "word": "Heathrow",
+  "start": 10.87,
+  "end": 11.3
+ },
+ {
+  "word": "International",
+  "start": 11.3,
+  "end": 11.84
+ },
+ {
+  "word": "Trading",
+  "start": 11.84,
+  "end": 12.23
+ },
+ {
+  "word": "Estate",
+  "start": 12.23,
+  "end": 12.65
+ },
+ {
+  "word": "The",
+  "start": 13.12,
+  "end": 13.2
+ },
+ {
+  "word": "gang",
+  "start": 13.2,
+  "end": 13.47
+ },
+ {
+  "word": "had",
+  "start": 13.47,
+  "end": 13.63
+ },
+ {
+  "word": "a",
+  "start": 13.63,
+  "end": 13.66
+ },
+ {
+  "word": "man",
+  "start": 13.66,
+  "end": 13.96
+ },
+ {
+  "word": "on",
+  "start": 13.96,
+  "end": 14.11
+ },
+ {
+  "word": "the",
+  "start": 14.11,
+  "end": 14.23
+ },
+ {
+  "word": "inside",
+  "start": 14.23,
+  "end": 14.88
+ },
+ {
+  "word": "a",
+  "start": 15.13,
+  "end": 15.19
+ },
+ {
+  "word": "guard",
+  "start": 15.19,
+  "end": 15.53
+ },
+ {
+  "word": "named",
+  "start": 15.53,
+  "end": 15.75
+ },
+ {
+  "word": "Anthony",
+  "start": 15.75,
+  "end": 16.11
+ },
+ {
+  "word": "Black",
+  "start": 16.11,
+  "end": 16.53
+ },
+ {
+  "word": "who",
+  "start": 16.67,
+  "end": 16.78
+ },
+ {
+  "word": "had",
+  "start": 16.78,
+  "end": 16.88
+ },
+ {
+  "word": "given",
+  "start": 16.88,
+  "end": 17.13
+ },
+ {
+  "word": "them",
+  "start": 17.13,
+  "end": 17.25
+ },
+ {
+  "word": "an",
+  "start": 17.25,
+  "end": 17.32
+ },
+ {
+  "word": "impression",
+  "start": 17.32,
+  "end": 17.8
+ },
+ {
+  "word": "of",
+  "start": 17.8,
+  "end": 17.9
+ },
+ {
+  "word": "the",
+  "start": 17.9,
+  "end": 17.97
+ },
+ {
+  "word": "key",
+  "start": 17.97,
+  "end": 18.34
+ },
+ {
+  "word": "Just",
+  "start": 18.72,
+  "end": 18.99
+ },
+ {
+  "word": "after",
+  "start": 18.99,
+  "end": 19.25
+ },
+ {
+  "word": "twenty",
+  "start": 19.25,
+  "end": 19.56
+ },
+ {
+  "word": "to",
+  "start": 19.56,
+  "end": 19.62
+ },
+ {
+  "word": "seven",
+  "start": 19.62,
+  "end": 20.02
+ },
+ {
+  "word": "Black",
+  "start": 20.21,
+  "end": 20.5
+ },
+ {
+  "word": "opened",
+  "start": 20.5,
+  "end": 20.78
+ },
+ {
+  "word": "the",
+  "start": 20.78,
+  "end": 20.85
+ },
+ {
+  "word": "door",
+  "start": 20.85,
+  "end": 21.18
+ },
+ {
+  "word": "and",
+  "start": 21.18,
+  "end": 21.29
+ },
+ {
+  "word": "waved",
+  "start": 21.29,
+  "end": 21.58
+ },
+ {
+  "word": "them",
+  "start": 21.58,
+  "end": 21.72
+ },
+ {
+  "word": "in",
+  "start": 21.72,
+  "end": 21.92
+ },
+ {
+  "word": "and",
+  "start": 22.09,
+  "end": 22.18
+ },
+ {
+  "word": "the",
+  "start": 22.18,
+  "end": 22.24
+ },
+ {
+  "word": "six",
+  "start": 22.24,
+  "end": 22.52
+ },
+ {
+  "word": "men",
+  "start": 22.52,
+  "end": 22.76
+ },
+ {
+  "word": "tied",
+  "start": 22.76,
+  "end": 23.01
+ },
+ {
+  "word": "up",
+  "start": 23.01,
+  "end": 23.1
+ },
+ {
+  "word": "the",
+  "start": 23.1,
+  "end": 23.18
+ },
+ {
+  "word": "guards",
+  "start": 23.18,
+  "end": 23.72
+ },
+ {
+  "word": "They",
+  "start": 24.1,
+  "end": 24.21
+ },
+ {
+  "word": "poured",
+  "start": 24.21,
+  "end": 24.49
+ },
+ {
+  "word": "petrol",
+  "start": 24.49,
+  "end": 24.88
+ },
+ {
+  "word": "over",
+  "start": 24.88,
+  "end": 25.05
+ },
+ {
+  "word": "two",
+  "start": 25.05,
+  "end": 25.28
+ },
+ {
+  "word": "guards",
+  "start": 25.28,
+  "end": 25.69
+ },
+ {
+  "word": "and",
+  "start": 25.69,
+  "end": 25.81
+ },
+ {
+  "word": "threatened",
+  "start": 25.81,
+  "end": 26.13
+ },
+ {
+  "word": "to",
+  "start": 26.13,
+  "end": 26.2
+ },
+ {
+  "word": "set",
+  "start": 26.2,
+  "end": 26.42
+ },
+ {
+  "word": "them",
+  "start": 26.42,
+  "end": 26.54
+ },
+ {
+  "word": "alight",
+  "start": 26.54,
+  "end": 26.88
+ },
+ {
+  "word": "but",
+  "start": 27.13,
+  "end": 27.24
+ },
+ {
+  "word": "one",
+  "start": 27.24,
+  "end": 27.48
+ },
+ {
+  "word": "guard",
+  "start": 27.48,
+  "end": 27.77
+ },
+ {
+  "word": "could",
+  "start": 27.77,
+  "end": 27.89
+ },
+ {
+  "word": "not",
+  "start": 27.89,
+  "end": 28.09
+ },
+ {
+  "word": "remember",
+  "start": 28.09,
+  "end": 28.46
+ },
+ {
+  "word": "his",
+  "start": 28.46,
+  "end": 28.62
+ },
+ {
+  "word": "half",
+  "start": 28.62,
+  "end": 28.84
+ },
+ {
+  "word": "of",
+  "start": 28.84,
+  "end": 28.9
+ },
+ {
+  "word": "the",
+  "start": 28.9,
+  "end": 28.97
+ },
+ {
+  "word": "code",
+  "start": 28.97,
+  "end": 29.39
+ },
+ {
+  "word": "The",
+  "start": 29.92,
+  "end": 29.99
+ },
+ {
+  "word": "gang",
+  "start": 29.99,
+  "end": 30.23
+ },
+ {
+  "word": "were",
+  "start": 30.23,
+  "end": 30.33
+ },
+ {
+  "word": "leaving",
+  "start": 30.33,
+  "end": 30.65
+ },
+ {
+  "word": "empty-handed",
+  "start": 30.65,
+  "end": 31.39
+ },
+ {
+  "word": "when",
+  "start": 31.54,
+  "end": 31.64
+ },
+ {
+  "word": "one",
+  "start": 31.64,
+  "end": 31.79
+ },
+ {
+  "word": "of",
+  "start": 31.79,
+  "end": 31.86
+ },
+ {
+  "word": "them",
+  "start": 31.86,
+  "end": 32.04
+ },
+ {
+  "word": "pulled",
+  "start": 32.04,
+  "end": 32.29
+ },
+ {
+  "word": "back",
+  "start": 32.29,
+  "end": 32.53
+ },
+ {
+  "word": "a",
+  "start": 32.53,
+  "end": 32.57
+ },
+ {
+  "word": "pile",
+  "start": 32.57,
+  "end": 32.96
+ },
+ {
+  "word": "of",
+  "start": 32.96,
+  "end": 33.04
+ },
+ {
+  "word": "cardboard",
+  "start": 33.04,
+  "end": 33.55
+ },
+ {
+  "word": "boxes",
+  "start": 33.55,
+  "end": 34.09
+ },
+ {
+  "word": "and",
+  "start": 34.29,
+  "end": 34.43
+ },
+ {
+  "word": "underneath",
+  "start": 34.43,
+  "end": 34.91
+ },
+ {
+  "word": "was",
+  "start": 34.91,
+  "end": 35.06
+ },
+ {
+  "word": "the",
+  "start": 35.06,
+  "end": 35.13
+ },
+ {
+  "word": "glint",
+  "start": 35.13,
+  "end": 35.38
+ },
+ {
+  "word": "of",
+  "start": 35.38,
+  "end": 35.46
+ },
+ {
+  "word": "gold",
+  "start": 35.46,
+  "end": 35.89
+ },
+ {
+  "word": "Six",
+  "start": 36.23,
+  "end": 36.5
+ },
+ {
+  "word": "thousand",
+  "start": 36.5,
+  "end": 36.86
+ },
+ {
+  "word": "eight",
+  "start": 36.86,
+  "end": 36.99
+ },
+ {
+  "word": "hundred",
+  "start": 36.99,
+  "end": 37.22
+ },
+ {
+  "word": "gold",
+  "start": 37.22,
+  "end": 37.48
+ },
+ {
+  "word": "bars",
+  "start": 37.48,
+  "end": 37.95
+ },
+ {
+  "word": "three",
+  "start": 38.13,
+  "end": 38.33
+ },
+ {
+  "word": "tonnes",
+  "start": 38.33,
+  "end": 38.64
+ },
+ {
+  "word": "of",
+  "start": 38.64,
+  "end": 38.7
+ },
+ {
+  "word": "pure",
+  "start": 38.7,
+  "end": 38.98
+ },
+ {
+  "word": "gold",
+  "start": 38.98,
+  "end": 39.31
+ },
+ {
+  "word": "waiting",
+  "start": 39.49,
+  "end": 39.84
+ },
+ {
+  "word": "to",
+  "start": 39.84,
+  "end": 39.94
+ },
+ {
+  "word": "be",
+  "start": 39.94,
+  "end": 40.04
+ },
+ {
+  "word": "flown",
+  "start": 40.04,
+  "end": 40.37
+ },
+ {
+  "word": "to",
+  "start": 40.37,
+  "end": 40.46
+ },
+ {
+  "word": "Hong",
+  "start": 40.46,
+  "end": 40.73
+ },
+ {
+  "word": "Kong",
+  "start": 40.73,
+  "end": 41.05
+ },
+ {
+  "word": "the",
+  "start": 41.05,
+  "end": 41.11
+ },
+ {
+  "word": "next",
+  "start": 41.11,
+  "end": 41.39
+ },
+ {
+  "word": "day",
+  "start": 41.39,
+  "end": 41.66
+ },
+ {
+  "word": "The",
+  "start": 42.04,
+  "end": 42.12
+ },
+ {
+  "word": "haul",
+  "start": 42.12,
+  "end": 42.4
+ },
+ {
+  "word": "was",
+  "start": 42.4,
+  "end": 42.59
+ },
+ {
+  "word": "worth",
+  "start": 42.59,
+  "end": 42.83
+ },
+ {
+  "word": "twenty",
+  "start": 42.83,
+  "end": 43.12
+ },
+ {
+  "word": "six",
+  "start": 43.12,
+  "end": 43.38
+ },
+ {
+  "word": "million",
+  "start": 43.38,
+  "end": 43.76
+ },
+ {
+  "word": "pounds",
+  "start": 43.76,
+  "end": 44.22
+ },
+ {
+  "word": "the",
+  "start": 44.45,
+  "end": 44.55
+ },
+ {
+  "word": "biggest",
+  "start": 44.55,
+  "end": 44.93
+ },
+ {
+  "word": "robbery",
+  "start": 44.93,
+  "end": 45.35
+ },
+ {
+  "word": "in",
+  "start": 45.35,
+  "end": 45.46
+ },
+ {
+  "word": "British",
+  "start": 45.46,
+  "end": 45.74
+ },
+ {
+  "word": "history",
+  "start": 45.74,
+  "end": 46.2
+ },
+ {
+  "word": "By",
+  "start": 46.61,
+  "end": 46.71
+ },
+ {
+  "word": "a",
+  "start": 46.71,
+  "end": 46.77
+ },
+ {
+  "word": "quarter",
+  "start": 46.77,
+  "end": 47.1
+ },
+ {
+  "word": "past",
+  "start": 47.1,
+  "end": 47.5
+ },
+ {
+  "word": "eight",
+  "start": 47.5,
+  "end": 47.72
+ },
+ {
+  "word": "the",
+  "start": 47.72,
+  "end": 47.8
+ },
+ {
+  "word": "gang",
+  "start": 47.8,
+  "end": 48.05
+ },
+ {
+  "word": "were",
+  "start": 48.05,
+  "end": 48.15
+ },
+ {
+  "word": "gone",
+  "start": 48.15,
+  "end": 48.51
+ },
+ {
+  "word": "and",
+  "start": 48.68,
+  "end": 48.82
+ },
+ {
+  "word": "they",
+  "start": 48.82,
+  "end": 48.9
+ },
+ {
+  "word": "wished",
+  "start": 48.9,
+  "end": 49.14
+ },
+ {
+  "word": "the",
+  "start": 49.14,
+  "end": 49.21
+ },
+ {
+  "word": "guards",
+  "start": 49.21,
+  "end": 49.59
+ },
+ {
+  "word": "a",
+  "start": 49.59,
+  "end": 49.62
+ },
+ {
+  "word": "merry",
+  "start": 49.62,
+  "end": 49.89
+ },
+ {
+  "word": "Christmas",
+  "start": 49.89,
+  "end": 50.44
+ },
+ {
+  "word": "Watch",
+  "start": 50.81,
+  "end": 51.13
+ },
+ {
+  "word": "the",
+  "start": 51.13,
+  "end": 51.2
+ },
+ {
+  "word": "full",
+  "start": 51.2,
+  "end": 51.42
+ },
+ {
+  "word": "story",
+  "start": 51.42,
+  "end": 51.84
+ },
+ {
+  "word": "on",
+  "start": 51.84,
+  "end": 51.96
+ },
+ {
+  "word": "the",
+  "start": 51.96,
+  "end": 52.03
+ },
+ {
+  "word": "channel",
+  "start": 52.03,
+  "end": 52.49
+ }
+]

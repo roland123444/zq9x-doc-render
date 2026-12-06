@@ -1,0 +1,586 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.81,
+  "text": "Six armed men",
+  "width": 744.8,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.81,
+  "end": 1.35,
+  "text": "walked into a",
+  "width": 674.8,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.35,
+  "end": 2.19,
+  "text": "warehouse beside",
+  "width": 901.6,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.19,
+  "end": 2.98,
+  "text": "Heathrow Airport",
+  "width": 878.9,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.98,
+  "end": 3.74,
+  "text": "expecting three",
+  "width": 788.3,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.74,
+  "end": 4.54,
+  "text": "million pounds",
+  "width": 743.4,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.91,
+  "end": 5.44,
+  "text": "and instead they",
+  "width": 836.6,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.44,
+  "end": 6.0,
+  "text": "found three",
+  "width": 592.0,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 6.0,
+  "end": 6.8,
+  "text": "tonnes of gold",
+  "width": 717.1,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 7.31,
+  "end": 7.57,
+  "text": "It was the",
+  "width": 498.2,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.57,
+  "end": 8.22,
+  "text": "twenty sixth of",
+  "width": 753.8,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.22,
+  "end": 8.72,
+  "text": "November",
+  "width": 523.2,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 8.89,
+  "end": 9.44,
+  "text": "nineteen eighty",
+  "width": 793.2,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 9.44,
+  "end": 10.33,
+  "text": "three at Unit",
+  "width": 641.7,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.33,
+  "end": 10.87,
+  "text": "Seven of the",
+  "width": 614.7,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 10.87,
+  "end": 11.3,
+  "text": "Heathrow",
+  "width": 494.0,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 11.3,
+  "end": 11.84,
+  "text": "International",
+  "width": 671.0,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 11.84,
+  "end": 12.65,
+  "text": "Trading Estate",
+  "width": 717.5,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.12,
+  "end": 13.63,
+  "text": "The gang had",
+  "width": 676.8,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 13.63,
+  "end": 14.11,
+  "text": "a man on",
+  "width": 464.3,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 14.11,
+  "end": 15.19,
+  "text": "the inside a",
+  "width": 579.4,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.19,
+  "end": 15.75,
+  "text": "guard named",
+  "width": 668.8,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 15.75,
+  "end": 16.53,
+  "text": "Anthony Black",
+  "width": 725.8,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 16.67,
+  "end": 17.13,
+  "text": "who had given",
+  "width": 730.1,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 17.13,
+  "end": 17.32,
+  "text": "them an",
+  "width": 418.5,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 17.32,
+  "end": 17.97,
+  "text": "impression of the",
+  "width": 872.8,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 17.97,
+  "end": 19.25,
+  "text": "key Just after",
+  "width": 666.9,
+  "slot": 2
+ },
+ {
+  "i": 27,
+  "start": 19.25,
+  "end": 20.02,
+  "text": "twenty to seven",
+  "width": 799.9,
+  "slot": 2
+ },
+ {
+  "i": 28,
+  "start": 20.21,
+  "end": 20.85,
+  "text": "Black opened the",
+  "width": 864.1,
+  "slot": 2
+ },
+ {
+  "i": 29,
+  "start": 20.85,
+  "end": 21.58,
+  "text": "door and waved",
+  "width": 799.2,
+  "slot": 6
+ },
+ {
+  "i": 30,
+  "start": 21.58,
+  "end": 22.18,
+  "text": "them in and",
+  "width": 604.0,
+  "slot": 6
+ },
+ {
+  "i": 31,
+  "start": 22.18,
+  "end": 22.76,
+  "text": "the six men",
+  "width": 581.2,
+  "slot": 6
+ },
+ {
+  "i": 32,
+  "start": 22.76,
+  "end": 23.18,
+  "text": "tied up the",
+  "width": 545.5,
+  "slot": 6
+ },
+ {
+  "i": 33,
+  "start": 23.18,
+  "end": 24.21,
+  "text": "guards They",
+  "width": 609.4,
+  "slot": 2
+ },
+ {
+  "i": 34,
+  "start": 24.21,
+  "end": 25.05,
+  "text": "poured petrol over",
+  "width": 931.6,
+  "slot": 2
+ },
+ {
+  "i": 35,
+  "start": 25.05,
+  "end": 25.81,
+  "text": "two guards and",
+  "width": 778.1,
+  "slot": 2
+ },
+ {
+  "i": 36,
+  "start": 25.81,
+  "end": 26.42,
+  "text": "threatened to set",
+  "width": 872.1,
+  "slot": 8
+ },
+ {
+  "i": 37,
+  "start": 26.42,
+  "end": 27.24,
+  "text": "them alight but",
+  "width": 784.6,
+  "slot": 6
+ },
+ {
+  "i": 38,
+  "start": 27.24,
+  "end": 27.89,
+  "text": "one guard could",
+  "width": 807.6,
+  "slot": 8
+ },
+ {
+  "i": 39,
+  "start": 27.89,
+  "end": 28.62,
+  "text": "not remember his",
+  "width": 894.7,
+  "slot": 8
+ },
+ {
+  "i": 40,
+  "start": 28.62,
+  "end": 28.97,
+  "text": "half of the",
+  "width": 516.1,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 28.97,
+  "end": 29.39,
+  "text": "code",
+  "width": 235.7,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 29.92,
+  "end": 30.33,
+  "text": "The gang were",
+  "width": 734.6,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 30.33,
+  "end": 30.65,
+  "text": "leaving",
+  "width": 366.4,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 30.65,
+  "end": 31.39,
+  "text": "empty-handed",
+  "width": 730.6,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 31.54,
+  "end": 31.86,
+  "text": "when one of",
+  "width": 615.4,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 31.86,
+  "end": 32.53,
+  "text": "them pulled back",
+  "width": 867.9,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 32.53,
+  "end": 33.04,
+  "text": "a pile of",
+  "width": 396.4,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 33.04,
+  "end": 34.09,
+  "text": "cardboard boxes",
+  "width": 824.6,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 34.29,
+  "end": 34.91,
+  "text": "and underneath",
+  "width": 808.9,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 34.91,
+  "end": 35.38,
+  "text": "was the glint",
+  "width": 649.3,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 35.38,
+  "end": 36.5,
+  "text": "of gold Six",
+  "width": 515.0,
+  "slot": 2
+ },
+ {
+  "i": 52,
+  "start": 36.5,
+  "end": 36.99,
+  "text": "thousand eight",
+  "width": 763.8,
+  "slot": 2
+ },
+ {
+  "i": 53,
+  "start": 36.99,
+  "end": 37.95,
+  "text": "hundred gold bars",
+  "width": 916.0,
+  "slot": 2
+ },
+ {
+  "i": 54,
+  "start": 38.13,
+  "end": 38.7,
+  "text": "three tonnes of",
+  "width": 768.8,
+  "slot": 2
+ },
+ {
+  "i": 55,
+  "start": 38.7,
+  "end": 39.84,
+  "text": "pure gold waiting",
+  "width": 881.9,
+  "slot": 2
+ },
+ {
+  "i": 56,
+  "start": 39.84,
+  "end": 40.37,
+  "text": "to be flown",
+  "width": 560.1,
+  "slot": 2
+ },
+ {
+  "i": 57,
+  "start": 40.37,
+  "end": 41.05,
+  "text": "to Hong Kong",
+  "width": 682.0,
+  "slot": 6
+ },
+ {
+  "i": 58,
+  "start": 41.05,
+  "end": 41.66,
+  "text": "the next day",
+  "width": 624.8,
+  "slot": 18
+ },
+ {
+  "i": 59,
+  "start": 42.04,
+  "end": 42.59,
+  "text": "The haul was",
+  "width": 652.7,
+  "slot": 18
+ },
+ {
+  "i": 60,
+  "start": 42.59,
+  "end": 43.38,
+  "text": "worth twenty six",
+  "width": 846.1,
+  "slot": 18
+ },
+ {
+  "i": 61,
+  "start": 43.38,
+  "end": 44.55,
+  "text": "million pounds the",
+  "width": 937.6,
+  "slot": 18
+ },
+ {
+  "i": 62,
+  "start": 44.55,
+  "end": 45.46,
+  "text": "biggest robbery in",
+  "width": 914.1,
+  "slot": 18
+ },
+ {
+  "i": 63,
+  "start": 45.46,
+  "end": 46.2,
+  "text": "British history",
+  "width": 712.0,
+  "slot": 18
+ },
+ {
+  "i": 64,
+  "start": 46.61,
+  "end": 47.1,
+  "text": "By a quarter",
+  "width": 619.2,
+  "slot": 26
+ },
+ {
+  "i": 65,
+  "start": 47.1,
+  "end": 47.8,
+  "text": "past eight the",
+  "width": 699.0,
+  "slot": 26
+ },
+ {
+  "i": 66,
+  "start": 47.8,
+  "end": 48.51,
+  "text": "gang were gone",
+  "width": 801.9,
+  "slot": 9
+ },
+ {
+  "i": 67,
+  "start": 48.68,
+  "end": 49.14,
+  "text": "and they wished",
+  "width": 818.4,
+  "slot": 9
+ },
+ {
+  "i": 68,
+  "start": 49.14,
+  "end": 49.62,
+  "text": "the guards a",
+  "width": 626.4,
+  "slot": 9
+ },
+ {
+  "i": 69,
+  "start": 49.62,
+  "end": 50.44,
+  "text": "merry Christmas",
+  "width": 837.8,
+  "slot": 9
+ },
+ {
+  "i": 70,
+  "start": 50.81,
+  "end": 51.42,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 51.42,
+  "end": 52.03,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 52.03,
+  "end": 52.49,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
