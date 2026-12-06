@@ -33,7 +33,7 @@ ADAPTATION NOTES (machinery kept from the Ripper vertical engine):
     camera is still on the photo.
  5. Tags: anchor = photo centre (or map centre); the tag box is computed
     from the CURRENT camera at draw time (slot below1/below2/above, photo
-    screen half-height + 20/80px). Type at 22 chars/s, fade at t0+3.5.
+    screen half-height + 20/80px). Type at 22 chars/s, fade at t0+3.0.
     Font Courier Prime Bold 38. A tag box counts only when ENTIRELY
     off-frame (strict rule) — loose margins hid off-frame collisions.
  6. Ropes: straight hub-and-spoke — a horizontal red rail under the map +
@@ -420,7 +420,7 @@ def tag_screen_box(tag, t):
     key, txt, t0, slot, dx = tag
     if t < t0:
         return None
-    life = 1 - ss((t-t0-3.5)/.5)
+    life = 1 - ss((t-t0-3.0)/.5)
     if life <= 0:
         return None
     C = cam(t); z = C[2]
@@ -439,6 +439,19 @@ def tag_screen_box(tag, t):
     tw = fm.getbbox(txt + "_")[2]
     qx = ax - tw/2 + dx
     box = (qx-10, ty-4, qx+tw+10, ty+44)
+    # Clamp horizontally so the tag never renders clipped at a frame edge:
+    # tags follow their anchor photo as the camera pulls away, and a wide tag
+    # centred on an edge photo would otherwise slide half off-screen while
+    # still fully opaque (proof v1: tag 1 at 3.5s read "...ST A BATTLE",
+    # tag 4 at 16.0s "...NTO ASIA", tag 7 at 35.8s "WAR ELEPHANTS AT THE H").
+    # The clamped box is what the audit sees too (shared geometry), so the
+    # tag-vs-photo/caption screens stay exact.
+    bw = box[2] - box[0]
+    if bw < W:
+        if box[0] < 0:
+            box = (0, box[1], bw, box[3])
+        elif box[2] > W:
+            box = (W - bw, box[1], W, box[3])
     if box[2] < 0 or box[0] > W or box[3] < 0 or box[1] > H:
         return None
     return box
@@ -460,7 +473,7 @@ def draw_overlays(img, t, C):
     for tag in TAGS:
         key, txt, t0, slot, dx = tag
         if t < t0: continue
-        life = 1 - ss((t-t0-3.5)/.5)
+        life = 1 - ss((t-t0-3.0)/.5)
         if life <= 0: continue
         box = tag_screen_box(tag, t)
         if box is None: continue

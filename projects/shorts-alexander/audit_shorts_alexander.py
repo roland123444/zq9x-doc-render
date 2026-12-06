@@ -34,7 +34,7 @@ ALEXANDER DATA block below — the gate logic itself is topic-agnostic):
 0 failures before ANY render. A fix counts only when seen in the pixels.
 
 Fixes carried over from the Ripper audit plan (applied here, not pending):
- tag life 3.5s + strict off-frame tag boxes + year-card y 420/670 live in the
+ tag life 3.0s + strict off-frame tag boxes + year-card y 420/670 live in the
  engine; (f) counts a photo as "in the composition" only if its centre is in
  frame AND >=30% of its screen area is in frame; (t) uses dense caption slots
  (6 standard + grid y0 100..1400 step 50, sorted by |y0-1350|) and writes
@@ -630,13 +630,18 @@ for tt in F_SAMPLES:
 if not [f for f in FAILS if f.startswith("(f)")]: ok(f"(f) sampled hold frames clean ({len(F_SAMPLES)} samples)")
 
 # ================= (t) dense caption/tag/paper screen at 0.1s =================
-# 1) tag-vs-tag and tag-vs-photo/paper at every 0.1s sample
+# 1) tag-vs-tag and tag-vs-photo/paper at every 0.1s sample, PLUS tag
+# containment: a visible tag must sit fully inside the frame (the engine
+# clamps tag boxes horizontally; this check guards the clamp).
 bad_t = []
 t = 0.0
 while t <= DUR:
     ph, pa = visible_cards(t)
     boxes = [(f"photo@{cd['c']}", b) for cd, b in ph] + [(f"paper@{cd['c']}", b) for cd, b in pa]
     tg = visible_tags(t)
+    for t1, b1 in tg:
+        if b1[0] < 0 or b1[2] > W:
+            bad_t.append(f"t={t:.1f} tag {t1[1]!r} clipped at frame edge {tuple(round(x) for x in b1)}")
     for i, (t1, b1) in enumerate(tg):
         for label, b in boxes:
             if boxes_overlap(b1, b):
