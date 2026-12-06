@@ -1,0 +1,124 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.40,Cap1,,0,0,0,,On the third
+Dialogue: 0,0:00:00.40,0:00:00.87,Cap1,,0,0,0,,of October
+Dialogue: 0,0:00:01.05,0:00:01.61,Cap1,,0,0,0,,nineteen ninety
+Dialogue: 0,0:00:01.61,0:00:02.66,Cap1,,0,0,0,,five a hundred
+Dialogue: 0,0:00:02.66,0:00:03.37,Cap1,,0,0,0,,million people
+Dialogue: 0,0:00:03.37,0:00:04.02,Cap1,,0,0,0,,watched a clerk
+Dialogue: 0,0:00:04.02,0:00:04.90,Cap1,,0,0,0,,read two words
+Dialogue: 0,0:00:05.18,0:00:05.82,Cap1,,0,0,0,,not guilty
+Dialogue: 0,0:00:06.26,0:00:07.26,Cap1,,0,0,0,,OJ Simpson the
+Dialogue: 0,0:00:07.26,0:00:07.96,Cap1,,0,0,0,,football hero
+Dialogue: 0,0:00:07.96,0:00:08.41,Cap1,,0,0,0,,turned most
+Dialogue: 0,0:00:08.41,0:00:09.28,Cap1,,0,0,0,,famous defendant
+Dialogue: 0,0:00:09.28,0:00:10.12,Cap1,,0,0,0,,in America and
+Dialogue: 0,0:00:10.12,0:00:10.69,Cap1,,0,0,0,,the trial that
+Dialogue: 0,0:00:10.69,0:00:11.12,Cap1,,0,0,0,,turned on a
+Dialogue: 0,0:00:11.12,0:00:11.80,Cap1,,0,0,0,,leather glove
+Dialogue: 0,0:00:12.29,0:00:12.80,Cap10,,0,0,0,,On the twelfth
+Dialogue: 0,0:00:12.80,0:00:13.69,Cap16,,0,0,0,,of June nineteen
+Dialogue: 0,0:00:13.69,0:00:14.84,Cap18,,0,0,0,,ninety four Nicole
+Dialogue: 0,0:00:14.84,0:00:15.54,Cap18,,0,0,0,,Brown Simpson
+Dialogue: 0,0:00:15.54,0:00:16.35,Cap1,,0,0,0,,and Ron Goldman
+Dialogue: 0,0:00:16.35,0:00:16.76,Cap1,,0,0,0,,were found
+Dialogue: 0,0:00:16.76,0:00:17.60,Cap1,,0,0,0,,stabbed to death
+Dialogue: 0,0:00:17.85,0:00:18.57,Cap1,,0,0,0,,and police found
+Dialogue: 0,0:00:18.57,0:00:19.28,Cap1,,0,0,0,,a leather glove
+Dialogue: 0,0:00:19.62,0:00:20.30,Cap1,,0,0,0,,At Simpson's
+Dialogue: 0,0:00:20.30,0:00:21.19,Cap1,,0,0,0,,home two miles
+Dialogue: 0,0:00:21.19,0:00:22.37,Cap1,,0,0,0,,away detectives
+Dialogue: 0,0:00:22.37,0:00:23.00,Cap1,,0,0,0,,found a second
+Dialogue: 0,0:00:23.00,0:00:23.75,Cap1,,0,0,0,,dark leather glove
+Dialogue: 0,0:00:23.75,0:00:24.38,Cap1,,0,0,0,,behind the guest
+Dialogue: 0,0:00:24.38,0:00:25.23,Cap1,,0,0,0,,house matching
+Dialogue: 0,0:00:25.23,0:00:25.61,Cap1,,0,0,0,,the one at
+Dialogue: 0,0:00:25.61,0:00:26.34,Cap1,,0,0,0,,Bundy Drive
+Dialogue: 0,0:00:26.84,0:00:27.59,Cap1,,0,0,0,,The trial began
+Dialogue: 0,0:00:27.59,0:00:28.07,Cap1,,0,0,0,,in January
+Dialogue: 0,0:00:28.07,0:00:28.65,Cap1,,0,0,0,,nineteen ninety
+Dialogue: 0,0:00:28.65,0:00:29.68,Cap1,,0,0,0,,five before Judge
+Dialogue: 0,0:00:29.68,0:00:30.57,Cap1,,0,0,0,,Lance Ito the
+Dialogue: 0,0:00:30.57,0:00:31.48,Cap1,,0,0,0,,first televised
+Dialogue: 0,0:00:31.48,0:00:32.00,Cap1,,0,0,0,,from start to
+Dialogue: 0,0:00:32.00,0:00:32.45,Cap1,,0,0,0,,finish
+Dialogue: 0,0:00:32.91,0:00:33.70,Cap1,,0,0,0,,The prosecution's
+Dialogue: 0,0:00:33.70,0:00:34.40,Cap1,,0,0,0,,case was built
+Dialogue: 0,0:00:34.40,0:00:35.33,Cap1,,0,0,0,,on blood and
+Dialogue: 0,0:00:35.33,0:00:36.15,Cap1,,0,0,0,,DNA they said
+Dialogue: 0,0:00:36.15,0:00:36.95,Cap1,,0,0,0,,matched Simpson
+Dialogue: 0,0:00:37.11,0:00:37.36,Cap1,,0,0,0,,one in a
+Dialogue: 0,0:00:37.36,0:00:37.88,Cap1,,0,0,0,,hundred and
+Dialogue: 0,0:00:37.88,0:00:38.60,Cap1,,0,0,0,,seventy million
+Dialogue: 0,0:00:38.96,0:00:39.53,Cap1,,0,0,0,,But the defence
+Dialogue: 0,0:00:39.53,0:00:40.01,Cap1,,0,0,0,,attacked the
+Dialogue: 0,0:00:40.01,0:00:40.60,Cap1,,0,0,0,,detective who
+Dialogue: 0,0:00:40.60,0:00:41.29,Cap1,,0,0,0,,found the second
+Dialogue: 0,0:00:41.29,0:00:42.08,Cap1,,0,0,0,,glove Mark
+Dialogue: 0,0:00:42.08,0:00:42.86,Cap1,,0,0,0,,Fuhrman who had
+Dialogue: 0,0:00:42.86,0:00:43.52,Cap1,,0,0,0,,climbed the wall
+Dialogue: 0,0:00:43.52,0:00:44.32,Cap1,,0,0,0,,without a warrant
+Dialogue: 0,0:00:44.73,0:00:44.94,Cap1,,0,0,0,,Then the
+Dialogue: 0,0:00:44.94,0:00:45.77,Cap1,,0,0,0,,prosecutor asked
+Dialogue: 0,0:00:45.77,0:00:46.53,Cap1,,0,0,0,,Simpson to try
+Dialogue: 0,0:00:46.53,0:00:47.12,Cap1,,0,0,0,,on the gloves
+Dialogue: 0,0:00:47.29,0:00:47.96,Cap1,,0,0,0,,and he struggled
+Dialogue: 0,0:00:48.14,0:00:48.55,Cap1,,0,0,0,,and said they
+Dialogue: 0,0:00:48.55,0:00:49.27,Cap1,,0,0,0,,were too tight
+Dialogue: 0,0:00:49.76,0:00:50.51,Cap1,,0,0,0,,Johnnie Cochran
+Dialogue: 0,0:00:50.51,0:00:50.95,Cap1,,0,0,0,,turned it into
+Dialogue: 0,0:00:50.95,0:00:51.78,Cap1,,0,0,0,,the trial's most
+Dialogue: 0,0:00:51.78,0:00:52.62,Cap1,,0,0,0,,famous sentence
+Dialogue: 0,0:00:52.78,0:00:53.13,Cap1,,0,0,0,,if it does
+Dialogue: 0,0:00:53.13,0:00:53.85,Cap1,,0,0,0,,not fit you
+Dialogue: 0,0:00:53.85,0:00:55.11,Cap1,,0,0,0,,must acquit Watch
+Dialogue: 0,0:00:55.11,0:00:55.80,Cap1,,0,0,0,,the full story
+Dialogue: 0,0:00:55.80,0:00:56.45,Cap1,,0,0,0,,on the channel

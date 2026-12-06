@@ -1,0 +1,962 @@
+[
+ {
+  "word": "On",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "the",
+  "start": 0.1,
+  "end": 0.17
+ },
+ {
+  "word": "third",
+  "start": 0.17,
+  "end": 0.4
+ },
+ {
+  "word": "of",
+  "start": 0.4,
+  "end": 0.47
+ },
+ {
+  "word": "October",
+  "start": 0.47,
+  "end": 0.87
+ },
+ {
+  "word": "nineteen",
+  "start": 1.05,
+  "end": 1.4
+ },
+ {
+  "word": "ninety",
+  "start": 1.4,
+  "end": 1.61
+ },
+ {
+  "word": "five",
+  "start": 1.61,
+  "end": 1.97
+ },
+ {
+  "word": "a",
+  "start": 2.15,
+  "end": 2.24
+ },
+ {
+  "word": "hundred",
+  "start": 2.24,
+  "end": 2.66
+ },
+ {
+  "word": "million",
+  "start": 2.66,
+  "end": 3.01
+ },
+ {
+  "word": "people",
+  "start": 3.01,
+  "end": 3.37
+ },
+ {
+  "word": "watched",
+  "start": 3.37,
+  "end": 3.64
+ },
+ {
+  "word": "a",
+  "start": 3.64,
+  "end": 3.67
+ },
+ {
+  "word": "clerk",
+  "start": 3.67,
+  "end": 4.02
+ },
+ {
+  "word": "read",
+  "start": 4.02,
+  "end": 4.28
+ },
+ {
+  "word": "two",
+  "start": 4.28,
+  "end": 4.48
+ },
+ {
+  "word": "words",
+  "start": 4.48,
+  "end": 4.9
+ },
+ {
+  "word": "not",
+  "start": 5.18,
+  "end": 5.37
+ },
+ {
+  "word": "guilty",
+  "start": 5.37,
+  "end": 5.82
+ },
+ {
+  "word": "OJ",
+  "start": 6.26,
+  "end": 6.65
+ },
+ {
+  "word": "Simpson",
+  "start": 6.65,
+  "end": 7.03
+ },
+ {
+  "word": "the",
+  "start": 7.2,
+  "end": 7.26
+ },
+ {
+  "word": "football",
+  "start": 7.26,
+  "end": 7.61
+ },
+ {
+  "word": "hero",
+  "start": 7.61,
+  "end": 7.96
+ },
+ {
+  "word": "turned",
+  "start": 7.96,
+  "end": 8.18
+ },
+ {
+  "word": "most",
+  "start": 8.18,
+  "end": 8.41
+ },
+ {
+  "word": "famous",
+  "start": 8.41,
+  "end": 8.83
+ },
+ {
+  "word": "defendant",
+  "start": 8.83,
+  "end": 9.28
+ },
+ {
+  "word": "in",
+  "start": 9.28,
+  "end": 9.36
+ },
+ {
+  "word": "America",
+  "start": 9.36,
+  "end": 9.82
+ },
+ {
+  "word": "and",
+  "start": 9.99,
+  "end": 10.12
+ },
+ {
+  "word": "the",
+  "start": 10.12,
+  "end": 10.18
+ },
+ {
+  "word": "trial",
+  "start": 10.18,
+  "end": 10.56
+ },
+ {
+  "word": "that",
+  "start": 10.56,
+  "end": 10.69
+ },
+ {
+  "word": "turned",
+  "start": 10.69,
+  "end": 11.0
+ },
+ {
+  "word": "on",
+  "start": 11.0,
+  "end": 11.09
+ },
+ {
+  "word": "a",
+  "start": 11.09,
+  "end": 11.12
+ },
+ {
+  "word": "leather",
+  "start": 11.12,
+  "end": 11.41
+ },
+ {
+  "word": "glove",
+  "start": 11.41,
+  "end": 11.8
+ },
+ {
+  "word": "On",
+  "start": 12.29,
+  "end": 12.42
+ },
+ {
+  "word": "the",
+  "start": 12.42,
+  "end": 12.49
+ },
+ {
+  "word": "twelfth",
+  "start": 12.49,
+  "end": 12.8
+ },
+ {
+  "word": "of",
+  "start": 12.8,
+  "end": 12.86
+ },
+ {
+  "word": "June",
+  "start": 12.86,
+  "end": 13.18
+ },
+ {
+  "word": "nineteen",
+  "start": 13.36,
+  "end": 13.69
+ },
+ {
+  "word": "ninety",
+  "start": 13.69,
+  "end": 13.92
+ },
+ {
+  "word": "four",
+  "start": 13.92,
+  "end": 14.26
+ },
+ {
+  "word": "Nicole",
+  "start": 14.43,
+  "end": 14.84
+ },
+ {
+  "word": "Brown",
+  "start": 14.84,
+  "end": 15.15
+ },
+ {
+  "word": "Simpson",
+  "start": 15.15,
+  "end": 15.54
+ },
+ {
+  "word": "and",
+  "start": 15.54,
+  "end": 15.64
+ },
+ {
+  "word": "Ron",
+  "start": 15.64,
+  "end": 15.95
+ },
+ {
+  "word": "Goldman",
+  "start": 15.95,
+  "end": 16.35
+ },
+ {
+  "word": "were",
+  "start": 16.35,
+  "end": 16.45
+ },
+ {
+  "word": "found",
+  "start": 16.45,
+  "end": 16.76
+ },
+ {
+  "word": "stabbed",
+  "start": 16.76,
+  "end": 17.15
+ },
+ {
+  "word": "to",
+  "start": 17.15,
+  "end": 17.24
+ },
+ {
+  "word": "death",
+  "start": 17.24,
+  "end": 17.6
+ },
+ {
+  "word": "and",
+  "start": 17.85,
+  "end": 17.98
+ },
+ {
+  "word": "police",
+  "start": 17.98,
+  "end": 18.36
+ },
+ {
+  "word": "found",
+  "start": 18.36,
+  "end": 18.57
+ },
+ {
+  "word": "a",
+  "start": 18.57,
+  "end": 18.6
+ },
+ {
+  "word": "leather",
+  "start": 18.6,
+  "end": 18.86
+ },
+ {
+  "word": "glove",
+  "start": 18.86,
+  "end": 19.28
+ },
+ {
+  "word": "At",
+  "start": 19.62,
+  "end": 19.73
+ },
+ {
+  "word": "Simpson's",
+  "start": 19.73,
+  "end": 20.3
+ },
+ {
+  "word": "home",
+  "start": 20.3,
+  "end": 20.56
+ },
+ {
+  "word": "two",
+  "start": 20.74,
+  "end": 20.88
+ },
+ {
+  "word": "miles",
+  "start": 20.88,
+  "end": 21.19
+ },
+ {
+  "word": "away",
+  "start": 21.19,
+  "end": 21.54
+ },
+ {
+  "word": "detectives",
+  "start": 21.82,
+  "end": 22.37
+ },
+ {
+  "word": "found",
+  "start": 22.37,
+  "end": 22.57
+ },
+ {
+  "word": "a",
+  "start": 22.57,
+  "end": 22.6
+ },
+ {
+  "word": "second",
+  "start": 22.6,
+  "end": 23.0
+ },
+ {
+  "word": "dark",
+  "start": 23.0,
+  "end": 23.26
+ },
+ {
+  "word": "leather",
+  "start": 23.26,
+  "end": 23.46
+ },
+ {
+  "word": "glove",
+  "start": 23.46,
+  "end": 23.75
+ },
+ {
+  "word": "behind",
+  "start": 23.75,
+  "end": 24.03
+ },
+ {
+  "word": "the",
+  "start": 24.03,
+  "end": 24.09
+ },
+ {
+  "word": "guest",
+  "start": 24.09,
+  "end": 24.38
+ },
+ {
+  "word": "house",
+  "start": 24.38,
+  "end": 24.65
+ },
+ {
+  "word": "matching",
+  "start": 24.84,
+  "end": 25.23
+ },
+ {
+  "word": "the",
+  "start": 25.23,
+  "end": 25.29
+ },
+ {
+  "word": "one",
+  "start": 25.29,
+  "end": 25.51
+ },
+ {
+  "word": "at",
+  "start": 25.51,
+  "end": 25.61
+ },
+ {
+  "word": "Bundy",
+  "start": 25.61,
+  "end": 25.89
+ },
+ {
+  "word": "Drive",
+  "start": 25.89,
+  "end": 26.34
+ },
+ {
+  "word": "The",
+  "start": 26.84,
+  "end": 26.91
+ },
+ {
+  "word": "trial",
+  "start": 26.91,
+  "end": 27.26
+ },
+ {
+  "word": "began",
+  "start": 27.26,
+  "end": 27.59
+ },
+ {
+  "word": "in",
+  "start": 27.59,
+  "end": 27.69
+ },
+ {
+  "word": "January",
+  "start": 27.69,
+  "end": 28.07
+ },
+ {
+  "word": "nineteen",
+  "start": 28.07,
+  "end": 28.42
+ },
+ {
+  "word": "ninety",
+  "start": 28.42,
+  "end": 28.65
+ },
+ {
+  "word": "five",
+  "start": 28.65,
+  "end": 28.98
+ },
+ {
+  "word": "before",
+  "start": 29.16,
+  "end": 29.4
+ },
+ {
+  "word": "Judge",
+  "start": 29.4,
+  "end": 29.68
+ },
+ {
+  "word": "Lance",
+  "start": 29.68,
+  "end": 29.92
+ },
+ {
+  "word": "Ito",
+  "start": 29.92,
+  "end": 30.3
+ },
+ {
+  "word": "the",
+  "start": 30.48,
+  "end": 30.57
+ },
+ {
+  "word": "first",
+  "start": 30.57,
+  "end": 30.94
+ },
+ {
+  "word": "televised",
+  "start": 30.94,
+  "end": 31.48
+ },
+ {
+  "word": "from",
+  "start": 31.48,
+  "end": 31.61
+ },
+ {
+  "word": "start",
+  "start": 31.61,
+  "end": 31.92
+ },
+ {
+  "word": "to",
+  "start": 31.92,
+  "end": 32.0
+ },
+ {
+  "word": "finish",
+  "start": 32.0,
+  "end": 32.45
+ },
+ {
+  "word": "The",
+  "start": 32.91,
+  "end": 32.98
+ },
+ {
+  "word": "prosecution's",
+  "start": 32.98,
+  "end": 33.7
+ },
+ {
+  "word": "case",
+  "start": 33.7,
+  "end": 33.97
+ },
+ {
+  "word": "was",
+  "start": 33.97,
+  "end": 34.15
+ },
+ {
+  "word": "built",
+  "start": 34.15,
+  "end": 34.4
+ },
+ {
+  "word": "on",
+  "start": 34.4,
+  "end": 34.59
+ },
+ {
+  "word": "blood",
+  "start": 34.59,
+  "end": 34.96
+ },
+ {
+  "word": "and",
+  "start": 35.18,
+  "end": 35.33
+ },
+ {
+  "word": "DNA",
+  "start": 35.33,
+  "end": 35.79
+ },
+ {
+  "word": "they",
+  "start": 35.79,
+  "end": 35.93
+ },
+ {
+  "word": "said",
+  "start": 35.93,
+  "end": 36.15
+ },
+ {
+  "word": "matched",
+  "start": 36.15,
+  "end": 36.48
+ },
+ {
+  "word": "Simpson",
+  "start": 36.48,
+  "end": 36.95
+ },
+ {
+  "word": "one",
+  "start": 37.11,
+  "end": 37.25
+ },
+ {
+  "word": "in",
+  "start": 37.25,
+  "end": 37.33
+ },
+ {
+  "word": "a",
+  "start": 37.33,
+  "end": 37.36
+ },
+ {
+  "word": "hundred",
+  "start": 37.36,
+  "end": 37.77
+ },
+ {
+  "word": "and",
+  "start": 37.77,
+  "end": 37.88
+ },
+ {
+  "word": "seventy",
+  "start": 37.88,
+  "end": 38.2
+ },
+ {
+  "word": "million",
+  "start": 38.2,
+  "end": 38.6
+ },
+ {
+  "word": "But",
+  "start": 38.96,
+  "end": 39.06
+ },
+ {
+  "word": "the",
+  "start": 39.06,
+  "end": 39.13
+ },
+ {
+  "word": "defence",
+  "start": 39.13,
+  "end": 39.53
+ },
+ {
+  "word": "attacked",
+  "start": 39.53,
+  "end": 39.92
+ },
+ {
+  "word": "the",
+  "start": 39.92,
+  "end": 40.01
+ },
+ {
+  "word": "detective",
+  "start": 40.01,
+  "end": 40.49
+ },
+ {
+  "word": "who",
+  "start": 40.49,
+  "end": 40.6
+ },
+ {
+  "word": "found",
+  "start": 40.6,
+  "end": 40.86
+ },
+ {
+  "word": "the",
+  "start": 40.86,
+  "end": 40.92
+ },
+ {
+  "word": "second",
+  "start": 40.92,
+  "end": 41.29
+ },
+ {
+  "word": "glove",
+  "start": 41.29,
+  "end": 41.6
+ },
+ {
+  "word": "Mark",
+  "start": 41.77,
+  "end": 42.08
+ },
+ {
+  "word": "Fuhrman",
+  "start": 42.08,
+  "end": 42.44
+ },
+ {
+  "word": "who",
+  "start": 42.61,
+  "end": 42.76
+ },
+ {
+  "word": "had",
+  "start": 42.76,
+  "end": 42.86
+ },
+ {
+  "word": "climbed",
+  "start": 42.86,
+  "end": 43.17
+ },
+ {
+  "word": "the",
+  "start": 43.17,
+  "end": 43.23
+ },
+ {
+  "word": "wall",
+  "start": 43.23,
+  "end": 43.52
+ },
+ {
+  "word": "without",
+  "start": 43.52,
+  "end": 43.78
+ },
+ {
+  "word": "a",
+  "start": 43.78,
+  "end": 43.81
+ },
+ {
+  "word": "warrant",
+  "start": 43.81,
+  "end": 44.32
+ },
+ {
+  "word": "Then",
+  "start": 44.73,
+  "end": 44.86
+ },
+ {
+  "word": "the",
+  "start": 44.86,
+  "end": 44.94
+ },
+ {
+  "word": "prosecutor",
+  "start": 44.94,
+  "end": 45.54
+ },
+ {
+  "word": "asked",
+  "start": 45.54,
+  "end": 45.77
+ },
+ {
+  "word": "Simpson",
+  "start": 45.77,
+  "end": 46.14
+ },
+ {
+  "word": "to",
+  "start": 46.14,
+  "end": 46.23
+ },
+ {
+  "word": "try",
+  "start": 46.23,
+  "end": 46.53
+ },
+ {
+  "word": "on",
+  "start": 46.53,
+  "end": 46.66
+ },
+ {
+  "word": "the",
+  "start": 46.66,
+  "end": 46.73
+ },
+ {
+  "word": "gloves",
+  "start": 46.73,
+  "end": 47.12
+ },
+ {
+  "word": "and",
+  "start": 47.29,
+  "end": 47.39
+ },
+ {
+  "word": "he",
+  "start": 47.39,
+  "end": 47.47
+ },
+ {
+  "word": "struggled",
+  "start": 47.47,
+  "end": 47.96
+ },
+ {
+  "word": "and",
+  "start": 48.14,
+  "end": 48.29
+ },
+ {
+  "word": "said",
+  "start": 48.29,
+  "end": 48.47
+ },
+ {
+  "word": "they",
+  "start": 48.47,
+  "end": 48.55
+ },
+ {
+  "word": "were",
+  "start": 48.55,
+  "end": 48.67
+ },
+ {
+  "word": "too",
+  "start": 48.67,
+  "end": 48.9
+ },
+ {
+  "word": "tight",
+  "start": 48.9,
+  "end": 49.27
+ },
+ {
+  "word": "Johnnie",
+  "start": 49.76,
+  "end": 50.05
+ },
+ {
+  "word": "Cochran",
+  "start": 50.05,
+  "end": 50.51
+ },
+ {
+  "word": "turned",
+  "start": 50.51,
+  "end": 50.74
+ },
+ {
+  "word": "it",
+  "start": 50.74,
+  "end": 50.82
+ },
+ {
+  "word": "into",
+  "start": 50.82,
+  "end": 50.95
+ },
+ {
+  "word": "the",
+  "start": 50.95,
+  "end": 51.03
+ },
+ {
+  "word": "trial's",
+  "start": 51.03,
+  "end": 51.52
+ },
+ {
+  "word": "most",
+  "start": 51.52,
+  "end": 51.78
+ },
+ {
+  "word": "famous",
+  "start": 51.78,
+  "end": 52.17
+ },
+ {
+  "word": "sentence",
+  "start": 52.17,
+  "end": 52.62
+ },
+ {
+  "word": "if",
+  "start": 52.78,
+  "end": 52.89
+ },
+ {
+  "word": "it",
+  "start": 52.89,
+  "end": 52.96
+ },
+ {
+  "word": "does",
+  "start": 52.96,
+  "end": 53.13
+ },
+ {
+  "word": "not",
+  "start": 53.13,
+  "end": 53.34
+ },
+ {
+  "word": "fit",
+  "start": 53.34,
+  "end": 53.57
+ },
+ {
+  "word": "you",
+  "start": 53.74,
+  "end": 53.85
+ },
+ {
+  "word": "must",
+  "start": 53.85,
+  "end": 54.08
+ },
+ {
+  "word": "acquit",
+  "start": 54.08,
+  "end": 54.5
+ },
+ {
+  "word": "Watch",
+  "start": 54.81,
+  "end": 55.11
+ },
+ {
+  "word": "the",
+  "start": 55.11,
+  "end": 55.18
+ },
+ {
+  "word": "full",
+  "start": 55.18,
+  "end": 55.4
+ },
+ {
+  "word": "story",
+  "start": 55.4,
+  "end": 55.8
+ },
+ {
+  "word": "on",
+  "start": 55.8,
+  "end": 55.91
+ },
+ {
+  "word": "the",
+  "start": 55.91,
+  "end": 55.99
+ },
+ {
+  "word": "channel",
+  "start": 55.99,
+  "end": 56.45
+ }
+]

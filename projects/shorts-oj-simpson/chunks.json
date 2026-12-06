@@ -1,0 +1,594 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.4,
+  "text": "On the third",
+  "width": 611.8,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.4,
+  "end": 0.87,
+  "text": "of October",
+  "width": 530.7,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.05,
+  "end": 1.61,
+  "text": "nineteen ninety",
+  "width": 795.6,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 1.61,
+  "end": 2.66,
+  "text": "five a hundred",
+  "width": 723.8,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.66,
+  "end": 3.37,
+  "text": "million people",
+  "width": 711.0,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.37,
+  "end": 4.02,
+  "text": "watched a clerk",
+  "width": 789.7,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.02,
+  "end": 4.9,
+  "text": "read two words",
+  "width": 773.0,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.18,
+  "end": 5.82,
+  "text": "not guilty",
+  "width": 487.3,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 6.26,
+  "end": 7.26,
+  "text": "OJ Simpson the",
+  "width": 757.3,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 7.26,
+  "end": 7.96,
+  "text": "football hero",
+  "width": 646.7,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.96,
+  "end": 8.41,
+  "text": "turned most",
+  "width": 621.8,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.41,
+  "end": 9.28,
+  "text": "famous defendant",
+  "width": 919.3,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 9.28,
+  "end": 10.12,
+  "text": "in America and",
+  "width": 751.6,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 10.12,
+  "end": 10.69,
+  "text": "the trial that",
+  "width": 643.3,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.69,
+  "end": 11.12,
+  "text": "turned on a",
+  "width": 582.6,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.12,
+  "end": 11.8,
+  "text": "leather glove",
+  "width": 659.3,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.29,
+  "end": 12.8,
+  "text": "On the twelfth",
+  "width": 731.9,
+  "slot": 10
+ },
+ {
+  "i": 17,
+  "start": 12.8,
+  "end": 13.69,
+  "text": "of June nineteen",
+  "width": 824.5,
+  "slot": 16
+ },
+ {
+  "i": 18,
+  "start": 13.69,
+  "end": 14.84,
+  "text": "ninety four Nicole",
+  "width": 899.7,
+  "slot": 18
+ },
+ {
+  "i": 19,
+  "start": 14.84,
+  "end": 15.54,
+  "text": "Brown Simpson",
+  "width": 772.2,
+  "slot": 18
+ },
+ {
+  "i": 20,
+  "start": 15.54,
+  "end": 16.35,
+  "text": "and Ron Goldman",
+  "width": 887.4,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 16.35,
+  "end": 16.76,
+  "text": "were found",
+  "width": 568.5,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.76,
+  "end": 17.6,
+  "text": "stabbed to death",
+  "width": 851.7,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.85,
+  "end": 18.57,
+  "text": "and police found",
+  "width": 833.4,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 18.57,
+  "end": 19.28,
+  "text": "a leather glove",
+  "width": 745.7,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.62,
+  "end": 20.3,
+  "text": "At Simpson's",
+  "width": 635.1,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 20.3,
+  "end": 21.19,
+  "text": "home two miles",
+  "width": 795.8,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 21.19,
+  "end": 22.37,
+  "text": "away detectives",
+  "width": 805.2,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 22.37,
+  "end": 23.0,
+  "text": "found a second",
+  "width": 758.8,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 23.0,
+  "end": 23.75,
+  "text": "dark leather glove",
+  "width": 916.4,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 23.75,
+  "end": 24.38,
+  "text": "behind the guest",
+  "width": 849.0,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.38,
+  "end": 25.23,
+  "text": "house matching",
+  "width": 806.7,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 25.23,
+  "end": 25.61,
+  "text": "the one at",
+  "width": 510.7,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 25.61,
+  "end": 26.34,
+  "text": "Bundy Drive",
+  "width": 610.7,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 26.84,
+  "end": 27.59,
+  "text": "The trial began",
+  "width": 756.7,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 27.59,
+  "end": 28.07,
+  "text": "in January",
+  "width": 509.8,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 28.07,
+  "end": 28.65,
+  "text": "nineteen ninety",
+  "width": 795.6,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 28.65,
+  "end": 29.68,
+  "text": "five before Judge",
+  "width": 847.2,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 29.68,
+  "end": 30.57,
+  "text": "Lance Ito the",
+  "width": 657.5,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 30.57,
+  "end": 31.48,
+  "text": "first televised",
+  "width": 683.3,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 31.48,
+  "end": 32.0,
+  "text": "from start to",
+  "width": 641.9,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 32.0,
+  "end": 32.45,
+  "text": "finish",
+  "width": 280.8,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 32.91,
+  "end": 33.7,
+  "text": "The prosecution's",
+  "width": 877.0,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 33.7,
+  "end": 34.4,
+  "text": "case was built",
+  "width": 701.7,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 34.4,
+  "end": 35.33,
+  "text": "on blood and",
+  "width": 649.9,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 35.33,
+  "end": 36.15,
+  "text": "DNA they said",
+  "width": 703.3,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 36.15,
+  "end": 36.95,
+  "text": "matched Simpson",
+  "width": 891.9,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 37.11,
+  "end": 37.36,
+  "text": "one in a",
+  "width": 395.3,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 37.36,
+  "end": 37.88,
+  "text": "hundred and",
+  "width": 641.6,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 37.88,
+  "end": 38.6,
+  "text": "seventy million",
+  "width": 762.6,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 38.96,
+  "end": 39.53,
+  "text": "But the defence",
+  "width": 792.9,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 39.53,
+  "end": 40.01,
+  "text": "attacked the",
+  "width": 637.6,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 40.01,
+  "end": 40.6,
+  "text": "detective who",
+  "width": 705.4,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 40.6,
+  "end": 41.29,
+  "text": "found the second",
+  "width": 866.6,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 41.29,
+  "end": 42.08,
+  "text": "glove Mark",
+  "width": 557.8,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 42.08,
+  "end": 42.86,
+  "text": "Fuhrman who had",
+  "width": 910.6,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 42.86,
+  "end": 43.52,
+  "text": "climbed the wall",
+  "width": 823.5,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 43.52,
+  "end": 44.32,
+  "text": "without a warrant",
+  "width": 913.0,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 44.73,
+  "end": 44.94,
+  "text": "Then the",
+  "width": 442.6,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 44.94,
+  "end": 45.77,
+  "text": "prosecutor asked",
+  "width": 865.7,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 45.77,
+  "end": 46.53,
+  "text": "Simpson to try",
+  "width": 727.4,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 46.53,
+  "end": 47.12,
+  "text": "on the gloves",
+  "width": 667.2,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 47.29,
+  "end": 47.96,
+  "text": "and he struggled",
+  "width": 849.9,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 48.14,
+  "end": 48.55,
+  "text": "and said they",
+  "width": 668.4,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 48.55,
+  "end": 49.27,
+  "text": "were too tight",
+  "width": 712.7,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 49.76,
+  "end": 50.51,
+  "text": "Johnnie Cochran",
+  "width": 819.9,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 50.51,
+  "end": 50.95,
+  "text": "turned it into",
+  "width": 670.0,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 50.95,
+  "end": 51.78,
+  "text": "the trial's most",
+  "width": 756.9,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 51.78,
+  "end": 52.62,
+  "text": "famous sentence",
+  "width": 853.8,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 52.78,
+  "end": 53.13,
+  "text": "if it does",
+  "width": 429.1,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 53.13,
+  "end": 53.85,
+  "text": "not fit you",
+  "width": 520.1,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 53.85,
+  "end": 55.11,
+  "text": "must acquit Watch",
+  "width": 939.4,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 55.11,
+  "end": 55.8,
+  "text": "the full story",
+  "width": 642.9,
+  "slot": 1
+ },
+ {
+  "i": 73,
+  "start": 55.8,
+  "end": 56.45,
+  "text": "on the channel",
+  "width": 746.3,
+  "slot": 1
+ }
+]
