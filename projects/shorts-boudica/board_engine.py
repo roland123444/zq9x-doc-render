@@ -276,12 +276,12 @@ K = [
      (7.9, 2700, 2374, 0.85, 0),     # coin punch ("Iceni", snap)
      (8.5, 2700, 2374, 0.86, 0),     # coin hold
      (9.45, 2700, 2374, 0.85, 0),    # coin hold ("Prasutagus")
-     (10.5, 2700, 2360, 0.86, 0),    # coin drift
-     (11.5, 2700, 2374, 0.85, 0),    # coin hold
+     (10.5, 2700, 2300, 0.88, 0),    # coin push-in (motion fix: 10-15s was frozen)
+     (11.5, 2700, 2440, 0.84, 0),    # coin pull-back
      (12.25, 2700, 2374, 0.85, 0),   # coin hold (L3 line start)
-     (13.0, 2700, 2360, 0.86, 0),    # coin drift
-     (14.21, 2700, 2374, 0.85, 0),   # coin hold ("Nero")
-     (15.2, 2700, 2360, 0.86, 0),    # coin drift
+     (13.0, 2700, 2300, 0.88, 0),    # coin push-in
+     (14.21, 2700, 2440, 0.84, 0),   # coin pull-back ("Nero")
+     (15.2, 2700, 2374, 0.85, 0),    # coin hold
      (16.1, 2700, 2374, 0.85, 0),    # coin hold
      (16.7, 2700, 2374, 0.85, 0),    # coin hold ("flogged" again)
      (17.55, 1800, 2350, 0.39, 0),   # L4 wide cluster (Rows A-D, all fully in frame)
