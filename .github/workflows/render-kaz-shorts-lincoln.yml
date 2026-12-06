@@ -74,7 +74,7 @@ jobs:
           # No adelay in the shorts (no warning/disclaimer cards). For a
           # mid-film proof the voice is sought to start_frame/30.
           START_S=$(( ${{ inputs.start_frame }} / 30 ))
-          DURATION_S=$(( ( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ) / 30 ))
+          DURATION_S=$(awk "BEGIN { print (${{ inputs.end_frame }} - ${{ inputs.start_frame }}) / 30 }")
           if [ "$START_S" -gt 0 ]; then
             VOICE_IN="-ss $START_S -i voice/voice.wav"
           else
