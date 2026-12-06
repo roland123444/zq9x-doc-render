@@ -1,0 +1,538 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.68,
+  "text": "The wooden horse",
+  "width": 914.0,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.68,
+  "end": 1.42,
+  "text": "almost certainly",
+  "width": 813.5,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.42,
+  "end": 2.58,
+  "text": "never existed but",
+  "width": 869.5,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.58,
+  "end": 3.03,
+  "text": "the city of",
+  "width": 503.0,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.03,
+  "end": 4.03,
+  "text": "Troy was real",
+  "width": 654.2,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 4.42,
+  "end": 4.78,
+  "text": "For three",
+  "width": 458.9,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.78,
+  "end": 5.51,
+  "text": "thousand years",
+  "width": 773.3,
+  "slot": 5
+ },
+ {
+  "i": 7,
+  "start": 5.68,
+  "end": 6.44,
+  "text": "the story passed",
+  "width": 823.0,
+  "slot": 3
+ },
+ {
+  "i": 8,
+  "start": 6.44,
+  "end": 7.42,
+  "text": "as history a",
+  "width": 576.0,
+  "slot": 14
+ },
+ {
+  "i": 9,
+  "start": 7.42,
+  "end": 8.26,
+  "text": "ten-year siege",
+  "width": 709.9,
+  "slot": 8
+ },
+ {
+  "i": 10,
+  "start": 8.26,
+  "end": 8.92,
+  "text": "over a stolen",
+  "width": 644.0,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.92,
+  "end": 9.93,
+  "text": "queen ending in",
+  "width": 808.7,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 9.93,
+  "end": 10.46,
+  "text": "fire",
+  "width": 171.7,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 10.93,
+  "end": 11.59,
+  "text": "Homer sang it",
+  "width": 706.1,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 11.59,
+  "end": 12.02,
+  "text": "in the eighth",
+  "width": 644.1,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 12.02,
+  "end": 12.74,
+  "text": "century before",
+  "width": 739.1,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.74,
+  "end": 13.93,
+  "text": "Christ centuries",
+  "width": 794.4,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 13.93,
+  "end": 14.56,
+  "text": "after any war",
+  "width": 673.4,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 14.56,
+  "end": 14.78,
+  "text": "could have",
+  "width": 540.9,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.78,
+  "end": 15.68,
+  "text": "happened The",
+  "width": 708.6,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.68,
+  "end": 16.42,
+  "text": "Iliad does not",
+  "width": 680.6,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 16.42,
+  "end": 16.91,
+  "text": "tell the whole",
+  "width": 686.5,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.91,
+  "end": 17.79,
+  "text": "war it covers",
+  "width": 639.7,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.79,
+  "end": 18.28,
+  "text": "a few weeks",
+  "width": 609.3,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 18.28,
+  "end": 18.71,
+  "text": "in the tenth",
+  "width": 593.7,
+  "slot": 3
+ },
+ {
+  "i": 25,
+  "start": 18.71,
+  "end": 19.52,
+  "text": "year and ends",
+  "width": 701.0,
+  "slot": 6
+ },
+ {
+  "i": 26,
+  "start": 19.52,
+  "end": 20.13,
+  "text": "with a funeral",
+  "width": 701.1,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 20.31,
+  "end": 20.95,
+  "text": "not the fall",
+  "width": 551.3,
+  "slot": 6
+ },
+ {
+  "i": 28,
+  "start": 21.39,
+  "end": 22.03,
+  "text": "The horse comes",
+  "width": 836.8,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 22.03,
+  "end": 22.74,
+  "text": "later in the",
+  "width": 555.2,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 22.74,
+  "end": 23.7,
+  "text": "Odyssey and in",
+  "width": 750.8,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 23.7,
+  "end": 24.72,
+  "text": "full in Virgil's",
+  "width": 651.1,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.72,
+  "end": 25.81,
+  "text": "Aeneid seven",
+  "width": 661.2,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 25.81,
+  "end": 26.52,
+  "text": "centuries after",
+  "width": 743.0,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 26.52,
+  "end": 26.96,
+  "text": "Homer",
+  "width": 341.1,
+  "slot": 10
+ },
+ {
+  "i": 35,
+  "start": 27.46,
+  "end": 27.86,
+  "text": "In eighteen",
+  "width": 576.5,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 27.86,
+  "end": 29.0,
+  "text": "seventy a German",
+  "width": 902.4,
+  "slot": 37
+ },
+ {
+  "i": 37,
+  "start": 29.0,
+  "end": 29.62,
+  "text": "named Heinrich",
+  "width": 797.5,
+  "slot": 6
+ },
+ {
+  "i": 38,
+  "start": 29.62,
+  "end": 30.45,
+  "text": "Schliemann dug",
+  "width": 800.6,
+  "slot": 16
+ },
+ {
+  "i": 39,
+  "start": 30.45,
+  "end": 31.05,
+  "text": "into a mound",
+  "width": 668.7,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 31.05,
+  "end": 31.73,
+  "text": "in Turkey called",
+  "width": 783.4,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 31.73,
+  "end": 33.01,
+  "text": "Hisarlik and found",
+  "width": 922.2,
+  "slot": 6
+ },
+ {
+  "i": 42,
+  "start": 33.01,
+  "end": 33.78,
+  "text": "a real city",
+  "width": 488.0,
+  "slot": 18
+ },
+ {
+  "i": 43,
+  "start": 34.13,
+  "end": 34.89,
+  "text": "Nine cities lay",
+  "width": 701.0,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 34.89,
+  "end": 35.47,
+  "text": "stacked in that",
+  "width": 750.4,
+  "slot": 15
+ },
+ {
+  "i": 45,
+  "start": 35.47,
+  "end": 36.4,
+  "text": "mound one on",
+  "width": 721.1,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 36.4,
+  "end": 36.78,
+  "text": "top of the",
+  "width": 489.4,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 36.78,
+  "end": 37.77,
+  "text": "last from three",
+  "width": 748.9,
+  "slot": 18
+ },
+ {
+  "i": 48,
+  "start": 37.77,
+  "end": 38.38,
+  "text": "thousand before",
+  "width": 827.3,
+  "slot": 6
+ },
+ {
+  "i": 49,
+  "start": 38.38,
+  "end": 39.13,
+  "text": "Christ to Rome",
+  "width": 740.9,
+  "slot": 20
+ },
+ {
+  "i": 50,
+  "start": 39.58,
+  "end": 40.49,
+  "text": "One layer Troy",
+  "width": 721.8,
+  "slot": 3
+ },
+ {
+  "i": 51,
+  "start": 40.49,
+  "end": 41.53,
+  "text": "Seven A burned",
+  "width": 777.4,
+  "slot": 6
+ },
+ {
+  "i": 52,
+  "start": 41.53,
+  "end": 42.07,
+  "text": "around eleven",
+  "width": 714.8,
+  "slot": 3
+ },
+ {
+  "i": 53,
+  "start": 42.07,
+  "end": 42.56,
+  "text": "eighty before",
+  "width": 670.4,
+  "slot": 3
+ },
+ {
+  "i": 54,
+  "start": 42.56,
+  "end": 43.48,
+  "text": "Christ and held",
+  "width": 758.4,
+  "slot": 6
+ },
+ {
+  "i": 55,
+  "start": 43.48,
+  "end": 44.11,
+  "text": "arrowheads and",
+  "width": 808.3,
+  "slot": 6
+ },
+ {
+  "i": 56,
+  "start": 44.11,
+  "end": 44.55,
+  "text": "bones in the",
+  "width": 616.1,
+  "slot": 6
+ },
+ {
+  "i": 57,
+  "start": 44.55,
+  "end": 45.72,
+  "text": "streets The city",
+  "width": 764.7,
+  "slot": 10
+ },
+ {
+  "i": 58,
+  "start": 45.72,
+  "end": 46.64,
+  "text": "was real the",
+  "width": 609.3,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 46.64,
+  "end": 47.45,
+  "text": "Hittites called it",
+  "width": 797.6,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 47.45,
+  "end": 48.41,
+  "text": "Wilusa and a",
+  "width": 635.3,
+  "slot": 16
+ },
+ {
+  "i": 61,
+  "start": 48.41,
+  "end": 49.05,
+  "text": "war was fought",
+  "width": 777.8,
+  "slot": 6
+ },
+ {
+  "i": 62,
+  "start": 49.05,
+  "end": 49.61,
+  "text": "there but the",
+  "width": 663.3,
+  "slot": 6
+ },
+ {
+  "i": 63,
+  "start": 49.61,
+  "end": 50.43,
+  "text": "horse belongs to",
+  "width": 832.6,
+  "slot": 6
+ },
+ {
+  "i": 64,
+  "start": 50.43,
+  "end": 51.71,
+  "text": "the poets Watch",
+  "width": 813.2,
+  "slot": 6
+ },
+ {
+  "i": 65,
+  "start": 51.71,
+  "end": 52.39,
+  "text": "the full story",
+  "width": 642.9,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 52.39,
+  "end": 53.04,
+  "text": "on the channel",
+  "width": 746.3,
+  "slot": 1
+ }
+]
