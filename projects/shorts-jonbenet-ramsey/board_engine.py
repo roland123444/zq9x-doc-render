@@ -362,6 +362,10 @@ def cam(t):
 # YEAR_CARD, never only small paper text). No tag for L5 (the autopsy beat
 # is carried by the STRANGULATION paper + the basement punch) and none for
 # the grave (small source, never punched — it rides the Row E cluster).
+# Tag 9 ("STILL OPEN") uses slot "above": the police punch centres the
+# photo at screen y=600, so a below1 tag (y~800) would sit under the CTA
+# title (y 700-810) once the end card opens at 52.7 — proof 1 showed the
+# red title striking through the tag. Above the photo (y~345) it is clear.
 TAGS = [
         ("house", "BOULDER \u00b7 COLORADO", 0.0, "below1", 0),
         ("christmas_tree", "THE DAY AFTER CHRISTMAS", 4.08, "below1", 0),
@@ -371,7 +375,7 @@ TAGS = [
         ("fingerprint", "NO ONE EVER CHARGED", 34.60, "below1", 0),
         ("courthouse", "GRAND JURY \u00b7 1999", 38.95, "below1", 0),
         ("dna_lab", "UNKNOWN MALE DNA", 44.19, "below1", 0),
-        ("police_car", "STILL OPEN", 50.27, "below1", 0),
+        ("police_car", "STILL OPEN", 50.27, "above", 0),
        ]
 TAG_FONT_PX = 38
 TAG_CPS = 22  # typing speed, chars/s
