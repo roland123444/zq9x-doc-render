@@ -44,13 +44,10 @@ vertical fork of the long engine (copied from the Frank Abagnale scaffold).
 
 ## Audit result
 
-Run 3 (2026-12-06): **0 failures, 0 warnings** (run 1 had 10 failures;
-run 2 had 1; fixes: tags 4–8 moved from line starts to their punch
-words — at cluster framings the wide tags ran off the frame edge;
-DOVER STREET paper moved 4700 → 5100 — its screen box met the 2010
-year card mid-glide at 42.4–42.7; court hold key added at 50.89 so red
-stays on screen through 50.0; 49.0 drift key enlarged to a 50px
-push-up — the 44.5/45.0 5s motion windows were under threshold).
+Run 5 (2026-12-06): **0 failures, 0 warnings** (run 4 had 1 failure:
+the 21.1–22.5 glide to the Row B cluster swept photos across the
+frame and left caption 28 with no free slot — fixed with a 0.05s snap
+to the cluster at 21.15; run 3 had 0/0 before the pull-back fixes).
 70 caption events, max rendered width 925 px (limit 940), 0 out of
 0.1–2.5 s range, 0 internal gaps > 0.4 s. SFX bed: 171 clicks (9 tags),
 3 thuds, 16 rope scratches, 57.10 s.

@@ -71,7 +71,7 @@ NEED = [("forty million", "new_bond_street", 1.53), ("Graff", "mayfair_street", 
         ("Calderwood", "woolwich_court", 47.39),
         ("two minutes", "diamonds_close", 52.52)]
 # (e)/(g) board-as-board + wide holds: (t, min photos, min papers, label).
-BOARD_CHECKS = [(22.5, 3, 1, "Row B cluster"), (37.0, 3, 1, "Row D cluster"),
+BOARD_CHECKS = [(22.5, 3, 1, "Row B cluster"), (30.0, 3, 1, "Row C cluster"),
                 (57.0, 10, 2, "full board")]
 # (f) sampled hold frames (stable framings — not mid-whip moments).
 F_SAMPLES = [1.8, 2.5, 3.5, 5.0, 6.5, 9.8, 10.5, 17.4, 25.3, 28.3,

@@ -268,13 +268,13 @@ K = [
      (9.46, 900, 2324, 0.85, 0),     # black_cab punch ("taxi")
      (10.1, 900, 2324, 0.86, 0),     # black_cab hold
      (11.0, 900, 2310, 0.87, 0),     # black_cab drift
-     (12.5, 1800, 1900, 0.50, 0),    # L3 tail glide (Row A cluster)
-     (14.29, 1800, 1900, 0.53, 0),   # L4 approach (Row A cluster)
+     (12.9, 900, 2310, 0.87, 0),     # black_cab hold — glide only after tag 3 dies (12.88)
+     (14.29, 1800, 1900, 0.53, 0),   # Row A cluster arrival (glide 12.9-14.29)
      (17.03, 2700, 2300, 0.90, 0),   # latex_mask punch ("masks") — z 0.90: 500w * 0.90 = 450px
      (17.7, 2700, 2300, 0.91, 0),    # latex_mask hold
-     (18.7, 1800, 2700, 0.55, 0),    # L5 glide to Row B cluster
-     (19.92, 1800, 2700, 0.55, 0),   # Row B cluster hold (L5 start)
-     (22.5, 1800, 2700, 0.56, 0),    # Row B drift (keeps the 19.92-24.95 gap under 5s)
+     (21.1, 2700, 2300, 0.91, 0),    # latex_mask hold — move only after tag 4 dies (21.03)
+     (21.15, 1800, 2700, 0.55, 0),   # Row B cluster arrival (0.05s snap — a glide here sweeps photos across the frame and leaves caption 28 with no free slot)
+     (22.5, 1800, 2700, 0.56, 0),    # Row B cluster drift
      (24.95, 900, 3124, 0.85, 0),    # diamond_ring punch ("forty-three")
      (25.6, 900, 3124, 0.86, 0),     # diamond_ring hold
      (27.99, 2700, 3124, 0.85, 0),   # diamond_necklace punch ("necklaces")
@@ -284,12 +284,12 @@ K = [
      (33.8, 900, 3924, 0.86, 0),     # blue_bmw hold
      (35.40, 2700, 3924, 0.85, 0),   # silver_mercedes punch ("Mercedes")
      (36.0, 2700, 3924, 0.86, 0),    # silver_mercedes hold
-     (36.49, 1800, 4300, 0.50, 0),   # L7 glide to Row D cluster
-     (37.87, 2700, 4724, 0.85, 0),   # mobile_phone punch ("phone")
+     (37.2, 2700, 3924, 0.86, 0),    # silver_mercedes hold — glide only after tag 6 dies (37.11)
+     (37.87, 2700, 4724, 0.85, 0),   # mobile_phone punch ("phone", 0.67s whip down)
      (38.5, 2700, 4724, 0.86, 0),    # mobile_phone hold
      (39.5, 2700, 4710, 0.87, 0),    # mobile_phone drift
-     (41.0, 1800, 4300, 0.52, 0),    # L7 tail glide (Row D cluster)
-     (42.05, 1800, 5100, 0.50, 0),   # L8 glide to Row E cluster (2010 year card at 42.14)
+     (41.9, 2700, 4710, 0.87, 0),    # mobile_phone hold — glide only after tag 7 dies (41.87)
+     (43.4, 1800, 5100, 0.50, 0),    # Row E cluster arrival (glide 41.9-43.4; 2010 year card at 42.14, mid-glide)
      (43.46, 900, 5524, 0.85, 0),    # woolwich_court punch ("Kassaye") + 23 YEARS stamp
      (44.1, 900, 5524, 0.86, 0),     # woolwich_court hold
      (45.0, 900, 5510, 0.87, 0),     # woolwich_court drift
