@@ -165,7 +165,7 @@ def _slot_defs():
 SLOT_DEFS = _slot_defs()
 # CTA end-card text boxes (screen overlay, t > CTA_T) — during the end card
 # the board is dimmed to 15%, so captions clear these boxes, not the photos.
-_ft = be.font(be.SERIF, 110); _tw = _ft.getbbox(be.CTA_TITLE)[2]
+_ft = be.font(be.SERIF, be.CTA_TITLE_SIZE); _tw = _ft.getbbox(be.CTA_TITLE)[2]  # size from engine (90 after CTA-title fix)
 _fm = be.font(be.MONO, 40)
 _w1 = _fm.getbbox(be.CTA_SUB1)[2]; _w2 = _fm.getbbox(be.CTA_SUB2)[2]
 CTA_TEXT_BOXES = [("CTA title", ((W-_tw)/2, 700, (W+_tw)/2, 810)),
@@ -541,6 +541,11 @@ else: fail("hook tag not on screen at 1.0s (r)")
 if abs(be.CTA_T - (DUR - 4.0)) < 1e-9:
     print(f"ok:   CTA card last 4.0s ({be.CTA_T}-{DUR}) (s)")
 else: fail(f"CTA window {be.CTA_T}-{DUR} != last 4s (s)")
+# CTA title must fit fully in frame (gate s): width <=1000px, margins >=40px.
+# (v1 passed the audit with a 1108px title because nothing checked containment.)
+if _tw <= 1000 and (W - _tw) / 2 >= 40:
+    print(f"ok:   CTA title {_tw}px wide, margins {(W-_tw)/2:.0f}px each side (s)")
+else: fail(f"CTA title {_tw}px wide, margins {(W-_tw)/2:.0f}px — CLIPPED (s)")
 watch = [w for w in words if w["word"] == CTA_SPOKEN_WORD]
 if watch and be.CTA_T <= watch[0]["start"] <= DUR:
     print(f"ok:   CTA spoken at {watch[0]['start']}: {CTA_SPOKEN_WORD!r} ... (s)")

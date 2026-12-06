@@ -113,6 +113,7 @@ WW, WH = 3600, 6400
 R = 2.0  # card pixels per world unit
 CTA_T = DUR - 4.0  # end card: dim board + title + CTA, last ~4s (53.8-57.8)
 CTA_TITLE = "THE GREAT PYRAMID"   # red serif title
+CTA_TITLE_SIZE = 90  # was 110: 1108px wide, clipped T/D at both edges (fix 2026-12-06); 90 -> 907px, ~86px margins
 CTA_SUB1 = "NOT BUILT BY SLAVES"  # mono (<=1000px at 40px mono)
 CTA_SUB2 = "WATCH THE FULL STORY ON THE CHANNEL"  # mono (spoken in L9 + on screen)
 
@@ -547,7 +548,7 @@ def screen_overlays(img, t):
         out *= (1 - .85*a)
         pil = Image.fromarray(cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(pil, "RGBA")
         al = int(255*a)
-        text_center(d, 700, CTA_TITLE, font(SERIF, 110), RED+(al,))
+        text_center(d, 700, CTA_TITLE, font(SERIF, CTA_TITLE_SIZE), RED+(al,))
         text_center(d, 880, CTA_SUB1, font(MONO, 40), (220, 220, 212, al))
         text_center(d, 950, CTA_SUB2, font(MONO, 40), (220, 220, 212, al))
         o = cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR)
