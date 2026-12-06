@@ -1,0 +1,882 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.09
+ },
+ {
+  "word": "chief",
+  "start": 0.09,
+  "end": 0.37
+ },
+ {
+  "word": "executive",
+  "start": 0.37,
+  "end": 0.93
+ },
+ {
+  "word": "escaped",
+  "start": 0.93,
+  "end": 1.28
+ },
+ {
+  "word": "Japan",
+  "start": 1.28,
+  "end": 1.65
+ },
+ {
+  "word": "hidden",
+  "start": 1.65,
+  "end": 2.0
+ },
+ {
+  "word": "in",
+  "start": 2.0,
+  "end": 2.11
+ },
+ {
+  "word": "a",
+  "start": 2.11,
+  "end": 2.14
+ },
+ {
+  "word": "music",
+  "start": 2.14,
+  "end": 2.5
+ },
+ {
+  "word": "box",
+  "start": 2.5,
+  "end": 2.89
+ },
+ {
+  "word": "and",
+  "start": 3.07,
+  "end": 3.21
+ },
+ {
+  "word": "no",
+  "start": 3.21,
+  "end": 3.37
+ },
+ {
+  "word": "one",
+  "start": 3.37,
+  "end": 3.57
+ },
+ {
+  "word": "stopped",
+  "start": 3.57,
+  "end": 3.98
+ },
+ {
+  "word": "him",
+  "start": 3.98,
+  "end": 4.15
+ },
+ {
+  "word": "Carlos",
+  "start": 4.6,
+  "end": 5.04
+ },
+ {
+  "word": "Ghosn",
+  "start": 5.04,
+  "end": 5.3
+ },
+ {
+  "word": "saved",
+  "start": 5.3,
+  "end": 5.6
+ },
+ {
+  "word": "Nissan",
+  "start": 5.6,
+  "end": 6.09
+ },
+ {
+  "word": "then",
+  "start": 6.26,
+  "end": 6.42
+ },
+ {
+  "word": "ran",
+  "start": 6.42,
+  "end": 6.74
+ },
+ {
+  "word": "from",
+  "start": 6.74,
+  "end": 6.89
+ },
+ {
+  "word": "his",
+  "start": 6.89,
+  "end": 7.03
+ },
+ {
+  "word": "trial",
+  "start": 7.03,
+  "end": 7.45
+ },
+ {
+  "word": "in",
+  "start": 7.45,
+  "end": 7.54
+ },
+ {
+  "word": "a",
+  "start": 7.54,
+  "end": 7.58
+ },
+ {
+  "word": "box",
+  "start": 7.58,
+  "end": 8.1
+ },
+ {
+  "word": "In",
+  "start": 8.57,
+  "end": 8.67
+ },
+ {
+  "word": "nineteen",
+  "start": 8.67,
+  "end": 9.01
+ },
+ {
+  "word": "ninety-nine",
+  "start": 9.01,
+  "end": 9.68
+ },
+ {
+  "word": "Renault",
+  "start": 9.9,
+  "end": 10.26
+ },
+ {
+  "word": "bought",
+  "start": 10.26,
+  "end": 10.47
+ },
+ {
+  "word": "a",
+  "start": 10.47,
+  "end": 10.5
+ },
+ {
+  "word": "third",
+  "start": 10.5,
+  "end": 10.81
+ },
+ {
+  "word": "of",
+  "start": 10.81,
+  "end": 10.89
+ },
+ {
+  "word": "Nissan",
+  "start": 10.89,
+  "end": 11.35
+ },
+ {
+  "word": "for",
+  "start": 11.35,
+  "end": 11.49
+ },
+ {
+  "word": "five",
+  "start": 11.49,
+  "end": 11.9
+ },
+ {
+  "word": "billion",
+  "start": 11.9,
+  "end": 12.23
+ },
+ {
+  "word": "dollars",
+  "start": 12.23,
+  "end": 12.75
+ },
+ {
+  "word": "seven",
+  "start": 13.17,
+  "end": 13.53
+ },
+ {
+  "word": "losing",
+  "start": 13.53,
+  "end": 13.9
+ },
+ {
+  "word": "years",
+  "start": 13.9,
+  "end": 14.19
+ },
+ {
+  "word": "out",
+  "start": 14.19,
+  "end": 14.28
+ },
+ {
+  "word": "of",
+  "start": 14.28,
+  "end": 14.36
+ },
+ {
+  "word": "eight",
+  "start": 14.45,
+  "end": 14.69
+ },
+ {
+  "word": "and",
+  "start": 14.69,
+  "end": 14.83
+ },
+ {
+  "word": "twenty-two",
+  "start": 14.83,
+  "end": 15.36
+ },
+ {
+  "word": "billion",
+  "start": 15.36,
+  "end": 15.65
+ },
+ {
+  "word": "dollars",
+  "start": 15.65,
+  "end": 16.02
+ },
+ {
+  "word": "of",
+  "start": 16.02,
+  "end": 16.1
+ },
+ {
+  "word": "debt",
+  "start": 16.1,
+  "end": 16.34
+ },
+ {
+  "word": "Ghosn",
+  "start": 16.7,
+  "end": 16.89
+ },
+ {
+  "word": "arrived",
+  "start": 16.89,
+  "end": 17.31
+ },
+ {
+  "word": "in",
+  "start": 17.31,
+  "end": 17.43
+ },
+ {
+  "word": "Tokyo",
+  "start": 17.43,
+  "end": 17.99
+ },
+ {
+  "word": "the",
+  "start": 18.2,
+  "end": 18.27
+ },
+ {
+  "word": "first",
+  "start": 18.27,
+  "end": 18.63
+ },
+ {
+  "word": "foreigner",
+  "start": 18.63,
+  "end": 18.98
+ },
+ {
+  "word": "ever",
+  "start": 18.98,
+  "end": 19.17
+ },
+ {
+  "word": "to",
+  "start": 19.17,
+  "end": 19.27
+ },
+ {
+  "word": "run",
+  "start": 19.27,
+  "end": 19.48
+ },
+ {
+  "word": "a",
+  "start": 19.48,
+  "end": 19.53
+ },
+ {
+  "word": "Japanese",
+  "start": 19.53,
+  "end": 20.13
+ },
+ {
+  "word": "car",
+  "start": 20.13,
+  "end": 20.38
+ },
+ {
+  "word": "company",
+  "start": 20.38,
+  "end": 20.87
+ },
+ {
+  "word": "and",
+  "start": 21.08,
+  "end": 21.18
+ },
+ {
+  "word": "in",
+  "start": 21.18,
+  "end": 21.27
+ },
+ {
+  "word": "eighteen",
+  "start": 21.27,
+  "end": 21.59
+ },
+ {
+  "word": "months",
+  "start": 21.59,
+  "end": 21.88
+ },
+ {
+  "word": "Nissan",
+  "start": 21.88,
+  "end": 22.2
+ },
+ {
+  "word": "was",
+  "start": 22.2,
+  "end": 22.33
+ },
+ {
+  "word": "profitable",
+  "start": 22.33,
+  "end": 22.88
+ },
+ {
+  "word": "again",
+  "start": 22.88,
+  "end": 23.2
+ },
+ {
+  "word": "On",
+  "start": 23.81,
+  "end": 23.89
+ },
+ {
+  "word": "the",
+  "start": 23.89,
+  "end": 23.96
+ },
+ {
+  "word": "nineteenth",
+  "start": 23.96,
+  "end": 24.35
+ },
+ {
+  "word": "of",
+  "start": 24.35,
+  "end": 24.41
+ },
+ {
+  "word": "November",
+  "start": 24.41,
+  "end": 24.85
+ },
+ {
+  "word": "twenty",
+  "start": 25.03,
+  "end": 25.31
+ },
+ {
+  "word": "eighteen",
+  "start": 25.31,
+  "end": 25.68
+ },
+ {
+  "word": "prosecutors",
+  "start": 25.87,
+  "end": 26.49
+ },
+ {
+  "word": "boarded",
+  "start": 26.49,
+  "end": 26.78
+ },
+ {
+  "word": "his",
+  "start": 26.78,
+  "end": 26.94
+ },
+ {
+  "word": "jet",
+  "start": 26.94,
+  "end": 27.15
+ },
+ {
+  "word": "at",
+  "start": 27.15,
+  "end": 27.24
+ },
+ {
+  "word": "Haneda",
+  "start": 27.24,
+  "end": 27.49
+ },
+ {
+  "word": "Airport",
+  "start": 27.49,
+  "end": 27.99
+ },
+ {
+  "word": "and",
+  "start": 27.99,
+  "end": 28.09
+ },
+ {
+  "word": "arrested",
+  "start": 28.09,
+  "end": 28.52
+ },
+ {
+  "word": "him",
+  "start": 28.52,
+  "end": 28.72
+ },
+ {
+  "word": "and",
+  "start": 28.9,
+  "end": 29.03
+ },
+ {
+  "word": "he",
+  "start": 29.03,
+  "end": 29.11
+ },
+ {
+  "word": "denied",
+  "start": 29.11,
+  "end": 29.49
+ },
+ {
+  "word": "every",
+  "start": 29.49,
+  "end": 29.78
+ },
+ {
+  "word": "charge",
+  "start": 29.78,
+  "end": 30.32
+ },
+ {
+  "word": "A",
+  "start": 30.71,
+  "end": 30.75
+ },
+ {
+  "word": "hundred",
+  "start": 30.75,
+  "end": 31.04
+ },
+ {
+  "word": "and",
+  "start": 31.04,
+  "end": 31.14
+ },
+ {
+  "word": "eight",
+  "start": 31.14,
+  "end": 31.32
+ },
+ {
+  "word": "days",
+  "start": 31.32,
+  "end": 31.63
+ },
+ {
+  "word": "in",
+  "start": 31.63,
+  "end": 31.69
+ },
+ {
+  "word": "detention",
+  "start": 31.69,
+  "end": 32.28
+ },
+ {
+  "word": "then",
+  "start": 32.46,
+  "end": 32.65
+ },
+ {
+  "word": "bail",
+  "start": 32.65,
+  "end": 33.08
+ },
+ {
+  "word": "a",
+  "start": 33.26,
+  "end": 33.29
+ },
+ {
+  "word": "camera",
+  "start": 33.29,
+  "end": 33.7
+ },
+ {
+  "word": "in",
+  "start": 33.7,
+  "end": 33.78
+ },
+ {
+  "word": "his",
+  "start": 33.78,
+  "end": 33.93
+ },
+ {
+  "word": "home",
+  "start": 33.93,
+  "end": 34.23
+ },
+ {
+  "word": "no",
+  "start": 34.42,
+  "end": 34.64
+ },
+ {
+  "word": "internet",
+  "start": 34.64,
+  "end": 35.05
+ },
+ {
+  "word": "and",
+  "start": 35.22,
+  "end": 35.33
+ },
+ {
+  "word": "no",
+  "start": 35.33,
+  "end": 35.5
+ },
+ {
+  "word": "contact",
+  "start": 35.5,
+  "end": 35.99
+ },
+ {
+  "word": "with",
+  "start": 35.99,
+  "end": 36.08
+ },
+ {
+  "word": "his",
+  "start": 36.08,
+  "end": 36.21
+ },
+ {
+  "word": "wife",
+  "start": 36.21,
+  "end": 36.46
+ },
+ {
+  "word": "Carole",
+  "start": 36.46,
+  "end": 36.87
+ },
+ {
+  "word": "On",
+  "start": 37.24,
+  "end": 37.32
+ },
+ {
+  "word": "the",
+  "start": 37.32,
+  "end": 37.38
+ },
+ {
+  "word": "twenty-ninth",
+  "start": 37.38,
+  "end": 37.86
+ },
+ {
+  "word": "of",
+  "start": 37.86,
+  "end": 37.93
+ },
+ {
+  "word": "December",
+  "start": 37.93,
+  "end": 38.38
+ },
+ {
+  "word": "twenty",
+  "start": 38.56,
+  "end": 38.83
+ },
+ {
+  "word": "nineteen",
+  "start": 38.83,
+  "end": 39.27
+ },
+ {
+  "word": "he",
+  "start": 39.45,
+  "end": 39.6
+ },
+ {
+  "word": "took",
+  "start": 39.6,
+  "end": 39.82
+ },
+ {
+  "word": "the",
+  "start": 39.82,
+  "end": 39.9
+ },
+ {
+  "word": "bullet",
+  "start": 39.9,
+  "end": 40.21
+ },
+ {
+  "word": "train",
+  "start": 40.21,
+  "end": 40.52
+ },
+ {
+  "word": "to",
+  "start": 40.52,
+  "end": 40.67
+ },
+ {
+  "word": "Osaka",
+  "start": 40.67,
+  "end": 41.22
+ },
+ {
+  "word": "and",
+  "start": 41.22,
+  "end": 41.37
+ },
+ {
+  "word": "climbed",
+  "start": 41.37,
+  "end": 41.74
+ },
+ {
+  "word": "into",
+  "start": 41.74,
+  "end": 41.94
+ },
+ {
+  "word": "an",
+  "start": 41.94,
+  "end": 42.02
+ },
+ {
+  "word": "audio",
+  "start": 42.02,
+  "end": 42.4
+ },
+ {
+  "word": "equipment",
+  "start": 42.4,
+  "end": 42.81
+ },
+ {
+  "word": "case",
+  "start": 42.81,
+  "end": 43.14
+ },
+ {
+  "word": "with",
+  "start": 43.46,
+  "end": 43.58
+ },
+ {
+  "word": "holes",
+  "start": 43.58,
+  "end": 43.95
+ },
+ {
+  "word": "drilled",
+  "start": 43.95,
+  "end": 44.29
+ },
+ {
+  "word": "so",
+  "start": 44.29,
+  "end": 44.46
+ },
+ {
+  "word": "he",
+  "start": 44.46,
+  "end": 44.55
+ },
+ {
+  "word": "could",
+  "start": 44.55,
+  "end": 44.71
+ },
+ {
+  "word": "breathe",
+  "start": 44.71,
+  "end": 45.07
+ },
+ {
+  "word": "The",
+  "start": 45.66,
+  "end": 45.73
+ },
+ {
+  "word": "jet",
+  "start": 45.73,
+  "end": 45.98
+ },
+ {
+  "word": "left",
+  "start": 45.98,
+  "end": 46.2
+ },
+ {
+  "word": "Kansai",
+  "start": 46.2,
+  "end": 46.68
+ },
+ {
+  "word": "stopped",
+  "start": 46.86,
+  "end": 47.28
+ },
+ {
+  "word": "in",
+  "start": 47.28,
+  "end": 47.37
+ },
+ {
+  "word": "Istanbul",
+  "start": 47.37,
+  "end": 48.03
+ },
+ {
+  "word": "and",
+  "start": 48.2,
+  "end": 48.31
+ },
+ {
+  "word": "by",
+  "start": 48.31,
+  "end": 48.44
+ },
+ {
+  "word": "morning",
+  "start": 48.44,
+  "end": 48.8
+ },
+ {
+  "word": "he",
+  "start": 48.8,
+  "end": 48.92
+ },
+ {
+  "word": "was",
+  "start": 48.92,
+  "end": 49.15
+ },
+ {
+  "word": "in",
+  "start": 49.15,
+  "end": 49.28
+ },
+ {
+  "word": "Beirut",
+  "start": 49.28,
+  "end": 49.8
+ },
+ {
+  "word": "a",
+  "start": 50.05,
+  "end": 50.11
+ },
+ {
+  "word": "country",
+  "start": 50.11,
+  "end": 50.48
+ },
+ {
+  "word": "with",
+  "start": 50.48,
+  "end": 50.64
+ },
+ {
+  "word": "no",
+  "start": 50.64,
+  "end": 50.89
+ },
+ {
+  "word": "extradition",
+  "start": 50.89,
+  "end": 51.46
+ },
+ {
+  "word": "treaty",
+  "start": 51.46,
+  "end": 51.78
+ },
+ {
+  "word": "with",
+  "start": 51.78,
+  "end": 51.92
+ },
+ {
+  "word": "Japan",
+  "start": 51.92,
+  "end": 52.46
+ },
+ {
+  "word": "Watch",
+  "start": 52.93,
+  "end": 53.22
+ },
+ {
+  "word": "the",
+  "start": 53.22,
+  "end": 53.3
+ },
+ {
+  "word": "full",
+  "start": 53.3,
+  "end": 53.52
+ },
+ {
+  "word": "story",
+  "start": 53.52,
+  "end": 53.91
+ },
+ {
+  "word": "on",
+  "start": 53.91,
+  "end": 54.03
+ },
+ {
+  "word": "the",
+  "start": 54.03,
+  "end": 54.1
+ },
+ {
+  "word": "channel",
+  "start": 54.1,
+  "end": 54.56
+ }
+]
