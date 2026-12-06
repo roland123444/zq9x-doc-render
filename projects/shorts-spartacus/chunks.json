@@ -1,0 +1,554 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.78,
+  "text": "Six thousand men",
+  "width": 894.2,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.78,
+  "end": 1.49,
+  "text": "were crucified",
+  "width": 709.2,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.49,
+  "end": 2.14,
+  "text": "along a single",
+  "width": 693.0,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.14,
+  "end": 3.25,
+  "text": "road all because",
+  "width": 811.1,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.25,
+  "end": 3.94,
+  "text": "of one slave",
+  "width": 595.9,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 4.1,
+  "end": 5.07,
+  "text": "Spartacus the",
+  "width": 689.0,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 5.07,
+  "end": 5.9,
+  "text": "slave who scared",
+  "width": 849.1,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.9,
+  "end": 6.59,
+  "text": "Rome to death",
+  "width": 734.4,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 7.15,
+  "end": 7.85,
+  "text": "In seventy-three",
+  "width": 822.3,
+  "slot": 16
+ },
+ {
+  "i": 9,
+  "start": 7.85,
+  "end": 8.62,
+  "text": "BC at a",
+  "width": 347.1,
+  "slot": 2
+ },
+ {
+  "i": 10,
+  "start": 8.62,
+  "end": 9.48,
+  "text": "gladiator school in",
+  "width": 928.5,
+  "slot": 10
+ },
+ {
+  "i": 11,
+  "start": 9.48,
+  "end": 10.3,
+  "text": "Capua about",
+  "width": 634.2,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 10.3,
+  "end": 10.92,
+  "text": "seventy men",
+  "width": 637.8,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 10.92,
+  "end": 11.51,
+  "text": "fought their way",
+  "width": 837.7,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 11.51,
+  "end": 12.06,
+  "text": "out with kitchen",
+  "width": 826.0,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 12.06,
+  "end": 13.34,
+  "text": "knives They fled",
+  "width": 805.1,
+  "slot": 16
+ },
+ {
+  "i": 16,
+  "start": 13.34,
+  "end": 14.31,
+  "text": "to Mount Vesuvius",
+  "width": 928.6,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 14.49,
+  "end": 14.98,
+  "text": "and when Rome",
+  "width": 802.7,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 14.98,
+  "end": 15.74,
+  "text": "sent soldiers to",
+  "width": 765.3,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 15.74,
+  "end": 16.52,
+  "text": "trap them they",
+  "width": 752.0,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 16.52,
+  "end": 17.09,
+  "text": "climbed down the",
+  "width": 891.0,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 17.09,
+  "end": 17.97,
+  "text": "cliff on ladders",
+  "width": 741.1,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 17.97,
+  "end": 18.88,
+  "text": "of wild vine",
+  "width": 574.7,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 18.88,
+  "end": 19.36,
+  "text": "and routed the",
+  "width": 746.4,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 19.36,
+  "end": 20.12,
+  "text": "camp by night",
+  "width": 712.1,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 20.5,
+  "end": 21.25,
+  "text": "With every victory",
+  "width": 910.2,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 21.25,
+  "end": 22.21,
+  "text": "more slaves joined",
+  "width": 931.9,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 22.21,
+  "end": 22.91,
+  "text": "them until the",
+  "width": 722.4,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 22.91,
+  "end": 23.55,
+  "text": "ancient writers",
+  "width": 761.3,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 23.55,
+  "end": 23.86,
+  "text": "say they",
+  "width": 416.1,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 23.86,
+  "end": 24.53,
+  "text": "numbered seventy",
+  "width": 932.6,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.53,
+  "end": 25.02,
+  "text": "thousand",
+  "width": 475.8,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 25.51,
+  "end": 26.28,
+  "text": "Spartacus beat",
+  "width": 747.0,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 26.28,
+  "end": 26.86,
+  "text": "every general",
+  "width": 682.9,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 26.86,
+  "end": 27.83,
+  "text": "Rome sent and",
+  "width": 744.5,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 27.83,
+  "end": 28.35,
+  "text": "with the Alps",
+  "width": 657.9,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 28.35,
+  "end": 29.07,
+  "text": "open before him",
+  "width": 821.9,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 29.24,
+  "end": 29.93,
+  "text": "his army turned",
+  "width": 801.4,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 29.93,
+  "end": 30.9,
+  "text": "back south for",
+  "width": 721.5,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 30.9,
+  "end": 32.11,
+  "text": "reasons no slave's",
+  "width": 898.4,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 32.11,
+  "end": 32.91,
+  "text": "voice survives to",
+  "width": 831.0,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 32.91,
+  "end": 33.25,
+  "text": "tell",
+  "width": 163.5,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 33.8,
+  "end": 34.93,
+  "text": "Rome sent Crassus",
+  "width": 937.4,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 35.11,
+  "end": 35.77,
+  "text": "the richest man",
+  "width": 789.7,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 35.77,
+  "end": 36.39,
+  "text": "in Rome to",
+  "width": 538.7,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 36.39,
+  "end": 37.16,
+  "text": "finish the war",
+  "width": 692.4,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 37.45,
+  "end": 37.92,
+  "text": "and he walled",
+  "width": 695.6,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 37.92,
+  "end": 38.42,
+  "text": "off the toe",
+  "width": 523.9,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 38.42,
+  "end": 38.97,
+  "text": "of Italy and",
+  "width": 572.1,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 38.97,
+  "end": 39.87,
+  "text": "shut Spartacus",
+  "width": 745.3,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 39.87,
+  "end": 40.48,
+  "text": "inside like a",
+  "width": 593.3,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 40.48,
+  "end": 41.48,
+  "text": "cage In",
+  "width": 364.8,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 41.48,
+  "end": 42.62,
+  "text": "seventy-one BC",
+  "width": 764.6,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 42.8,
+  "end": 43.37,
+  "text": "near the river",
+  "width": 688.1,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 43.37,
+  "end": 44.91,
+  "text": "Silarus Spartacus",
+  "width": 858.1,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 44.91,
+  "end": 45.93,
+  "text": "fell fighting his",
+  "width": 757.8,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 45.93,
+  "end": 46.92,
+  "text": "body never found",
+  "width": 876.9,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 47.11,
+  "end": 47.87,
+  "text": "and six thousand",
+  "width": 855.2,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 47.87,
+  "end": 48.52,
+  "text": "survivors were",
+  "width": 735.3,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 48.52,
+  "end": 49.55,
+  "text": "crucified along the",
+  "width": 938.0,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 49.55,
+  "end": 50.26,
+  "text": "Appian Way",
+  "width": 590.2,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 50.76,
+  "end": 51.32,
+  "text": "Two thousand",
+  "width": 705.2,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 51.32,
+  "end": 51.97,
+  "text": "years later we",
+  "width": 707.0,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 51.97,
+  "end": 52.41,
+  "text": "remember the",
+  "width": 720.0,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 52.41,
+  "end": 53.32,
+  "text": "slave not the",
+  "width": 647.8,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 53.32,
+  "end": 54.24,
+  "text": "men who crucified",
+  "width": 924.2,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 54.24,
+  "end": 55.24,
+  "text": "him Watch the",
+  "width": 730.2,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 55.24,
+  "end": 55.99,
+  "text": "full story on",
+  "width": 602.3,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 55.99,
+  "end": 56.52,
+  "text": "the channel",
+  "width": 592.7,
+  "slot": 1
+ }
+]
