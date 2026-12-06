@@ -44,7 +44,20 @@ vertical fork of the long engine (copied from the Frank Abagnale scaffold).
 
 ## Audit result
 
-(TBD — run 1 pending.)
+Run 3 (2026-12-06): **0 failures, 0 warnings** (86 ok lines). Run 1 had
+62 failures; run 2 had 3 (all first-pass Cap1 caption placements). Fixes:
+map-punch cx 1800→1580 (pit1+edict fully in frame); cluster holds cx
+1800→900; L9 cluster removed (warrior hold through 51.0); tag 2 slot
+below1→below2 (tag 1 alive until 4.0); P1 y 1550→1750 (tags 3/4 landed
+on it); P3 y 3200→3000 (210 BC year card crossed it mid-glide); L4
+cluster 21.4→19.5. After slots were written, `make_captions.py` was
+re-run and the audit re-run to confirm 0/0.
+- 17 cards (12 photos, 5 papers), 16 tags, 16 ropes, 8 ovals, 2 stamps
+  (FIRST EMPEROR on qin_map @10.38, SEALED on tomb_mound @41.31).
+- 4 year cards: 259 BC @5.47, 221 BC @8.48, 210 BC @29.47, 1974 @43.33.
+- 71 caption events, max rendered width 928 px (limit 940), 0 out of
+  0.1–2.5 s range, 0 internal gaps > 0.4 s.
+- SFX bed: 311 clicks (16 tags), 2 thuds, 16 rope scratches, 57.30 s.
 
 ## Fact notes (from BEAT-NOTES.md — hold these)
 
