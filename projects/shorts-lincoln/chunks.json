@@ -1,0 +1,578 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.74,
+  "text": "John Wilkes Booth",
+  "width": 907.0,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.74,
+  "end": 1.31,
+  "text": "did not plan",
+  "width": 600.0,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.31,
+  "end": 1.97,
+  "text": "to kill Abraham",
+  "width": 771.2,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 1.97,
+  "end": 2.7,
+  "text": "Lincoln at first",
+  "width": 725.8,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.89,
+  "end": 3.34,
+  "text": "he planned to",
+  "width": 690.1,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.34,
+  "end": 3.87,
+  "text": "steal him",
+  "width": 463.5,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.32,
+  "end": 4.76,
+  "text": "In the winter",
+  "width": 654.5,
+  "slot": 5
+ },
+ {
+  "i": 7,
+  "start": 4.76,
+  "end": 5.12,
+  "text": "of eighteen",
+  "width": 572.5,
+  "slot": 5
+ },
+ {
+  "i": 8,
+  "start": 5.12,
+  "end": 6.12,
+  "text": "sixty-four Booth",
+  "width": 808.4,
+  "slot": 6
+ },
+ {
+  "i": 9,
+  "start": 6.12,
+  "end": 6.85,
+  "text": "gathered six men",
+  "width": 870.7,
+  "slot": 6
+ },
+ {
+  "i": 10,
+  "start": 6.85,
+  "end": 7.33,
+  "text": "to kidnap the",
+  "width": 670.7,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 7.33,
+  "end": 7.89,
+  "text": "president and",
+  "width": 692.9,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 7.89,
+  "end": 8.37,
+  "text": "carry him to",
+  "width": 611.2,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 8.37,
+  "end": 9.33,
+  "text": "Richmond The",
+  "width": 711.4,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 9.33,
+  "end": 9.93,
+  "text": "ransom was the",
+  "width": 795.2,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 9.93,
+  "end": 10.99,
+  "text": "prisoners tens of",
+  "width": 841.2,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 10.99,
+  "end": 11.47,
+  "text": "thousands of",
+  "width": 652.1,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 11.47,
+  "end": 11.91,
+  "text": "Confederate",
+  "width": 617.8,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 11.91,
+  "end": 12.76,
+  "text": "soldiers and the",
+  "width": 799.7,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 12.76,
+  "end": 13.65,
+  "text": "prisoner exchange",
+  "width": 925.5,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 13.65,
+  "end": 14.7,
+  "text": "had stopped They",
+  "width": 883.0,
+  "slot": 16
+ },
+ {
+  "i": 21,
+  "start": 14.7,
+  "end": 15.21,
+  "text": "met at Mary",
+  "width": 613.5,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 15.21,
+  "end": 16.12,
+  "text": "Surratt's boarding",
+  "width": 909.9,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 16.12,
+  "end": 16.73,
+  "text": "house where",
+  "width": 641.0,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 16.73,
+  "end": 17.33,
+  "text": "Booth laid out",
+  "width": 707.8,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 17.33,
+  "end": 18.28,
+  "text": "the plan seize",
+  "width": 687.3,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 18.28,
+  "end": 19.02,
+  "text": "Lincoln and hold",
+  "width": 825.0,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 19.02,
+  "end": 19.75,
+  "text": "him for ransom",
+  "width": 771.8,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 20.14,
+  "end": 20.28,
+  "text": "On the",
+  "width": 339.5,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 20.28,
+  "end": 20.83,
+  "text": "seventeenth of",
+  "width": 751.5,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 20.83,
+  "end": 21.66,
+  "text": "March eighteen",
+  "width": 787.1,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 21.66,
+  "end": 22.6,
+  "text": "sixty-five they",
+  "width": 704.8,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 22.6,
+  "end": 23.07,
+  "text": "waited on the",
+  "width": 690.1,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 23.07,
+  "end": 23.47,
+  "text": "road with",
+  "width": 480.2,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 23.47,
+  "end": 24.41,
+  "text": "handcuffs and",
+  "width": 714.7,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 24.41,
+  "end": 25.0,
+  "text": "Lincoln never",
+  "width": 672.4,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 25.0,
+  "end": 25.38,
+  "text": "came",
+  "width": 269.1,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 25.91,
+  "end": 26.34,
+  "text": "On the ninth",
+  "width": 636.5,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 26.34,
+  "end": 27.18,
+  "text": "of April eighteen",
+  "width": 837.2,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 27.18,
+  "end": 28.18,
+  "text": "sixty-five Lee",
+  "width": 656.4,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 28.18,
+  "end": 28.72,
+  "text": "surrendered at",
+  "width": 747.0,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 28.72,
+  "end": 29.9,
+  "text": "Appomattox and",
+  "width": 836.0,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 29.9,
+  "end": 30.53,
+  "text": "nothing was left",
+  "width": 815.6,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 30.53,
+  "end": 31.21,
+  "text": "to trade for",
+  "width": 572.9,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 31.63,
+  "end": 32.2,
+  "text": "Booth changed",
+  "width": 755.0,
+  "slot": 12
+ },
+ {
+  "i": 45,
+  "start": 32.2,
+  "end": 33.03,
+  "text": "the plan from",
+  "width": 682.3,
+  "slot": 14
+ },
+ {
+  "i": 46,
+  "start": 33.03,
+  "end": 33.79,
+  "text": "one kidnapping to",
+  "width": 912.0,
+  "slot": 14
+ },
+ {
+  "i": 47,
+  "start": 33.79,
+  "end": 34.57,
+  "text": "three murders",
+  "width": 721.5,
+  "slot": 14
+ },
+ {
+  "i": 48,
+  "start": 34.77,
+  "end": 35.78,
+  "text": "himself for Lincoln",
+  "width": 932.6,
+  "slot": 16
+ },
+ {
+  "i": 49,
+  "start": 35.97,
+  "end": 36.91,
+  "text": "Powell for Seward",
+  "width": 891.3,
+  "slot": 18
+ },
+ {
+  "i": 50,
+  "start": 37.09,
+  "end": 37.86,
+  "text": "and Atzerodt for",
+  "width": 819.7,
+  "slot": 18
+ },
+ {
+  "i": 51,
+  "start": 37.86,
+  "end": 38.86,
+  "text": "Johnson to cut",
+  "width": 721.5,
+  "slot": 6
+ },
+ {
+  "i": 52,
+  "start": 38.86,
+  "end": 39.3,
+  "text": "the head off",
+  "width": 608.0,
+  "slot": 18
+ },
+ {
+  "i": 53,
+  "start": 39.3,
+  "end": 39.89,
+  "text": "the government",
+  "width": 810.9,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 40.24,
+  "end": 40.82,
+  "text": "On the fourteenth",
+  "width": 913.6,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 40.82,
+  "end": 41.77,
+  "text": "of April eighteen",
+  "width": 837.2,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 41.77,
+  "end": 42.96,
+  "text": "sixty-five Booth",
+  "width": 781.8,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 42.96,
+  "end": 43.45,
+  "text": "slipped into",
+  "width": 587.2,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 43.45,
+  "end": 44.29,
+  "text": "Lincoln's box and",
+  "width": 856.9,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 44.29,
+  "end": 45.64,
+  "text": "fired and Lincoln",
+  "width": 838.6,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 45.64,
+  "end": 46.25,
+  "text": "died the next",
+  "width": 660.4,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 46.25,
+  "end": 47.24,
+  "text": "morning the first",
+  "width": 858.6,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 47.24,
+  "end": 47.99,
+  "text": "president ever",
+  "width": 722.0,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 47.99,
+  "end": 48.67,
+  "text": "assassinated",
+  "width": 642.0,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 49.15,
+  "end": 49.92,
+  "text": "Four were hanged",
+  "width": 904.6,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 50.16,
+  "end": 50.79,
+  "text": "Mary Surratt",
+  "width": 639.8,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 50.97,
+  "end": 51.6,
+  "text": "Lewis Powell",
+  "width": 633.8,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 51.78,
+  "end": 52.88,
+  "text": "David Herold and",
+  "width": 861.2,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 52.88,
+  "end": 53.75,
+  "text": "George Atzerodt",
+  "width": 818.5,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 54.19,
+  "end": 54.8,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 54.8,
+  "end": 55.38,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 55.38,
+  "end": 55.85,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
