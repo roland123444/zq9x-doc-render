@@ -594,17 +594,22 @@ def build():
     add(make_paper([('73 BOXES EMPTIED', 36), ('GOLD - DIAMONDS - CASH', 36)], 700, 260), 1800, 3500, 0, 32.52, "make_paper", 700, 260)
     add(make_paper([('BRIAN READER - 76', 36), ('RINGLEADER', 36)], 600, 260), 1800, 5450, 0, 38.69, "make_paper", 600, 260)
     # Photos appear at LINE starts (not trigger words) so each punch-in lands
-    # on a fully opaque photo.
+    # on a fully opaque photo. Cards fade in over 0.45s after t0, so a card
+    # whose punch lands <0.45s after its line start appears at the PREVIOUS
+    # word start instead: drill+cabinet at "shaft" 19.12 (punch 19.98),
+    # premises at "empty-handed" 24.97 (punch 26.24), cctv at "robbery" 44.2
+    # (punch 45.04). Each fades in off-frame and is fully opaque at its punch
+    # (before this fix the drill/cctv punches landed on a near-black frame).
     add(make_card(IMG["hatton_map"], 1400), 1800, 800, 0, 0.0, "make_card", 1400, PHOTO["hatton_map"]["h"])
     add(make_card(IMG["building"], 450), 900, 1950, -2, 0.0, "make_card", 450, PHOTO["building"]["h"])
     add(make_card(IMG["vault_wall"], 600), 2700, 1950, 2, 0.0, "make_card", 600, PHOTO["vault_wall"]["h"])
     add(make_card(IMG["boxes"], 600), 900, 2750, -2, 6.83, "make_card", 600, PHOTO["boxes"]["h"])
     add(make_card(IMG["shaft"], 600), 900, 3550, -2, 13.87, "make_card", 600, PHOTO["shaft"]["h"])
-    add(make_card(IMG["drill"], 450), 2700, 2750, 2, 19.93, "make_card", 450, PHOTO["drill"]["h"])
-    add(make_card(IMG["cabinet"], 600), 2700, 3550, 2, 19.93, "make_card", 600, PHOTO["cabinet"]["h"])
-    add(make_card(IMG["premises"], 600), 900, 4350, -2, 26.15, "make_card", 600, PHOTO["premises"]["h"])
+    add(make_card(IMG["drill"], 450), 2700, 2750, 2, 19.12, "make_card", 450, PHOTO["drill"]["h"])
+    add(make_card(IMG["cabinet"], 600), 2700, 3550, 2, 19.12, "make_card", 600, PHOTO["cabinet"]["h"])
+    add(make_card(IMG["premises"], 600), 900, 4350, -2, 24.97, "make_card", 600, PHOTO["premises"]["h"])
     add(make_card(IMG["gold"], 600), 900, 5150, -2, 38.69, "make_card", 600, PHOTO["gold"]["h"])
-    add(make_card(IMG["cctv"], 600), 2700, 4350, 2, 45.04, "make_card", 600, PHOTO["cctv"]["h"])
+    add(make_card(IMG["cctv"], 600), 2700, 4350, 2, 44.2, "make_card", 600, PHOTO["cctv"]["h"])
     add(make_card(IMG["court"], 600), 2700, 5150, 2, 45.04, "make_card", 600, PHOTO["court"]["h"])
     add(make_card(IMG["diamonds"], 450), 1800, 5950, 0, 49.98, "make_card", 450, PHOTO["diamonds"]["h"])
     # Three stamps: £14 MILLION on the vault wall (L1, "fourteen" 4.63),
