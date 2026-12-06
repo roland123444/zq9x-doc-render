@@ -183,10 +183,12 @@ SLOT_DEFS = _slot_defs()
 # the board is dimmed to 15%, so captions clear these boxes, not the photos.
 _ft = be.font(be.SERIF, 110); _tw = _ft.getbbox(be.CTA_TITLE)[2]
 _fm = be.font(be.MONO, 40)
-_w1 = _fm.getbbox(be.CTA_SUB1)[2]; _w2 = _fm.getbbox(be.CTA_SUB2)[2]
+_w1a = _fm.getbbox(be.CTA_SUB1_LINES[0])[2]; _w1b = _fm.getbbox(be.CTA_SUB1_LINES[1])[2]
+_w2 = _fm.getbbox(be.CTA_SUB2)[2]
 CTA_TEXT_BOXES = [("CTA title", ((W-_tw)/2, 700, (W+_tw)/2, 810)),
-                  ("CTA sub1", ((W-_w1)/2, 880, (W+_w1)/2, 920)),
-                  ("CTA sub2", ((W-_w2)/2, 950, (W+_w2)/2, 990))]
+                  ("CTA sub1a", ((W-_w1a)/2, 880, (W+_w1a)/2, 920)),
+                  ("CTA sub1b", ((W-_w1b)/2, 950, (W+_w1b)/2, 990)),
+                  ("CTA sub2", ((W-_w2)/2, 1030, (W+_w2)/2, 1070))]
 def caption_box(ev, slot):
     y0, y1 = SLOT_DEFS[slot-1][1], SLOT_DEFS[slot-1][2]
     w = ev["width"]
@@ -559,6 +561,12 @@ watch = [w for w in words if w["word"] == CTA_SPOKEN_WORD]
 if watch and be.CTA_T <= watch[0]["start"] <= DUR:
     print(f"ok:   CTA spoken at {watch[0]['start']}: {CTA_SPOKEN_WORD!r} ... (s)")
 else: fail(f"CTA not spoken in the last 4s: {watch} (s)")
+# NEW CTA RULE (v2 fix, 2026-12-06): every CTA line must fit in frame with
+# margin on both sides — the v1 sub1 measured 1583px at MONO 40 and clipped
+# ~251px at each edge. Gate: rendered width <= 1000px (>=40px margin/side).
+for _ln, _w in [("CTA title", _tw), ("CTA sub1a", _w1a), ("CTA sub1b", _w1b), ("CTA sub2", _w2)]:
+    if _w <= 1000: print(f"ok:   {_ln} width {_w}px <= 1000 (fits, margin {(W-_w)//2}px/side) (s)")
+    else: fail(f"{_ln} width {_w}px > 1000 — clipped at the frame edges (s)")
 
 # ================= B&W =================
 src = open(os.path.join(PROJ, "board_engine.py")).read()

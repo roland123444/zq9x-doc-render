@@ -120,7 +120,13 @@ WW, WH = 3600, 6400
 R = 2.0  # card pixels per world unit
 CTA_T = DUR - 4.0  # end card: dim board + title + CTA, last ~4s (49.1-53.1)
 CTA_TITLE = "TAYLOR SWIFT"   # red serif title
-CTA_SUB1 = "THE 2 BILLION DOLLAR TOUR THAT STARTED WITH HER MUSIC BEING STOLEN"  # the long's title, mono
+# CTA sub1 WRAPPED (v2 fix, 2026-12-06): the single line measured 1583px at
+# MONO 40 on a 1080px frame — clipped ~251px at BOTH edges through the whole
+# CTA hold ("...ON DOLLAR TOUR THAT STARTED WITH HER MUSIC BE..."). Two
+# lines, each <=1000px, so the full text fits with margin on both sides.
+CTA_SUB1_LINES = ["THE 2 BILLION DOLLAR TOUR THAT STARTED",  # 911px -> x 84-995
+                  "WITH HER MUSIC BEING STOLEN"]              # 648px -> x 216-864
+CTA_SUB1 = " ".join(CTA_SUB1_LINES)  # full text, kept for reference
 CTA_SUB2 = "WATCH THE FULL STORY ON THE CHANNEL"  # mono (spoken in L9 + on screen)
 
 def font(p, s): return ImageFont.truetype(p, int(s))
@@ -509,8 +515,9 @@ def screen_overlays(img, t):
         pil = Image.fromarray(cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(pil, "RGBA")
         al = int(255*a)
         text_center(d, 700, CTA_TITLE, font(SERIF, 110), RED+(al,))
-        text_center(d, 880, CTA_SUB1, font(MONO, 40), (220, 220, 212, al))
-        text_center(d, 950, CTA_SUB2, font(MONO, 40), (220, 220, 212, al))
+        text_center(d, 880, CTA_SUB1_LINES[0], font(MONO, 40), (220, 220, 212, al))
+        text_center(d, 950, CTA_SUB1_LINES[1], font(MONO, 40), (220, 220, 212, al))
+        text_center(d, 1030, CTA_SUB2, font(MONO, 40), (220, 220, 212, al))
         o = cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR)
         return (o * fade).astype(np.uint8)
     return np.clip(out, 0, 255).astype(np.uint8)
