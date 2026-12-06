@@ -561,3 +561,57 @@ def build():
             (make_stamp("CONFESSED"), (2700, 5100), -12, 45.40, None)]
 
 SHAKE_TIMES = (37.71, 45.40)  # stamp slams: STRIPPED (jersey) + CONFESSED (2010 portrait); shake 0.35 s, RGB split 0.2 s
+
+def render(frames, out):
+    bg = build_bg(); stamps = build()
+    yy, xx = np.ogrid[:H, :W]; vig = 1 - .45*np.clip(((xx-W/2)/(W*.62))**2 + ((yy-H/2)/(H*.62))**2, 0, 1)
+    vig = vig[..., None].astype(np.float32)
+    grains = [rng.normal(0, 7, (H, W, 1)).astype(np.float32) for _ in range(6)]
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    for fi in frames:
+        t = fi / FPS; C = list(cam(t))
+        for st in SHAKE_TIMES:  # stamp shakes
+            if st < t < st+.35:
+                k = (1-(t-st)/.35)*14; C[0] += k*math.sin(t*90)/C[2]; C[1] += k*math.cos(t*77)/C[2]
+        frame = cv2.warpAffine(bg, world_M(C), (W, H), flags=cv2.INTER_LINEAR, borderValue=BOARD_BGR).astype(np.float32)
+        for cd in CARDS:
+            if t < cd["t0"]: continue
+            u = (t - cd["t0"]) / .45
+            sc = 1.12 - .12*backout(u); dy = -60*(1-ease(u))
+            p = to_screen(cd["c"], C); r = max(cd["img"].shape[:2]) / R * C[2]
+            if p[0]+r < 0 or p[0]-r > W or p[1]+r < 0 or p[1]-r > H: continue
+            im = cd["img"]
+            if u < 1:
+                im = im.copy(); im[..., 3] = (im[..., 3] * ss(u*1.6)).astype(np.uint8)
+            blend(frame, im, card_M(dict(cd, img=im), C, sc, dy))
+        for (stamp, c, rot, t0, t1) in stamps:
+            if t > t0:
+                im = stamp
+                if t1 is not None and t > t1 - 0.5:
+                    fade = 1 - ss((t - (t1 - 0.5)) / 0.5)
+                    if fade <= 0: continue
+                    im = stamp.copy(); im[..., 3] = (im[..., 3] * fade).astype(np.uint8)
+                u = (t-t0)/.2; sc = 1.6 - .6*backout(u, 2.2)
+                sd = dict(img=im, c=c, rot=rot)
+                blend(frame, im, card_M(sd, C, sc))
+        frame = np.clip(frame, 0, 255).astype(np.uint8)
+        frame = draw_overlays(frame, t, C)
+        frame = screen_overlays(frame, t)
+        f = frame.astype(np.float32)
+        for st in SHAKE_TIMES:  # RGB split on each stamp slam
+            if st < t < st+.2:
+                k = 1-(t-st)/.2
+                f[..., 2] = np.roll(f[..., 2], int(10*k), axis=1); f[..., 0] = np.roll(f[..., 0], -int(10*k), axis=1)
+        f = f * vig + grains[fi % 6]
+        if t < .5: f *= t/.5
+        ff.stdin.write(np.clip(f, 0, 255).astype(np.uint8).tobytes())
+    ff.stdin.close(); ff.wait()
+
+if __name__ == "__main__":
+    mode = sys.argv[1]
+    if mode == "stills":
+        ts = [float(x) for x in sys.argv[2].split(",")]
+        render([int(t*FPS) for t in ts], "stills.mp4")
+    else:
+        render(range(int(sys.argv[2]), int(sys.argv[3])), sys.argv[4])
