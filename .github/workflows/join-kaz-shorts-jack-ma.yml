@@ -106,3 +106,5 @@ jobs:
           path: board-master.mp4
           if-no-files-found: error
           retention-days: 30
+
+# re-parse touch 2026-12-06: force GitHub workflow_dispatch re-index
