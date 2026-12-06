@@ -87,16 +87,18 @@ IMG = {k: os.path.join(BASE, "assets", v) for k, v in dict(
     la_court="la_court.jpg", santa_maria="santa_maria.jpg",
     forest_lawn="forest_lawn.jpg", mj_vienna="mj_vienna.jpg").items()}
 # Crops (briefed): mj_hub only — the Alan Light solo close-up has a
-# stranger's green-striped sleeve fragment at the far left edge (x 0-90 of
-# 896); cropping it leaves MJ's face fully in frame. Every other photo is
-# used full-frame as gathered.
+# stranger's green-striped sleeve at the far left edge (x 0-230 of 896;
+# the first 90px crop left ~140px of it, a quarter of the photo — fixed
+# 2026-12-06 after the proof showed it). Crop (230,0,896,1000) removes it
+# to a ~10px edge strip; MJ's face + cap fully in frame. Every other photo
+# is used full-frame as gathered.
 # PHOTO heights below are computed from the real image aspect so audit and
 # draw agree. NOTE: the first "Neverland Ranch (14454994488).jpg" was a
 # tree-bark close-up — replaced by "Neverland Ranch(14641191312).jpg"
 # (gatehouse + oaks + hills, the ranch entrance). The Grammy is the 2003
 # Technical Grammy statuette (generic object visual, plaque illegible at
 # card size — Abagnale Ford-cheque precedent).
-CROPS = {"mj_hub": (90, 0, 896, 1252)}
+CROPS = {"mj_hub": (230, 0, 896, 1000)}
 
 W, H, FPS = 1080, 1920, 30
 DUR = 56.7  # 1,701 frames; voice 54.745 + 1.955 tail (film 56.7s)
@@ -357,7 +359,7 @@ TAG_CPS = 22  # typing speed, chars/s
 LINES = [
     ((300, 1320), (3300, 1320), 0.0, 1.2),      # rail
     ((1489, 800), (2061, 800), 0.0, 1.2),       # mj_hub -> o2_arena (the man + the comeback)
-    ((1200, 1241), (1200, 1320), 0.0, 1.2),     # mj_hub -> rail
+    ((1200, 1227), (1200, 1320), 0.0, 1.2),     # mj_hub -> rail (bottom edge 1227 after the sleeve crop)
     ((2400, 1031), (2400, 1320), 0.0, 1.2),     # o2_arena -> rail
     ((900, 1320), (900, 1661), 4.73, 1.2),      # rail -> gary_indiana
     ((2700, 1320), (2700, 1684), 11.55, 1.2),   # rail -> white_house
@@ -378,7 +380,7 @@ LINES = [
 # mj_stage, neverland, santa_maria, forest_lawn. Each draws on its
 # narration beat (t0 = the naming word start).
 ELLS = [
-    ((1200, 800), 260, 320, 0.70, 0.5),    # mj_hub (the hook — "died at fifty")
+    ((1110, 740), 200, 280, 0.70, 0.5),    # mj_hub (the hook — "died at fifty"; centred on the face+cap after the sleeve crop)
     ((2400, 800), 280, 180, 3.45, 0.5),    # o2_arena (the comeback)
     ((900, 1900), 260, 170, 6.01, 0.5),    # gary_indiana (Gary)
     ((2700, 1900), 260, 170, 12.69, 0.5),  # white_house (Thriller / the award year)
