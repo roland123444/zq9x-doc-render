@@ -7,6 +7,10 @@ name: Join Kaz film + captions (Taylor Swift short)
 # No vintage inserts, no splice — the shorts are board-only.
 #
 # Frame budget: 1,593 frames = 53.1 s at 30 fps (51.11 s narration + tail).
+# Chunk-targeted re-join (v2 fix, 2026-12-06): when run_id_chunk2 is set,
+# parts 0-1 come from run_id and part-2 is replaced by the artifact from
+# the chunk-2-only re-render run, so only the changed chunk is re-rendered.
+# When run_id_chunk2 is empty the join behaves exactly as before.
 # Board chunks are silent; voice comes only from voice/voice.wav + the SFX
 # bed from voice/sfx_bed.wav here, with explicit -map 0:v:0 -map "[aout]".
 
@@ -16,6 +20,12 @@ on:
       run_id:
         description: "Run ID of the render-kaz-shorts-taylor-swift-full run holding the shorts-taylor-swift-part-* artifacts"
         required: true
+        type: string
+
+      run_id_chunk2:
+        description: "Optional run ID of a chunk-2-only re-render run; when set, part-2 comes from that run and parts 0-1 from run_id"
+        required: false
+        default: ''
         type: string
 
 jobs:
@@ -54,6 +64,27 @@ jobs:
           path: parts
           run-id: ${{ inputs.run_id }}
           github-token: ${{ github.token }}
+
+      - name: Override part-2 from chunk-2-only re-render run
+        if: ${{ inputs.run_id_chunk2 != '' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: shorts-taylor-swift-part-2
+          path: parts-new
+          run-id: ${{ inputs.run_id_chunk2 }}
+          github-token: ${{ github.token }}
+
+      - name: Replace part-2 with the re-rendered chunk
+        if: ${{ inputs.run_id_chunk2 != '' }}
+        run: |
+          ls -la parts-new/
+          if [ -f parts-new/part-2.mp4 ]; then SRC=parts-new/part-2.mp4;
+          elif [ -f parts-new/shorts-taylor-swift-part-2/part-2.mp4 ]; then SRC=parts-new/shorts-taylor-swift-part-2/part-2.mp4;
+          else echo "re-rendered part-2 not found"; ls -R parts-new; exit 1; fi
+          rm -rf parts/shorts-taylor-swift-part-2
+          mkdir -p parts/shorts-taylor-swift-part-2
+          cp "$SRC" parts/shorts-taylor-swift-part-2/part-2.mp4
+          ls -la parts/ parts/shorts-taylor-swift-part-2/
 
       - name: Verify parts + concat board master
         run: |
