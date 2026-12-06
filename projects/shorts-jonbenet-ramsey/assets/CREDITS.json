@@ -1,0 +1,145 @@
+{
+ "house": {
+  "file": "File:Picture for Seminar.jpg",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jahnaiyabonaparte",
+  "description": "Ramsey house where JonBenet body was found and where the family lived.",
+  "source": "https://commons.wikimedia.org/wiki/File%3APicture_for_Seminar.jpg",
+  "width": 800,
+  "height": 600,
+  "sha256": "0263d0bf92f1a91c25984924a98162bdd4a0d0569fb0746831ea0af92845a42f"
+ },
+ "flatirons": {
+  "file": "File:Flatirons Sunrise.jpg",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Tyler Cipriani",
+  "description": "View of Flatirons from Chautauqua at Sunrise in February 2017",
+  "source": "https://commons.wikimedia.org/wiki/File%3AFlatirons_Sunrise.jpg",
+  "width": 6030,
+  "height": 3259,
+  "sha256": "6dc4d368cb9ae89ded4be96bf86f3357741beb947d3c2bc7a622d6bcd38b63c4"
+ },
+ "christmas_tree": {
+  "file": "File:1996 U.S. Capitol Christmas Tree (31805188425).jpg",
+  "licence": "Public domain",
+  "licence_url": "",
+  "artist": "USCapitol",
+  "description": "The 1996 tree was a 75 foot Engelmann Spruce from Manti-LaSal National Forest, Utah.\nThe regular practice of displaying a Christmas tree on the Capitol Grounds is relatively recent. Records at the Arc",
+  "source": "https://commons.wikimedia.org/wiki/File%3A1996_U.S._Capitol_Christmas_Tree_%2831805188425%29.jpg",
+  "width": 2028,
+  "height": 2500,
+  "sha256": "d38f41db540579246d96042b42ad4b34079c430492420048a826ef9fb1342121"
+ },
+ "staircase": {
+  "file": "File:Old wooden house's steep staircase in Seki-Juku JPN.jpg",
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Odyssey",
+  "description": "三重県亀山市の関宿にある古民家の階段",
+  "source": "https://commons.wikimedia.org/wiki/File%3AOld_wooden_house%27s_steep_staircase_in_Seki-Juku_JPN.jpg",
+  "width": 1280,
+  "height": 857,
+  "sha256": "d2c325c35252db971a2d0abac8c61f769c82c4be0f5ebc1aeaf3a37c23617a65"
+ },
+ "writing_hands": {
+  "file": "File:M. Klein's hands, writing. Wellcome L0018664.jpg",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "?",
+  "description": "M. Klein's hands, writing.\n\nArchives &amp; Manuscripts\nKeywords: cmac/pp/kle; cmac/pp/kle. access restricted; cmac/pp/kle/a.111; klein, melanie {1882-1960}; Melanie Klein; Hans A. Thorner",
+  "source": "https://commons.wikimedia.org/wiki/File%3AM._Klein%27s_hands%2C_writing._Wellcome_L0018664.jpg",
+  "width": 1610,
+  "height": 1186,
+  "sha256": "ca1fd7612f39c35d6c1ec70acc96fc42d34fd694a977bcdd19faf131ff13c67a"
+ },
+ "basement_stairs": {
+  "file": "File:Stirling, Carnegie Public Library - Basement stairs and window.jpg",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "StirlingLibsAndArchives",
+  "description": "This is a photo of listed building number",
+  "source": "https://commons.wikimedia.org/wiki/File%3AStirling%2C_Carnegie_Public_Library_-_Basement_stairs_and_window.jpg",
+  "width": 3264,
+  "height": 2448,
+  "sha256": "d5b0bb273b0b19e5dcecd7d6a9d7565d235019e86991e8090783c9fb2498a3f8"
+ },
+ "fingerprint": {
+  "file": "File:Fingerprint Evidence (3326288985).jpg",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "frankieleon",
+  "description": "Fingerprint Evidence",
+  "source": "https://commons.wikimedia.org/wiki/File%3AFingerprint_Evidence_%283326288985%29.jpg",
+  "width": 4000,
+  "height": 3000,
+  "sha256": "b4d896a924c6043b48707f6b5b4d9ade63289b70ad69bc3f736fe1bfe03c665c"
+ },
+ "pearl_street": {
+  "file": "File:Pearl Street - Downtown Boulder - Colorado in Winter (52878129986).jpg",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Tony Webster",
+  "description": "Pearl Street in downtown Boulder, Colorado, between 14th and 15th Street, on February 2, 2023.",
+  "source": "https://commons.wikimedia.org/wiki/File%3APearl_Street_-_Downtown_Boulder_-_Colorado_in_Winter_%2852878129986%29.jpg",
+  "width": 9504,
+  "height": 6336,
+  "sha256": "d229506545b5c183e280cfbe892876357cfd83c679e18f7b1edc257ab54a125c"
+ },
+ "courthouse": {
+  "file": "File:Boulder County Historic Courthouse - Colorado (52868596491).jpg",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Tony Webster",
+  "description": "The Boulder County Historic Court House on Pearl Street in downtown Boulder, Colorado.",
+  "source": "https://commons.wikimedia.org/wiki/File%3ABoulder_County_Historic_Courthouse_-_Colorado_%2852868596491%29.jpg",
+  "width": 9432,
+  "height": 6288,
+  "sha256": "6c33b8f46f072b521781001371d39a38a2003894dd4c3705179d74e1c1c50639"
+ },
+ "dna_lab": {
+  "file": "File:Armed Forces DNA Identification Laboratory analysts 2018.jpg",
+  "licence": "Public domain",
+  "licence_url": "",
+  "artist": "Air Force Staff Sgt. Nicole Leidholm, photographer",
+  "description": "Armed Forces DNA Identification Laboratory analysts place samples into cartridges before loading them into a next-generation DNA sequencing instrument, Aug. 24, 2018. In 2016, AFDIL developed and fore",
+  "source": "https://commons.wikimedia.org/wiki/File%3AArmed_Forces_DNA_Identification_Laboratory_analysts_2018.jpg",
+  "width": 1800,
+  "height": 1200,
+  "sha256": "7b0607e054340411552374840bb851bc8dda3ab15c2a0c65613a29530d8d6f92"
+ },
+ "police_car": {
+  "file": "File:United States Park Police Car (27414443550).jpg",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Tony Hisgett from Birmingham, UK",
+  "description": "United States Park Police Car",
+  "source": "https://commons.wikimedia.org/wiki/File%3AUnited_States_Park_Police_Car_%2827414443550%29.jpg",
+  "width": 4445,
+  "height": 2937,
+  "sha256": "e62c47e6b0f3663d222661325b7daf1a536c74129c8f58eb477c4ad8124b74f4"
+ },
+ "grave": {
+  "file": "File:JonBenét Ramsey grave.jpg",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Taurusrus",
+  "description": "JonBenét Ramsey grave at Saint James Episcopal Cemetery in Marietta, Georgia.",
+  "source": "https://commons.wikimedia.org/wiki/File%3AJonBen%C3%A9t_Ramsey_grave.jpg",
+  "width": 329,
+  "height": 438,
+  "sha256": "11edb943ac8d45df0cedc1887c292c5ad4d61b3a91a05ce31f8fbabd10fdb2ae"
+ },
+ "boulder_map": {
+  "file": "File:Map of Boulder Colorado - DPLA - c305449ddfafc0de4ccd54233783946d.jpg",
+  "licence": "Public domain",
+  "licence_url": "",
+  "artist": "?",
+  "description": "Shows original town and additions, and numbering in blocks. Also shows names of main buildings, railroads, and ditches Text on map lists business names and types, and business owners' names, in upper ",
+  "source": "https://commons.wikimedia.org/wiki/File%3AMap_of_Boulder_Colorado_-_DPLA_-_c305449ddfafc0de4ccd54233783946d.jpg",
+  "width": 13147,
+  "height": 10345,
+  "sha256": "58c157d1d1e0838574c9eaba3c48b2c491396ebe163082046d2f88a89d4db63b"
+ }
+}

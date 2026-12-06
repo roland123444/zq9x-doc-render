@@ -1,0 +1,124 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.84,Cap6,,0,0,0,,A six-year-old girl
+Dialogue: 0,0:00:00.84,0:00:01.50,Cap2,,0,0,0,,was found dead
+Dialogue: 0,0:00:01.50,0:00:02.05,Cap2,,0,0,0,,in the basement
+Dialogue: 0,0:00:02.05,0:00:02.47,Cap2,,0,0,0,,of her own
+Dialogue: 0,0:00:02.47,0:00:03.20,Cap2,,0,0,0,,home the day
+Dialogue: 0,0:00:03.20,0:00:03.90,Cap2,,0,0,0,,after Christmas
+Dialogue: 0,0:00:04.08,0:00:04.42,Cap1,,0,0,0,,nineteen
+Dialogue: 0,0:00:04.42,0:00:05.11,Cap1,,0,0,0,,ninety-six
+Dialogue: 0,0:00:05.60,0:00:06.05,Cap1,,0,0,0,,Her name was
+Dialogue: 0,0:00:06.05,0:00:07.17,Cap1,,0,0,0,,JonBenet Ramsey
+Dialogue: 0,0:00:07.36,0:00:07.94,Cap1,,0,0,0,,and that morning
+Dialogue: 0,0:00:07.94,0:00:08.42,Cap1,,0,0,0,,her mother had
+Dialogue: 0,0:00:08.42,0:00:09.10,Cap1,,0,0,0,,found a ransom
+Dialogue: 0,0:00:09.10,0:00:10.02,Cap1,,0,0,0,,note demanding a
+Dialogue: 0,0:00:10.02,0:00:10.53,Cap1,,0,0,0,,hundred and
+Dialogue: 0,0:00:10.53,0:00:10.79,Cap1,,0,0,0,,eighteen
+Dialogue: 0,0:00:10.79,0:00:11.69,Cap1,,0,0,0,,thousand dollars
+Dialogue: 0,0:00:12.13,0:00:12.61,Cap1,,0,0,0,,The note was
+Dialogue: 0,0:00:12.61,0:00:12.93,Cap1,,0,0,0,,two and a
+Dialogue: 0,0:00:12.93,0:00:13.99,Cap1,,0,0,0,,half pages long
+Dialogue: 0,0:00:14.22,0:00:14.89,Cap1,,0,0,0,,written on paper
+Dialogue: 0,0:00:14.89,0:00:15.54,Cap1,,0,0,0,,from inside the
+Dialogue: 0,0:00:15.54,0:00:16.38,Cap1,,0,0,0,,house and it
+Dialogue: 0,0:00:16.38,0:00:17.00,Cap1,,0,0,0,,claimed to come
+Dialogue: 0,0:00:17.00,0:00:17.53,Cap1,,0,0,0,,from a small
+Dialogue: 0,0:00:17.53,0:00:18.40,Cap1,,0,0,0,,foreign faction
+Dialogue: 0,0:00:18.77,0:00:19.34,Cap1,,0,0,0,,Police searched
+Dialogue: 0,0:00:19.34,0:00:19.88,Cap1,,0,0,0,,the house all
+Dialogue: 0,0:00:19.88,0:00:20.53,Cap2,,0,0,0,,morning and
+Dialogue: 0,0:00:20.53,0:00:21.22,Cap2,,0,0,0,,found nothing
+Dialogue: 0,0:00:21.43,0:00:22.09,Cap2,,0,0,0,,until her father
+Dialogue: 0,0:00:22.09,0:00:22.58,Cap2,,0,0,0,,went down to
+Dialogue: 0,0:00:22.58,0:00:23.38,Cap2,,0,0,0,,the basement and
+Dialogue: 0,0:00:23.38,0:00:24.33,Cap1,,0,0,0,,found her himself
+Dialogue: 0,0:00:24.83,0:00:25.65,Cap1,,0,0,0,,The autopsy said
+Dialogue: 0,0:00:25.65,0:00:26.16,Cap1,,0,0,0,,she died of
+Dialogue: 0,0:00:26.16,0:00:27.41,Cap1,,0,0,0,,strangulation and
+Dialogue: 0,0:00:27.41,0:00:27.82,Cap1,,0,0,0,,a blow to
+Dialogue: 0,0:00:27.82,0:00:28.31,Cap1,,0,0,0,,the head that
+Dialogue: 0,0:00:28.31,0:00:29.35,Cap1,,0,0,0,,fractured her skull
+Dialogue: 0,0:00:29.82,0:00:30.43,Cap1,,0,0,0,,Her parents said
+Dialogue: 0,0:00:30.43,0:00:31.13,Cap1,,0,0,0,,an intruder did
+Dialogue: 0,0:00:31.13,0:00:31.84,Cap1,,0,0,0,,it and for
+Dialogue: 0,0:00:31.84,0:00:32.64,Cap1,,0,0,0,,years the police
+Dialogue: 0,0:00:32.64,0:00:33.00,Cap1,,0,0,0,,looked at the
+Dialogue: 0,0:00:33.00,0:00:34.04,Cap1,,0,0,0,,family but no
+Dialogue: 0,0:00:34.04,0:00:34.60,Cap1,,0,0,0,,one was ever
+Dialogue: 0,0:00:34.60,0:00:35.63,Cap12,,0,0,0,,charged In
+Dialogue: 0,0:00:35.63,0:00:35.97,Cap12,,0,0,0,,nineteen
+Dialogue: 0,0:00:35.97,0:00:36.77,Cap12,,0,0,0,,ninety-nine a
+Dialogue: 0,0:00:36.77,0:00:37.76,Cap14,,0,0,0,,grand jury voted
+Dialogue: 0,0:00:37.76,0:00:38.27,Cap14,,0,0,0,,to charge her
+Dialogue: 0,0:00:38.27,0:00:39.15,Cap14,,0,0,0,,parents but the
+Dialogue: 0,0:00:39.15,0:00:39.87,Cap1,,0,0,0,,district attorney
+Dialogue: 0,0:00:39.87,0:00:40.37,Cap1,,0,0,0,,refused to
+Dialogue: 0,0:00:40.37,0:00:41.02,Cap1,,0,0,0,,prosecute
+Dialogue: 0,0:00:41.47,0:00:42.09,Cap1,,0,0,0,,In two thousand
+Dialogue: 0,0:00:42.09,0:00:43.15,Cap1,,0,0,0,,eight DNA from
+Dialogue: 0,0:00:43.15,0:00:43.68,Cap1,,0,0,0,,her clothes
+Dialogue: 0,0:00:43.68,0:00:44.19,Cap1,,0,0,0,,pointed to an
+Dialogue: 0,0:00:44.19,0:00:45.17,Cap1,,0,0,0,,unknown man and
+Dialogue: 0,0:00:45.17,0:00:45.78,Cap1,,0,0,0,,the family was
+Dialogue: 0,0:00:45.78,0:00:46.57,Cap1,,0,0,0,,cleared but the
+Dialogue: 0,0:00:46.57,0:00:47.32,Cap1,,0,0,0,,killer was never
+Dialogue: 0,0:00:47.32,0:00:47.76,Cap1,,0,0,0,,found
+Dialogue: 0,0:00:48.21,0:00:48.77,Cap1,,0,0,0,,Nearly thirty
+Dialogue: 0,0:00:48.77,0:00:49.57,Cap1,,0,0,0,,years later the
+Dialogue: 0,0:00:49.57,0:00:50.27,Cap1,,0,0,0,,case is still
+Dialogue: 0,0:00:50.27,0:00:50.99,Cap1,,0,0,0,,open and the
+Dialogue: 0,0:00:50.99,0:00:51.49,Cap1,,0,0,0,,name on the
+Dialogue: 0,0:00:51.49,0:00:52.17,Cap1,,0,0,0,,note was never
+Dialogue: 0,0:00:52.17,0:00:53.39,Cap1,,0,0,0,,found Watch the
+Dialogue: 0,0:00:53.39,0:00:54.12,Cap1,,0,0,0,,full story on
+Dialogue: 0,0:00:54.12,0:00:54.66,Cap1,,0,0,0,,the channel

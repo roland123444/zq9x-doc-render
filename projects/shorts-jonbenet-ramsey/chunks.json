@@ -1,0 +1,594 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.84,
+  "text": "A six-year-old girl",
+  "width": 870.6,
+  "slot": 6
+ },
+ {
+  "i": 1,
+  "start": 0.84,
+  "end": 1.5,
+  "text": "was found dead",
+  "width": 789.1,
+  "slot": 2
+ },
+ {
+  "i": 2,
+  "start": 1.5,
+  "end": 2.05,
+  "text": "in the basement",
+  "width": 815.3,
+  "slot": 2
+ },
+ {
+  "i": 3,
+  "start": 2.05,
+  "end": 2.47,
+  "text": "of her own",
+  "width": 534.0,
+  "slot": 2
+ },
+ {
+  "i": 4,
+  "start": 2.47,
+  "end": 3.2,
+  "text": "home the day",
+  "width": 685.7,
+  "slot": 2
+ },
+ {
+  "i": 5,
+  "start": 3.2,
+  "end": 3.9,
+  "text": "after Christmas",
+  "width": 779.8,
+  "slot": 2
+ },
+ {
+  "i": 6,
+  "start": 4.08,
+  "end": 4.42,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 4.42,
+  "end": 5.11,
+  "text": "ninety-six",
+  "width": 491.5,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.6,
+  "end": 6.05,
+  "text": "Her name was",
+  "width": 712.1,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.05,
+  "end": 7.17,
+  "text": "JonBenet Ramsey",
+  "width": 869.5,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.36,
+  "end": 7.94,
+  "text": "and that morning",
+  "width": 885.0,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 7.94,
+  "end": 8.42,
+  "text": "her mother had",
+  "width": 785.3,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 8.42,
+  "end": 9.1,
+  "text": "found a ransom",
+  "width": 787.0,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 9.1,
+  "end": 10.02,
+  "text": "note demanding a",
+  "width": 912.0,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.02,
+  "end": 10.53,
+  "text": "hundred and",
+  "width": 641.6,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 10.53,
+  "end": 10.79,
+  "text": "eighteen",
+  "width": 445.9,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 10.79,
+  "end": 11.69,
+  "text": "thousand dollars",
+  "width": 843.5,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.13,
+  "end": 12.61,
+  "text": "The note was",
+  "width": 660.5,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 12.61,
+  "end": 12.93,
+  "text": "two and a",
+  "width": 492.7,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 12.93,
+  "end": 13.99,
+  "text": "half pages long",
+  "width": 764.5,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 14.22,
+  "end": 14.89,
+  "text": "written on paper",
+  "width": 844.2,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 14.89,
+  "end": 15.54,
+  "text": "from inside the",
+  "width": 761.2,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 15.54,
+  "end": 16.38,
+  "text": "house and it",
+  "width": 617.4,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 16.38,
+  "end": 17.0,
+  "text": "claimed to come",
+  "width": 821.3,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 17.0,
+  "end": 17.53,
+  "text": "from a small",
+  "width": 623.9,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 17.53,
+  "end": 18.4,
+  "text": "foreign faction",
+  "width": 740.6,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 18.77,
+  "end": 19.34,
+  "text": "Police searched",
+  "width": 774.3,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 19.34,
+  "end": 19.88,
+  "text": "the house all",
+  "width": 643.7,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 19.88,
+  "end": 20.53,
+  "text": "morning and",
+  "width": 646.1,
+  "slot": 2
+ },
+ {
+  "i": 29,
+  "start": 20.53,
+  "end": 21.22,
+  "text": "found nothing",
+  "width": 717.5,
+  "slot": 2
+ },
+ {
+  "i": 30,
+  "start": 21.43,
+  "end": 22.09,
+  "text": "until her father",
+  "width": 770.7,
+  "slot": 2
+ },
+ {
+  "i": 31,
+  "start": 22.09,
+  "end": 22.58,
+  "text": "went down to",
+  "width": 685.6,
+  "slot": 2
+ },
+ {
+  "i": 32,
+  "start": 22.58,
+  "end": 23.38,
+  "text": "the basement and",
+  "width": 908.5,
+  "slot": 2
+ },
+ {
+  "i": 33,
+  "start": 23.38,
+  "end": 24.33,
+  "text": "found her himself",
+  "width": 889.9,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 24.83,
+  "end": 25.65,
+  "text": "The autopsy said",
+  "width": 839.9,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 25.65,
+  "end": 26.16,
+  "text": "she died of",
+  "width": 543.3,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 26.16,
+  "end": 27.41,
+  "text": "strangulation and",
+  "width": 899.5,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 27.41,
+  "end": 27.82,
+  "text": "a blow to",
+  "width": 457.0,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 27.82,
+  "end": 28.31,
+  "text": "the head that",
+  "width": 681.6,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 28.31,
+  "end": 29.35,
+  "text": "fractured her skull",
+  "width": 929.4,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 29.82,
+  "end": 30.43,
+  "text": "Her parents said",
+  "width": 821.9,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 30.43,
+  "end": 31.13,
+  "text": "an intruder did",
+  "width": 753.7,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 31.13,
+  "end": 31.84,
+  "text": "it and for",
+  "width": 461.3,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 31.84,
+  "end": 32.64,
+  "text": "years the police",
+  "width": 788.4,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 32.64,
+  "end": 33.0,
+  "text": "looked at the",
+  "width": 662.7,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 33.0,
+  "end": 34.04,
+  "text": "family but no",
+  "width": 667.2,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 34.04,
+  "end": 34.6,
+  "text": "one was ever",
+  "width": 652.9,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 34.6,
+  "end": 35.63,
+  "text": "charged In",
+  "width": 538.2,
+  "slot": 12
+ },
+ {
+  "i": 48,
+  "start": 35.63,
+  "end": 35.97,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 12
+ },
+ {
+  "i": 49,
+  "start": 35.97,
+  "end": 36.77,
+  "text": "ninety-nine a",
+  "width": 660.9,
+  "slot": 12
+ },
+ {
+  "i": 50,
+  "start": 36.77,
+  "end": 37.76,
+  "text": "grand jury voted",
+  "width": 831.2,
+  "slot": 14
+ },
+ {
+  "i": 51,
+  "start": 37.76,
+  "end": 38.27,
+  "text": "to charge her",
+  "width": 671.8,
+  "slot": 14
+ },
+ {
+  "i": 52,
+  "start": 38.27,
+  "end": 39.15,
+  "text": "parents but the",
+  "width": 777.6,
+  "slot": 14
+ },
+ {
+  "i": 53,
+  "start": 39.15,
+  "end": 39.87,
+  "text": "district attorney",
+  "width": 817.9,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 39.87,
+  "end": 40.37,
+  "text": "refused to",
+  "width": 510.3,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 40.37,
+  "end": 41.02,
+  "text": "prosecute",
+  "width": 497.0,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 41.47,
+  "end": 42.09,
+  "text": "In two thousand",
+  "width": 823.3,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 42.09,
+  "end": 43.15,
+  "text": "eight DNA from",
+  "width": 780.5,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 43.15,
+  "end": 43.68,
+  "text": "her clothes",
+  "width": 557.9,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 43.68,
+  "end": 44.19,
+  "text": "pointed to an",
+  "width": 670.6,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 44.19,
+  "end": 45.17,
+  "text": "unknown man and",
+  "width": 936.0,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 45.17,
+  "end": 45.78,
+  "text": "the family was",
+  "width": 731.1,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 45.78,
+  "end": 46.57,
+  "text": "cleared but the",
+  "width": 759.8,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 46.57,
+  "end": 47.32,
+  "text": "killer was never",
+  "width": 789.9,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 47.32,
+  "end": 47.76,
+  "text": "found",
+  "width": 295.3,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 48.21,
+  "end": 48.77,
+  "text": "Nearly thirty",
+  "width": 644.9,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 48.77,
+  "end": 49.57,
+  "text": "years later the",
+  "width": 730.5,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 49.57,
+  "end": 50.27,
+  "text": "case is still",
+  "width": 537.4,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 50.27,
+  "end": 50.99,
+  "text": "open and the",
+  "width": 659.6,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 50.99,
+  "end": 51.49,
+  "text": "name on the",
+  "width": 631.2,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 51.49,
+  "end": 52.17,
+  "text": "note was never",
+  "width": 762.0,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 52.17,
+  "end": 53.39,
+  "text": "found Watch the",
+  "width": 831.1,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 53.39,
+  "end": 54.12,
+  "text": "full story on",
+  "width": 602.3,
+  "slot": 1
+ },
+ {
+  "i": 73,
+  "start": 54.12,
+  "end": 54.66,
+  "text": "the channel",
+  "width": 592.7,
+  "slot": 1
+ }
+]
