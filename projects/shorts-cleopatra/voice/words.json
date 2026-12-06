@@ -1,0 +1,932 @@
+[
+ {
+  "word": "She",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "word": "won",
+  "start": 0.14,
+  "end": 0.29
+ },
+ {
+  "word": "over",
+  "start": 0.29,
+  "end": 0.47
+ },
+ {
+  "word": "Julius",
+  "start": 0.47,
+  "end": 0.91
+ },
+ {
+  "word": "Caesar",
+  "start": 0.91,
+  "end": 1.27
+ },
+ {
+  "word": "and",
+  "start": 1.27,
+  "end": 1.37
+ },
+ {
+  "word": "Mark",
+  "start": 1.37,
+  "end": 1.66
+ },
+ {
+  "word": "Antony",
+  "start": 1.66,
+  "end": 2.11
+ },
+ {
+  "word": "the",
+  "start": 2.3,
+  "end": 2.4
+ },
+ {
+  "word": "two",
+  "start": 2.4,
+  "end": 2.57
+ },
+ {
+  "word": "most",
+  "start": 2.57,
+  "end": 2.75
+ },
+ {
+  "word": "powerful",
+  "start": 2.75,
+  "end": 3.17
+ },
+ {
+  "word": "men",
+  "start": 3.17,
+  "end": 3.34
+ },
+ {
+  "word": "in",
+  "start": 3.34,
+  "end": 3.45
+ },
+ {
+  "word": "Rome",
+  "start": 3.45,
+  "end": 3.72
+ },
+ {
+  "word": "and",
+  "start": 3.9,
+  "end": 3.99
+ },
+ {
+  "word": "lost",
+  "start": 3.99,
+  "end": 4.33
+ },
+ {
+  "word": "everything",
+  "start": 4.33,
+  "end": 4.73
+ },
+ {
+  "word": "to",
+  "start": 4.73,
+  "end": 4.9
+ },
+ {
+  "word": "a",
+  "start": 4.9,
+  "end": 4.93
+ },
+ {
+  "word": "third",
+  "start": 4.93,
+  "end": 5.39
+ },
+ {
+  "word": "Cleopatra",
+  "start": 5.94,
+  "end": 6.47
+ },
+ {
+  "word": "was",
+  "start": 6.47,
+  "end": 6.69
+ },
+ {
+  "word": "eighteen",
+  "start": 6.69,
+  "end": 7.08
+ },
+ {
+  "word": "when",
+  "start": 7.08,
+  "end": 7.2
+ },
+ {
+  "word": "she",
+  "start": 7.2,
+  "end": 7.32
+ },
+ {
+  "word": "became",
+  "start": 7.32,
+  "end": 7.66
+ },
+ {
+  "word": "queen",
+  "start": 7.66,
+  "end": 7.93
+ },
+ {
+  "word": "of",
+  "start": 7.93,
+  "end": 8.01
+ },
+ {
+  "word": "Egypt",
+  "start": 8.01,
+  "end": 8.47
+ },
+ {
+  "word": "in",
+  "start": 8.75,
+  "end": 8.85
+ },
+ {
+  "word": "fifty-one",
+  "start": 8.85,
+  "end": 9.45
+ },
+ {
+  "word": "BC",
+  "start": 9.45,
+  "end": 9.89
+ },
+ {
+  "word": "the",
+  "start": 10.06,
+  "end": 10.14
+ },
+ {
+  "word": "first",
+  "start": 10.14,
+  "end": 10.48
+ },
+ {
+  "word": "of",
+  "start": 10.48,
+  "end": 10.55
+ },
+ {
+  "word": "her",
+  "start": 10.55,
+  "end": 10.63
+ },
+ {
+  "word": "line",
+  "start": 10.63,
+  "end": 10.92
+ },
+ {
+  "word": "to",
+  "start": 10.92,
+  "end": 11.01
+ },
+ {
+  "word": "speak",
+  "start": 11.01,
+  "end": 11.28
+ },
+ {
+  "word": "Egyptian",
+  "start": 11.28,
+  "end": 11.85
+ },
+ {
+  "word": "Three",
+  "start": 12.36,
+  "end": 12.62
+ },
+ {
+  "word": "years",
+  "start": 12.62,
+  "end": 12.85
+ },
+ {
+  "word": "later",
+  "start": 12.85,
+  "end": 13.12
+ },
+ {
+  "word": "her",
+  "start": 13.12,
+  "end": 13.24
+ },
+ {
+  "word": "brother",
+  "start": 13.24,
+  "end": 13.48
+ },
+ {
+  "word": "drove",
+  "start": 13.48,
+  "end": 13.8
+ },
+ {
+  "word": "her",
+  "start": 13.8,
+  "end": 13.9
+ },
+ {
+  "word": "from",
+  "start": 13.9,
+  "end": 14.08
+ },
+ {
+  "word": "the",
+  "start": 14.08,
+  "end": 14.15
+ },
+ {
+  "word": "throne",
+  "start": 14.15,
+  "end": 14.64
+ },
+ {
+  "word": "and",
+  "start": 14.94,
+  "end": 15.03
+ },
+ {
+  "word": "she",
+  "start": 15.03,
+  "end": 15.15
+ },
+ {
+  "word": "reached",
+  "start": 15.15,
+  "end": 15.43
+ },
+ {
+  "word": "Caesar",
+  "start": 15.43,
+  "end": 15.74
+ },
+ {
+  "word": "hidden",
+  "start": 15.74,
+  "end": 16.08
+ },
+ {
+  "word": "in",
+  "start": 16.08,
+  "end": 16.18
+ },
+ {
+  "word": "a",
+  "start": 16.18,
+  "end": 16.22
+ },
+ {
+  "word": "bedroll",
+  "start": 16.22,
+  "end": 16.73
+ },
+ {
+  "word": "so",
+  "start": 16.9,
+  "end": 17.08
+ },
+ {
+  "word": "Plutarch",
+  "start": 17.08,
+  "end": 17.73
+ },
+ {
+  "word": "tells",
+  "start": 17.73,
+  "end": 18.06
+ },
+ {
+  "word": "it",
+  "start": 18.06,
+  "end": 18.18
+ },
+ {
+  "word": "Caesar",
+  "start": 18.55,
+  "end": 18.88
+ },
+ {
+  "word": "put",
+  "start": 18.88,
+  "end": 19.04
+ },
+ {
+  "word": "her",
+  "start": 19.04,
+  "end": 19.13
+ },
+ {
+  "word": "back",
+  "start": 19.13,
+  "end": 19.4
+ },
+ {
+  "word": "on",
+  "start": 19.4,
+  "end": 19.48
+ },
+ {
+  "word": "the",
+  "start": 19.48,
+  "end": 19.55
+ },
+ {
+  "word": "throne",
+  "start": 19.55,
+  "end": 20.0
+ },
+ {
+  "word": "and",
+  "start": 20.16,
+  "end": 20.27
+ },
+ {
+  "word": "in",
+  "start": 20.27,
+  "end": 20.35
+ },
+ {
+  "word": "forty-seven",
+  "start": 20.35,
+  "end": 21.02
+ },
+ {
+  "word": "BC",
+  "start": 21.02,
+  "end": 21.38
+ },
+ {
+  "word": "she",
+  "start": 21.38,
+  "end": 21.51
+ },
+ {
+  "word": "bore",
+  "start": 21.51,
+  "end": 21.74
+ },
+ {
+  "word": "a",
+  "start": 21.74,
+  "end": 21.78
+ },
+ {
+  "word": "son",
+  "start": 21.78,
+  "end": 22.05
+ },
+ {
+  "word": "Caesarion",
+  "start": 22.22,
+  "end": 23.11
+ },
+ {
+  "word": "the",
+  "start": 23.36,
+  "end": 23.44
+ },
+ {
+  "word": "child",
+  "start": 23.44,
+  "end": 23.8
+ },
+ {
+  "word": "she",
+  "start": 23.8,
+  "end": 23.94
+ },
+ {
+  "word": "called",
+  "start": 23.94,
+  "end": 24.22
+ },
+ {
+  "word": "Caesar's",
+  "start": 24.22,
+  "end": 24.78
+ },
+ {
+  "word": "When",
+  "start": 25.25,
+  "end": 25.36
+ },
+ {
+  "word": "Caesar",
+  "start": 25.36,
+  "end": 25.71
+ },
+ {
+  "word": "was",
+  "start": 25.71,
+  "end": 25.89
+ },
+ {
+  "word": "murdered",
+  "start": 25.89,
+  "end": 26.21
+ },
+ {
+  "word": "in",
+  "start": 26.21,
+  "end": 26.32
+ },
+ {
+  "word": "forty-four",
+  "start": 26.32,
+  "end": 26.89
+ },
+ {
+  "word": "BC",
+  "start": 26.89,
+  "end": 27.35
+ },
+ {
+  "word": "she",
+  "start": 27.53,
+  "end": 27.66
+ },
+ {
+  "word": "sailed",
+  "start": 27.66,
+  "end": 27.97
+ },
+ {
+  "word": "home",
+  "start": 27.97,
+  "end": 28.24
+ },
+ {
+  "word": "and",
+  "start": 28.42,
+  "end": 28.51
+ },
+ {
+  "word": "made",
+  "start": 28.51,
+  "end": 28.72
+ },
+ {
+  "word": "Caesarion",
+  "start": 28.72,
+  "end": 29.59
+ },
+ {
+  "word": "her",
+  "start": 29.59,
+  "end": 29.73
+ },
+ {
+  "word": "heir",
+  "start": 29.73,
+  "end": 30.04
+ },
+ {
+  "word": "Then",
+  "start": 30.52,
+  "end": 30.72
+ },
+ {
+  "word": "came",
+  "start": 30.72,
+  "end": 30.93
+ },
+ {
+  "word": "Mark",
+  "start": 30.93,
+  "end": 31.2
+ },
+ {
+  "word": "Antony",
+  "start": 31.2,
+  "end": 31.61
+ },
+ {
+  "word": "and",
+  "start": 31.81,
+  "end": 31.92
+ },
+ {
+  "word": "at",
+  "start": 31.92,
+  "end": 32.01
+ },
+ {
+  "word": "Tarsus",
+  "start": 32.01,
+  "end": 32.47
+ },
+ {
+  "word": "in",
+  "start": 32.47,
+  "end": 32.59
+ },
+ {
+  "word": "forty-one",
+  "start": 32.59,
+  "end": 33.19
+ },
+ {
+  "word": "BC",
+  "start": 33.19,
+  "end": 33.59
+ },
+ {
+  "word": "she",
+  "start": 33.59,
+  "end": 33.74
+ },
+ {
+  "word": "sailed",
+  "start": 33.74,
+  "end": 34.0
+ },
+ {
+  "word": "to",
+  "start": 34.0,
+  "end": 34.09
+ },
+ {
+  "word": "meet",
+  "start": 34.09,
+  "end": 34.32
+ },
+ {
+  "word": "him",
+  "start": 34.32,
+  "end": 34.49
+ },
+ {
+  "word": "and",
+  "start": 34.67,
+  "end": 34.77
+ },
+ {
+  "word": "won",
+  "start": 34.77,
+  "end": 34.95
+ },
+ {
+  "word": "him",
+  "start": 34.95,
+  "end": 35.11
+ },
+ {
+  "word": "too",
+  "start": 35.11,
+  "end": 35.43
+ },
+ {
+  "word": "Together",
+  "start": 35.82,
+  "end": 36.17
+ },
+ {
+  "word": "they",
+  "start": 36.17,
+  "end": 36.32
+ },
+ {
+  "word": "ruled",
+  "start": 36.32,
+  "end": 36.64
+ },
+ {
+  "word": "the",
+  "start": 36.64,
+  "end": 36.77
+ },
+ {
+  "word": "east",
+  "start": 36.77,
+  "end": 36.97
+ },
+ {
+  "word": "from",
+  "start": 36.97,
+  "end": 37.11
+ },
+ {
+  "word": "Alexandria",
+  "start": 37.11,
+  "end": 37.85
+ },
+ {
+  "word": "until",
+  "start": 38.07,
+  "end": 38.3
+ },
+ {
+  "word": "Octavian",
+  "start": 38.3,
+  "end": 39.22
+ },
+ {
+  "word": "turned",
+  "start": 39.22,
+  "end": 39.47
+ },
+ {
+  "word": "Rome",
+  "start": 39.47,
+  "end": 39.69
+ },
+ {
+  "word": "against",
+  "start": 39.69,
+  "end": 40.02
+ },
+ {
+  "word": "them",
+  "start": 40.02,
+  "end": 40.19
+ },
+ {
+  "word": "and",
+  "start": 40.37,
+  "end": 40.49
+ },
+ {
+  "word": "their",
+  "start": 40.49,
+  "end": 40.59
+ },
+ {
+  "word": "fleets",
+  "start": 40.59,
+  "end": 40.93
+ },
+ {
+  "word": "met",
+  "start": 40.93,
+  "end": 41.09
+ },
+ {
+  "word": "at",
+  "start": 41.09,
+  "end": 41.17
+ },
+ {
+  "word": "Actium",
+  "start": 41.17,
+  "end": 41.84
+ },
+ {
+  "word": "in",
+  "start": 41.84,
+  "end": 41.94
+ },
+ {
+  "word": "thirty-one",
+  "start": 41.94,
+  "end": 42.46
+ },
+ {
+  "word": "BC",
+  "start": 42.46,
+  "end": 42.93
+ },
+ {
+  "word": "At",
+  "start": 43.37,
+  "end": 43.47
+ },
+ {
+  "word": "Actium",
+  "start": 43.47,
+  "end": 44.16
+ },
+ {
+  "word": "their",
+  "start": 44.16,
+  "end": 44.26
+ },
+ {
+  "word": "fleet",
+  "start": 44.26,
+  "end": 44.52
+ },
+ {
+  "word": "broke",
+  "start": 44.52,
+  "end": 44.77
+ },
+ {
+  "word": "and",
+  "start": 44.77,
+  "end": 44.86
+ },
+ {
+  "word": "fled",
+  "start": 44.86,
+  "end": 45.24
+ },
+ {
+  "word": "and",
+  "start": 45.5,
+  "end": 45.62
+ },
+ {
+  "word": "a",
+  "start": 45.62,
+  "end": 45.65
+ },
+ {
+  "word": "year",
+  "start": 45.65,
+  "end": 45.84
+ },
+ {
+  "word": "later",
+  "start": 45.84,
+  "end": 46.16
+ },
+ {
+  "word": "Octavian",
+  "start": 46.16,
+  "end": 46.98
+ },
+ {
+  "word": "took",
+  "start": 46.98,
+  "end": 47.17
+ },
+ {
+  "word": "Alexandria",
+  "start": 47.17,
+  "end": 47.79
+ },
+ {
+  "word": "and",
+  "start": 47.97,
+  "end": 48.07
+ },
+ {
+  "word": "Cleopatra",
+  "start": 48.07,
+  "end": 48.65
+ },
+ {
+  "word": "took",
+  "start": 48.65,
+  "end": 48.85
+ },
+ {
+  "word": "her",
+  "start": 48.85,
+  "end": 49.0
+ },
+ {
+  "word": "own",
+  "start": 49.0,
+  "end": 49.15
+ },
+ {
+  "word": "life",
+  "start": 49.15,
+  "end": 49.47
+ },
+ {
+  "word": "rather",
+  "start": 49.47,
+  "end": 49.7
+ },
+ {
+  "word": "than",
+  "start": 49.7,
+  "end": 49.81
+ },
+ {
+  "word": "be",
+  "start": 49.81,
+  "end": 49.9
+ },
+ {
+  "word": "paraded",
+  "start": 49.9,
+  "end": 50.36
+ },
+ {
+  "word": "in",
+  "start": 50.36,
+  "end": 50.46
+ },
+ {
+  "word": "Rome",
+  "start": 50.46,
+  "end": 50.83
+ },
+ {
+  "word": "The",
+  "start": 51.22,
+  "end": 51.28
+ },
+ {
+  "word": "last",
+  "start": 51.28,
+  "end": 51.59
+ },
+ {
+  "word": "queen",
+  "start": 51.59,
+  "end": 51.84
+ },
+ {
+  "word": "of",
+  "start": 51.84,
+  "end": 51.92
+ },
+ {
+  "word": "Egypt",
+  "start": 51.92,
+  "end": 52.3
+ },
+ {
+  "word": "was",
+  "start": 52.3,
+  "end": 52.45
+ },
+ {
+  "word": "dead",
+  "start": 52.45,
+  "end": 52.73
+ },
+ {
+  "word": "and",
+  "start": 52.91,
+  "end": 53.01
+ },
+ {
+  "word": "Egypt",
+  "start": 53.01,
+  "end": 53.4
+ },
+ {
+  "word": "became",
+  "start": 53.4,
+  "end": 53.67
+ },
+ {
+  "word": "a",
+  "start": 53.67,
+  "end": 53.7
+ },
+ {
+  "word": "Roman",
+  "start": 53.7,
+  "end": 54.07
+ },
+ {
+  "word": "province",
+  "start": 54.07,
+  "end": 54.61
+ },
+ {
+  "word": "Watch",
+  "start": 55.0,
+  "end": 55.31
+ },
+ {
+  "word": "the",
+  "start": 55.31,
+  "end": 55.38
+ },
+ {
+  "word": "full",
+  "start": 55.38,
+  "end": 55.59
+ },
+ {
+  "word": "story",
+  "start": 55.59,
+  "end": 56.04
+ },
+ {
+  "word": "on",
+  "start": 56.04,
+  "end": 56.16
+ },
+ {
+  "word": "the",
+  "start": 56.16,
+  "end": 56.23
+ },
+ {
+  "word": "channel",
+  "start": 56.23,
+  "end": 56.67
+ }
+]

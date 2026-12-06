@@ -1,0 +1,554 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.47,
+  "text": "She won over",
+  "width": 666.4,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.47,
+  "end": 1.37,
+  "text": "Julius Caesar and",
+  "width": 855.3,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.37,
+  "end": 2.4,
+  "text": "Mark Antony the",
+  "width": 844.9,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.4,
+  "end": 2.75,
+  "text": "two most",
+  "width": 470.1,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.75,
+  "end": 3.45,
+  "text": "powerful men in",
+  "width": 819.4,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.45,
+  "end": 4.33,
+  "text": "Rome and lost",
+  "width": 712.1,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.33,
+  "end": 4.93,
+  "text": "everything to a",
+  "width": 761.7,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 4.93,
+  "end": 5.39,
+  "text": "third",
+  "width": 246.3,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.94,
+  "end": 6.69,
+  "text": "Cleopatra was",
+  "width": 707.8,
+  "slot": 2
+ },
+ {
+  "i": 9,
+  "start": 6.69,
+  "end": 7.2,
+  "text": "eighteen when",
+  "width": 748.0,
+  "slot": 2
+ },
+ {
+  "i": 10,
+  "start": 7.2,
+  "end": 7.93,
+  "text": "she became queen",
+  "width": 930.9,
+  "slot": 2
+ },
+ {
+  "i": 11,
+  "start": 7.93,
+  "end": 8.85,
+  "text": "of Egypt in",
+  "width": 531.7,
+  "slot": 2
+ },
+ {
+  "i": 12,
+  "start": 8.85,
+  "end": 10.14,
+  "text": "fifty-one BC the",
+  "width": 778.2,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 10.14,
+  "end": 10.63,
+  "text": "first of her",
+  "width": 530.5,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.63,
+  "end": 11.28,
+  "text": "line to speak",
+  "width": 637.6,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.28,
+  "end": 11.85,
+  "text": "Egyptian",
+  "width": 439.5,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.36,
+  "end": 13.12,
+  "text": "Three years later",
+  "width": 847.5,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 13.12,
+  "end": 13.8,
+  "text": "her brother drove",
+  "width": 887.0,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.8,
+  "end": 14.15,
+  "text": "her from the",
+  "width": 632.6,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.15,
+  "end": 15.15,
+  "text": "throne and she",
+  "width": 755.1,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.15,
+  "end": 15.74,
+  "text": "reached Caesar",
+  "width": 767.1,
+  "slot": 2
+ },
+ {
+  "i": 21,
+  "start": 15.74,
+  "end": 16.22,
+  "text": "hidden in a",
+  "width": 556.2,
+  "slot": 2
+ },
+ {
+  "i": 22,
+  "start": 16.22,
+  "end": 17.73,
+  "text": "bedroll so Plutarch",
+  "width": 938.9,
+  "slot": 2
+ },
+ {
+  "i": 23,
+  "start": 17.73,
+  "end": 18.88,
+  "text": "tells it Caesar",
+  "width": 677.8,
+  "slot": 2
+ },
+ {
+  "i": 24,
+  "start": 18.88,
+  "end": 19.4,
+  "text": "put her back",
+  "width": 631.7,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.4,
+  "end": 20.0,
+  "text": "on the throne",
+  "width": 687.0,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 20.16,
+  "end": 21.02,
+  "text": "and in forty-seven",
+  "width": 904.6,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 21.02,
+  "end": 21.74,
+  "text": "BC she bore",
+  "width": 585.1,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 21.74,
+  "end": 23.11,
+  "text": "a son Caesarion",
+  "width": 786.5,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 23.36,
+  "end": 23.94,
+  "text": "the child she",
+  "width": 636.1,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 23.94,
+  "end": 24.78,
+  "text": "called Caesar's",
+  "width": 737.2,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 25.25,
+  "end": 25.89,
+  "text": "When Caesar was",
+  "width": 873.6,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 25.89,
+  "end": 26.32,
+  "text": "murdered in",
+  "width": 617.7,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 26.32,
+  "end": 27.66,
+  "text": "forty-four BC she",
+  "width": 847.7,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 27.66,
+  "end": 28.51,
+  "text": "sailed home and",
+  "width": 819.8,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 28.51,
+  "end": 29.59,
+  "text": "made Caesarion",
+  "width": 803.8,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 29.59,
+  "end": 30.04,
+  "text": "her heir",
+  "width": 396.9,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 30.52,
+  "end": 31.2,
+  "text": "Then came Mark",
+  "width": 831.6,
+  "slot": 6
+ },
+ {
+  "i": 38,
+  "start": 31.2,
+  "end": 32.01,
+  "text": "Antony and at",
+  "width": 707.8,
+  "slot": 3
+ },
+ {
+  "i": 39,
+  "start": 32.01,
+  "end": 33.19,
+  "text": "Tarsus in forty-one",
+  "width": 934.3,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 33.19,
+  "end": 34.0,
+  "text": "BC she sailed",
+  "width": 650.9,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 34.0,
+  "end": 34.49,
+  "text": "to meet him",
+  "width": 611.5,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 34.67,
+  "end": 35.11,
+  "text": "and won him",
+  "width": 649.0,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 35.11,
+  "end": 36.32,
+  "text": "too Together they",
+  "width": 891.1,
+  "slot": 10
+ },
+ {
+  "i": 44,
+  "start": 36.32,
+  "end": 36.97,
+  "text": "ruled the east",
+  "width": 696.8,
+  "slot": 10
+ },
+ {
+  "i": 45,
+  "start": 36.97,
+  "end": 37.85,
+  "text": "from Alexandria",
+  "width": 808.3,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 38.07,
+  "end": 39.22,
+  "text": "until Octavian",
+  "width": 710.1,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 39.22,
+  "end": 39.69,
+  "text": "turned Rome",
+  "width": 653.8,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 39.69,
+  "end": 40.49,
+  "text": "against them and",
+  "width": 881.2,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 40.49,
+  "end": 41.09,
+  "text": "their fleets met",
+  "width": 777.3,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 41.09,
+  "end": 41.94,
+  "text": "at Actium in",
+  "width": 610.2,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 41.94,
+  "end": 42.93,
+  "text": "thirty-one BC",
+  "width": 661.1,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 43.37,
+  "end": 44.26,
+  "text": "At Actium their",
+  "width": 766.7,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 44.26,
+  "end": 44.86,
+  "text": "fleet broke and",
+  "width": 761.9,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 44.86,
+  "end": 45.65,
+  "text": "fled and a",
+  "width": 493.4,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 45.65,
+  "end": 46.16,
+  "text": "year later",
+  "width": 486.6,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 46.16,
+  "end": 47.17,
+  "text": "Octavian took",
+  "width": 703.5,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 47.17,
+  "end": 48.07,
+  "text": "Alexandria and",
+  "width": 755.5,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 48.07,
+  "end": 49.0,
+  "text": "Cleopatra took her",
+  "width": 937.5,
+  "slot": 7
+ },
+ {
+  "i": 59,
+  "start": 49.0,
+  "end": 49.7,
+  "text": "own life rather",
+  "width": 739.4,
+  "slot": 7
+ },
+ {
+  "i": 60,
+  "start": 49.7,
+  "end": 50.36,
+  "text": "than be paraded",
+  "width": 822.8,
+  "slot": 7
+ },
+ {
+  "i": 61,
+  "start": 50.36,
+  "end": 51.28,
+  "text": "in Rome The",
+  "width": 616.1,
+  "slot": 13
+ },
+ {
+  "i": 62,
+  "start": 51.28,
+  "end": 51.92,
+  "text": "last queen of",
+  "width": 649.5,
+  "slot": 7
+ },
+ {
+  "i": 63,
+  "start": 51.92,
+  "end": 52.73,
+  "text": "Egypt was dead",
+  "width": 776.7,
+  "slot": 7
+ },
+ {
+  "i": 64,
+  "start": 52.91,
+  "end": 53.67,
+  "text": "and Egypt became",
+  "width": 915.8,
+  "slot": 2
+ },
+ {
+  "i": 65,
+  "start": 53.67,
+  "end": 54.61,
+  "text": "a Roman province",
+  "width": 894.8,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 55.0,
+  "end": 55.59,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 55.59,
+  "end": 56.23,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 56.23,
+  "end": 56.67,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
