@@ -1,0 +1,586 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.61,
+  "text": "Seventy-four",
+  "width": 638.1,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.61,
+  "end": 1.39,
+  "text": "billion dollars",
+  "width": 680.6,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.39,
+  "end": 2.21,
+  "text": "vanished and the",
+  "width": 860.9,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.21,
+  "end": 2.97,
+  "text": "workers who built",
+  "width": 907.7,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.97,
+  "end": 3.7,
+  "text": "the company lost",
+  "width": 863.5,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.7,
+  "end": 4.45,
+  "text": "their jobs and",
+  "width": 690.9,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.45,
+  "end": 5.15,
+  "text": "their pensions",
+  "width": 715.7,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.63,
+  "end": 6.02,
+  "text": "This is the",
+  "width": 504.2,
+  "slot": 2
+ },
+ {
+  "i": 8,
+  "start": 6.02,
+  "end": 7.02,
+  "text": "story of Enron",
+  "width": 702.7,
+  "slot": 14
+ },
+ {
+  "i": 9,
+  "start": 7.23,
+  "end": 7.71,
+  "text": "the Houston",
+  "width": 619.0,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.71,
+  "end": 8.45,
+  "text": "company Fortune",
+  "width": 880.0,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.45,
+  "end": 9.08,
+  "text": "named the most",
+  "width": 820.1,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 9.08,
+  "end": 9.68,
+  "text": "innovative in",
+  "width": 651.2,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 9.68,
+  "end": 10.22,
+  "text": "America",
+  "width": 414.0,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.78,
+  "end": 11.68,
+  "text": "Enron began in",
+  "width": 752.7,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.68,
+  "end": 12.04,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.04,
+  "end": 13.09,
+  "text": "eighty-five when",
+  "width": 838.4,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 13.09,
+  "end": 13.98,
+  "text": "Ken Lay merged",
+  "width": 804.4,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.98,
+  "end": 14.5,
+  "text": "two gas",
+  "width": 390.3,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.5,
+  "end": 15.14,
+  "text": "companies into",
+  "width": 767.7,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.14,
+  "end": 15.95,
+  "text": "one in Houston",
+  "width": 759.7,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 16.13,
+  "end": 17.46,
+  "text": "Texas In nineteen",
+  "width": 880.8,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 17.46,
+  "end": 18.62,
+  "text": "ninety Lay hired",
+  "width": 809.1,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 18.62,
+  "end": 19.32,
+  "text": "Jeff Skilling from",
+  "width": 831.9,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 19.32,
+  "end": 20.26,
+  "text": "McKinsey who",
+  "width": 711.2,
+  "slot": 16
+ },
+ {
+  "i": 25,
+  "start": 20.26,
+  "end": 20.85,
+  "text": "built the Gas",
+  "width": 636.1,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 20.85,
+  "end": 21.48,
+  "text": "Bank and turned",
+  "width": 839.3,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 21.48,
+  "end": 22.11,
+  "text": "Enron into a",
+  "width": 606.6,
+  "slot": 2
+ },
+ {
+  "i": 28,
+  "start": 22.11,
+  "end": 22.77,
+  "text": "trading machine",
+  "width": 827.0,
+  "slot": 6
+ },
+ {
+  "i": 29,
+  "start": 23.29,
+  "end": 23.71,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 23.71,
+  "end": 24.89,
+  "text": "ninety-two Enron",
+  "width": 863.1,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.89,
+  "end": 25.7,
+  "text": "began using mark",
+  "width": 904.7,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 25.7,
+  "end": 26.12,
+  "text": "to market",
+  "width": 499.8,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 26.12,
+  "end": 26.61,
+  "text": "accounting",
+  "width": 559.4,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 26.94,
+  "end": 27.45,
+  "text": "booking twenty",
+  "width": 788.7,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 27.45,
+  "end": 28.17,
+  "text": "years of profit",
+  "width": 705.3,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 28.17,
+  "end": 28.67,
+  "text": "up front",
+  "width": 408.1,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 29.17,
+  "end": 30.24,
+  "text": "Andy Fastow the",
+  "width": 829.0,
+  "slot": 18
+ },
+ {
+  "i": 38,
+  "start": 30.24,
+  "end": 31.02,
+  "text": "chief financial",
+  "width": 705.2,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 31.02,
+  "end": 31.98,
+  "text": "officer hid the",
+  "width": 705.4,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 31.98,
+  "end": 32.92,
+  "text": "losses in hundreds",
+  "width": 924.7,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 32.92,
+  "end": 33.6,
+  "text": "of partnerships",
+  "width": 768.2,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 33.6,
+  "end": 34.5,
+  "text": "like Chewco and",
+  "width": 808.9,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 34.5,
+  "end": 35.71,
+  "text": "LJM and Raptor",
+  "width": 765.7,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 35.9,
+  "end": 36.39,
+  "text": "kept off the",
+  "width": 587.3,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 36.39,
+  "end": 37.5,
+  "text": "balance sheet The",
+  "width": 902.5,
+  "slot": 8
+ },
+ {
+  "i": 46,
+  "start": 37.5,
+  "end": 38.12,
+  "text": "share price",
+  "width": 554.0,
+  "slot": 10
+ },
+ {
+  "i": 47,
+  "start": 38.12,
+  "end": 38.83,
+  "text": "climbed to ninety",
+  "width": 874.9,
+  "slot": 3
+ },
+ {
+  "i": 48,
+  "start": 38.83,
+  "end": 39.41,
+  "text": "dollars and",
+  "width": 557.1,
+  "slot": 3
+ },
+ {
+  "i": 49,
+  "start": 39.41,
+  "end": 40.3,
+  "text": "seventy-five cents",
+  "width": 901.5,
+  "slot": 12
+ },
+ {
+  "i": 50,
+  "start": 40.47,
+  "end": 41.03,
+  "text": "while the real",
+  "width": 685.0,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 41.03,
+  "end": 41.71,
+  "text": "business lost",
+  "width": 644.9,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 41.71,
+  "end": 42.06,
+  "text": "money",
+  "width": 339.8,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 42.49,
+  "end": 42.93,
+  "text": "On the second",
+  "width": 716.6,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 42.93,
+  "end": 43.75,
+  "text": "of December two",
+  "width": 853.1,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 43.75,
+  "end": 44.55,
+  "text": "thousand and one",
+  "width": 903.9,
+  "slot": 18
+ },
+ {
+  "i": 56,
+  "start": 44.78,
+  "end": 45.68,
+  "text": "Enron filed for",
+  "width": 712.8,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 45.68,
+  "end": 46.64,
+  "text": "bankruptcy and",
+  "width": 792.9,
+  "slot": 2
+ },
+ {
+  "i": 58,
+  "start": 46.64,
+  "end": 47.34,
+  "text": "one point two",
+  "width": 694.4,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 47.34,
+  "end": 48.08,
+  "text": "billion dollars of",
+  "width": 807.2,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 48.08,
+  "end": 48.46,
+  "text": "workers",
+  "width": 409.1,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 48.46,
+  "end": 48.99,
+  "text": "retirement",
+  "width": 545.3,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 48.99,
+  "end": 49.8,
+  "text": "savings was wiped",
+  "width": 925.7,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 49.8,
+  "end": 49.99,
+  "text": "out",
+  "width": 171.0,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 50.44,
+  "end": 51.17,
+  "text": "Lay died before",
+  "width": 767.5,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 51.17,
+  "end": 51.99,
+  "text": "sentencing and",
+  "width": 769.0,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 51.99,
+  "end": 52.51,
+  "text": "Skilling was",
+  "width": 589.8,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 52.51,
+  "end": 53.04,
+  "text": "sentenced to",
+  "width": 647.8,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 53.04,
+  "end": 53.83,
+  "text": "twenty-four years",
+  "width": 895.5,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 53.83,
+  "end": 54.35,
+  "text": "in prison",
+  "width": 438.7,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 54.77,
+  "end": 55.33,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 5
+ },
+ {
+  "i": 71,
+  "start": 55.33,
+  "end": 55.91,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 2
+ },
+ {
+  "i": 72,
+  "start": 55.91,
+  "end": 56.37,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
