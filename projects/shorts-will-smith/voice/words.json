@@ -1,0 +1,932 @@
+[
+ {
+  "word": "Will",
+  "start": 0.0,
+  "end": 0.13
+ },
+ {
+  "word": "Smith",
+  "start": 0.13,
+  "end": 0.42
+ },
+ {
+  "word": "slapped",
+  "start": 0.42,
+  "end": 0.77
+ },
+ {
+  "word": "Chris",
+  "start": 0.77,
+  "end": 1.0
+ },
+ {
+  "word": "Rock",
+  "start": 1.0,
+  "end": 1.3
+ },
+ {
+  "word": "across",
+  "start": 1.3,
+  "end": 1.62
+ },
+ {
+  "word": "the",
+  "start": 1.62,
+  "end": 1.7
+ },
+ {
+  "word": "face",
+  "start": 1.7,
+  "end": 2.04
+ },
+ {
+  "word": "live",
+  "start": 2.23,
+  "end": 2.56
+ },
+ {
+  "word": "on",
+  "start": 2.56,
+  "end": 2.69
+ },
+ {
+  "word": "the",
+  "start": 2.69,
+  "end": 2.81
+ },
+ {
+  "word": "Oscars",
+  "start": 2.81,
+  "end": 3.24
+ },
+ {
+  "word": "stage",
+  "start": 3.24,
+  "end": 3.74
+ },
+ {
+  "word": "He",
+  "start": 4.15,
+  "end": 4.22
+ },
+ {
+  "word": "was",
+  "start": 4.22,
+  "end": 4.38
+ },
+ {
+  "word": "fifty-three",
+  "start": 4.38,
+  "end": 4.99
+ },
+ {
+  "word": "a",
+  "start": 5.19,
+  "end": 5.24
+ },
+ {
+  "word": "rapper",
+  "start": 5.24,
+  "end": 5.63
+ },
+ {
+  "word": "from",
+  "start": 5.63,
+  "end": 5.79
+ },
+ {
+  "word": "Philadelphia",
+  "start": 5.79,
+  "end": 6.36
+ },
+ {
+  "word": "who",
+  "start": 6.36,
+  "end": 6.48
+ },
+ {
+  "word": "became",
+  "start": 6.48,
+  "end": 6.75
+ },
+ {
+  "word": "the",
+  "start": 6.75,
+  "end": 6.82
+ },
+ {
+  "word": "Fresh",
+  "start": 6.82,
+  "end": 7.1
+ },
+ {
+  "word": "Prince",
+  "start": 7.1,
+  "end": 7.48
+ },
+ {
+  "word": "then",
+  "start": 7.66,
+  "end": 7.8
+ },
+ {
+  "word": "one",
+  "start": 7.8,
+  "end": 7.93
+ },
+ {
+  "word": "of",
+  "start": 7.93,
+  "end": 7.99
+ },
+ {
+  "word": "the",
+  "start": 7.99,
+  "end": 8.08
+ },
+ {
+  "word": "biggest",
+  "start": 8.08,
+  "end": 8.44
+ },
+ {
+  "word": "movie",
+  "start": 8.44,
+  "end": 8.74
+ },
+ {
+  "word": "stars",
+  "start": 8.74,
+  "end": 9.19
+ },
+ {
+  "word": "in",
+  "start": 9.19,
+  "end": 9.26
+ },
+ {
+  "word": "Hollywood",
+  "start": 9.26,
+  "end": 9.83
+ },
+ {
+  "word": "The",
+  "start": 10.32,
+  "end": 10.38
+ },
+ {
+  "word": "twenty-seventh",
+  "start": 10.38,
+  "end": 10.96
+ },
+ {
+  "word": "of",
+  "start": 10.96,
+  "end": 11.03
+ },
+ {
+  "word": "March",
+  "start": 11.03,
+  "end": 11.42
+ },
+ {
+  "word": "twenty",
+  "start": 11.61,
+  "end": 11.9
+ },
+ {
+  "word": "twenty-two",
+  "start": 11.9,
+  "end": 12.43
+ },
+ {
+  "word": "at",
+  "start": 12.6,
+  "end": 12.71
+ },
+ {
+  "word": "the",
+  "start": 12.71,
+  "end": 12.8
+ },
+ {
+  "word": "Academy",
+  "start": 12.8,
+  "end": 13.3
+ },
+ {
+  "word": "Awards",
+  "start": 13.3,
+  "end": 13.73
+ },
+ {
+  "word": "Rock",
+  "start": 14.01,
+  "end": 14.3
+ },
+ {
+  "word": "was",
+  "start": 14.3,
+  "end": 14.43
+ },
+ {
+  "word": "presenting",
+  "start": 14.43,
+  "end": 14.96
+ },
+ {
+  "word": "best",
+  "start": 14.96,
+  "end": 15.22
+ },
+ {
+  "word": "documentary",
+  "start": 15.22,
+  "end": 15.91
+ },
+ {
+  "word": "when",
+  "start": 15.91,
+  "end": 16.06
+ },
+ {
+  "word": "he",
+  "start": 16.06,
+  "end": 16.15
+ },
+ {
+  "word": "joked",
+  "start": 16.15,
+  "end": 16.5
+ },
+ {
+  "word": "about",
+  "start": 16.5,
+  "end": 16.7
+ },
+ {
+  "word": "Smith's",
+  "start": 16.7,
+  "end": 17.04
+ },
+ {
+  "word": "wife",
+  "start": 17.04,
+  "end": 17.32
+ },
+ {
+  "word": "Jada",
+  "start": 17.32,
+  "end": 17.64
+ },
+ {
+  "word": "Rock",
+  "start": 18.16,
+  "end": 18.43
+ },
+ {
+  "word": "compared",
+  "start": 18.43,
+  "end": 18.82
+ },
+ {
+  "word": "her",
+  "start": 18.82,
+  "end": 18.92
+ },
+ {
+  "word": "shaved",
+  "start": 18.92,
+  "end": 19.29
+ },
+ {
+  "word": "head",
+  "start": 19.29,
+  "end": 19.51
+ },
+ {
+  "word": "to",
+  "start": 19.51,
+  "end": 19.6
+ },
+ {
+  "word": "G",
+  "start": 19.6,
+  "end": 19.89
+ },
+ {
+  "word": "I",
+  "start": 19.89,
+  "end": 19.98
+ },
+ {
+  "word": "Jane",
+  "start": 19.98,
+  "end": 20.35
+ },
+ {
+  "word": "Two",
+  "start": 20.35,
+  "end": 20.64
+ },
+ {
+  "word": "a",
+  "start": 20.84,
+  "end": 20.91
+ },
+ {
+  "word": "joke",
+  "start": 20.91,
+  "end": 21.24
+ },
+ {
+  "word": "about",
+  "start": 21.24,
+  "end": 21.42
+ },
+ {
+  "word": "the",
+  "start": 21.42,
+  "end": 21.57
+ },
+ {
+  "word": "alopecia",
+  "start": 21.57,
+  "end": 22.52
+ },
+ {
+  "word": "she",
+  "start": 22.52,
+  "end": 22.66
+ },
+ {
+  "word": "had",
+  "start": 22.66,
+  "end": 22.77
+ },
+ {
+  "word": "spoken",
+  "start": 22.77,
+  "end": 23.09
+ },
+ {
+  "word": "about",
+  "start": 23.09,
+  "end": 23.28
+ },
+ {
+  "word": "in",
+  "start": 23.28,
+  "end": 23.38
+ },
+ {
+  "word": "public",
+  "start": 23.38,
+  "end": 23.83
+ },
+ {
+  "word": "Smith",
+  "start": 24.33,
+  "end": 24.58
+ },
+ {
+  "word": "laughed",
+  "start": 24.58,
+  "end": 24.89
+ },
+ {
+  "word": "at",
+  "start": 24.89,
+  "end": 24.99
+ },
+ {
+  "word": "first",
+  "start": 24.99,
+  "end": 25.36
+ },
+ {
+  "word": "then",
+  "start": 25.58,
+  "end": 25.74
+ },
+ {
+  "word": "stood",
+  "start": 25.74,
+  "end": 25.98
+ },
+ {
+  "word": "up",
+  "start": 25.98,
+  "end": 26.14
+ },
+ {
+  "word": "walked",
+  "start": 26.4,
+  "end": 26.67
+ },
+ {
+  "word": "across",
+  "start": 26.67,
+  "end": 27.0
+ },
+ {
+  "word": "the",
+  "start": 27.0,
+  "end": 27.09
+ },
+ {
+  "word": "stage",
+  "start": 27.09,
+  "end": 27.48
+ },
+ {
+  "word": "and",
+  "start": 27.66,
+  "end": 27.76
+ },
+ {
+  "word": "slapped",
+  "start": 27.76,
+  "end": 28.1
+ },
+ {
+  "word": "Rock",
+  "start": 28.1,
+  "end": 28.44
+ },
+ {
+  "word": "then",
+  "start": 28.62,
+  "end": 28.78
+ },
+ {
+  "word": "sat",
+  "start": 28.78,
+  "end": 29.05
+ },
+ {
+  "word": "down",
+  "start": 29.05,
+  "end": 29.34
+ },
+ {
+  "word": "and",
+  "start": 29.34,
+  "end": 29.44
+ },
+ {
+  "word": "shouted",
+  "start": 29.44,
+  "end": 29.8
+ },
+ {
+  "word": "at",
+  "start": 29.8,
+  "end": 29.9
+ },
+ {
+  "word": "him",
+  "start": 29.9,
+  "end": 30.04
+ },
+ {
+  "word": "twice",
+  "start": 30.04,
+  "end": 30.54
+ },
+ {
+  "word": "Less",
+  "start": 31.04,
+  "end": 31.25
+ },
+ {
+  "word": "than",
+  "start": 31.25,
+  "end": 31.36
+ },
+ {
+  "word": "an",
+  "start": 31.36,
+  "end": 31.44
+ },
+ {
+  "word": "hour",
+  "start": 31.44,
+  "end": 31.64
+ },
+ {
+  "word": "later",
+  "start": 31.64,
+  "end": 31.95
+ },
+ {
+  "word": "Smith",
+  "start": 32.13,
+  "end": 32.44
+ },
+ {
+  "word": "was",
+  "start": 32.44,
+  "end": 32.6
+ },
+ {
+  "word": "back",
+  "start": 32.6,
+  "end": 32.86
+ },
+ {
+  "word": "on",
+  "start": 32.86,
+  "end": 32.95
+ },
+ {
+  "word": "that",
+  "start": 32.95,
+  "end": 33.12
+ },
+ {
+  "word": "stage",
+  "start": 33.12,
+  "end": 33.53
+ },
+ {
+  "word": "winning",
+  "start": 33.7,
+  "end": 33.97
+ },
+ {
+  "word": "his",
+  "start": 33.97,
+  "end": 34.13
+ },
+ {
+  "word": "first",
+  "start": 34.13,
+  "end": 34.43
+ },
+ {
+  "word": "Oscar",
+  "start": 34.43,
+  "end": 34.86
+ },
+ {
+  "word": "best",
+  "start": 35.03,
+  "end": 35.32
+ },
+ {
+  "word": "actor",
+  "start": 35.32,
+  "end": 35.63
+ },
+ {
+  "word": "for",
+  "start": 35.63,
+  "end": 35.78
+ },
+ {
+  "word": "King",
+  "start": 35.78,
+  "end": 36.01
+ },
+ {
+  "word": "Richard",
+  "start": 36.01,
+  "end": 36.44
+ },
+ {
+  "word": "The",
+  "start": 36.79,
+  "end": 36.86
+ },
+ {
+  "word": "next",
+  "start": 36.86,
+  "end": 37.12
+ },
+ {
+  "word": "day",
+  "start": 37.12,
+  "end": 37.32
+ },
+ {
+  "word": "he",
+  "start": 37.32,
+  "end": 37.47
+ },
+ {
+  "word": "apologised",
+  "start": 37.47,
+  "end": 38.15
+ },
+ {
+  "word": "to",
+  "start": 38.15,
+  "end": 38.22
+ },
+ {
+  "word": "Rock",
+  "start": 38.22,
+  "end": 38.69
+ },
+ {
+  "word": "and",
+  "start": 38.87,
+  "end": 38.98
+ },
+ {
+  "word": "on",
+  "start": 38.98,
+  "end": 39.04
+ },
+ {
+  "word": "the",
+  "start": 39.04,
+  "end": 39.1
+ },
+ {
+  "word": "first",
+  "start": 39.1,
+  "end": 39.42
+ },
+ {
+  "word": "of",
+  "start": 39.42,
+  "end": 39.5
+ },
+ {
+  "word": "April",
+  "start": 39.5,
+  "end": 39.85
+ },
+ {
+  "word": "he",
+  "start": 39.85,
+  "end": 39.99
+ },
+ {
+  "word": "resigned",
+  "start": 39.99,
+  "end": 40.43
+ },
+ {
+  "word": "from",
+  "start": 40.43,
+  "end": 40.59
+ },
+ {
+  "word": "the",
+  "start": 40.59,
+  "end": 40.7
+ },
+ {
+  "word": "Academy",
+  "start": 40.7,
+  "end": 41.32
+ },
+ {
+  "word": "A",
+  "start": 41.79,
+  "end": 41.83
+ },
+ {
+  "word": "week",
+  "start": 41.83,
+  "end": 42.1
+ },
+ {
+  "word": "later",
+  "start": 42.1,
+  "end": 42.32
+ },
+ {
+  "word": "the",
+  "start": 42.32,
+  "end": 42.45
+ },
+ {
+  "word": "Academy",
+  "start": 42.45,
+  "end": 42.93
+ },
+ {
+  "word": "banned",
+  "start": 42.93,
+  "end": 43.24
+ },
+ {
+  "word": "him",
+  "start": 43.24,
+  "end": 43.37
+ },
+ {
+  "word": "from",
+  "start": 43.37,
+  "end": 43.51
+ },
+ {
+  "word": "its",
+  "start": 43.51,
+  "end": 43.62
+ },
+ {
+  "word": "events",
+  "start": 43.62,
+  "end": 43.94
+ },
+ {
+  "word": "for",
+  "start": 43.94,
+  "end": 44.08
+ },
+ {
+  "word": "ten",
+  "start": 44.08,
+  "end": 44.33
+ },
+ {
+  "word": "years",
+  "start": 44.33,
+  "end": 44.66
+ },
+ {
+  "word": "though",
+  "start": 44.84,
+  "end": 44.96
+ },
+ {
+  "word": "he",
+  "start": 44.96,
+  "end": 45.05
+ },
+ {
+  "word": "kept",
+  "start": 45.05,
+  "end": 45.29
+ },
+ {
+  "word": "the",
+  "start": 45.29,
+  "end": 45.45
+ },
+ {
+  "word": "Oscar",
+  "start": 45.45,
+  "end": 45.98
+ },
+ {
+  "word": "Four",
+  "start": 46.37,
+  "end": 46.54
+ },
+ {
+  "word": "months",
+  "start": 46.54,
+  "end": 46.77
+ },
+ {
+  "word": "later",
+  "start": 46.77,
+  "end": 47.03
+ },
+ {
+  "word": "he",
+  "start": 47.03,
+  "end": 47.16
+ },
+ {
+  "word": "apologised",
+  "start": 47.16,
+  "end": 47.86
+ },
+ {
+  "word": "to",
+  "start": 47.86,
+  "end": 47.92
+ },
+ {
+  "word": "Rock",
+  "start": 47.92,
+  "end": 48.25
+ },
+ {
+  "word": "on",
+  "start": 48.25,
+  "end": 48.39
+ },
+ {
+  "word": "camera",
+  "start": 48.39,
+  "end": 48.83
+ },
+ {
+  "word": "but",
+  "start": 49.0,
+  "end": 49.12
+ },
+ {
+  "word": "the",
+  "start": 49.12,
+  "end": 49.2
+ },
+ {
+  "word": "night",
+  "start": 49.2,
+  "end": 49.51
+ },
+ {
+  "word": "that",
+  "start": 49.51,
+  "end": 49.63
+ },
+ {
+  "word": "should",
+  "start": 49.63,
+  "end": 49.76
+ },
+ {
+  "word": "have",
+  "start": 49.76,
+  "end": 49.85
+ },
+ {
+  "word": "been",
+  "start": 49.85,
+  "end": 49.95
+ },
+ {
+  "word": "his",
+  "start": 49.95,
+  "end": 50.1
+ },
+ {
+  "word": "greatest",
+  "start": 50.1,
+  "end": 50.6
+ },
+ {
+  "word": "is",
+  "start": 50.6,
+  "end": 50.75
+ },
+ {
+  "word": "the",
+  "start": 50.75,
+  "end": 50.83
+ },
+ {
+  "word": "one",
+  "start": 50.83,
+  "end": 51.07
+ },
+ {
+  "word": "the",
+  "start": 51.07,
+  "end": 51.14
+ },
+ {
+  "word": "world",
+  "start": 51.14,
+  "end": 51.5
+ },
+ {
+  "word": "remembers",
+  "start": 51.5,
+  "end": 52.1
+ },
+ {
+  "word": "Watch",
+  "start": 52.44,
+  "end": 52.79
+ },
+ {
+  "word": "the",
+  "start": 52.79,
+  "end": 52.87
+ },
+ {
+  "word": "full",
+  "start": 52.87,
+  "end": 53.1
+ },
+ {
+  "word": "story",
+  "start": 53.1,
+  "end": 53.53
+ },
+ {
+  "word": "on",
+  "start": 53.53,
+  "end": 53.64
+ },
+ {
+  "word": "the",
+  "start": 53.64,
+  "end": 53.72
+ },
+ {
+  "word": "channel",
+  "start": 53.72,
+  "end": 54.18
+ }
+]

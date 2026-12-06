@@ -1,0 +1,562 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.77,
+  "text": "Will Smith slapped",
+  "width": 922.7,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.77,
+  "end": 1.62,
+  "text": "Chris Rock across",
+  "width": 864.9,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.62,
+  "end": 2.56,
+  "text": "the face live",
+  "width": 606.8,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.56,
+  "end": 3.24,
+  "text": "on the Oscars",
+  "width": 684.0,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.24,
+  "end": 3.74,
+  "text": "stage",
+  "width": 275.9,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 4.15,
+  "end": 4.99,
+  "text": "He was fifty-three",
+  "width": 894.4,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 5.19,
+  "end": 5.79,
+  "text": "a rapper from",
+  "width": 689.5,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.79,
+  "end": 6.48,
+  "text": "Philadelphia who",
+  "width": 861.9,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 6.48,
+  "end": 7.1,
+  "text": "became the Fresh",
+  "width": 884.5,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 7.1,
+  "end": 7.93,
+  "text": "Prince then one",
+  "width": 787.5,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.93,
+  "end": 8.44,
+  "text": "of the biggest",
+  "width": 693.4,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.44,
+  "end": 9.26,
+  "text": "movie stars in",
+  "width": 701.4,
+  "slot": 19
+ },
+ {
+  "i": 12,
+  "start": 9.26,
+  "end": 9.83,
+  "text": "Hollywood",
+  "width": 529.0,
+  "slot": 6
+ },
+ {
+  "i": 13,
+  "start": 10.32,
+  "end": 10.96,
+  "text": "The twenty-seventh",
+  "width": 992.6,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.96,
+  "end": 11.9,
+  "text": "of March twenty",
+  "width": 821.9,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.9,
+  "end": 12.8,
+  "text": "twenty-two at the",
+  "width": 901.2,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.8,
+  "end": 13.73,
+  "text": "Academy Awards",
+  "width": 855.7,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 14.01,
+  "end": 14.43,
+  "text": "Rock was",
+  "width": 463.0,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 14.43,
+  "end": 15.22,
+  "text": "presenting best",
+  "width": 784.7,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 15.22,
+  "end": 15.91,
+  "text": "documentary",
+  "width": 671.4,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.91,
+  "end": 16.5,
+  "text": "when he joked",
+  "width": 729.7,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 16.5,
+  "end": 17.32,
+  "text": "about Smith's wife",
+  "width": 925.8,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 17.32,
+  "end": 17.64,
+  "text": "Jada",
+  "width": 217.2,
+  "slot": 12
+ },
+ {
+  "i": 23,
+  "start": 18.16,
+  "end": 18.82,
+  "text": "Rock compared",
+  "width": 768.3,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 18.82,
+  "end": 19.51,
+  "text": "her shaved head",
+  "width": 825.8,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.51,
+  "end": 19.98,
+  "text": "to G I",
+  "width": 268.6,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.98,
+  "end": 20.91,
+  "text": "Jane Two a",
+  "width": 534.1,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 20.91,
+  "end": 21.57,
+  "text": "joke about the",
+  "width": 728.4,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 21.57,
+  "end": 22.77,
+  "text": "alopecia she had",
+  "width": 833.4,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 22.77,
+  "end": 23.38,
+  "text": "spoken about in",
+  "width": 804.6,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 23.38,
+  "end": 23.83,
+  "text": "public",
+  "width": 304.7,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.33,
+  "end": 24.99,
+  "text": "Smith laughed at",
+  "width": 856.7,
+  "slot": 3
+ },
+ {
+  "i": 32,
+  "start": 24.99,
+  "end": 25.98,
+  "text": "first then stood",
+  "width": 773.8,
+  "slot": 14
+ },
+ {
+  "i": 33,
+  "start": 25.98,
+  "end": 27.0,
+  "text": "up walked across",
+  "width": 858.4,
+  "slot": 14
+ },
+ {
+  "i": 34,
+  "start": 27.0,
+  "end": 27.76,
+  "text": "the stage and",
+  "width": 685.5,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 27.76,
+  "end": 28.78,
+  "text": "slapped Rock then",
+  "width": 916.8,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 28.78,
+  "end": 29.44,
+  "text": "sat down and",
+  "width": 669.4,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 29.44,
+  "end": 30.04,
+  "text": "shouted at him",
+  "width": 759.0,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 30.04,
+  "end": 30.54,
+  "text": "twice",
+  "width": 270.0,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 31.04,
+  "end": 31.44,
+  "text": "Less than an",
+  "width": 628.3,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 31.44,
+  "end": 32.44,
+  "text": "hour later Smith",
+  "width": 822.4,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 32.44,
+  "end": 32.95,
+  "text": "was back on",
+  "width": 612.4,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 32.95,
+  "end": 33.53,
+  "text": "that stage",
+  "width": 514.8,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 33.7,
+  "end": 34.43,
+  "text": "winning his first",
+  "width": 812.6,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 34.43,
+  "end": 35.63,
+  "text": "Oscar best actor",
+  "width": 816.5,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 35.63,
+  "end": 36.44,
+  "text": "for King Richard",
+  "width": 804.6,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 36.79,
+  "end": 37.32,
+  "text": "The next day",
+  "width": 639.3,
+  "slot": 12
+ },
+ {
+  "i": 47,
+  "start": 37.32,
+  "end": 38.22,
+  "text": "he apologised to",
+  "width": 826.0,
+  "slot": 12
+ },
+ {
+  "i": 48,
+  "start": 38.22,
+  "end": 39.04,
+  "text": "Rock and on",
+  "width": 610.3,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 39.04,
+  "end": 39.5,
+  "text": "the first of",
+  "width": 528.5,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 39.5,
+  "end": 40.43,
+  "text": "April he resigned",
+  "width": 849.6,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 40.43,
+  "end": 41.32,
+  "text": "from the Academy",
+  "width": 920.7,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 41.79,
+  "end": 42.32,
+  "text": "A week later",
+  "width": 625.6,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 42.32,
+  "end": 42.93,
+  "text": "the Academy",
+  "width": 652.5,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 42.93,
+  "end": 43.51,
+  "text": "banned him from",
+  "width": 866.1,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 43.51,
+  "end": 44.08,
+  "text": "its events for",
+  "width": 653.5,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 44.08,
+  "end": 44.96,
+  "text": "ten years though",
+  "width": 857.4,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 44.96,
+  "end": 45.45,
+  "text": "he kept the",
+  "width": 572.8,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 45.45,
+  "end": 46.54,
+  "text": "Oscar Four",
+  "width": 540.4,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 46.54,
+  "end": 47.16,
+  "text": "months later he",
+  "width": 800.2,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 47.16,
+  "end": 47.92,
+  "text": "apologised to",
+  "width": 675.2,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 47.92,
+  "end": 48.83,
+  "text": "Rock on camera",
+  "width": 793.8,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 49.0,
+  "end": 49.51,
+  "text": "but the night",
+  "width": 661.2,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 49.51,
+  "end": 49.85,
+  "text": "that should have",
+  "width": 843.8,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 49.85,
+  "end": 50.6,
+  "text": "been his greatest",
+  "width": 866.9,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 50.6,
+  "end": 51.07,
+  "text": "is the one",
+  "width": 487.1,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 51.07,
+  "end": 51.5,
+  "text": "the world",
+  "width": 480.9,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 51.5,
+  "end": 52.79,
+  "text": "remembers Watch",
+  "width": 917.1,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 52.79,
+  "end": 53.53,
+  "text": "the full story",
+  "width": 642.9,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 53.53,
+  "end": 54.18,
+  "text": "on the channel",
+  "width": 746.3,
+  "slot": 1
+ }
+]
