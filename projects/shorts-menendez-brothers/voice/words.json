@@ -1,0 +1,862 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.17
+ },
+ {
+  "word": "brothers",
+  "start": 0.17,
+  "end": 0.53
+ },
+ {
+  "word": "shot",
+  "start": 0.53,
+  "end": 0.83
+ },
+ {
+  "word": "their",
+  "start": 0.83,
+  "end": 0.94
+ },
+ {
+  "word": "parents",
+  "start": 0.94,
+  "end": 1.34
+ },
+ {
+  "word": "dead",
+  "start": 1.34,
+  "end": 1.52
+ },
+ {
+  "word": "in",
+  "start": 1.52,
+  "end": 1.6
+ },
+ {
+  "word": "their",
+  "start": 1.6,
+  "end": 1.77
+ },
+ {
+  "word": "own",
+  "start": 1.77,
+  "end": 1.95
+ },
+ {
+  "word": "home",
+  "start": 1.95,
+  "end": 2.29
+ },
+ {
+  "word": "then",
+  "start": 2.48,
+  "end": 2.62
+ },
+ {
+  "word": "told",
+  "start": 2.62,
+  "end": 2.81
+ },
+ {
+  "word": "the",
+  "start": 2.81,
+  "end": 2.87
+ },
+ {
+  "word": "world",
+  "start": 2.87,
+  "end": 3.16
+ },
+ {
+  "word": "why",
+  "start": 3.16,
+  "end": 3.55
+ },
+ {
+  "word": "Their",
+  "start": 3.97,
+  "end": 4.06
+ },
+ {
+  "word": "names",
+  "start": 4.06,
+  "end": 4.37
+ },
+ {
+  "word": "were",
+  "start": 4.37,
+  "end": 4.46
+ },
+ {
+  "word": "Lyle",
+  "start": 4.46,
+  "end": 4.88
+ },
+ {
+  "word": "and",
+  "start": 4.88,
+  "end": 4.99
+ },
+ {
+  "word": "Erik",
+  "start": 4.99,
+  "end": 5.27
+ },
+ {
+  "word": "Menendez",
+  "start": 5.27,
+  "end": 5.84
+ },
+ {
+  "word": "twenty-one",
+  "start": 6.01,
+  "end": 6.48
+ },
+ {
+  "word": "and",
+  "start": 6.48,
+  "end": 6.58
+ },
+ {
+  "word": "eighteen",
+  "start": 6.58,
+  "end": 6.96
+ },
+ {
+  "word": "sons",
+  "start": 7.12,
+  "end": 7.43
+ },
+ {
+  "word": "of",
+  "start": 7.43,
+  "end": 7.5
+ },
+ {
+  "word": "a",
+  "start": 7.5,
+  "end": 7.53
+ },
+ {
+  "word": "rich",
+  "start": 7.53,
+  "end": 7.8
+ },
+ {
+  "word": "Hollywood",
+  "start": 7.8,
+  "end": 8.22
+ },
+ {
+  "word": "executive",
+  "start": 8.22,
+  "end": 8.88
+ },
+ {
+  "word": "On",
+  "start": 9.32,
+  "end": 9.45
+ },
+ {
+  "word": "the",
+  "start": 9.45,
+  "end": 9.52
+ },
+ {
+  "word": "twentieth",
+  "start": 9.52,
+  "end": 9.88
+ },
+ {
+  "word": "of",
+  "start": 9.88,
+  "end": 9.96
+ },
+ {
+  "word": "August",
+  "start": 9.96,
+  "end": 10.32
+ },
+ {
+  "word": "nineteen",
+  "start": 10.51,
+  "end": 10.87
+ },
+ {
+  "word": "eighty-nine",
+  "start": 10.87,
+  "end": 11.35
+ },
+ {
+  "word": "they",
+  "start": 11.52,
+  "end": 11.62
+ },
+ {
+  "word": "walked",
+  "start": 11.62,
+  "end": 11.94
+ },
+ {
+  "word": "into",
+  "start": 11.94,
+  "end": 12.08
+ },
+ {
+  "word": "the",
+  "start": 12.08,
+  "end": 12.15
+ },
+ {
+  "word": "Beverly",
+  "start": 12.15,
+  "end": 12.52
+ },
+ {
+  "word": "Hills",
+  "start": 12.52,
+  "end": 12.81
+ },
+ {
+  "word": "mansion",
+  "start": 12.81,
+  "end": 13.2
+ },
+ {
+  "word": "with",
+  "start": 13.2,
+  "end": 13.33
+ },
+ {
+  "word": "shotguns",
+  "start": 13.33,
+  "end": 14.0
+ },
+ {
+  "word": "Jose",
+  "start": 14.42,
+  "end": 14.84
+ },
+ {
+  "word": "was",
+  "start": 14.84,
+  "end": 15.02
+ },
+ {
+  "word": "forty-five",
+  "start": 15.02,
+  "end": 15.65
+ },
+ {
+  "word": "Kitty",
+  "start": 15.83,
+  "end": 16.05
+ },
+ {
+  "word": "was",
+  "start": 16.05,
+  "end": 16.24
+ },
+ {
+  "word": "forty-seven",
+  "start": 16.24,
+  "end": 16.89
+ },
+ {
+  "word": "and",
+  "start": 17.07,
+  "end": 17.21
+ },
+ {
+  "word": "both",
+  "start": 17.21,
+  "end": 17.45
+ },
+ {
+  "word": "were",
+  "start": 17.45,
+  "end": 17.55
+ },
+ {
+  "word": "killed",
+  "start": 17.55,
+  "end": 17.88
+ },
+ {
+  "word": "where",
+  "start": 17.88,
+  "end": 18.0
+ },
+ {
+  "word": "they",
+  "start": 18.0,
+  "end": 18.11
+ },
+ {
+  "word": "sat",
+  "start": 18.11,
+  "end": 18.38
+ },
+ {
+  "word": "watching",
+  "start": 18.38,
+  "end": 18.77
+ },
+ {
+  "word": "television",
+  "start": 18.77,
+  "end": 19.36
+ },
+ {
+  "word": "They",
+  "start": 19.74,
+  "end": 19.89
+ },
+ {
+  "word": "told",
+  "start": 19.89,
+  "end": 20.16
+ },
+ {
+  "word": "police",
+  "start": 20.16,
+  "end": 20.52
+ },
+ {
+  "word": "intruders",
+  "start": 20.52,
+  "end": 21.04
+ },
+ {
+  "word": "did",
+  "start": 21.04,
+  "end": 21.22
+ },
+ {
+  "word": "it",
+  "start": 21.22,
+  "end": 21.36
+ },
+ {
+  "word": "then",
+  "start": 21.58,
+  "end": 21.77
+ },
+ {
+  "word": "spent",
+  "start": 21.77,
+  "end": 22.04
+ },
+ {
+  "word": "hundreds",
+  "start": 22.04,
+  "end": 22.49
+ },
+ {
+  "word": "of",
+  "start": 22.49,
+  "end": 22.59
+ },
+ {
+  "word": "thousands",
+  "start": 22.59,
+  "end": 23.01
+ },
+ {
+  "word": "of",
+  "start": 23.01,
+  "end": 23.08
+ },
+ {
+  "word": "dollars",
+  "start": 23.08,
+  "end": 23.58
+ },
+ {
+  "word": "in",
+  "start": 23.58,
+  "end": 23.67
+ },
+ {
+  "word": "the",
+  "start": 23.67,
+  "end": 23.74
+ },
+ {
+  "word": "months",
+  "start": 23.74,
+  "end": 24.1
+ },
+ {
+  "word": "that",
+  "start": 24.1,
+  "end": 24.24
+ },
+ {
+  "word": "followed",
+  "start": 24.24,
+  "end": 24.76
+ },
+ {
+  "word": "But",
+  "start": 25.21,
+  "end": 25.33
+ },
+ {
+  "word": "Erik",
+  "start": 25.33,
+  "end": 25.6
+ },
+ {
+  "word": "confessed",
+  "start": 25.6,
+  "end": 26.08
+ },
+ {
+  "word": "to",
+  "start": 26.08,
+  "end": 26.17
+ },
+ {
+  "word": "his",
+  "start": 26.17,
+  "end": 26.32
+ },
+ {
+  "word": "therapist",
+  "start": 26.32,
+  "end": 26.96
+ },
+ {
+  "word": "the",
+  "start": 27.19,
+  "end": 27.28
+ },
+ {
+  "word": "tapes",
+  "start": 27.28,
+  "end": 27.64
+ },
+ {
+  "word": "reached",
+  "start": 27.64,
+  "end": 27.89
+ },
+ {
+  "word": "the",
+  "start": 27.89,
+  "end": 27.96
+ },
+ {
+  "word": "police",
+  "start": 27.96,
+  "end": 28.4
+ },
+ {
+  "word": "and",
+  "start": 28.58,
+  "end": 28.73
+ },
+ {
+  "word": "both",
+  "start": 28.73,
+  "end": 28.98
+ },
+ {
+  "word": "brothers",
+  "start": 28.98,
+  "end": 29.35
+ },
+ {
+  "word": "were",
+  "start": 29.35,
+  "end": 29.56
+ },
+ {
+  "word": "arrested",
+  "start": 29.56,
+  "end": 29.95
+ },
+ {
+  "word": "in",
+  "start": 29.95,
+  "end": 30.06
+ },
+ {
+  "word": "March",
+  "start": 30.06,
+  "end": 30.4
+ },
+ {
+  "word": "nineteen",
+  "start": 30.4,
+  "end": 30.77
+ },
+ {
+  "word": "ninety",
+  "start": 30.77,
+  "end": 31.2
+ },
+ {
+  "word": "At",
+  "start": 31.68,
+  "end": 31.78
+ },
+ {
+  "word": "trial",
+  "start": 31.78,
+  "end": 32.19
+ },
+ {
+  "word": "they",
+  "start": 32.19,
+  "end": 32.32
+ },
+ {
+  "word": "said",
+  "start": 32.32,
+  "end": 32.51
+ },
+ {
+  "word": "their",
+  "start": 32.51,
+  "end": 32.63
+ },
+ {
+  "word": "father",
+  "start": 32.63,
+  "end": 33.03
+ },
+ {
+  "word": "had",
+  "start": 33.03,
+  "end": 33.16
+ },
+ {
+  "word": "abused",
+  "start": 33.16,
+  "end": 33.56
+ },
+ {
+  "word": "them",
+  "start": 33.56,
+  "end": 33.69
+ },
+ {
+  "word": "for",
+  "start": 33.69,
+  "end": 33.82
+ },
+ {
+  "word": "years",
+  "start": 33.82,
+  "end": 34.31
+ },
+ {
+  "word": "and",
+  "start": 34.57,
+  "end": 34.69
+ },
+ {
+  "word": "the",
+  "start": 34.69,
+  "end": 34.75
+ },
+ {
+  "word": "prosecution",
+  "start": 34.75,
+  "end": 35.44
+ },
+ {
+  "word": "said",
+  "start": 35.44,
+  "end": 35.63
+ },
+ {
+  "word": "it",
+  "start": 35.63,
+  "end": 35.69
+ },
+ {
+  "word": "was",
+  "start": 35.69,
+  "end": 35.88
+ },
+ {
+  "word": "all",
+  "start": 35.88,
+  "end": 36.14
+ },
+ {
+  "word": "about",
+  "start": 36.14,
+  "end": 36.36
+ },
+ {
+  "word": "the",
+  "start": 36.36,
+  "end": 36.42
+ },
+ {
+  "word": "money",
+  "start": 36.42,
+  "end": 36.77
+ },
+ {
+  "word": "The",
+  "start": 37.14,
+  "end": 37.21
+ },
+ {
+  "word": "first",
+  "start": 37.21,
+  "end": 37.57
+ },
+ {
+  "word": "jury",
+  "start": 37.57,
+  "end": 37.84
+ },
+ {
+  "word": "could",
+  "start": 37.84,
+  "end": 38.01
+ },
+ {
+  "word": "not",
+  "start": 38.01,
+  "end": 38.2
+ },
+ {
+  "word": "agree",
+  "start": 38.2,
+  "end": 38.55
+ },
+ {
+  "word": "but",
+  "start": 38.73,
+  "end": 38.91
+ },
+ {
+  "word": "the",
+  "start": 38.91,
+  "end": 38.98
+ },
+ {
+  "word": "second",
+  "start": 38.98,
+  "end": 39.39
+ },
+ {
+  "word": "convicted",
+  "start": 39.39,
+  "end": 39.89
+ },
+ {
+  "word": "them",
+  "start": 39.89,
+  "end": 40.03
+ },
+ {
+  "word": "of",
+  "start": 40.03,
+  "end": 40.11
+ },
+ {
+  "word": "murder",
+  "start": 40.11,
+  "end": 40.55
+ },
+ {
+  "word": "and",
+  "start": 40.88,
+  "end": 41.0
+ },
+ {
+  "word": "in",
+  "start": 41.0,
+  "end": 41.09
+ },
+ {
+  "word": "nineteen",
+  "start": 41.09,
+  "end": 41.43
+ },
+ {
+  "word": "ninety-six",
+  "start": 41.43,
+  "end": 42.04
+ },
+ {
+  "word": "they",
+  "start": 42.04,
+  "end": 42.14
+ },
+ {
+  "word": "were",
+  "start": 42.14,
+  "end": 42.26
+ },
+ {
+  "word": "sentenced",
+  "start": 42.26,
+  "end": 42.72
+ },
+ {
+  "word": "to",
+  "start": 42.72,
+  "end": 42.8
+ },
+ {
+  "word": "life",
+  "start": 42.8,
+  "end": 43.12
+ },
+ {
+  "word": "without",
+  "start": 43.12,
+  "end": 43.4
+ },
+ {
+  "word": "parole",
+  "start": 43.4,
+  "end": 43.88
+ },
+ {
+  "word": "In",
+  "start": 44.41,
+  "end": 44.52
+ },
+ {
+  "word": "twenty",
+  "start": 44.52,
+  "end": 44.76
+ },
+ {
+  "word": "twenty-five",
+  "start": 44.76,
+  "end": 45.35
+ },
+ {
+  "word": "a",
+  "start": 45.55,
+  "end": 45.64
+ },
+ {
+  "word": "judge",
+  "start": 45.64,
+  "end": 46.07
+ },
+ {
+  "word": "cut",
+  "start": 46.07,
+  "end": 46.28
+ },
+ {
+  "word": "their",
+  "start": 46.28,
+  "end": 46.42
+ },
+ {
+  "word": "sentences",
+  "start": 46.42,
+  "end": 47.03
+ },
+ {
+  "word": "to",
+  "start": 47.03,
+  "end": 47.13
+ },
+ {
+  "word": "fifty",
+  "start": 47.13,
+  "end": 47.5
+ },
+ {
+  "word": "years",
+  "start": 47.5,
+  "end": 47.77
+ },
+ {
+  "word": "to",
+  "start": 47.77,
+  "end": 47.88
+ },
+ {
+  "word": "life",
+  "start": 47.88,
+  "end": 48.25
+ },
+ {
+  "word": "and",
+  "start": 48.47,
+  "end": 48.58
+ },
+ {
+  "word": "the",
+  "start": 48.58,
+  "end": 48.65
+ },
+ {
+  "word": "parole",
+  "start": 48.65,
+  "end": 49.04
+ },
+ {
+  "word": "board",
+  "start": 49.04,
+  "end": 49.33
+ },
+ {
+  "word": "still",
+  "start": 49.33,
+  "end": 49.61
+ },
+ {
+  "word": "said",
+  "start": 49.61,
+  "end": 49.88
+ },
+ {
+  "word": "no",
+  "start": 49.88,
+  "end": 50.2
+ },
+ {
+  "word": "Watch",
+  "start": 50.62,
+  "end": 50.95
+ },
+ {
+  "word": "the",
+  "start": 50.95,
+  "end": 51.02
+ },
+ {
+  "word": "full",
+  "start": 51.02,
+  "end": 51.24
+ },
+ {
+  "word": "story",
+  "start": 51.24,
+  "end": 51.71
+ },
+ {
+  "word": "on",
+  "start": 51.71,
+  "end": 51.82
+ },
+ {
+  "word": "the",
+  "start": 51.82,
+  "end": 51.9
+ },
+ {
+  "word": "channel",
+  "start": 51.9,
+  "end": 52.37
+ }
+]

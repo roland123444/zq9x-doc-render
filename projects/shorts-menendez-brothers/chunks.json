@@ -1,0 +1,562 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.83,
+  "text": "Two brothers shot",
+  "width": 908.0,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.83,
+  "end": 1.52,
+  "text": "their parents dead",
+  "width": 927.2,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.52,
+  "end": 1.95,
+  "text": "in their own",
+  "width": 603.5,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 1.95,
+  "end": 2.81,
+  "text": "home then told",
+  "width": 769.9,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.81,
+  "end": 3.55,
+  "text": "the world why",
+  "width": 715.1,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.97,
+  "end": 4.46,
+  "text": "Their names were",
+  "width": 890.9,
+  "slot": 2
+ },
+ {
+  "i": 6,
+  "start": 4.46,
+  "end": 5.27,
+  "text": "Lyle and Erik",
+  "width": 638.3,
+  "slot": 2
+ },
+ {
+  "i": 7,
+  "start": 5.27,
+  "end": 5.84,
+  "text": "Menendez",
+  "width": 514.1,
+  "slot": 2
+ },
+ {
+  "i": 8,
+  "start": 6.01,
+  "end": 6.58,
+  "text": "twenty-one and",
+  "width": 788.4,
+  "slot": 2
+ },
+ {
+  "i": 9,
+  "start": 6.58,
+  "end": 7.5,
+  "text": "eighteen sons of",
+  "width": 825.5,
+  "slot": 2
+ },
+ {
+  "i": 10,
+  "start": 7.5,
+  "end": 8.22,
+  "text": "a rich Hollywood",
+  "width": 834.4,
+  "slot": 2
+ },
+ {
+  "i": 11,
+  "start": 8.22,
+  "end": 8.88,
+  "text": "executive",
+  "width": 479.0,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 9.32,
+  "end": 9.88,
+  "text": "On the twentieth",
+  "width": 861.4,
+  "slot": 3
+ },
+ {
+  "i": 13,
+  "start": 9.88,
+  "end": 10.32,
+  "text": "of August",
+  "width": 483.4,
+  "slot": 6
+ },
+ {
+  "i": 14,
+  "start": 10.51,
+  "end": 10.87,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 6
+ },
+ {
+  "i": 15,
+  "start": 10.87,
+  "end": 11.62,
+  "text": "eighty-nine they",
+  "width": 821.2,
+  "slot": 6
+ },
+ {
+  "i": 16,
+  "start": 11.62,
+  "end": 12.15,
+  "text": "walked into the",
+  "width": 782.6,
+  "slot": 3
+ },
+ {
+  "i": 17,
+  "start": 12.15,
+  "end": 12.81,
+  "text": "Beverly Hills",
+  "width": 616.8,
+  "slot": 3
+ },
+ {
+  "i": 18,
+  "start": 12.81,
+  "end": 13.33,
+  "text": "mansion with",
+  "width": 683.3,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 13.33,
+  "end": 14.0,
+  "text": "shotguns",
+  "width": 465.1,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 14.42,
+  "end": 15.65,
+  "text": "Jose was forty-five",
+  "width": 915.2,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.83,
+  "end": 16.24,
+  "text": "Kitty was",
+  "width": 462.3,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.24,
+  "end": 17.21,
+  "text": "forty-seven and",
+  "width": 782.4,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.21,
+  "end": 17.88,
+  "text": "both were killed",
+  "width": 809.4,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 17.88,
+  "end": 18.38,
+  "text": "where they sat",
+  "width": 741.5,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 18.38,
+  "end": 18.77,
+  "text": "watching",
+  "width": 466.0,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 18.77,
+  "end": 19.89,
+  "text": "television They",
+  "width": 748.9,
+  "slot": 3
+ },
+ {
+  "i": 27,
+  "start": 19.89,
+  "end": 20.52,
+  "text": "told police",
+  "width": 521.8,
+  "slot": 3
+ },
+ {
+  "i": 28,
+  "start": 20.52,
+  "end": 21.36,
+  "text": "intruders did it",
+  "width": 751.2,
+  "slot": 3
+ },
+ {
+  "i": 29,
+  "start": 21.58,
+  "end": 22.04,
+  "text": "then spent",
+  "width": 541.1,
+  "slot": 31
+ },
+ {
+  "i": 30,
+  "start": 22.04,
+  "end": 22.59,
+  "text": "hundreds of",
+  "width": 602.5,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 22.59,
+  "end": 23.08,
+  "text": "thousands of",
+  "width": 652.1,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 23.08,
+  "end": 23.74,
+  "text": "dollars in the",
+  "width": 658.1,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 23.74,
+  "end": 24.24,
+  "text": "months that",
+  "width": 623.5,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 24.24,
+  "end": 24.76,
+  "text": "followed",
+  "width": 429.5,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 25.21,
+  "end": 26.08,
+  "text": "But Erik confessed",
+  "width": 920.8,
+  "slot": 3
+ },
+ {
+  "i": 36,
+  "start": 26.08,
+  "end": 26.96,
+  "text": "to his therapist",
+  "width": 762.1,
+  "slot": 3
+ },
+ {
+  "i": 37,
+  "start": 27.19,
+  "end": 27.89,
+  "text": "the tapes reached",
+  "width": 898.5,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 27.89,
+  "end": 28.73,
+  "text": "the police and",
+  "width": 706.3,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 28.73,
+  "end": 29.35,
+  "text": "both brothers",
+  "width": 692.2,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 29.35,
+  "end": 30.06,
+  "text": "were arrested in",
+  "width": 819.2,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 30.06,
+  "end": 30.77,
+  "text": "March nineteen",
+  "width": 789.5,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 30.77,
+  "end": 31.2,
+  "text": "ninety",
+  "width": 321.3,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 31.68,
+  "end": 32.32,
+  "text": "At trial they",
+  "width": 597.7,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 32.32,
+  "end": 33.03,
+  "text": "said their father",
+  "width": 812.7,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 33.03,
+  "end": 33.69,
+  "text": "had abused them",
+  "width": 869.3,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 33.69,
+  "end": 34.69,
+  "text": "for years and",
+  "width": 658.9,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 34.69,
+  "end": 35.44,
+  "text": "the prosecution",
+  "width": 790.2,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 35.44,
+  "end": 35.88,
+  "text": "said it was",
+  "width": 525.5,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 35.88,
+  "end": 36.42,
+  "text": "all about the",
+  "width": 636.3,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 36.42,
+  "end": 37.57,
+  "text": "money The first",
+  "width": 782.2,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 37.57,
+  "end": 38.2,
+  "text": "jury could not",
+  "width": 694.3,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 38.2,
+  "end": 38.98,
+  "text": "agree but the",
+  "width": 677.9,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 38.98,
+  "end": 39.89,
+  "text": "second convicted",
+  "width": 860.7,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 39.89,
+  "end": 40.55,
+  "text": "them of murder",
+  "width": 794.1,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 40.88,
+  "end": 41.43,
+  "text": "and in nineteen",
+  "width": 785.9,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 41.43,
+  "end": 42.14,
+  "text": "ninety-six they",
+  "width": 740.6,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 42.14,
+  "end": 42.8,
+  "text": "were sentenced to",
+  "width": 921.0,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 42.8,
+  "end": 43.88,
+  "text": "life without parole",
+  "width": 925.6,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 44.41,
+  "end": 44.76,
+  "text": "In twenty",
+  "width": 484.7,
+  "slot": 4
+ },
+ {
+  "i": 60,
+  "start": 44.76,
+  "end": 45.64,
+  "text": "twenty-five a",
+  "width": 657.9,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 45.64,
+  "end": 46.42,
+  "text": "judge cut their",
+  "width": 738.5,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 46.42,
+  "end": 47.5,
+  "text": "sentences to fifty",
+  "width": 868.4,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 47.5,
+  "end": 48.25,
+  "text": "years to life",
+  "width": 587.6,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 48.47,
+  "end": 49.04,
+  "text": "and the parole",
+  "width": 728.2,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 49.04,
+  "end": 49.88,
+  "text": "board still said",
+  "width": 732.8,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 49.88,
+  "end": 50.2,
+  "text": "no",
+  "width": 127.6,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 50.62,
+  "end": 51.24,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 51.24,
+  "end": 51.9,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 51.9,
+  "end": 52.37,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
