@@ -1,0 +1,907 @@
+[
+ {
+  "word": "They",
+  "start": 0.0,
+  "end": 0.13
+ },
+ {
+  "word": "tried",
+  "start": 0.13,
+  "end": 0.41
+ },
+ {
+  "word": "to",
+  "start": 0.41,
+  "end": 0.53
+ },
+ {
+  "word": "erase",
+  "start": 0.53,
+  "end": 0.88
+ },
+ {
+  "word": "her",
+  "start": 0.88,
+  "end": 0.97
+ },
+ {
+  "word": "from",
+  "start": 0.97,
+  "end": 1.13
+ },
+ {
+  "word": "history",
+  "start": 1.13,
+  "end": 1.61
+ },
+ {
+  "word": "and",
+  "start": 1.78,
+  "end": 1.9
+ },
+ {
+  "word": "they",
+  "start": 1.9,
+  "end": 2.0
+ },
+ {
+  "word": "almost",
+  "start": 2.0,
+  "end": 2.38
+ },
+ {
+  "word": "succeeded",
+  "start": 2.38,
+  "end": 2.93
+ },
+ {
+  "word": "Her",
+  "start": 3.31,
+  "end": 3.4
+ },
+ {
+  "word": "name",
+  "start": 3.4,
+  "end": 3.68
+ },
+ {
+  "word": "was",
+  "start": 3.68,
+  "end": 3.84
+ },
+ {
+  "word": "chiseled",
+  "start": 3.84,
+  "end": 4.2
+ },
+ {
+  "word": "off",
+  "start": 4.2,
+  "end": 4.4
+ },
+ {
+  "word": "the",
+  "start": 4.4,
+  "end": 4.48
+ },
+ {
+  "word": "walls",
+  "start": 4.48,
+  "end": 4.91
+ },
+ {
+  "word": "her",
+  "start": 5.08,
+  "end": 5.19
+ },
+ {
+  "word": "statues",
+  "start": 5.19,
+  "end": 5.65
+ },
+ {
+  "word": "smashed",
+  "start": 5.65,
+  "end": 6.13
+ },
+ {
+  "word": "and",
+  "start": 6.3,
+  "end": 6.43
+ },
+ {
+  "word": "Egypt",
+  "start": 6.43,
+  "end": 6.87
+ },
+ {
+  "word": "forgot",
+  "start": 6.87,
+  "end": 7.24
+ },
+ {
+  "word": "her",
+  "start": 7.24,
+  "end": 7.43
+ },
+ {
+  "word": "Hatshepsut",
+  "start": 7.96,
+  "end": 8.62
+ },
+ {
+  "word": "was",
+  "start": 8.62,
+  "end": 8.76
+ },
+ {
+  "word": "a",
+  "start": 8.76,
+  "end": 8.81
+ },
+ {
+  "word": "pharaoh's",
+  "start": 8.81,
+  "end": 9.43
+ },
+ {
+  "word": "daughter",
+  "start": 9.43,
+  "end": 9.8
+ },
+ {
+  "word": "and",
+  "start": 10.07,
+  "end": 10.17
+ },
+ {
+  "word": "when",
+  "start": 10.17,
+  "end": 10.28
+ },
+ {
+  "word": "her",
+  "start": 10.28,
+  "end": 10.38
+ },
+ {
+  "word": "husband",
+  "start": 10.38,
+  "end": 10.8
+ },
+ {
+  "word": "died",
+  "start": 10.8,
+  "end": 11.12
+ },
+ {
+  "word": "in",
+  "start": 11.12,
+  "end": 11.23
+ },
+ {
+  "word": "fourteen",
+  "start": 11.23,
+  "end": 11.64
+ },
+ {
+  "word": "seventy-nine",
+  "start": 11.64,
+  "end": 12.24
+ },
+ {
+  "word": "before",
+  "start": 12.24,
+  "end": 12.52
+ },
+ {
+  "word": "Christ",
+  "start": 12.52,
+  "end": 13.04
+ },
+ {
+  "word": "she",
+  "start": 13.36,
+  "end": 13.5
+ },
+ {
+  "word": "became",
+  "start": 13.5,
+  "end": 13.79
+ },
+ {
+  "word": "regent",
+  "start": 13.79,
+  "end": 14.26
+ },
+ {
+  "word": "for",
+  "start": 14.26,
+  "end": 14.39
+ },
+ {
+  "word": "her",
+  "start": 14.39,
+  "end": 14.49
+ },
+ {
+  "word": "baby",
+  "start": 14.49,
+  "end": 14.81
+ },
+ {
+  "word": "stepson",
+  "start": 14.81,
+  "end": 15.39
+ },
+ {
+  "word": "But",
+  "start": 15.73,
+  "end": 15.83
+ },
+ {
+  "word": "a",
+  "start": 15.83,
+  "end": 15.86
+ },
+ {
+  "word": "regent",
+  "start": 15.86,
+  "end": 16.24
+ },
+ {
+  "word": "was",
+  "start": 16.24,
+  "end": 16.36
+ },
+ {
+  "word": "not",
+  "start": 16.36,
+  "end": 16.54
+ },
+ {
+  "word": "enough",
+  "start": 16.54,
+  "end": 16.88
+ },
+ {
+  "word": "and",
+  "start": 17.06,
+  "end": 17.18
+ },
+ {
+  "word": "in",
+  "start": 17.18,
+  "end": 17.26
+ },
+ {
+  "word": "seven",
+  "start": 17.26,
+  "end": 17.61
+ },
+ {
+  "word": "years",
+  "start": 17.61,
+  "end": 17.85
+ },
+ {
+  "word": "she",
+  "start": 17.85,
+  "end": 17.97
+ },
+ {
+  "word": "crowned",
+  "start": 17.97,
+  "end": 18.27
+ },
+ {
+  "word": "herself",
+  "start": 18.27,
+  "end": 18.63
+ },
+ {
+  "word": "pharaoh",
+  "start": 18.63,
+  "end": 19.05
+ },
+ {
+  "word": "a",
+  "start": 19.26,
+  "end": 19.3
+ },
+ {
+  "word": "king",
+  "start": 19.3,
+  "end": 19.62
+ },
+ {
+  "word": "in",
+  "start": 19.62,
+  "end": 19.7
+ },
+ {
+  "word": "a",
+  "start": 19.7,
+  "end": 19.73
+ },
+ {
+  "word": "false",
+  "start": 19.73,
+  "end": 20.05
+ },
+ {
+  "word": "beard",
+  "start": 20.05,
+  "end": 20.41
+ },
+ {
+  "word": "For",
+  "start": 20.88,
+  "end": 20.97
+ },
+ {
+  "word": "twenty-two",
+  "start": 20.97,
+  "end": 21.46
+ },
+ {
+  "word": "years",
+  "start": 21.46,
+  "end": 21.74
+ },
+ {
+  "word": "she",
+  "start": 21.74,
+  "end": 21.87
+ },
+ {
+  "word": "ruled",
+  "start": 21.87,
+  "end": 22.15
+ },
+ {
+  "word": "in",
+  "start": 22.15,
+  "end": 22.26
+ },
+ {
+  "word": "peace",
+  "start": 22.26,
+  "end": 22.55
+ },
+ {
+  "word": "building",
+  "start": 22.75,
+  "end": 23.05
+ },
+ {
+  "word": "her",
+  "start": 23.05,
+  "end": 23.15
+ },
+ {
+  "word": "terraced",
+  "start": 23.15,
+  "end": 23.53
+ },
+ {
+  "word": "temple",
+  "start": 23.53,
+  "end": 23.88
+ },
+ {
+  "word": "at",
+  "start": 23.88,
+  "end": 23.96
+ },
+ {
+  "word": "Deir",
+  "start": 23.96,
+  "end": 24.19
+ },
+ {
+  "word": "el-Bahari",
+  "start": 24.19,
+  "end": 24.94
+ },
+ {
+  "word": "cut",
+  "start": 25.18,
+  "end": 25.39
+ },
+ {
+  "word": "into",
+  "start": 25.39,
+  "end": 25.52
+ },
+ {
+  "word": "the",
+  "start": 25.52,
+  "end": 25.6
+ },
+ {
+  "word": "cliffs",
+  "start": 25.6,
+  "end": 25.91
+ },
+ {
+  "word": "of",
+  "start": 25.91,
+  "end": 25.98
+ },
+ {
+  "word": "the",
+  "start": 25.98,
+  "end": 26.04
+ },
+ {
+  "word": "west",
+  "start": 26.04,
+  "end": 26.33
+ },
+ {
+  "word": "bank",
+  "start": 26.33,
+  "end": 26.69
+ },
+ {
+  "word": "In",
+  "start": 27.15,
+  "end": 27.22
+ },
+ {
+  "word": "the",
+  "start": 27.22,
+  "end": 27.29
+ },
+ {
+  "word": "ninth",
+  "start": 27.29,
+  "end": 27.62
+ },
+ {
+  "word": "year",
+  "start": 27.62,
+  "end": 27.75
+ },
+ {
+  "word": "of",
+  "start": 27.75,
+  "end": 27.82
+ },
+ {
+  "word": "her",
+  "start": 27.82,
+  "end": 27.93
+ },
+ {
+  "word": "reign",
+  "start": 27.93,
+  "end": 28.23
+ },
+ {
+  "word": "she",
+  "start": 28.23,
+  "end": 28.37
+ },
+ {
+  "word": "sent",
+  "start": 28.37,
+  "end": 28.59
+ },
+ {
+  "word": "five",
+  "start": 28.59,
+  "end": 28.92
+ },
+ {
+  "word": "ships",
+  "start": 28.92,
+  "end": 29.23
+ },
+ {
+  "word": "down",
+  "start": 29.23,
+  "end": 29.43
+ },
+ {
+  "word": "the",
+  "start": 29.43,
+  "end": 29.49
+ },
+ {
+  "word": "Red",
+  "start": 29.49,
+  "end": 29.7
+ },
+ {
+  "word": "Sea",
+  "start": 29.7,
+  "end": 29.92
+ },
+ {
+  "word": "to",
+  "start": 29.92,
+  "end": 30.02
+ },
+ {
+  "word": "Punt",
+  "start": 30.02,
+  "end": 30.35
+ },
+ {
+  "word": "and",
+  "start": 30.64,
+  "end": 30.76
+ },
+ {
+  "word": "they",
+  "start": 30.76,
+  "end": 30.84
+ },
+ {
+  "word": "came",
+  "start": 30.84,
+  "end": 31.1
+ },
+ {
+  "word": "home",
+  "start": 31.1,
+  "end": 31.37
+ },
+ {
+  "word": "with",
+  "start": 31.37,
+  "end": 31.51
+ },
+ {
+  "word": "gold",
+  "start": 31.51,
+  "end": 31.95
+ },
+ {
+  "word": "ebony",
+  "start": 32.11,
+  "end": 32.52
+ },
+ {
+  "word": "and",
+  "start": 32.69,
+  "end": 32.84
+ },
+ {
+  "word": "thirty-one",
+  "start": 32.84,
+  "end": 33.29
+ },
+ {
+  "word": "living",
+  "start": 33.29,
+  "end": 33.56
+ },
+ {
+  "word": "myrrh",
+  "start": 33.56,
+  "end": 33.77
+ },
+ {
+  "word": "trees",
+  "start": 33.77,
+  "end": 34.2
+ },
+ {
+  "word": "She",
+  "start": 34.58,
+  "end": 34.75
+ },
+ {
+  "word": "died",
+  "start": 34.75,
+  "end": 35.05
+ },
+ {
+  "word": "in",
+  "start": 35.05,
+  "end": 35.15
+ },
+ {
+  "word": "fourteen",
+  "start": 35.15,
+  "end": 35.56
+ },
+ {
+  "word": "fifty-eight",
+  "start": 35.56,
+  "end": 36.09
+ },
+ {
+  "word": "before",
+  "start": 36.09,
+  "end": 36.39
+ },
+ {
+  "word": "Christ",
+  "start": 36.39,
+  "end": 36.89
+ },
+ {
+  "word": "and",
+  "start": 37.1,
+  "end": 37.22
+ },
+ {
+  "word": "the",
+  "start": 37.22,
+  "end": 37.28
+ },
+ {
+  "word": "erasing",
+  "start": 37.28,
+  "end": 37.75
+ },
+ {
+  "word": "began",
+  "start": 37.75,
+  "end": 38.2
+ },
+ {
+  "word": "and",
+  "start": 38.42,
+  "end": 38.54
+ },
+ {
+  "word": "most",
+  "start": 38.54,
+  "end": 38.76
+ },
+ {
+  "word": "historians",
+  "start": 38.76,
+  "end": 39.38
+ },
+ {
+  "word": "blame",
+  "start": 39.38,
+  "end": 39.62
+ },
+ {
+  "word": "her",
+  "start": 39.62,
+  "end": 39.73
+ },
+ {
+  "word": "stepson",
+  "start": 39.73,
+  "end": 40.2
+ },
+ {
+  "word": "Thutmose",
+  "start": 40.2,
+  "end": 40.74
+ },
+ {
+  "word": "the",
+  "start": 40.74,
+  "end": 40.82
+ },
+ {
+  "word": "Third",
+  "start": 40.82,
+  "end": 41.22
+ },
+ {
+  "word": "though",
+  "start": 41.4,
+  "end": 41.56
+ },
+ {
+  "word": "no",
+  "start": 41.56,
+  "end": 41.76
+ },
+ {
+  "word": "one",
+  "start": 41.76,
+  "end": 42.02
+ },
+ {
+  "word": "can",
+  "start": 42.02,
+  "end": 42.18
+ },
+ {
+  "word": "prove",
+  "start": 42.18,
+  "end": 42.45
+ },
+ {
+  "word": "it",
+  "start": 42.45,
+  "end": 42.59
+ },
+ {
+  "word": "Her",
+  "start": 43.03,
+  "end": 43.13
+ },
+ {
+  "word": "statues",
+  "start": 43.13,
+  "end": 43.61
+ },
+ {
+  "word": "were",
+  "start": 43.61,
+  "end": 43.7
+ },
+ {
+  "word": "smashed",
+  "start": 43.7,
+  "end": 44.18
+ },
+ {
+  "word": "but",
+  "start": 44.37,
+  "end": 44.47
+ },
+ {
+  "word": "her",
+  "start": 44.47,
+  "end": 44.57
+ },
+ {
+  "word": "temple",
+  "start": 44.57,
+  "end": 44.92
+ },
+ {
+  "word": "still",
+  "start": 44.92,
+  "end": 45.2
+ },
+ {
+  "word": "stands",
+  "start": 45.2,
+  "end": 45.63
+ },
+ {
+  "word": "and",
+  "start": 45.8,
+  "end": 45.89
+ },
+ {
+  "word": "her",
+  "start": 45.89,
+  "end": 45.99
+ },
+ {
+  "word": "name",
+  "start": 45.99,
+  "end": 46.26
+ },
+ {
+  "word": "is",
+  "start": 46.26,
+  "end": 46.4
+ },
+ {
+  "word": "back",
+  "start": 46.4,
+  "end": 46.68
+ },
+ {
+  "word": "on",
+  "start": 46.68,
+  "end": 46.79
+ },
+ {
+  "word": "the",
+  "start": 46.79,
+  "end": 46.85
+ },
+ {
+  "word": "walls",
+  "start": 46.85,
+  "end": 47.36
+ },
+ {
+  "word": "The",
+  "start": 47.73,
+  "end": 47.81
+ },
+ {
+  "word": "woman",
+  "start": 47.81,
+  "end": 48.06
+ },
+ {
+  "word": "they",
+  "start": 48.06,
+  "end": 48.17
+ },
+ {
+  "word": "tried",
+  "start": 48.17,
+  "end": 48.44
+ },
+ {
+  "word": "to",
+  "start": 48.44,
+  "end": 48.53
+ },
+ {
+  "word": "delete",
+  "start": 48.53,
+  "end": 48.91
+ },
+ {
+  "word": "built",
+  "start": 48.91,
+  "end": 49.16
+ },
+ {
+  "word": "the",
+  "start": 49.16,
+  "end": 49.24
+ },
+ {
+  "word": "temple",
+  "start": 49.24,
+  "end": 49.64
+ },
+ {
+  "word": "that",
+  "start": 49.64,
+  "end": 49.77
+ },
+ {
+  "word": "outlived",
+  "start": 49.77,
+  "end": 50.2
+ },
+ {
+  "word": "them",
+  "start": 50.2,
+  "end": 50.37
+ },
+ {
+  "word": "all",
+  "start": 50.37,
+  "end": 50.67
+ },
+ {
+  "word": "Watch",
+  "start": 51.02,
+  "end": 51.36
+ },
+ {
+  "word": "the",
+  "start": 51.36,
+  "end": 51.44
+ },
+ {
+  "word": "full",
+  "start": 51.44,
+  "end": 51.66
+ },
+ {
+  "word": "story",
+  "start": 51.66,
+  "end": 52.05
+ },
+ {
+  "word": "on",
+  "start": 52.05,
+  "end": 52.17
+ },
+ {
+  "word": "the",
+  "start": 52.17,
+  "end": 52.24
+ },
+ {
+  "word": "channel",
+  "start": 52.24,
+  "end": 52.7
+ }
+]
