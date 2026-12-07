@@ -1,0 +1,554 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.45,
+  "text": "He planned to",
+  "width": 700.9,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.45,
+  "end": 1.09,
+  "text": "make his horse",
+  "width": 759.4,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.09,
+  "end": 2.22,
+  "text": "Incitatus a consul",
+  "width": 886.5,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.22,
+  "end": 3.01,
+  "text": "of Rome and",
+  "width": 627.2,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.01,
+  "end": 3.74,
+  "text": "his horse already",
+  "width": 853.7,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.74,
+  "end": 4.1,
+  "text": "lived in a",
+  "width": 448.9,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.1,
+  "end": 4.96,
+  "text": "marble stable",
+  "width": 689.3,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.38,
+  "end": 5.95,
+  "text": "His name was",
+  "width": 687.8,
+  "slot": 14
+ },
+ {
+  "i": 8,
+  "start": 5.95,
+  "end": 6.92,
+  "text": "Gaius but the",
+  "width": 671.3,
+  "slot": 12
+ },
+ {
+  "i": 9,
+  "start": 6.92,
+  "end": 7.85,
+  "text": "soldiers called him",
+  "width": 931.7,
+  "slot": 16
+ },
+ {
+  "i": 10,
+  "start": 7.85,
+  "end": 9.06,
+  "text": "Caligula little",
+  "width": 668.4,
+  "slot": 12
+ },
+ {
+  "i": 11,
+  "start": 9.06,
+  "end": 9.75,
+  "text": "boots for the",
+  "width": 646.4,
+  "slot": 12
+ },
+ {
+  "i": 12,
+  "start": 9.75,
+  "end": 10.46,
+  "text": "boots he wore",
+  "width": 707.0,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 10.46,
+  "end": 11.15,
+  "text": "in his father's",
+  "width": 684.1,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 11.15,
+  "end": 11.51,
+  "text": "camp",
+  "width": 273.3,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.98,
+  "end": 12.39,
+  "text": "He became",
+  "width": 553.1,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.39,
+  "end": 12.84,
+  "text": "emperor in the",
+  "width": 746.8,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.84,
+  "end": 13.69,
+  "text": "year thirty-seven",
+  "width": 853.8,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.87,
+  "end": 14.66,
+  "text": "at twenty-four",
+  "width": 727.8,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.88,
+  "end": 15.68,
+  "text": "and Rome cheered",
+  "width": 927.7,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.84,
+  "end": 16.66,
+  "text": "because his father",
+  "width": 919.3,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 16.66,
+  "end": 17.59,
+  "text": "Germanicus was",
+  "width": 820.2,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 17.59,
+  "end": 18.33,
+  "text": "loved by all",
+  "width": 561.3,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 18.71,
+  "end": 19.13,
+  "text": "Then he fell",
+  "width": 584.0,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 19.13,
+  "end": 19.78,
+  "text": "so ill the",
+  "width": 423.3,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.78,
+  "end": 20.58,
+  "text": "whole empire",
+  "width": 682.4,
+  "slot": 14
+ },
+ {
+  "i": 26,
+  "start": 20.58,
+  "end": 21.27,
+  "text": "prayed for him",
+  "width": 738.8,
+  "slot": 3
+ },
+ {
+  "i": 27,
+  "start": 21.45,
+  "end": 22.25,
+  "text": "and the writers",
+  "width": 768.7,
+  "slot": 3
+ },
+ {
+  "i": 28,
+  "start": 22.25,
+  "end": 22.93,
+  "text": "say he rose",
+  "width": 557.9,
+  "slot": 3
+ },
+ {
+  "i": 29,
+  "start": 22.93,
+  "end": 23.69,
+  "text": "a different man",
+  "width": 778.6,
+  "slot": 3
+ },
+ {
+  "i": 30,
+  "start": 24.2,
+  "end": 24.69,
+  "text": "He emptied the",
+  "width": 772.7,
+  "slot": 3
+ },
+ {
+  "i": 31,
+  "start": 24.69,
+  "end": 25.52,
+  "text": "treasury in under",
+  "width": 871.4,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 25.52,
+  "end": 26.3,
+  "text": "a year and",
+  "width": 523.6,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 26.3,
+  "end": 26.87,
+  "text": "built a bridge",
+  "width": 670.7,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 26.87,
+  "end": 27.68,
+  "text": "of boats across",
+  "width": 747.9,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 27.68,
+  "end": 28.08,
+  "text": "the Bay of",
+  "width": 505.3,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 28.08,
+  "end": 29.27,
+  "text": "Baiae to ride",
+  "width": 633.2,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 29.27,
+  "end": 29.82,
+  "text": "across it",
+  "width": 416.4,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 30.26,
+  "end": 30.9,
+  "text": "He dressed as",
+  "width": 685.3,
+  "slot": 3
+ },
+ {
+  "i": 39,
+  "start": 30.9,
+  "end": 31.95,
+  "text": "the gods built",
+  "width": 691.8,
+  "slot": 3
+ },
+ {
+  "i": 40,
+  "start": 31.95,
+  "end": 32.47,
+  "text": "a temple to",
+  "width": 571.3,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 32.47,
+  "end": 33.32,
+  "text": "himself and",
+  "width": 587.8,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 33.32,
+  "end": 33.96,
+  "text": "believed he was",
+  "width": 792.3,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 33.96,
+  "end": 34.79,
+  "text": "a living god",
+  "width": 578.3,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 35.13,
+  "end": 35.47,
+  "text": "In the year",
+  "width": 546.6,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 35.47,
+  "end": 36.44,
+  "text": "forty he ordered",
+  "width": 816.6,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 36.44,
+  "end": 37.4,
+  "text": "his own statue",
+  "width": 730.8,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 37.59,
+  "end": 38.63,
+  "text": "as Jupiter for",
+  "width": 648.6,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 38.63,
+  "end": 39.22,
+  "text": "the temple in",
+  "width": 670.0,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 39.22,
+  "end": 40.13,
+  "text": "Jerusalem and",
+  "width": 716.6,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 40.13,
+  "end": 40.89,
+  "text": "only his death",
+  "width": 704.8,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 40.89,
+  "end": 41.4,
+  "text": "stopped it",
+  "width": 503.9,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 41.86,
+  "end": 42.05,
+  "text": "On the",
+  "width": 339.5,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 42.05,
+  "end": 42.67,
+  "text": "twenty-fourth of",
+  "width": 833.8,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 42.67,
+  "end": 43.52,
+  "text": "January in the",
+  "width": 704.0,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 43.52,
+  "end": 44.68,
+  "text": "year forty-one his",
+  "width": 885.0,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 44.68,
+  "end": 45.21,
+  "text": "own guards",
+  "width": 583.0,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 45.21,
+  "end": 45.77,
+  "text": "stabbed him in",
+  "width": 745.1,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 45.77,
+  "end": 46.42,
+  "text": "a corridor of",
+  "width": 618.2,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 46.42,
+  "end": 47.06,
+  "text": "his palace",
+  "width": 497.0,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 47.47,
+  "end": 48.36,
+  "text": "His uncle Claudius",
+  "width": 910.6,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 48.36,
+  "end": 49.21,
+  "text": "was found hiding",
+  "width": 862.0,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 49.21,
+  "end": 49.96,
+  "text": "behind a curtain",
+  "width": 822.5,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 50.14,
+  "end": 50.93,
+  "text": "and the soldiers",
+  "width": 799.7,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 50.93,
+  "end": 51.25,
+  "text": "made him",
+  "width": 501.4,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 51.25,
+  "end": 52.03,
+  "text": "emperor instead",
+  "width": 828.5,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 52.45,
+  "end": 53.08,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 53.08,
+  "end": 53.69,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 53.69,
+  "end": 54.15,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
