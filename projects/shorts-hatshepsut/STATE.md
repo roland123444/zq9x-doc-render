@@ -67,7 +67,8 @@ commit tree back — all 8 paths present with matching blob SHAs:
 - BEAT-NOTES.md — blob `97b29b3f0b78268a6ec568342bea0a11f768559d`
 - STATE.md — blob `313526f8a00e031d440a72bcfa68497861d9a528` (this file's
   pre-push version; this STATE.md was then updated with the commit SHAs
-  and re-pushed — see follow-up commit below)
+  and re-pushed as commit `34ad63d3cce762d537938954a551ae7f12674d55`,
+  STATE.md blob `38fb7a65a40becfd72141a15a093798a49c53692`)
 - voice/voice.wav — blob `bc6b6d764f31ffe11cc3c80e06390ddd9946f63e`
 - voice/words.json — blob `9f2af28b58a08573d31b4f003bdb4481c70b10e6`
 - voice/line_spans.json — blob `1d462cb8695ea8560c579f2ff9513f119a4b207a`
