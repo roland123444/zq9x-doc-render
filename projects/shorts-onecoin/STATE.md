@@ -95,7 +95,7 @@ Prep agent, 2026-12-07. Research + script + narration ONLY. No build yet.
 - Durable backup: pushed to `roland123444/zq9x-doc-render` under
   `projects/shorts-onecoin/` via `gh api` REST push (blob-less fetch +
   create blob → tree with base_tree → commit → ref; verified every blob
-  SHA against local hash-object). Commit: (filled in by push step).
+  SHA against local hash-object). Commit: fcb187d6cfe699ff56ef5193bd27bb393f44074f (8 files: script.txt, BEAT-NOTES.md, STATE.md, voice/voice.wav, voice/words.json, voice/line_spans.json, voice/spoken.json, voice/script.txt).
 - The build agent MUST pull the prep from the repo if /home is still
   quota-blocked; if /home headroom returns, copy the files into
   `~/workspace/long-form-videos/doc-shorts/onecoin-s1/` first.
