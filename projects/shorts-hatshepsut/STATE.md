@@ -60,11 +60,19 @@ Pushed via `gh api` REST (blob-less: blob → tree → commit → ref) to
 **roland123444/zq9x-doc-render**, path `projects/shorts-hatshepsut/`:
 script.txt, BEAT-NOTES.md, STATE.md, voice/voice.wav, voice/words.json,
 voice/line_spans.json, voice/spoken.json, voice/script.txt.
-Commit + blob SHAs: [filled in by the prep agent at push time — see
-report]. Every blob SHA was verified against local `git hash-object`
-before the commit. NEVER a full `git clone --depth 1`, NEVER plain
-`git push` from a blob-less clone. Standing autopilot clearance
-(2026-11-29) covers this repo operation.
+Commit **`3f95976ff4bd0e6128f6764fb064fd7976aa7500`** on main (parent
+`c994f6eec9708845e1849227d102bdf4205db96d`), verified by reading the
+commit tree back — all 8 paths present with matching blob SHAs:
+- script.txt / voice/script.txt — blob `fbde38e5e26f5bf7fdb868303f0cfed4867e13f3`
+- BEAT-NOTES.md — blob `97b29b3f0b78268a6ec568342bea0a11f768559d`
+- STATE.md — blob `313526f8a00e031d440a72bcfa68497861d9a528` (this file's
+  pre-push version; this STATE.md was then updated with the commit SHAs
+  and re-pushed — see follow-up commit below)
+- voice/voice.wav — blob `bc6b6d764f31ffe11cc3c80e06390ddd9946f63e`
+- voice/words.json — blob `9f2af28b58a08573d31b4f003bdb4481c70b10e6`
+- voice/line_spans.json — blob `1d462cb8695ea8560c579f2ff9513f119a4b207a`
+- voice/spoken.json — blob `d680dedf2035f32d1ad24bba55d483eca35a5256`
+URL: https://github.com/roland123444/zq9x-doc-render/commit/3f95976ff4bd0e6128f6764fb064fd7976aa7500
 
 ## What is NOT done (build checklist, for the build agent)
 1. Read `BEAT-NOTES.md` fully (script, photo suggestions, board layout,
