@@ -1,0 +1,887 @@
+[
+ {
+  "word": "Tiger",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "Woods",
+  "start": 0.27,
+  "end": 0.57
+ },
+ {
+  "word": "won",
+  "start": 0.57,
+  "end": 0.7
+ },
+ {
+  "word": "the",
+  "start": 0.7,
+  "end": 0.77
+ },
+ {
+  "word": "Masters",
+  "start": 0.77,
+  "end": 1.26
+ },
+ {
+  "word": "by",
+  "start": 1.26,
+  "end": 1.41
+ },
+ {
+  "word": "twelve",
+  "start": 1.41,
+  "end": 1.73
+ },
+ {
+  "word": "shots",
+  "start": 1.73,
+  "end": 2.11
+ },
+ {
+  "word": "at",
+  "start": 2.11,
+  "end": 2.19
+ },
+ {
+  "word": "twenty-one",
+  "start": 2.19,
+  "end": 2.78
+ },
+ {
+  "word": "the",
+  "start": 3.03,
+  "end": 3.11
+ },
+ {
+  "word": "biggest",
+  "start": 3.11,
+  "end": 3.42
+ },
+ {
+  "word": "margin",
+  "start": 3.42,
+  "end": 3.82
+ },
+ {
+  "word": "in",
+  "start": 3.82,
+  "end": 3.91
+ },
+ {
+  "word": "Masters",
+  "start": 3.91,
+  "end": 4.34
+ },
+ {
+  "word": "history",
+  "start": 4.34,
+  "end": 4.72
+ },
+ {
+  "word": "in",
+  "start": 4.9,
+  "end": 4.98
+ },
+ {
+  "word": "nineteen",
+  "start": 4.98,
+  "end": 5.32
+ },
+ {
+  "word": "ninety-seven",
+  "start": 5.32,
+  "end": 5.93
+ },
+ {
+  "word": "and",
+  "start": 6.12,
+  "end": 6.26
+ },
+ {
+  "word": "golf",
+  "start": 6.26,
+  "end": 6.55
+ },
+ {
+  "word": "changed",
+  "start": 6.55,
+  "end": 6.93
+ },
+ {
+  "word": "forever",
+  "start": 6.93,
+  "end": 7.4
+ },
+ {
+  "word": "A",
+  "start": 7.85,
+  "end": 7.91
+ },
+ {
+  "word": "child",
+  "start": 7.91,
+  "end": 8.31
+ },
+ {
+  "word": "prodigy",
+  "start": 8.31,
+  "end": 8.77
+ },
+ {
+  "word": "from",
+  "start": 8.77,
+  "end": 8.95
+ },
+ {
+  "word": "Cypress",
+  "start": 8.95,
+  "end": 9.44
+ },
+ {
+  "word": "California",
+  "start": 9.62,
+  "end": 10.28
+ },
+ {
+  "word": "on",
+  "start": 10.46,
+  "end": 10.64
+ },
+ {
+  "word": "television",
+  "start": 10.64,
+  "end": 11.14
+ },
+ {
+  "word": "at",
+  "start": 11.14,
+  "end": 11.25
+ },
+ {
+  "word": "two",
+  "start": 11.25,
+  "end": 11.56
+ },
+ {
+  "word": "he",
+  "start": 11.75,
+  "end": 11.85
+ },
+ {
+  "word": "turned",
+  "start": 11.85,
+  "end": 12.09
+ },
+ {
+  "word": "professional",
+  "start": 12.09,
+  "end": 12.64
+ },
+ {
+  "word": "in",
+  "start": 12.64,
+  "end": 12.73
+ },
+ {
+  "word": "nineteen",
+  "start": 12.73,
+  "end": 13.08
+ },
+ {
+  "word": "ninety-six",
+  "start": 13.08,
+  "end": 13.74
+ },
+ {
+  "word": "Over",
+  "start": 14.21,
+  "end": 14.37
+ },
+ {
+  "word": "the",
+  "start": 14.37,
+  "end": 14.45
+ },
+ {
+  "word": "next",
+  "start": 14.45,
+  "end": 14.73
+ },
+ {
+  "word": "decade",
+  "start": 14.73,
+  "end": 15.13
+ },
+ {
+  "word": "he",
+  "start": 15.13,
+  "end": 15.25
+ },
+ {
+  "word": "dominated",
+  "start": 15.25,
+  "end": 15.78
+ },
+ {
+  "word": "golf",
+  "start": 15.78,
+  "end": 16.16
+ },
+ {
+  "word": "like",
+  "start": 16.16,
+  "end": 16.31
+ },
+ {
+  "word": "no",
+  "start": 16.31,
+  "end": 16.51
+ },
+ {
+  "word": "one",
+  "start": 16.51,
+  "end": 16.66
+ },
+ {
+  "word": "before",
+  "start": 16.66,
+  "end": 16.97
+ },
+ {
+  "word": "him",
+  "start": 16.97,
+  "end": 17.21
+ },
+ {
+  "word": "winning",
+  "start": 17.45,
+  "end": 17.67
+ },
+ {
+  "word": "fourteen",
+  "start": 17.67,
+  "end": 18.08
+ },
+ {
+  "word": "majors",
+  "start": 18.08,
+  "end": 18.57
+ },
+ {
+  "word": "by",
+  "start": 18.57,
+  "end": 18.73
+ },
+ {
+  "word": "two",
+  "start": 18.73,
+  "end": 19.0
+ },
+ {
+  "word": "thousand",
+  "start": 19.0,
+  "end": 19.4
+ },
+ {
+  "word": "and",
+  "start": 19.4,
+  "end": 19.54
+ },
+ {
+  "word": "eight",
+  "start": 19.54,
+  "end": 19.82
+ },
+ {
+  "word": "In",
+  "start": 20.19,
+  "end": 20.29
+ },
+ {
+  "word": "two",
+  "start": 20.29,
+  "end": 20.46
+ },
+ {
+  "word": "thousand",
+  "start": 20.46,
+  "end": 20.96
+ },
+ {
+  "word": "and",
+  "start": 20.96,
+  "end": 21.08
+ },
+ {
+  "word": "one",
+  "start": 21.08,
+  "end": 21.29
+ },
+ {
+  "word": "he",
+  "start": 21.29,
+  "end": 21.42
+ },
+ {
+  "word": "held",
+  "start": 21.42,
+  "end": 21.67
+ },
+ {
+  "word": "all",
+  "start": 21.67,
+  "end": 21.92
+ },
+ {
+  "word": "four",
+  "start": 21.92,
+  "end": 22.16
+ },
+ {
+  "word": "majors",
+  "start": 22.16,
+  "end": 22.64
+ },
+ {
+  "word": "at",
+  "start": 22.64,
+  "end": 22.72
+ },
+ {
+  "word": "once",
+  "start": 22.72,
+  "end": 23.1
+ },
+ {
+  "word": "the",
+  "start": 23.31,
+  "end": 23.39
+ },
+ {
+  "word": "Tiger",
+  "start": 23.39,
+  "end": 23.76
+ },
+ {
+  "word": "Slam",
+  "start": 23.76,
+  "end": 24.24
+ },
+ {
+  "word": "a",
+  "start": 24.44,
+  "end": 24.48
+ },
+ {
+  "word": "feat",
+  "start": 24.48,
+  "end": 24.76
+ },
+ {
+  "word": "never",
+  "start": 24.76,
+  "end": 25.06
+ },
+ {
+  "word": "achieved",
+  "start": 25.06,
+  "end": 25.52
+ },
+ {
+  "word": "before",
+  "start": 25.52,
+  "end": 26.04
+ },
+ {
+  "word": "Then",
+  "start": 26.52,
+  "end": 26.7
+ },
+ {
+  "word": "in",
+  "start": 26.7,
+  "end": 26.83
+ },
+ {
+  "word": "two",
+  "start": 26.83,
+  "end": 27.0
+ },
+ {
+  "word": "thousand",
+  "start": 27.0,
+  "end": 27.39
+ },
+ {
+  "word": "and",
+  "start": 27.39,
+  "end": 27.51
+ },
+ {
+  "word": "nine",
+  "start": 27.51,
+  "end": 27.81
+ },
+ {
+  "word": "scandal",
+  "start": 27.99,
+  "end": 28.39
+ },
+ {
+  "word": "destroyed",
+  "start": 28.39,
+  "end": 28.81
+ },
+ {
+  "word": "his",
+  "start": 28.81,
+  "end": 28.96
+ },
+ {
+  "word": "marriage",
+  "start": 28.96,
+  "end": 29.36
+ },
+ {
+  "word": "and",
+  "start": 29.36,
+  "end": 29.46
+ },
+ {
+  "word": "his",
+  "start": 29.46,
+  "end": 29.63
+ },
+ {
+  "word": "image",
+  "start": 29.63,
+  "end": 29.99
+ },
+ {
+  "word": "and",
+  "start": 30.18,
+  "end": 30.29
+ },
+ {
+  "word": "sponsors",
+  "start": 30.29,
+  "end": 30.78
+ },
+ {
+  "word": "walked",
+  "start": 30.78,
+  "end": 31.07
+ },
+ {
+  "word": "away",
+  "start": 31.07,
+  "end": 31.47
+ },
+ {
+  "word": "Injuries",
+  "start": 31.97,
+  "end": 32.38
+ },
+ {
+  "word": "followed",
+  "start": 32.38,
+  "end": 32.75
+ },
+ {
+  "word": "four",
+  "start": 32.93,
+  "end": 33.22
+ },
+ {
+  "word": "back",
+  "start": 33.22,
+  "end": 33.48
+ },
+ {
+  "word": "surgeries",
+  "start": 33.48,
+  "end": 33.98
+ },
+ {
+  "word": "and",
+  "start": 34.15,
+  "end": 34.28
+ },
+ {
+  "word": "by",
+  "start": 34.28,
+  "end": 34.41
+ },
+ {
+  "word": "two",
+  "start": 34.41,
+  "end": 34.66
+ },
+ {
+  "word": "thousand",
+  "start": 34.66,
+  "end": 35.06
+ },
+ {
+  "word": "and",
+  "start": 35.06,
+  "end": 35.16
+ },
+ {
+  "word": "seventeen",
+  "start": 35.16,
+  "end": 35.77
+ },
+ {
+  "word": "he",
+  "start": 35.77,
+  "end": 35.91
+ },
+ {
+  "word": "could",
+  "start": 35.91,
+  "end": 36.07
+ },
+ {
+  "word": "barely",
+  "start": 36.07,
+  "end": 36.38
+ },
+ {
+  "word": "walk",
+  "start": 36.38,
+  "end": 36.8
+ },
+ {
+  "word": "But",
+  "start": 37.17,
+  "end": 37.28
+ },
+ {
+  "word": "in",
+  "start": 37.28,
+  "end": 37.37
+ },
+ {
+  "word": "April",
+  "start": 37.37,
+  "end": 37.66
+ },
+ {
+  "word": "two",
+  "start": 37.66,
+  "end": 37.85
+ },
+ {
+  "word": "thousand",
+  "start": 37.85,
+  "end": 38.31
+ },
+ {
+  "word": "and",
+  "start": 38.31,
+  "end": 38.44
+ },
+ {
+  "word": "nineteen",
+  "start": 38.44,
+  "end": 38.98
+ },
+ {
+  "word": "eleven",
+  "start": 39.21,
+  "end": 39.56
+ },
+ {
+  "word": "years",
+  "start": 39.56,
+  "end": 39.83
+ },
+ {
+  "word": "after",
+  "start": 39.83,
+  "end": 40.01
+ },
+ {
+  "word": "his",
+  "start": 40.01,
+  "end": 40.14
+ },
+ {
+  "word": "last",
+  "start": 40.14,
+  "end": 40.47
+ },
+ {
+  "word": "major",
+  "start": 40.47,
+  "end": 40.9
+ },
+ {
+  "word": "he",
+  "start": 41.08,
+  "end": 41.19
+ },
+ {
+  "word": "won",
+  "start": 41.19,
+  "end": 41.35
+ },
+ {
+  "word": "the",
+  "start": 41.35,
+  "end": 41.42
+ },
+ {
+  "word": "Masters",
+  "start": 41.42,
+  "end": 41.84
+ },
+ {
+  "word": "again",
+  "start": 41.84,
+  "end": 42.15
+ },
+ {
+  "word": "and",
+  "start": 42.32,
+  "end": 42.45
+ },
+ {
+  "word": "Augusta",
+  "start": 42.45,
+  "end": 42.86
+ },
+ {
+  "word": "roared",
+  "start": 42.86,
+  "end": 43.27
+ },
+ {
+  "word": "Then",
+  "start": 43.73,
+  "end": 43.89
+ },
+ {
+  "word": "in",
+  "start": 43.89,
+  "end": 44.0
+ },
+ {
+  "word": "February",
+  "start": 44.0,
+  "end": 44.49
+ },
+ {
+  "word": "two",
+  "start": 44.49,
+  "end": 44.66
+ },
+ {
+  "word": "thousand",
+  "start": 44.66,
+  "end": 45.05
+ },
+ {
+  "word": "and",
+  "start": 45.05,
+  "end": 45.16
+ },
+ {
+  "word": "twenty-one",
+  "start": 45.16,
+  "end": 45.67
+ },
+ {
+  "word": "a",
+  "start": 45.85,
+  "end": 45.89
+ },
+ {
+  "word": "car",
+  "start": 45.89,
+  "end": 46.18
+ },
+ {
+  "word": "crash",
+  "start": 46.18,
+  "end": 46.51
+ },
+ {
+  "word": "shattered",
+  "start": 46.51,
+  "end": 46.87
+ },
+ {
+  "word": "his",
+  "start": 46.87,
+  "end": 47.02
+ },
+ {
+  "word": "right",
+  "start": 47.02,
+  "end": 47.26
+ },
+ {
+  "word": "leg",
+  "start": 47.26,
+  "end": 47.56
+ },
+ {
+  "word": "yet",
+  "start": 47.83,
+  "end": 47.92
+ },
+ {
+  "word": "he",
+  "start": 47.92,
+  "end": 48.01
+ },
+ {
+  "word": "fought",
+  "start": 48.01,
+  "end": 48.21
+ },
+ {
+  "word": "his",
+  "start": 48.21,
+  "end": 48.34
+ },
+ {
+  "word": "way",
+  "start": 48.34,
+  "end": 48.5
+ },
+ {
+  "word": "back",
+  "start": 48.5,
+  "end": 48.76
+ },
+ {
+  "word": "to",
+  "start": 48.76,
+  "end": 48.86
+ },
+ {
+  "word": "walking",
+  "start": 48.86,
+  "end": 49.3
+ },
+ {
+  "word": "and",
+  "start": 49.49,
+  "end": 49.6
+ },
+ {
+  "word": "to",
+  "start": 49.6,
+  "end": 49.68
+ },
+ {
+  "word": "golf",
+  "start": 49.68,
+  "end": 50.11
+ },
+ {
+  "word": "Fifteen",
+  "start": 50.55,
+  "end": 50.87
+ },
+ {
+  "word": "majors",
+  "start": 50.87,
+  "end": 51.37
+ },
+ {
+  "word": "eighty-two",
+  "start": 51.56,
+  "end": 51.98
+ },
+ {
+  "word": "tour",
+  "start": 51.98,
+  "end": 52.2
+ },
+ {
+  "word": "wins",
+  "start": 52.2,
+  "end": 52.52
+ },
+ {
+  "word": "the",
+  "start": 52.7,
+  "end": 52.77
+ },
+ {
+  "word": "greatest",
+  "start": 52.77,
+  "end": 53.17
+ },
+ {
+  "word": "comeback",
+  "start": 53.17,
+  "end": 53.5
+ },
+ {
+  "word": "the",
+  "start": 53.5,
+  "end": 53.57
+ },
+ {
+  "word": "sport",
+  "start": 53.57,
+  "end": 53.92
+ },
+ {
+  "word": "has",
+  "start": 53.92,
+  "end": 54.09
+ },
+ {
+  "word": "ever",
+  "start": 54.09,
+  "end": 54.3
+ },
+ {
+  "word": "seen",
+  "start": 54.3,
+  "end": 54.66
+ },
+ {
+  "word": "Watch",
+  "start": 55.08,
+  "end": 55.37
+ },
+ {
+  "word": "the",
+  "start": 55.37,
+  "end": 55.44
+ },
+ {
+  "word": "full",
+  "start": 55.44,
+  "end": 55.66
+ },
+ {
+  "word": "story",
+  "start": 55.66,
+  "end": 56.07
+ },
+ {
+  "word": "on",
+  "start": 56.07,
+  "end": 56.19
+ },
+ {
+  "word": "the",
+  "start": 56.19,
+  "end": 56.27
+ },
+ {
+  "word": "channel",
+  "start": 56.27,
+  "end": 56.72
+ }
+]
