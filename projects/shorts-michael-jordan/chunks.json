@@ -1,0 +1,610 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.67,
+  "text": "Five thousand",
+  "width": 703.2,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.67,
+  "end": 1.32,
+  "text": "dollars a game",
+  "width": 735.1,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.5,
+  "end": 1.87,
+  "text": "for a pair",
+  "width": 458.0,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 1.87,
+  "end": 2.65,
+  "text": "of shoes and",
+  "width": 628.1,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.65,
+  "end": 3.37,
+  "text": "that fine made",
+  "width": 739.9,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.37,
+  "end": 4.09,
+  "text": "Michael Jordan a",
+  "width": 832.1,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.09,
+  "end": 4.73,
+  "text": "billionaire",
+  "width": 506.3,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.19,
+  "end": 5.64,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.64,
+  "end": 6.39,
+  "text": "eighty-four a",
+  "width": 649.2,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.39,
+  "end": 7.14,
+  "text": "rookie signed with",
+  "width": 927.6,
+  "slot": 6
+ },
+ {
+  "i": 10,
+  "start": 7.14,
+  "end": 7.85,
+  "text": "Nike for five",
+  "width": 616.1,
+  "slot": 6
+ },
+ {
+  "i": 11,
+  "start": 7.85,
+  "end": 8.45,
+  "text": "hundred thousand",
+  "width": 928.0,
+  "slot": 6
+ },
+ {
+  "i": 12,
+  "start": 8.45,
+  "end": 9.23,
+  "text": "a year after",
+  "width": 581.2,
+  "slot": 6
+ },
+ {
+  "i": 13,
+  "start": 9.23,
+  "end": 10.05,
+  "text": "Adidas passed on",
+  "width": 861.3,
+  "slot": 6
+ },
+ {
+  "i": 14,
+  "start": 10.05,
+  "end": 10.29,
+  "text": "him",
+  "width": 194.4,
+  "slot": 6
+ },
+ {
+  "i": 15,
+  "start": 10.8,
+  "end": 11.4,
+  "text": "Nike built him",
+  "width": 712.7,
+  "slot": 6
+ },
+ {
+  "i": 16,
+  "start": 11.4,
+  "end": 12.13,
+  "text": "the Air Jordan",
+  "width": 692.9,
+  "slot": 6
+ },
+ {
+  "i": 17,
+  "start": 12.3,
+  "end": 13.03,
+  "text": "black and red",
+  "width": 674.8,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 13.38,
+  "end": 13.81,
+  "text": "and the league",
+  "width": 747.7,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 13.81,
+  "end": 14.31,
+  "text": "said it broke",
+  "width": 619.5,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 14.31,
+  "end": 15.2,
+  "text": "the rules so",
+  "width": 582.2,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.2,
+  "end": 15.79,
+  "text": "Nike paid the",
+  "width": 670.6,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 15.79,
+  "end": 16.63,
+  "text": "fine and sold",
+  "width": 640.8,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 16.63,
+  "end": 17.5,
+  "text": "the ban They",
+  "width": 647.2,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 17.5,
+  "end": 18.0,
+  "text": "hoped to sell",
+  "width": 640.4,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 18.0,
+  "end": 18.69,
+  "text": "three million in",
+  "width": 766.7,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 18.69,
+  "end": 19.56,
+  "text": "three years and",
+  "width": 783.6,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 19.56,
+  "end": 20.02,
+  "text": "in the first",
+  "width": 524.1,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 20.02,
+  "end": 20.75,
+  "text": "year alone they",
+  "width": 774.5,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 20.75,
+  "end": 21.49,
+  "text": "sold a hundred",
+  "width": 744.0,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 21.49,
+  "end": 22.13,
+  "text": "and twenty-six",
+  "width": 739.7,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 22.13,
+  "end": 22.53,
+  "text": "million",
+  "width": 347.8,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 23.04,
+  "end": 23.68,
+  "text": "Jordan did what",
+  "width": 792.0,
+  "slot": 6
+ },
+ {
+  "i": 33,
+  "start": 23.68,
+  "end": 24.27,
+  "text": "no shoe could",
+  "width": 688.8,
+  "slot": 6
+ },
+ {
+  "i": 34,
+  "start": 24.27,
+  "end": 25.05,
+  "text": "do he won",
+  "width": 515.2,
+  "slot": 6
+ },
+ {
+  "i": 35,
+  "start": 25.05,
+  "end": 26.01,
+  "text": "six championships",
+  "width": 920.0,
+  "slot": 6
+ },
+ {
+  "i": 36,
+  "start": 26.01,
+  "end": 26.69,
+  "text": "with the Chicago",
+  "width": 842.3,
+  "slot": 6
+ },
+ {
+  "i": 37,
+  "start": 26.69,
+  "end": 27.54,
+  "text": "Bulls and was",
+  "width": 680.7,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 27.54,
+  "end": 28.18,
+  "text": "Finals Most",
+  "width": 567.0,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 28.18,
+  "end": 29.01,
+  "text": "Valuable Player",
+  "width": 774.0,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 29.01,
+  "end": 29.71,
+  "text": "every time",
+  "width": 532.6,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 30.27,
+  "end": 30.69,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 30.69,
+  "end": 31.69,
+  "text": "ninety-three after",
+  "width": 897.2,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 31.69,
+  "end": 32.29,
+  "text": "his father was",
+  "width": 706.3,
+  "slot": 28
+ },
+ {
+  "i": 44,
+  "start": 32.29,
+  "end": 32.9,
+  "text": "murdered he",
+  "width": 646.3,
+  "slot": 28
+ },
+ {
+  "i": 45,
+  "start": 32.9,
+  "end": 33.98,
+  "text": "walked away then",
+  "width": 910.1,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 33.98,
+  "end": 34.81,
+  "text": "came back and",
+  "width": 747.6,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 34.81,
+  "end": 35.48,
+  "text": "won three more",
+  "width": 798.5,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 35.48,
+  "end": 36.55,
+  "text": "titles When he",
+  "width": 720.6,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 36.55,
+  "end": 37.2,
+  "text": "stopped playing",
+  "width": 800.6,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 37.37,
+  "end": 37.96,
+  "text": "the shoe kept",
+  "width": 684.4,
+  "slot": 37
+ },
+ {
+  "i": 51,
+  "start": 37.96,
+  "end": 39.06,
+  "text": "going and Jordan",
+  "width": 853.9,
+  "slot": 6
+ },
+ {
+  "i": 52,
+  "start": 39.06,
+  "end": 39.88,
+  "text": "Brand brings Nike",
+  "width": 902.8,
+  "slot": 6
+ },
+ {
+  "i": 53,
+  "start": 39.88,
+  "end": 40.46,
+  "text": "more than six",
+  "width": 687.8,
+  "slot": 3
+ },
+ {
+  "i": 54,
+  "start": 40.46,
+  "end": 41.14,
+  "text": "billion dollars a",
+  "width": 767.0,
+  "slot": 6
+ },
+ {
+  "i": 55,
+  "start": 41.14,
+  "end": 42.18,
+  "text": "year In twenty",
+  "width": 732.5,
+  "slot": 6
+ },
+ {
+  "i": 56,
+  "start": 42.18,
+  "end": 42.99,
+  "text": "twenty-three he",
+  "width": 807.8,
+  "slot": 3
+ },
+ {
+  "i": 57,
+  "start": 42.99,
+  "end": 43.83,
+  "text": "sold his majority",
+  "width": 830.5,
+  "slot": 3
+ },
+ {
+  "i": 58,
+  "start": 43.83,
+  "end": 44.28,
+  "text": "stake in the",
+  "width": 591.0,
+  "slot": 3
+ },
+ {
+  "i": 59,
+  "start": 44.28,
+  "end": 45.04,
+  "text": "Charlotte Hornets",
+  "width": 901.2,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 45.04,
+  "end": 45.74,
+  "text": "for three billion",
+  "width": 781.6,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 45.74,
+  "end": 46.91,
+  "text": "dollars the first",
+  "width": 769.6,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 46.91,
+  "end": 47.48,
+  "text": "athlete on the",
+  "width": 709.4,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 47.48,
+  "end": 48.04,
+  "text": "Forbes four",
+  "width": 572.0,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 48.04,
+  "end": 48.42,
+  "text": "hundred",
+  "width": 426.2,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 48.88,
+  "end": 48.92,
+  "text": "A",
+  "width": 69.0,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 48.92,
+  "end": 49.83,
+  "text": "five-thousand-dollar",
+  "width": 1017.5,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 49.83,
+  "end": 50.72,
+  "text": "fine a shoe",
+  "width": 542.8,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 50.72,
+  "end": 51.24,
+  "text": "nobody was",
+  "width": 594.7,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 51.24,
+  "end": 52.07,
+  "text": "supposed to wear",
+  "width": 883.8,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 52.25,
+  "end": 52.4,
+  "text": "and a",
+  "width": 275.8,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 52.4,
+  "end": 53.32,
+  "text": "three-billion-dollar",
+  "width": 940.0,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 53.32,
+  "end": 53.8,
+  "text": "fortune",
+  "width": 379.9,
+  "slot": 1
+ },
+ {
+  "i": 73,
+  "start": 54.23,
+  "end": 54.83,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 74,
+  "start": 54.83,
+  "end": 55.42,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 75,
+  "start": 55.42,
+  "end": 55.87,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

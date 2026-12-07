@@ -1,0 +1,962 @@
+[
+ {
+  "word": "Five",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "word": "thousand",
+  "start": 0.3,
+  "end": 0.67
+ },
+ {
+  "word": "dollars",
+  "start": 0.67,
+  "end": 0.99
+ },
+ {
+  "word": "a",
+  "start": 0.99,
+  "end": 1.02
+ },
+ {
+  "word": "game",
+  "start": 1.02,
+  "end": 1.32
+ },
+ {
+  "word": "for",
+  "start": 1.5,
+  "end": 1.61
+ },
+ {
+  "word": "a",
+  "start": 1.61,
+  "end": 1.64
+ },
+ {
+  "word": "pair",
+  "start": 1.64,
+  "end": 1.87
+ },
+ {
+  "word": "of",
+  "start": 1.87,
+  "end": 1.93
+ },
+ {
+  "word": "shoes",
+  "start": 1.93,
+  "end": 2.37
+ },
+ {
+  "word": "and",
+  "start": 2.54,
+  "end": 2.65
+ },
+ {
+  "word": "that",
+  "start": 2.65,
+  "end": 2.8
+ },
+ {
+  "word": "fine",
+  "start": 2.8,
+  "end": 3.17
+ },
+ {
+  "word": "made",
+  "start": 3.17,
+  "end": 3.37
+ },
+ {
+  "word": "Michael",
+  "start": 3.37,
+  "end": 3.72
+ },
+ {
+  "word": "Jordan",
+  "start": 3.72,
+  "end": 4.06
+ },
+ {
+  "word": "a",
+  "start": 4.06,
+  "end": 4.09
+ },
+ {
+  "word": "billionaire",
+  "start": 4.09,
+  "end": 4.73
+ },
+ {
+  "word": "In",
+  "start": 5.19,
+  "end": 5.29
+ },
+ {
+  "word": "nineteen",
+  "start": 5.29,
+  "end": 5.64
+ },
+ {
+  "word": "eighty-four",
+  "start": 5.64,
+  "end": 6.17
+ },
+ {
+  "word": "a",
+  "start": 6.35,
+  "end": 6.39
+ },
+ {
+  "word": "rookie",
+  "start": 6.39,
+  "end": 6.68
+ },
+ {
+  "word": "signed",
+  "start": 6.68,
+  "end": 7.0
+ },
+ {
+  "word": "with",
+  "start": 7.0,
+  "end": 7.14
+ },
+ {
+  "word": "Nike",
+  "start": 7.14,
+  "end": 7.43
+ },
+ {
+  "word": "for",
+  "start": 7.43,
+  "end": 7.52
+ },
+ {
+  "word": "five",
+  "start": 7.52,
+  "end": 7.85
+ },
+ {
+  "word": "hundred",
+  "start": 7.85,
+  "end": 8.1
+ },
+ {
+  "word": "thousand",
+  "start": 8.1,
+  "end": 8.45
+ },
+ {
+  "word": "a",
+  "start": 8.45,
+  "end": 8.48
+ },
+ {
+  "word": "year",
+  "start": 8.48,
+  "end": 8.75
+ },
+ {
+  "word": "after",
+  "start": 8.93,
+  "end": 9.23
+ },
+ {
+  "word": "Adidas",
+  "start": 9.23,
+  "end": 9.62
+ },
+ {
+  "word": "passed",
+  "start": 9.62,
+  "end": 9.94
+ },
+ {
+  "word": "on",
+  "start": 9.94,
+  "end": 10.05
+ },
+ {
+  "word": "him",
+  "start": 10.05,
+  "end": 10.29
+ },
+ {
+  "word": "Nike",
+  "start": 10.8,
+  "end": 11.05
+ },
+ {
+  "word": "built",
+  "start": 11.05,
+  "end": 11.31
+ },
+ {
+  "word": "him",
+  "start": 11.31,
+  "end": 11.4
+ },
+ {
+  "word": "the",
+  "start": 11.4,
+  "end": 11.54
+ },
+ {
+  "word": "Air",
+  "start": 11.54,
+  "end": 11.7
+ },
+ {
+  "word": "Jordan",
+  "start": 11.7,
+  "end": 12.13
+ },
+ {
+  "word": "black",
+  "start": 12.3,
+  "end": 12.58
+ },
+ {
+  "word": "and",
+  "start": 12.58,
+  "end": 12.69
+ },
+ {
+  "word": "red",
+  "start": 12.69,
+  "end": 13.03
+ },
+ {
+  "word": "and",
+  "start": 13.38,
+  "end": 13.5
+ },
+ {
+  "word": "the",
+  "start": 13.5,
+  "end": 13.56
+ },
+ {
+  "word": "league",
+  "start": 13.56,
+  "end": 13.81
+ },
+ {
+  "word": "said",
+  "start": 13.81,
+  "end": 14.0
+ },
+ {
+  "word": "it",
+  "start": 14.0,
+  "end": 14.09
+ },
+ {
+  "word": "broke",
+  "start": 14.09,
+  "end": 14.31
+ },
+ {
+  "word": "the",
+  "start": 14.31,
+  "end": 14.39
+ },
+ {
+  "word": "rules",
+  "start": 14.39,
+  "end": 14.86
+ },
+ {
+  "word": "so",
+  "start": 15.04,
+  "end": 15.2
+ },
+ {
+  "word": "Nike",
+  "start": 15.2,
+  "end": 15.47
+ },
+ {
+  "word": "paid",
+  "start": 15.47,
+  "end": 15.73
+ },
+ {
+  "word": "the",
+  "start": 15.73,
+  "end": 15.79
+ },
+ {
+  "word": "fine",
+  "start": 15.79,
+  "end": 16.19
+ },
+ {
+  "word": "and",
+  "start": 16.19,
+  "end": 16.3
+ },
+ {
+  "word": "sold",
+  "start": 16.3,
+  "end": 16.63
+ },
+ {
+  "word": "the",
+  "start": 16.63,
+  "end": 16.7
+ },
+ {
+  "word": "ban",
+  "start": 16.7,
+  "end": 17.03
+ },
+ {
+  "word": "They",
+  "start": 17.39,
+  "end": 17.5
+ },
+ {
+  "word": "hoped",
+  "start": 17.5,
+  "end": 17.71
+ },
+ {
+  "word": "to",
+  "start": 17.71,
+  "end": 17.77
+ },
+ {
+  "word": "sell",
+  "start": 17.77,
+  "end": 18.0
+ },
+ {
+  "word": "three",
+  "start": 18.0,
+  "end": 18.25
+ },
+ {
+  "word": "million",
+  "start": 18.25,
+  "end": 18.57
+ },
+ {
+  "word": "in",
+  "start": 18.57,
+  "end": 18.69
+ },
+ {
+  "word": "three",
+  "start": 18.69,
+  "end": 18.89
+ },
+ {
+  "word": "years",
+  "start": 18.89,
+  "end": 19.28
+ },
+ {
+  "word": "and",
+  "start": 19.45,
+  "end": 19.56
+ },
+ {
+  "word": "in",
+  "start": 19.56,
+  "end": 19.62
+ },
+ {
+  "word": "the",
+  "start": 19.62,
+  "end": 19.68
+ },
+ {
+  "word": "first",
+  "start": 19.68,
+  "end": 20.02
+ },
+ {
+  "word": "year",
+  "start": 20.02,
+  "end": 20.16
+ },
+ {
+  "word": "alone",
+  "start": 20.16,
+  "end": 20.46
+ },
+ {
+  "word": "they",
+  "start": 20.63,
+  "end": 20.75
+ },
+ {
+  "word": "sold",
+  "start": 20.75,
+  "end": 21.04
+ },
+ {
+  "word": "a",
+  "start": 21.04,
+  "end": 21.07
+ },
+ {
+  "word": "hundred",
+  "start": 21.07,
+  "end": 21.49
+ },
+ {
+  "word": "and",
+  "start": 21.49,
+  "end": 21.61
+ },
+ {
+  "word": "twenty-six",
+  "start": 21.61,
+  "end": 22.13
+ },
+ {
+  "word": "million",
+  "start": 22.13,
+  "end": 22.53
+ },
+ {
+  "word": "Jordan",
+  "start": 23.04,
+  "end": 23.43
+ },
+ {
+  "word": "did",
+  "start": 23.43,
+  "end": 23.55
+ },
+ {
+  "word": "what",
+  "start": 23.55,
+  "end": 23.68
+ },
+ {
+  "word": "no",
+  "start": 23.68,
+  "end": 23.89
+ },
+ {
+  "word": "shoe",
+  "start": 23.89,
+  "end": 24.12
+ },
+ {
+  "word": "could",
+  "start": 24.12,
+  "end": 24.27
+ },
+ {
+  "word": "do",
+  "start": 24.27,
+  "end": 24.54
+ },
+ {
+  "word": "he",
+  "start": 24.76,
+  "end": 24.86
+ },
+ {
+  "word": "won",
+  "start": 24.86,
+  "end": 25.05
+ },
+ {
+  "word": "six",
+  "start": 25.05,
+  "end": 25.33
+ },
+ {
+  "word": "championships",
+  "start": 25.33,
+  "end": 26.01
+ },
+ {
+  "word": "with",
+  "start": 26.01,
+  "end": 26.13
+ },
+ {
+  "word": "the",
+  "start": 26.13,
+  "end": 26.2
+ },
+ {
+  "word": "Chicago",
+  "start": 26.2,
+  "end": 26.69
+ },
+ {
+  "word": "Bulls",
+  "start": 26.69,
+  "end": 27.1
+ },
+ {
+  "word": "and",
+  "start": 27.27,
+  "end": 27.38
+ },
+ {
+  "word": "was",
+  "start": 27.38,
+  "end": 27.54
+ },
+ {
+  "word": "Finals",
+  "start": 27.54,
+  "end": 27.97
+ },
+ {
+  "word": "Most",
+  "start": 27.97,
+  "end": 28.18
+ },
+ {
+  "word": "Valuable",
+  "start": 28.18,
+  "end": 28.61
+ },
+ {
+  "word": "Player",
+  "start": 28.61,
+  "end": 29.01
+ },
+ {
+  "word": "every",
+  "start": 29.01,
+  "end": 29.27
+ },
+ {
+  "word": "time",
+  "start": 29.27,
+  "end": 29.71
+ },
+ {
+  "word": "In",
+  "start": 30.27,
+  "end": 30.36
+ },
+ {
+  "word": "nineteen",
+  "start": 30.36,
+  "end": 30.69
+ },
+ {
+  "word": "ninety-three",
+  "start": 30.69,
+  "end": 31.23
+ },
+ {
+  "word": "after",
+  "start": 31.41,
+  "end": 31.69
+ },
+ {
+  "word": "his",
+  "start": 31.69,
+  "end": 31.85
+ },
+ {
+  "word": "father",
+  "start": 31.85,
+  "end": 32.12
+ },
+ {
+  "word": "was",
+  "start": 32.12,
+  "end": 32.29
+ },
+ {
+  "word": "murdered",
+  "start": 32.29,
+  "end": 32.64
+ },
+ {
+  "word": "he",
+  "start": 32.81,
+  "end": 32.9
+ },
+ {
+  "word": "walked",
+  "start": 32.9,
+  "end": 33.2
+ },
+ {
+  "word": "away",
+  "start": 33.2,
+  "end": 33.55
+ },
+ {
+  "word": "then",
+  "start": 33.81,
+  "end": 33.98
+ },
+ {
+  "word": "came",
+  "start": 33.98,
+  "end": 34.23
+ },
+ {
+  "word": "back",
+  "start": 34.23,
+  "end": 34.52
+ },
+ {
+  "word": "and",
+  "start": 34.7,
+  "end": 34.81
+ },
+ {
+  "word": "won",
+  "start": 34.81,
+  "end": 35.04
+ },
+ {
+  "word": "three",
+  "start": 35.04,
+  "end": 35.27
+ },
+ {
+  "word": "more",
+  "start": 35.27,
+  "end": 35.48
+ },
+ {
+  "word": "titles",
+  "start": 35.48,
+  "end": 36.0
+ },
+ {
+  "word": "When",
+  "start": 36.38,
+  "end": 36.48
+ },
+ {
+  "word": "he",
+  "start": 36.48,
+  "end": 36.55
+ },
+ {
+  "word": "stopped",
+  "start": 36.55,
+  "end": 36.82
+ },
+ {
+  "word": "playing",
+  "start": 36.82,
+  "end": 37.2
+ },
+ {
+  "word": "the",
+  "start": 37.37,
+  "end": 37.44
+ },
+ {
+  "word": "shoe",
+  "start": 37.44,
+  "end": 37.68
+ },
+ {
+  "word": "kept",
+  "start": 37.68,
+  "end": 37.96
+ },
+ {
+  "word": "going",
+  "start": 37.96,
+  "end": 38.35
+ },
+ {
+  "word": "and",
+  "start": 38.56,
+  "end": 38.69
+ },
+ {
+  "word": "Jordan",
+  "start": 38.69,
+  "end": 39.06
+ },
+ {
+  "word": "Brand",
+  "start": 39.06,
+  "end": 39.33
+ },
+ {
+  "word": "brings",
+  "start": 39.33,
+  "end": 39.6
+ },
+ {
+  "word": "Nike",
+  "start": 39.6,
+  "end": 39.88
+ },
+ {
+  "word": "more",
+  "start": 39.88,
+  "end": 40.04
+ },
+ {
+  "word": "than",
+  "start": 40.04,
+  "end": 40.18
+ },
+ {
+  "word": "six",
+  "start": 40.18,
+  "end": 40.46
+ },
+ {
+  "word": "billion",
+  "start": 40.46,
+  "end": 40.78
+ },
+ {
+  "word": "dollars",
+  "start": 40.78,
+  "end": 41.11
+ },
+ {
+  "word": "a",
+  "start": 41.11,
+  "end": 41.14
+ },
+ {
+  "word": "year",
+  "start": 41.14,
+  "end": 41.46
+ },
+ {
+  "word": "In",
+  "start": 41.86,
+  "end": 41.94
+ },
+ {
+  "word": "twenty",
+  "start": 41.94,
+  "end": 42.18
+ },
+ {
+  "word": "twenty-three",
+  "start": 42.18,
+  "end": 42.7
+ },
+ {
+  "word": "he",
+  "start": 42.87,
+  "end": 42.99
+ },
+ {
+  "word": "sold",
+  "start": 42.99,
+  "end": 43.25
+ },
+ {
+  "word": "his",
+  "start": 43.25,
+  "end": 43.39
+ },
+ {
+  "word": "majority",
+  "start": 43.39,
+  "end": 43.83
+ },
+ {
+  "word": "stake",
+  "start": 43.83,
+  "end": 44.15
+ },
+ {
+  "word": "in",
+  "start": 44.15,
+  "end": 44.22
+ },
+ {
+  "word": "the",
+  "start": 44.22,
+  "end": 44.28
+ },
+ {
+  "word": "Charlotte",
+  "start": 44.28,
+  "end": 44.68
+ },
+ {
+  "word": "Hornets",
+  "start": 44.68,
+  "end": 45.04
+ },
+ {
+  "word": "for",
+  "start": 45.04,
+  "end": 45.15
+ },
+ {
+  "word": "three",
+  "start": 45.15,
+  "end": 45.42
+ },
+ {
+  "word": "billion",
+  "start": 45.42,
+  "end": 45.74
+ },
+ {
+  "word": "dollars",
+  "start": 45.74,
+  "end": 46.21
+ },
+ {
+  "word": "the",
+  "start": 46.51,
+  "end": 46.59
+ },
+ {
+  "word": "first",
+  "start": 46.59,
+  "end": 46.91
+ },
+ {
+  "word": "athlete",
+  "start": 46.91,
+  "end": 47.31
+ },
+ {
+  "word": "on",
+  "start": 47.31,
+  "end": 47.42
+ },
+ {
+  "word": "the",
+  "start": 47.42,
+  "end": 47.48
+ },
+ {
+  "word": "Forbes",
+  "start": 47.48,
+  "end": 47.86
+ },
+ {
+  "word": "four",
+  "start": 47.86,
+  "end": 48.04
+ },
+ {
+  "word": "hundred",
+  "start": 48.04,
+  "end": 48.42
+ },
+ {
+  "word": "A",
+  "start": 48.88,
+  "end": 48.92
+ },
+ {
+  "word": "five-thousand-dollar",
+  "start": 48.92,
+  "end": 49.83
+ },
+ {
+  "word": "fine",
+  "start": 49.83,
+  "end": 50.24
+ },
+ {
+  "word": "a",
+  "start": 50.42,
+  "end": 50.47
+ },
+ {
+  "word": "shoe",
+  "start": 50.47,
+  "end": 50.72
+ },
+ {
+  "word": "nobody",
+  "start": 50.72,
+  "end": 51.12
+ },
+ {
+  "word": "was",
+  "start": 51.12,
+  "end": 51.24
+ },
+ {
+  "word": "supposed",
+  "start": 51.24,
+  "end": 51.65
+ },
+ {
+  "word": "to",
+  "start": 51.65,
+  "end": 51.72
+ },
+ {
+  "word": "wear",
+  "start": 51.72,
+  "end": 52.07
+ },
+ {
+  "word": "and",
+  "start": 52.25,
+  "end": 52.37
+ },
+ {
+  "word": "a",
+  "start": 52.37,
+  "end": 52.4
+ },
+ {
+  "word": "three-billion-dollar",
+  "start": 52.4,
+  "end": 53.32
+ },
+ {
+  "word": "fortune",
+  "start": 53.32,
+  "end": 53.8
+ },
+ {
+  "word": "Watch",
+  "start": 54.23,
+  "end": 54.54
+ },
+ {
+  "word": "the",
+  "start": 54.54,
+  "end": 54.61
+ },
+ {
+  "word": "full",
+  "start": 54.61,
+  "end": 54.83
+ },
+ {
+  "word": "story",
+  "start": 54.83,
+  "end": 55.23
+ },
+ {
+  "word": "on",
+  "start": 55.23,
+  "end": 55.34
+ },
+ {
+  "word": "the",
+  "start": 55.34,
+  "end": 55.42
+ },
+ {
+  "word": "channel",
+  "start": 55.42,
+  "end": 55.87
+ }
+]

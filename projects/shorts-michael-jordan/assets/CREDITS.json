@@ -1,0 +1,112 @@
+{
+ "jordan2014.jpg": {
+  "title": "Michael Jordan in 2014.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_in_2014.jpg",
+  "licence": "Public domain",
+  "artist": "DOD photo by D. Myles Cullen",
+  "orig_size": [
+   398,
+   568
+  ],
+  "bytes": 186828
+ },
+ "jordan2006.jpg": {
+  "title": "Michael Jordan.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Michael_Jordan.jpg",
+  "licence": "CC BY-SA 2.0",
+  "artist": "Joshua Massel",
+  "orig_size": [
+   1633,
+   2162
+  ],
+  "bytes": 1103064
+ },
+ "nike_paris.jpg": {
+  "title": "Michael Jordan 2006.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_2006.jpg",
+  "licence": "CC BY-SA 4.0",
+  "artist": "Nicolas Richoffer",
+  "orig_size": [
+   2464,
+   1632
+  ],
+  "bytes": 309063
+ },
+ "nike_hq.jpg": {
+  "title": "Nikeworldheadquarters.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Nikeworldheadquarters.jpg",
+  "licence": "CC BY-SA 4.0",
+  "artist": "Coolcaesar",
+  "orig_size": [
+   4780,
+   3132
+  ],
+  "bytes": 686689
+ },
+ "aj1_banned.jpg": {
+  "title": "Air Jordan 1 Banned.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Air_Jordan_1_Banned.jpg",
+  "licence": "CC BY-SA 4.0",
+  "artist": "HI 622",
+  "orig_size": [
+   5152,
+   3864
+  ],
+  "bytes": 628008
+ },
+ "aj1_2.jpg": {
+  "title": "Nike Air Jordan.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Nike_Air_Jordan.jpg",
+  "licence": "CC BY-SA 4.0",
+  "artist": "Mathieu Landretti",
+  "orig_size": [
+   4130,
+   3245
+  ],
+  "bytes": 400420
+ },
+ "united_center.jpg": {
+  "title": "United Center 060716.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:United_Center_060716.jpg",
+  "licence": "CC BY-SA 2.5",
+  "artist": "User:JeremyA",
+  "orig_size": [
+   1024,
+   658
+  ],
+  "bytes": 303865
+ },
+ "statue.jpg": {
+  "title": "Michael Jordan statue.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_statue.jpg",
+  "licence": "CC BY 2.0",
+  "artist": "jimcchou",
+  "orig_size": [
+   1920,
+   2560
+  ],
+  "bytes": 2359055
+ },
+ "spectrum.jpg": {
+  "title": "Spectrum Center, Charlotte, NC.jpg",
+  "commons": "https://commons.wikimedia.org/wiki/File:Spectrum_Center%2C_Charlotte%2C_NC.jpg",
+  "licence": "CC BY 2.0",
+  "artist": "Matthew D. Britt from Glen",
+  "orig_size": [
+   5184,
+   3456
+  ],
+  "bytes": 350057
+ },
+ "us_map.png": {
+  "title": "Blank Map of United States With Borders of States.png",
+  "commons": "https://commons.wikimedia.org/wiki/File:Blank_Map_of_United_States_With_Borders_of_States.png",
+  "licence": "CC BY-SA 4.0",
+  "artist": "FelixCountryBalls163",
+  "orig_size": [
+   4106,
+   2586
+  ],
+  "bytes": 330301
+ }
+}
