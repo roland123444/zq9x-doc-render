@@ -89,8 +89,8 @@ repo (projects/shorts-tiger-woods/):
   → tree with base_tree → commit → ref. NEVER a full `git clone`,
   NEVER plain `git push` from a blob-less clone.
 - Blob SHA verified against local `git hash-object` for every file
-  (voice.wav blob sha: FILL IN AFTER PUSH).
-- Commit: FILL IN AFTER PUSH. Base HEAD at push time: FILL IN.
+  (voice.wav blob sha: c8dc340f37eaffa357ae923c9b9f5d5cfea16e36).
+- Commit: 808ecc7f22f12b34b2f14816931384234c55c97e. Base HEAD at push time: 2a2aaf6465649870217f760d9f0c9e0c86a35d80.
 
 ## What is NOT done (build checklist, for the build agent)
 1. Read `BEAT-NOTES.md` fully. NOTE: there is no long for this topic and
