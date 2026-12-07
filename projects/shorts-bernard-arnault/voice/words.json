@@ -1,0 +1,922 @@
+[
+ {
+  "word": "He",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "bought",
+  "start": 0.1,
+  "end": 0.3
+ },
+ {
+  "word": "the",
+  "start": 0.3,
+  "end": 0.37
+ },
+ {
+  "word": "house",
+  "start": 0.37,
+  "end": 0.66
+ },
+ {
+  "word": "of",
+  "start": 0.66,
+  "end": 0.73
+ },
+ {
+  "word": "Dior",
+  "start": 0.73,
+  "end": 1.11
+ },
+ {
+  "word": "for",
+  "start": 1.11,
+  "end": 1.26
+ },
+ {
+  "word": "one",
+  "start": 1.26,
+  "end": 1.48
+ },
+ {
+  "word": "franc",
+  "start": 1.48,
+  "end": 1.88
+ },
+ {
+  "word": "and",
+  "start": 2.14,
+  "end": 2.26
+ },
+ {
+  "word": "that",
+  "start": 2.26,
+  "end": 2.41
+ },
+ {
+  "word": "one",
+  "start": 2.41,
+  "end": 2.56
+ },
+ {
+  "word": "franc",
+  "start": 2.56,
+  "end": 2.85
+ },
+ {
+  "word": "made",
+  "start": 2.85,
+  "end": 3.01
+ },
+ {
+  "word": "him",
+  "start": 3.01,
+  "end": 3.13
+ },
+ {
+  "word": "the",
+  "start": 3.13,
+  "end": 3.2
+ },
+ {
+  "word": "richest",
+  "start": 3.2,
+  "end": 3.59
+ },
+ {
+  "word": "man",
+  "start": 3.59,
+  "end": 3.81
+ },
+ {
+  "word": "on",
+  "start": 3.81,
+  "end": 3.95
+ },
+ {
+  "word": "earth",
+  "start": 3.95,
+  "end": 4.27
+ },
+ {
+  "word": "Born",
+  "start": 4.8,
+  "end": 4.98
+ },
+ {
+  "word": "in",
+  "start": 4.98,
+  "end": 5.07
+ },
+ {
+  "word": "nineteen",
+  "start": 5.07,
+  "end": 5.4
+ },
+ {
+  "word": "forty-nine",
+  "start": 5.4,
+  "end": 5.95
+ },
+ {
+  "word": "in",
+  "start": 5.95,
+  "end": 6.05
+ },
+ {
+  "word": "Roubaix",
+  "start": 6.05,
+  "end": 6.5
+ },
+ {
+  "word": "the",
+  "start": 6.69,
+  "end": 6.77
+ },
+ {
+  "word": "son",
+  "start": 6.77,
+  "end": 6.93
+ },
+ {
+  "word": "of",
+  "start": 6.93,
+  "end": 7.0
+ },
+ {
+  "word": "a",
+  "start": 7.0,
+  "end": 7.04
+ },
+ {
+  "word": "builder",
+  "start": 7.04,
+  "end": 7.47
+ },
+ {
+  "word": "he",
+  "start": 7.67,
+  "end": 7.78
+ },
+ {
+  "word": "started",
+  "start": 7.78,
+  "end": 8.12
+ },
+ {
+  "word": "out",
+  "start": 8.12,
+  "end": 8.24
+ },
+ {
+  "word": "building",
+  "start": 8.24,
+  "end": 8.57
+ },
+ {
+  "word": "houses",
+  "start": 8.57,
+  "end": 9.07
+ },
+ {
+  "word": "not",
+  "start": 9.25,
+  "end": 9.43
+ },
+ {
+  "word": "selling",
+  "start": 9.43,
+  "end": 9.72
+ },
+ {
+  "word": "handbags",
+  "start": 9.72,
+  "end": 10.38
+ },
+ {
+  "word": "In",
+  "start": 10.85,
+  "end": 10.94
+ },
+ {
+  "word": "nineteen",
+  "start": 10.94,
+  "end": 11.3
+ },
+ {
+  "word": "eighty-four",
+  "start": 11.3,
+  "end": 11.78
+ },
+ {
+  "word": "the",
+  "start": 11.95,
+  "end": 12.05
+ },
+ {
+  "word": "bankrupt",
+  "start": 12.05,
+  "end": 12.47
+ },
+ {
+  "word": "textile",
+  "start": 12.47,
+  "end": 12.98
+ },
+ {
+  "word": "empire",
+  "start": 12.98,
+  "end": 13.44
+ },
+ {
+  "word": "Boussac",
+  "start": 13.44,
+  "end": 13.96
+ },
+ {
+  "word": "was",
+  "start": 13.96,
+  "end": 14.11
+ },
+ {
+  "word": "up",
+  "start": 14.11,
+  "end": 14.24
+ },
+ {
+  "word": "for",
+  "start": 14.24,
+  "end": 14.35
+ },
+ {
+  "word": "sale",
+  "start": 14.35,
+  "end": 14.71
+ },
+ {
+  "word": "and",
+  "start": 14.87,
+  "end": 15.02
+ },
+ {
+  "word": "Arnault",
+  "start": 15.02,
+  "end": 15.36
+ },
+ {
+  "word": "won",
+  "start": 15.36,
+  "end": 15.55
+ },
+ {
+  "word": "it",
+  "start": 15.55,
+  "end": 15.65
+ },
+ {
+  "word": "keeping",
+  "start": 15.92,
+  "end": 16.23
+ },
+ {
+  "word": "only",
+  "start": 16.23,
+  "end": 16.48
+ },
+ {
+  "word": "Dior",
+  "start": 16.48,
+  "end": 16.89
+ },
+ {
+  "word": "and",
+  "start": 17.07,
+  "end": 17.17
+ },
+ {
+  "word": "cutting",
+  "start": 17.17,
+  "end": 17.53
+ },
+ {
+  "word": "nine",
+  "start": 17.53,
+  "end": 17.78
+ },
+ {
+  "word": "thousand",
+  "start": 17.78,
+  "end": 18.16
+ },
+ {
+  "word": "jobs",
+  "start": 18.16,
+  "end": 18.66
+ },
+ {
+  "word": "The",
+  "start": 19.03,
+  "end": 19.1
+ },
+ {
+  "word": "press",
+  "start": 19.1,
+  "end": 19.37
+ },
+ {
+  "word": "called",
+  "start": 19.37,
+  "end": 19.6
+ },
+ {
+  "word": "him",
+  "start": 19.6,
+  "end": 19.7
+ },
+ {
+  "word": "the",
+  "start": 19.7,
+  "end": 19.77
+ },
+ {
+  "word": "wolf",
+  "start": 19.77,
+  "end": 20.02
+ },
+ {
+  "word": "in",
+  "start": 20.02,
+  "end": 20.13
+ },
+ {
+  "word": "cashmere",
+  "start": 20.13,
+  "end": 20.67
+ },
+ {
+  "word": "and",
+  "start": 20.85,
+  "end": 20.95
+ },
+ {
+  "word": "the",
+  "start": 20.95,
+  "end": 21.02
+ },
+ {
+  "word": "terminator",
+  "start": 21.02,
+  "end": 21.55
+ },
+ {
+  "word": "and",
+  "start": 21.73,
+  "end": 21.82
+ },
+ {
+  "word": "he",
+  "start": 21.82,
+  "end": 21.91
+ },
+ {
+  "word": "did",
+  "start": 21.91,
+  "end": 22.05
+ },
+ {
+  "word": "not",
+  "start": 22.05,
+  "end": 22.24
+ },
+ {
+  "word": "argue",
+  "start": 22.24,
+  "end": 22.69
+ },
+ {
+  "word": "In",
+  "start": 23.14,
+  "end": 23.24
+ },
+ {
+  "word": "nineteen",
+  "start": 23.24,
+  "end": 23.58
+ },
+ {
+  "word": "eighty-seven",
+  "start": 23.58,
+  "end": 24.09
+ },
+ {
+  "word": "Louis",
+  "start": 24.27,
+  "end": 24.52
+ },
+ {
+  "word": "Vuitton",
+  "start": 24.52,
+  "end": 24.88
+ },
+ {
+  "word": "and",
+  "start": 24.88,
+  "end": 24.97
+ },
+ {
+  "word": "Moet",
+  "start": 24.97,
+  "end": 25.28
+ },
+ {
+  "word": "Hennessy",
+  "start": 25.28,
+  "end": 25.67
+ },
+ {
+  "word": "merged",
+  "start": 25.67,
+  "end": 26.02
+ },
+ {
+  "word": "to",
+  "start": 26.02,
+  "end": 26.09
+ },
+ {
+  "word": "form",
+  "start": 26.09,
+  "end": 26.37
+ },
+ {
+  "word": "LVMH",
+  "start": 26.37,
+  "end": 27.19
+ },
+ {
+  "word": "and",
+  "start": 27.39,
+  "end": 27.55
+ },
+ {
+  "word": "in",
+  "start": 27.55,
+  "end": 27.63
+ },
+ {
+  "word": "nineteen",
+  "start": 27.63,
+  "end": 27.99
+ },
+ {
+  "word": "eighty-nine",
+  "start": 27.99,
+  "end": 28.43
+ },
+ {
+  "word": "Arnault",
+  "start": 28.64,
+  "end": 29.05
+ },
+ {
+  "word": "outmaneuvered",
+  "start": 29.05,
+  "end": 29.5
+ },
+ {
+  "word": "their",
+  "start": 29.5,
+  "end": 29.6
+ },
+ {
+  "word": "bosses",
+  "start": 29.6,
+  "end": 30.06
+ },
+ {
+  "word": "and",
+  "start": 30.06,
+  "end": 30.16
+ },
+ {
+  "word": "took",
+  "start": 30.16,
+  "end": 30.3
+ },
+ {
+  "word": "control",
+  "start": 30.3,
+  "end": 30.83
+ },
+ {
+  "word": "Then",
+  "start": 31.32,
+  "end": 31.43
+ },
+ {
+  "word": "he",
+  "start": 31.43,
+  "end": 31.5
+ },
+ {
+  "word": "went",
+  "start": 31.5,
+  "end": 31.65
+ },
+ {
+  "word": "shopping",
+  "start": 31.65,
+  "end": 32.01
+ },
+ {
+  "word": "for",
+  "start": 32.01,
+  "end": 32.14
+ },
+ {
+  "word": "decades",
+  "start": 32.14,
+  "end": 32.73
+ },
+ {
+  "word": "adding",
+  "start": 32.93,
+  "end": 33.18
+ },
+ {
+  "word": "Sephora",
+  "start": 33.18,
+  "end": 33.67
+ },
+ {
+  "word": "Bulgari",
+  "start": 33.84,
+  "end": 34.45
+ },
+ {
+  "word": "and",
+  "start": 34.63,
+  "end": 34.75
+ },
+ {
+  "word": "Tiffany",
+  "start": 34.75,
+  "end": 35.18
+ },
+ {
+  "word": "bought",
+  "start": 35.44,
+  "end": 35.64
+ },
+ {
+  "word": "in",
+  "start": 35.64,
+  "end": 35.74
+ },
+ {
+  "word": "twenty",
+  "start": 35.74,
+  "end": 35.98
+ },
+ {
+  "word": "twenty-one",
+  "start": 35.98,
+  "end": 36.52
+ },
+ {
+  "word": "for",
+  "start": 36.52,
+  "end": 36.64
+ },
+ {
+  "word": "fifteen",
+  "start": 36.64,
+  "end": 37.01
+ },
+ {
+  "word": "point",
+  "start": 37.01,
+  "end": 37.33
+ },
+ {
+  "word": "eight",
+  "start": 37.33,
+  "end": 37.51
+ },
+ {
+  "word": "billion",
+  "start": 37.51,
+  "end": 37.86
+ },
+ {
+  "word": "dollars",
+  "start": 37.86,
+  "end": 38.35
+ },
+ {
+  "word": "In",
+  "start": 38.73,
+  "end": 38.83
+ },
+ {
+  "word": "twenty",
+  "start": 38.83,
+  "end": 39.08
+ },
+ {
+  "word": "twenty-three",
+  "start": 39.08,
+  "end": 39.58
+ },
+ {
+  "word": "Forbes",
+  "start": 39.75,
+  "end": 40.17
+ },
+ {
+  "word": "named",
+  "start": 40.17,
+  "end": 40.44
+ },
+ {
+  "word": "him",
+  "start": 40.44,
+  "end": 40.55
+ },
+ {
+  "word": "the",
+  "start": 40.55,
+  "end": 40.62
+ },
+ {
+  "word": "richest",
+  "start": 40.62,
+  "end": 40.99
+ },
+ {
+  "word": "person",
+  "start": 40.99,
+  "end": 41.3
+ },
+ {
+  "word": "in",
+  "start": 41.3,
+  "end": 41.37
+ },
+ {
+  "word": "the",
+  "start": 41.37,
+  "end": 41.43
+ },
+ {
+  "word": "world",
+  "start": 41.43,
+  "end": 41.83
+ },
+ {
+  "word": "and",
+  "start": 42.13,
+  "end": 42.25
+ },
+ {
+  "word": "in",
+  "start": 42.25,
+  "end": 42.33
+ },
+ {
+  "word": "twenty",
+  "start": 42.33,
+  "end": 42.59
+ },
+ {
+  "word": "twenty-four",
+  "start": 42.59,
+  "end": 43.15
+ },
+ {
+  "word": "his",
+  "start": 43.32,
+  "end": 43.49
+ },
+ {
+  "word": "fortune",
+  "start": 43.49,
+  "end": 43.87
+ },
+ {
+  "word": "reached",
+  "start": 43.87,
+  "end": 44.17
+ },
+ {
+  "word": "two",
+  "start": 44.17,
+  "end": 44.39
+ },
+ {
+  "word": "hundred",
+  "start": 44.39,
+  "end": 44.67
+ },
+ {
+  "word": "and",
+  "start": 44.67,
+  "end": 44.83
+ },
+ {
+  "word": "thirty-three",
+  "start": 44.83,
+  "end": 45.3
+ },
+ {
+  "word": "billion",
+  "start": 45.3,
+  "end": 45.61
+ },
+ {
+  "word": "dollars",
+  "start": 45.61,
+  "end": 46.14
+ },
+ {
+  "word": "Today",
+  "start": 46.56,
+  "end": 46.87
+ },
+ {
+  "word": "all",
+  "start": 46.87,
+  "end": 47.1
+ },
+ {
+  "word": "five",
+  "start": 47.1,
+  "end": 47.42
+ },
+ {
+  "word": "of",
+  "start": 47.42,
+  "end": 47.49
+ },
+ {
+  "word": "his",
+  "start": 47.49,
+  "end": 47.62
+ },
+ {
+  "word": "children",
+  "start": 47.62,
+  "end": 48.04
+ },
+ {
+  "word": "run",
+  "start": 48.04,
+  "end": 48.28
+ },
+ {
+  "word": "parts",
+  "start": 48.28,
+  "end": 48.58
+ },
+ {
+  "word": "of",
+  "start": 48.58,
+  "end": 48.64
+ },
+ {
+  "word": "the",
+  "start": 48.64,
+  "end": 48.76
+ },
+ {
+  "word": "empire",
+  "start": 48.76,
+  "end": 49.23
+ },
+ {
+  "word": "Delphine",
+  "start": 49.41,
+  "end": 49.87
+ },
+ {
+  "word": "at",
+  "start": 49.87,
+  "end": 49.98
+ },
+ {
+  "word": "Dior",
+  "start": 49.98,
+  "end": 50.38
+ },
+ {
+  "word": "and",
+  "start": 50.56,
+  "end": 50.68
+ },
+ {
+  "word": "he",
+  "start": 50.68,
+  "end": 50.77
+ },
+ {
+  "word": "has",
+  "start": 50.77,
+  "end": 50.9
+ },
+ {
+  "word": "named",
+  "start": 50.9,
+  "end": 51.18
+ },
+ {
+  "word": "no",
+  "start": 51.18,
+  "end": 51.38
+ },
+ {
+  "word": "successor",
+  "start": 51.38,
+  "end": 52.04
+ },
+ {
+  "word": "One",
+  "start": 52.44,
+  "end": 52.61
+ },
+ {
+  "word": "franc",
+  "start": 52.61,
+  "end": 52.87
+ },
+ {
+  "word": "bought",
+  "start": 52.87,
+  "end": 53.06
+ },
+ {
+  "word": "Dior",
+  "start": 53.06,
+  "end": 53.44
+ },
+ {
+  "word": "and",
+  "start": 53.63,
+  "end": 53.74
+ },
+ {
+  "word": "Dior",
+  "start": 53.74,
+  "end": 54.06
+ },
+ {
+  "word": "bought",
+  "start": 54.06,
+  "end": 54.27
+ },
+ {
+  "word": "an",
+  "start": 54.27,
+  "end": 54.37
+ },
+ {
+  "word": "empire",
+  "start": 54.37,
+  "end": 54.89
+ },
+ {
+  "word": "Watch",
+  "start": 55.27,
+  "end": 55.57
+ },
+ {
+  "word": "the",
+  "start": 55.57,
+  "end": 55.64
+ },
+ {
+  "word": "full",
+  "start": 55.64,
+  "end": 55.85
+ },
+ {
+  "word": "story",
+  "start": 55.85,
+  "end": 56.25
+ },
+ {
+  "word": "on",
+  "start": 56.25,
+  "end": 56.37
+ },
+ {
+  "word": "the",
+  "start": 56.37,
+  "end": 56.44
+ },
+ {
+  "word": "channel",
+  "start": 56.44,
+  "end": 56.9
+ }
+]
