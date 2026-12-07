@@ -1,0 +1,105 @@
+name: Render Kaz proof (Charles Ponzi short)
+
+# Proof render for the Charles Ponzi SHORT (vertical 9:16, #37): board frames for a
+# frame range + voice mux (loudnorm -15, NO adelay — no warning/disclaimer
+# cards in the shorts). Film: 1080x1920, 30 fps, 1,749 frames (58.3 s).
+# Proof dispatch is the FULL film 0-1749 in one dispatch; start/end inputs
+# exist for targeted re-proofs of a sub-range (voice is sought to
+# start_frame/30 so it stays in sync). No vintage stills step — the shorts
+# have no vintage inserts. Nothing renders locally.
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_frame:
+        description: First frame (inclusive)
+        required: true
+        default: '0'
+        type: string
+      end_frame:
+        description: End frame (exclusive)
+        required: true
+        default: '1749'
+        type: string
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      DOC_PROJECT: ${{ github.workspace }}/projects/shorts-charles-ponzi
+      SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render deps
+        run: pip install --quiet numpy opencv-python-headless pillow
+
+      - name: Place fonts
+        run: |
+          mkdir -p "$SUNOFF_FONTS"
+          cp fonts/*.ttf "$SUNOFF_FONTS/"
+          ls -la "$SUNOFF_FONTS"
+
+      - name: Check project assets
+        run: |
+          cd projects/shorts-charles-ponzi
+          ls -la assets/
+          ls -la voice/
+          test -f assets/ponzi1920.jpg
+          test -f assets/coupon.jpg
+          test -f voice/voice.wav
+          test -f voice/words.json
+          test -f voice/sfx_bed.wav
+
+      - name: Render board proof
+        run: |
+          cd projects/shorts-charles-ponzi
+          python board_engine.py full ${{ inputs.start_frame }} ${{ inputs.end_frame }} proof_board.mp4
+          ls -la proof_board.mp4
+
+      - name: Mux voice + loudnorm -15
+        run: |
+          cd projects/shorts-charles-ponzi
+          # No adelay in the shorts (no warning/disclaimer cards). For a
+          # mid-film proof the voice is sought to start_frame/30.
+          START_S=$(( ${{ inputs.start_frame }} / 30 ))
+          DURATION_S=$(awk "BEGIN { print (${{ inputs.end_frame }} - ${{ inputs.start_frame }}) / 30 }")
+          if [ "$START_S" -gt 0 ]; then
+            VOICE_IN="-ss $START_S -i voice/voice.wav"
+          else
+            VOICE_IN="-i voice/voice.wav"
+          fi
+          ffmpeg -y -i proof_board.mp4 $VOICE_IN \
+            -map 0:v:0 -map 1:a:0 -filter:a "loudnorm=I=-15:TP=-1.5:LRA=11" -t "$DURATION_S" \
+            -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \
+            -movflags +faststart proof_v01.mp4
+          ls -la proof_v01.mp4
+
+      - name: Verify proof
+        run: |
+          cd projects/shorts-charles-ponzi
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 proof_v01.mp4
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 proof_v01.mp4)
+          EXPECTED=$(( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ))
+          echo "proof frames: $FRAMES (expected $EXPECTED)"
+          test "$FRAMES" = "$EXPECTED"
+          ffmpeg -i proof_v01.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+
+      - name: Upload proof artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: shorts-charles-ponzi-proof
+          path: projects/shorts-charles-ponzi/proof_v01.mp4
+          if-no-files-found: error
+          retention-days: 30
