@@ -1,0 +1,917 @@
+[
+ {
+  "word": "Four",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "word": "billion",
+  "start": 0.26,
+  "end": 0.64
+ },
+ {
+  "word": "dollars",
+  "start": 0.64,
+  "end": 1.14
+ },
+ {
+  "word": "three",
+  "start": 1.32,
+  "end": 1.51
+ },
+ {
+  "word": "million",
+  "start": 1.51,
+  "end": 1.86
+ },
+ {
+  "word": "people",
+  "start": 1.86,
+  "end": 2.23
+ },
+ {
+  "word": "and",
+  "start": 2.4,
+  "end": 2.52
+ },
+ {
+  "word": "one",
+  "start": 2.52,
+  "end": 2.69
+ },
+ {
+  "word": "woman",
+  "start": 2.69,
+  "end": 2.97
+ },
+ {
+  "word": "who",
+  "start": 2.97,
+  "end": 3.11
+ },
+ {
+  "word": "vanished",
+  "start": 3.11,
+  "end": 3.51
+ },
+ {
+  "word": "without",
+  "start": 3.51,
+  "end": 3.72
+ },
+ {
+  "word": "a",
+  "start": 3.72,
+  "end": 3.76
+ },
+ {
+  "word": "trace",
+  "start": 3.76,
+  "end": 4.21
+ },
+ {
+  "word": "Her",
+  "start": 4.64,
+  "end": 4.73
+ },
+ {
+  "word": "name",
+  "start": 4.73,
+  "end": 4.97
+ },
+ {
+  "word": "was",
+  "start": 4.97,
+  "end": 5.12
+ },
+ {
+  "word": "Ruja",
+  "start": 5.12,
+  "end": 5.57
+ },
+ {
+  "word": "Ignatova",
+  "start": 5.57,
+  "end": 6.27
+ },
+ {
+  "word": "and",
+  "start": 6.49,
+  "end": 6.6
+ },
+ {
+  "word": "she",
+  "start": 6.6,
+  "end": 6.72
+ },
+ {
+  "word": "called",
+  "start": 6.72,
+  "end": 6.97
+ },
+ {
+  "word": "herself",
+  "start": 6.97,
+  "end": 7.29
+ },
+ {
+  "word": "the",
+  "start": 7.29,
+  "end": 7.38
+ },
+ {
+  "word": "Cryptoqueen",
+  "start": 7.38,
+  "end": 8.04
+ },
+ {
+  "word": "In",
+  "start": 8.5,
+  "end": 8.61
+ },
+ {
+  "word": "two",
+  "start": 8.61,
+  "end": 8.78
+ },
+ {
+  "word": "thousand",
+  "start": 8.78,
+  "end": 9.17
+ },
+ {
+  "word": "and",
+  "start": 9.17,
+  "end": 9.27
+ },
+ {
+  "word": "fourteen",
+  "start": 9.27,
+  "end": 9.74
+ },
+ {
+  "word": "she",
+  "start": 9.9,
+  "end": 10.04
+ },
+ {
+  "word": "launched",
+  "start": 10.04,
+  "end": 10.33
+ },
+ {
+  "word": "OneCoin",
+  "start": 10.33,
+  "end": 10.97
+ },
+ {
+  "word": "a",
+  "start": 11.18,
+  "end": 11.22
+ },
+ {
+  "word": "cryptocurrency",
+  "start": 11.22,
+  "end": 12.06
+ },
+ {
+  "word": "she",
+  "start": 12.06,
+  "end": 12.2
+ },
+ {
+  "word": "promised",
+  "start": 12.2,
+  "end": 12.63
+ },
+ {
+  "word": "would",
+  "start": 12.63,
+  "end": 12.76
+ },
+ {
+  "word": "beat",
+  "start": 12.76,
+  "end": 12.98
+ },
+ {
+  "word": "Bitcoin",
+  "start": 12.98,
+  "end": 13.55
+ },
+ {
+  "word": "She",
+  "start": 13.94,
+  "end": 14.08
+ },
+ {
+  "word": "sold",
+  "start": 14.08,
+  "end": 14.41
+ },
+ {
+  "word": "it",
+  "start": 14.41,
+  "end": 14.51
+ },
+ {
+  "word": "in",
+  "start": 14.51,
+  "end": 14.63
+ },
+ {
+  "word": "packed",
+  "start": 14.63,
+  "end": 14.94
+ },
+ {
+  "word": "arenas",
+  "start": 14.94,
+  "end": 15.47
+ },
+ {
+  "word": "and",
+  "start": 15.66,
+  "end": 15.78
+ },
+ {
+  "word": "investors",
+  "start": 15.78,
+  "end": 16.29
+ },
+ {
+  "word": "around",
+  "start": 16.29,
+  "end": 16.55
+ },
+ {
+  "word": "the",
+  "start": 16.55,
+  "end": 16.61
+ },
+ {
+  "word": "world",
+  "start": 16.61,
+  "end": 16.9
+ },
+ {
+  "word": "poured",
+  "start": 16.9,
+  "end": 17.26
+ },
+ {
+  "word": "in",
+  "start": 17.26,
+  "end": 17.34
+ },
+ {
+  "word": "more",
+  "start": 17.34,
+  "end": 17.54
+ },
+ {
+  "word": "than",
+  "start": 17.54,
+  "end": 17.68
+ },
+ {
+  "word": "four",
+  "start": 17.68,
+  "end": 17.97
+ },
+ {
+  "word": "billion",
+  "start": 17.97,
+  "end": 18.31
+ },
+ {
+  "word": "dollars",
+  "start": 18.31,
+  "end": 18.79
+ },
+ {
+  "word": "But",
+  "start": 19.17,
+  "end": 19.3
+ },
+ {
+  "word": "prosecutors",
+  "start": 19.3,
+  "end": 19.93
+ },
+ {
+  "word": "say",
+  "start": 19.93,
+  "end": 20.12
+ },
+ {
+  "word": "there",
+  "start": 20.12,
+  "end": 20.24
+ },
+ {
+  "word": "was",
+  "start": 20.24,
+  "end": 20.38
+ },
+ {
+  "word": "no",
+  "start": 20.38,
+  "end": 20.58
+ },
+ {
+  "word": "real",
+  "start": 20.58,
+  "end": 20.89
+ },
+ {
+  "word": "blockchain",
+  "start": 20.89,
+  "end": 21.43
+ },
+ {
+  "word": "behind",
+  "start": 21.43,
+  "end": 21.8
+ },
+ {
+  "word": "it",
+  "start": 21.8,
+  "end": 21.94
+ },
+ {
+  "word": "the",
+  "start": 22.21,
+  "end": 22.32
+ },
+ {
+  "word": "coins",
+  "start": 22.32,
+  "end": 22.8
+ },
+ {
+  "word": "were",
+  "start": 22.8,
+  "end": 22.89
+ },
+ {
+  "word": "little",
+  "start": 22.89,
+  "end": 23.13
+ },
+ {
+  "word": "more",
+  "start": 23.13,
+  "end": 23.34
+ },
+ {
+  "word": "than",
+  "start": 23.34,
+  "end": 23.47
+ },
+ {
+  "word": "numbers",
+  "start": 23.47,
+  "end": 23.92
+ },
+ {
+  "word": "in",
+  "start": 23.92,
+  "end": 24.0
+ },
+ {
+  "word": "a",
+  "start": 24.0,
+  "end": 24.03
+ },
+ {
+  "word": "company",
+  "start": 24.03,
+  "end": 24.4
+ },
+ {
+  "word": "database",
+  "start": 24.4,
+  "end": 25.07
+ },
+ {
+  "word": "and",
+  "start": 25.39,
+  "end": 25.5
+ },
+ {
+  "word": "the",
+  "start": 25.5,
+  "end": 25.57
+ },
+ {
+  "word": "price",
+  "start": 25.57,
+  "end": 25.93
+ },
+ {
+  "word": "was",
+  "start": 25.93,
+  "end": 26.05
+ },
+ {
+  "word": "set",
+  "start": 26.05,
+  "end": 26.28
+ },
+ {
+  "word": "by",
+  "start": 26.28,
+  "end": 26.44
+ },
+ {
+  "word": "the",
+  "start": 26.44,
+  "end": 26.52
+ },
+ {
+  "word": "company",
+  "start": 26.52,
+  "end": 27.07
+ },
+ {
+  "word": "In",
+  "start": 27.65,
+  "end": 27.75
+ },
+ {
+  "word": "October",
+  "start": 27.75,
+  "end": 28.24
+ },
+ {
+  "word": "two",
+  "start": 28.42,
+  "end": 28.59
+ },
+ {
+  "word": "thousand",
+  "start": 28.59,
+  "end": 29.0
+ },
+ {
+  "word": "and",
+  "start": 29.0,
+  "end": 29.1
+ },
+ {
+  "word": "seventeen",
+  "start": 29.1,
+  "end": 29.74
+ },
+ {
+  "word": "days",
+  "start": 29.91,
+  "end": 30.21
+ },
+ {
+  "word": "after",
+  "start": 30.21,
+  "end": 30.47
+ },
+ {
+  "word": "a",
+  "start": 30.47,
+  "end": 30.51
+ },
+ {
+  "word": "sealed",
+  "start": 30.51,
+  "end": 30.86
+ },
+ {
+  "word": "warrant",
+  "start": 30.86,
+  "end": 31.16
+ },
+ {
+  "word": "was",
+  "start": 31.16,
+  "end": 31.25
+ },
+ {
+  "word": "signed",
+  "start": 31.25,
+  "end": 31.7
+ },
+ {
+  "word": "as",
+  "start": 31.95,
+  "end": 32.1
+ },
+ {
+  "word": "investigators",
+  "start": 32.1,
+  "end": 32.81
+ },
+ {
+  "word": "closed",
+  "start": 32.81,
+  "end": 33.18
+ },
+ {
+  "word": "in",
+  "start": 33.18,
+  "end": 33.4
+ },
+ {
+  "word": "she",
+  "start": 33.58,
+  "end": 33.74
+ },
+ {
+  "word": "boarded",
+  "start": 33.74,
+  "end": 34.07
+ },
+ {
+  "word": "a",
+  "start": 34.07,
+  "end": 34.11
+ },
+ {
+  "word": "flight",
+  "start": 34.11,
+  "end": 34.46
+ },
+ {
+  "word": "from",
+  "start": 34.46,
+  "end": 34.63
+ },
+ {
+  "word": "Sofia",
+  "start": 34.63,
+  "end": 35.14
+ },
+ {
+  "word": "to",
+  "start": 35.14,
+  "end": 35.27
+ },
+ {
+  "word": "Athens",
+  "start": 35.27,
+  "end": 35.83
+ },
+ {
+  "word": "and",
+  "start": 36.0,
+  "end": 36.12
+ },
+ {
+  "word": "was",
+  "start": 36.12,
+  "end": 36.26
+ },
+ {
+  "word": "never",
+  "start": 36.26,
+  "end": 36.53
+ },
+ {
+  "word": "seen",
+  "start": 36.53,
+  "end": 36.78
+ },
+ {
+  "word": "again",
+  "start": 36.78,
+  "end": 37.17
+ },
+ {
+  "word": "She",
+  "start": 37.53,
+  "end": 37.66
+ },
+ {
+  "word": "was",
+  "start": 37.66,
+  "end": 37.79
+ },
+ {
+  "word": "due",
+  "start": 37.79,
+  "end": 37.93
+ },
+ {
+  "word": "to",
+  "start": 37.93,
+  "end": 37.99
+ },
+ {
+  "word": "speak",
+  "start": 37.99,
+  "end": 38.24
+ },
+ {
+  "word": "to",
+  "start": 38.24,
+  "end": 38.35
+ },
+ {
+  "word": "investors",
+  "start": 38.35,
+  "end": 38.92
+ },
+ {
+  "word": "in",
+  "start": 38.92,
+  "end": 39.01
+ },
+ {
+  "word": "Lisbon",
+  "start": 39.01,
+  "end": 39.39
+ },
+ {
+  "word": "that",
+  "start": 39.39,
+  "end": 39.56
+ },
+ {
+  "word": "same",
+  "start": 39.56,
+  "end": 39.85
+ },
+ {
+  "word": "day",
+  "start": 39.85,
+  "end": 40.07
+ },
+ {
+  "word": "and",
+  "start": 40.25,
+  "end": 40.37
+ },
+ {
+  "word": "her",
+  "start": 40.37,
+  "end": 40.48
+ },
+ {
+  "word": "seat",
+  "start": 40.48,
+  "end": 40.74
+ },
+ {
+  "word": "stayed",
+  "start": 40.74,
+  "end": 41.06
+ },
+ {
+  "word": "empty",
+  "start": 41.06,
+  "end": 41.52
+ },
+ {
+  "word": "Her",
+  "start": 41.91,
+  "end": 42.0
+ },
+ {
+  "word": "brother",
+  "start": 42.0,
+  "end": 42.24
+ },
+ {
+  "word": "pleaded",
+  "start": 42.24,
+  "end": 42.58
+ },
+ {
+  "word": "guilty",
+  "start": 42.58,
+  "end": 42.92
+ },
+ {
+  "word": "to",
+  "start": 42.92,
+  "end": 43.02
+ },
+ {
+  "word": "fraud",
+  "start": 43.02,
+  "end": 43.47
+ },
+ {
+  "word": "her",
+  "start": 43.63,
+  "end": 43.8
+ },
+ {
+  "word": "co-founder",
+  "start": 43.8,
+  "end": 44.36
+ },
+ {
+  "word": "was",
+  "start": 44.36,
+  "end": 44.49
+ },
+ {
+  "word": "sentenced",
+  "start": 44.49,
+  "end": 44.87
+ },
+ {
+  "word": "to",
+  "start": 44.87,
+  "end": 44.94
+ },
+ {
+  "word": "twenty",
+  "start": 44.94,
+  "end": 45.23
+ },
+ {
+  "word": "years",
+  "start": 45.23,
+  "end": 45.61
+ },
+ {
+  "word": "and",
+  "start": 45.86,
+  "end": 45.98
+ },
+ {
+  "word": "the",
+  "start": 45.98,
+  "end": 46.1
+ },
+ {
+  "word": "FBI",
+  "start": 46.1,
+  "end": 46.72
+ },
+ {
+  "word": "put",
+  "start": 46.72,
+  "end": 46.9
+ },
+ {
+  "word": "her",
+  "start": 46.9,
+  "end": 47.04
+ },
+ {
+  "word": "on",
+  "start": 47.04,
+  "end": 47.12
+ },
+ {
+  "word": "its",
+  "start": 47.12,
+  "end": 47.25
+ },
+ {
+  "word": "Ten",
+  "start": 47.25,
+  "end": 47.46
+ },
+ {
+  "word": "Most",
+  "start": 47.46,
+  "end": 47.66
+ },
+ {
+  "word": "Wanted",
+  "start": 47.66,
+  "end": 48.04
+ },
+ {
+  "word": "list",
+  "start": 48.04,
+  "end": 48.39
+ },
+ {
+  "word": "with",
+  "start": 48.57,
+  "end": 48.73
+ },
+ {
+  "word": "a",
+  "start": 48.73,
+  "end": 48.76
+ },
+ {
+  "word": "reward",
+  "start": 48.76,
+  "end": 49.12
+ },
+ {
+  "word": "of",
+  "start": 49.12,
+  "end": 49.24
+ },
+ {
+  "word": "five",
+  "start": 49.24,
+  "end": 49.55
+ },
+ {
+  "word": "million",
+  "start": 49.55,
+  "end": 49.91
+ },
+ {
+  "word": "dollars",
+  "start": 49.91,
+  "end": 50.46
+ },
+ {
+  "word": "The",
+  "start": 50.85,
+  "end": 50.93
+ },
+ {
+  "word": "money",
+  "start": 50.93,
+  "end": 51.21
+ },
+ {
+  "word": "has",
+  "start": 51.21,
+  "end": 51.4
+ },
+ {
+  "word": "largely",
+  "start": 51.4,
+  "end": 51.8
+ },
+ {
+  "word": "never",
+  "start": 51.8,
+  "end": 52.09
+ },
+ {
+  "word": "been",
+  "start": 52.09,
+  "end": 52.24
+ },
+ {
+  "word": "recovered",
+  "start": 52.24,
+  "end": 52.78
+ },
+ {
+  "word": "Watch",
+  "start": 53.17,
+  "end": 53.47
+ },
+ {
+  "word": "the",
+  "start": 53.47,
+  "end": 53.54
+ },
+ {
+  "word": "full",
+  "start": 53.54,
+  "end": 53.76
+ },
+ {
+  "word": "story",
+  "start": 53.76,
+  "end": 54.14
+ },
+ {
+  "word": "of",
+  "start": 54.14,
+  "end": 54.22
+ },
+ {
+  "word": "the",
+  "start": 54.22,
+  "end": 54.29
+ },
+ {
+  "word": "Cryptoqueen",
+  "start": 54.29,
+  "end": 54.99
+ },
+ {
+  "word": "now",
+  "start": 54.99,
+  "end": 55.24
+ },
+ {
+  "word": "on",
+  "start": 55.24,
+  "end": 55.39
+ },
+ {
+  "word": "the",
+  "start": 55.39,
+  "end": 55.47
+ },
+ {
+  "word": "channel",
+  "start": 55.47,
+  "end": 55.93
+ }
+]
