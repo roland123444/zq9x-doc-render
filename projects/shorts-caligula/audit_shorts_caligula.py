@@ -48,7 +48,7 @@ FAILS, WARNS = [], []
 # ================= CALIGULA DATA (from caligula-s1/BEAT-NOTES.md + STATE.md) =================
 # Fill-in point for the next short: replace this block only; every check below
 # reads from here, so the gate logic stays topic-agnostic.
-WANT_COUNTS = {"cards": 16, "photos": 12, "papers": 4, "tags": 9, "ropes": 16,
+WANT_COUNTS = {"cards": 16, "photos": 12, "papers": 4, "tags": 9, "ropes": 14,
                "ovals": 12, "stamps": 1}
 RAIL_Y = 1620          # rope rail y (world)
 HUB_KEY = "bust"  # rope-connectivity hub (BFS start in (i))

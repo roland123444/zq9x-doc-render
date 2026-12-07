@@ -32,7 +32,7 @@ vertical fork of the long engine (copied from the Boudica scaffold).
   `caption_slots.json` + `slots.json` when present (written by the audit).
   Output: `caligula-short-captions.ass`.
 - `make_sfx_bed.py` — typewriter clicks (22 chars/s per tag), 1 thud
-  (stamp slam at 45.21), 16 rope-draw scratches. Output:
+  (stamp slam at 45.21), 14 rope-draw scratches. Output:
   `voice/sfx_bed.wav` (56.10 s) + `voice/sfx_cues.json`.
 - `audit_shorts_caligula.py` — the audit gate. **0 failures before
   any render.** Re-run after every engine/caption change; it re-writes

@@ -383,14 +383,18 @@ TAGS = [
 TAG_FONT_PX = 38
 TAG_CPS = 22  # typing speed, chars/s
 # ropes: straight segments (A, B, t0, du). Rail under the hub row + vertical
-# chains down each column (each photo linked to the one above it) +
-# cross-links at Rows A and C. A rope's t0 is the later of the two photos
-# it joins. Every rope draws progressively on its photo's narration beat.
+# chains down each column (each photo linked to the one above it). NO
+# cross-links: the Row A cross-link struck through the P1 paper text
+# ("SUETONIUS 55") and the Row C cross-link struck through the "40 AD"
+# year digits in the proof frames — ropes must never cross text. The
+# network stays connected via rail + chains. A rope's t0 is the later of
+# the two photos it joins. Every rope draws progressively on its photo's
+# narration beat.
 # Ropes: horizontal red rail under the bust hub (y=1620, x 300-3300);
 # hub-and-spoke straight ropes from the bust hub to every photo — the
 # rail is the spoke distributor (bust -> rail spoke, rail -> Row A,
-# chains down each column, cross-links at Rows A and C, diagonal links to
-# the closing Turner photo). Direct centre-to-centre spokes were rejected:
+# chains down each column, diagonal links to the closing Turner photo).
+# Direct centre-to-centre spokes were rejected:
 # they would cross every intermediate photo in the columns. Every rope draws
 # progressively on its photo's narration beat (t0 = the later of the two
 # photos it joins). du 1.2. Endpoints sit on photo rect edges (border 14)
@@ -410,8 +414,6 @@ LINES = [
     ((2700, 4567), (2700, 4773), 47.47, 1.2),   # jerusalem -> claudius
     ((1225, 5150), (1500, 5950), 47.47, 1.2),   # palatine -> turner
     ((2425, 5150), (2100, 5950), 47.47, 1.2),   # claudius -> turner
-    ((1200, 1950), (2400, 1950), 0.0, 1.2),     # cross-link Row A
-    ((1200, 3550), (2400, 3550), 24.20, 1.2),   # cross-link Row C
 ]
 # red ovals: (centre, rx, ry, t0, du) — draw on the narration beat.
 # Red ovals: horses (hook), bust, caliga, germanicus, map, denarius,
