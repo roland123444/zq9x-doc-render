@@ -1,0 +1,610 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.67,
+  "text": "Mike Tyson",
+  "width": 562.0,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.67,
+  "end": 1.02,
+  "text": "became the",
+  "width": 585.7,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.02,
+  "end": 1.46,
+  "text": "youngest",
+  "width": 465.7,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 1.46,
+  "end": 1.87,
+  "text": "heavyweight",
+  "width": 646.6,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 1.87,
+  "end": 2.35,
+  "text": "champion in",
+  "width": 619.3,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 2.35,
+  "end": 3.11,
+  "text": "history at twenty",
+  "width": 863.5,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 3.11,
+  "end": 4.11,
+  "text": "years old and",
+  "width": 668.6,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 4.11,
+  "end": 4.87,
+  "text": "nobody had seen",
+  "width": 848.0,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 4.87,
+  "end": 5.35,
+  "text": "his like",
+  "width": 354.0,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 5.84,
+  "end": 6.08,
+  "text": "He was a",
+  "width": 443.7,
+  "slot": 6
+ },
+ {
+  "i": 10,
+  "start": 6.08,
+  "end": 6.62,
+  "text": "kid from",
+  "width": 424.0,
+  "slot": 6
+ },
+ {
+  "i": 11,
+  "start": 6.62,
+  "end": 7.15,
+  "text": "Brownsville",
+  "width": 579.0,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 7.33,
+  "end": 8.45,
+  "text": "Brooklyn taken in",
+  "width": 888.3,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 8.45,
+  "end": 9.22,
+  "text": "by trainer Cus",
+  "width": 697.2,
+  "slot": 16
+ },
+ {
+  "i": 14,
+  "start": 9.22,
+  "end": 10.03,
+  "text": "D'Amato who",
+  "width": 665.7,
+  "slot": 16
+ },
+ {
+  "i": 15,
+  "start": 10.03,
+  "end": 10.56,
+  "text": "became his",
+  "width": 563.4,
+  "slot": 18
+ },
+ {
+  "i": 16,
+  "start": 10.56,
+  "end": 11.09,
+  "text": "guardian",
+  "width": 452.7,
+  "slot": 18
+ },
+ {
+  "i": 17,
+  "start": 11.61,
+  "end": 11.92,
+  "text": "He turned",
+  "width": 504.2,
+  "slot": 12
+ },
+ {
+  "i": 18,
+  "start": 11.92,
+  "end": 12.51,
+  "text": "professional in",
+  "width": 737.0,
+  "slot": 14
+ },
+ {
+  "i": 19,
+  "start": 12.51,
+  "end": 12.88,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 14
+ },
+ {
+  "i": 20,
+  "start": 12.88,
+  "end": 13.93,
+  "text": "eighty-five and by",
+  "width": 895.9,
+  "slot": 14
+ },
+ {
+  "i": 21,
+  "start": 13.93,
+  "end": 14.33,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 2
+ },
+ {
+  "i": 22,
+  "start": 14.33,
+  "end": 15.0,
+  "text": "eighty-six he had",
+  "width": 855.3,
+  "slot": 2
+ },
+ {
+  "i": 23,
+  "start": 15.0,
+  "end": 15.74,
+  "text": "won twenty-seven",
+  "width": 914.0,
+  "slot": 20
+ },
+ {
+  "i": 24,
+  "start": 15.74,
+  "end": 16.92,
+  "text": "fights twenty-five",
+  "width": 888.8,
+  "slot": 2
+ },
+ {
+  "i": 25,
+  "start": 16.92,
+  "end": 18.07,
+  "text": "by knockout In",
+  "width": 748.8,
+  "slot": 2
+ },
+ {
+  "i": 26,
+  "start": 18.07,
+  "end": 18.41,
+  "text": "November",
+  "width": 523.2,
+  "slot": 2
+ },
+ {
+  "i": 27,
+  "start": 18.41,
+  "end": 18.78,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 2
+ },
+ {
+  "i": 28,
+  "start": 18.78,
+  "end": 19.59,
+  "text": "eighty-six he",
+  "width": 639.9,
+  "slot": 2
+ },
+ {
+  "i": 29,
+  "start": 19.59,
+  "end": 20.18,
+  "text": "stopped Trevor",
+  "width": 747.6,
+  "slot": 2
+ },
+ {
+  "i": 30,
+  "start": 20.18,
+  "end": 20.67,
+  "text": "Berbick in the",
+  "width": 695.3,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 20.67,
+  "end": 21.73,
+  "text": "second round and",
+  "width": 892.5,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 21.73,
+  "end": 22.39,
+  "text": "took the title",
+  "width": 656.3,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 22.39,
+  "end": 23.07,
+  "text": "at twenty years",
+  "width": 781.4,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 23.07,
+  "end": 23.75,
+  "text": "and four months",
+  "width": 837.8,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 24.18,
+  "end": 24.76,
+  "text": "Two years later",
+  "width": 765.7,
+  "slot": 12
+ },
+ {
+  "i": 36,
+  "start": 24.76,
+  "end": 25.31,
+  "text": "he knocked out",
+  "width": 773.2,
+  "slot": 12
+ },
+ {
+  "i": 37,
+  "start": 25.31,
+  "end": 26.15,
+  "text": "Michael Spinks in",
+  "width": 866.4,
+  "slot": 12
+ },
+ {
+  "i": 38,
+  "start": 26.15,
+  "end": 26.7,
+  "text": "ninety-one",
+  "width": 540.2,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 26.7,
+  "end": 27.43,
+  "text": "seconds and",
+  "width": 616.2,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 27.43,
+  "end": 28.34,
+  "text": "looked unbeatable",
+  "width": 935.6,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 28.81,
+  "end": 29.45,
+  "text": "Then in nineteen",
+  "width": 844.9,
+  "slot": 3
+ },
+ {
+  "i": 42,
+  "start": 29.45,
+  "end": 30.74,
+  "text": "ninety in Tokyo",
+  "width": 763.1,
+  "slot": 3
+ },
+ {
+  "i": 43,
+  "start": 31.0,
+  "end": 31.61,
+  "text": "a forty-two to",
+  "width": 687.2,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 31.61,
+  "end": 32.34,
+  "text": "one underdog",
+  "width": 698.4,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 32.52,
+  "end": 33.24,
+  "text": "Buster Douglas",
+  "width": 762.0,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 33.41,
+  "end": 34.05,
+  "text": "knocked him out",
+  "width": 842.8,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 34.05,
+  "end": 34.47,
+  "text": "in the tenth",
+  "width": 593.7,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 34.47,
+  "end": 35.61,
+  "text": "round In nineteen",
+  "width": 904.9,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 35.61,
+  "end": 36.33,
+  "text": "ninety-two he was",
+  "width": 916.9,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 36.33,
+  "end": 37.17,
+  "text": "convicted of rape",
+  "width": 862.4,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 37.47,
+  "end": 38.17,
+  "text": "and served three",
+  "width": 845.6,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 38.17,
+  "end": 38.53,
+  "text": "years of a",
+  "width": 484.5,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 38.53,
+  "end": 39.3,
+  "text": "six-year prison",
+  "width": 734.5,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 39.3,
+  "end": 40.51,
+  "text": "sentence He came",
+  "width": 909.9,
+  "slot": 6
+ },
+ {
+  "i": 55,
+  "start": 40.51,
+  "end": 41.42,
+  "text": "back won titles",
+  "width": 758.9,
+  "slot": 6
+ },
+ {
+  "i": 56,
+  "start": 41.42,
+  "end": 42.36,
+  "text": "again bit Evander",
+  "width": 876.3,
+  "slot": 6
+ },
+ {
+  "i": 57,
+  "start": 42.36,
+  "end": 43.37,
+  "text": "Holyfield's ear in",
+  "width": 834.3,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 43.37,
+  "end": 43.71,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 43.71,
+  "end": 44.77,
+  "text": "ninety-seven and",
+  "width": 857.4,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 44.77,
+  "end": 45.34,
+  "text": "in two thousand",
+  "width": 814.9,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 45.34,
+  "end": 45.74,
+  "text": "and three he",
+  "width": 636.9,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 45.74,
+  "end": 46.23,
+  "text": "filed for",
+  "width": 394.1,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 46.23,
+  "end": 46.83,
+  "text": "bankruptcy",
+  "width": 577.5,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 47.02,
+  "end": 47.5,
+  "text": "twenty-three",
+  "width": 657.0,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 47.5,
+  "end": 48.39,
+  "text": "million dollars in",
+  "width": 837.7,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 48.39,
+  "end": 49.64,
+  "text": "debt He retired",
+  "width": 758.9,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 49.64,
+  "end": 50.36,
+  "text": "in two thousand",
+  "width": 814.9,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 50.36,
+  "end": 51.16,
+  "text": "and five but",
+  "width": 599.0,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 51.16,
+  "end": 51.78,
+  "text": "at fifty-eight he",
+  "width": 783.0,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 51.78,
+  "end": 52.43,
+  "text": "stepped back into",
+  "width": 891.8,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 52.43,
+  "end": 53.04,
+  "text": "the ring and",
+  "width": 614.5,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 53.04,
+  "end": 53.9,
+  "text": "the world watched",
+  "width": 935.8,
+  "slot": 1
+ },
+ {
+  "i": 73,
+  "start": 54.29,
+  "end": 54.9,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 5
+ },
+ {
+  "i": 74,
+  "start": 54.9,
+  "end": 55.54,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 2
+ },
+ {
+  "i": 75,
+  "start": 55.54,
+  "end": 55.98,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
