@@ -1,0 +1,957 @@
+[
+ {
+  "word": "Fifty",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "word": "percent",
+  "start": 0.3,
+  "end": 0.68
+ },
+ {
+  "word": "profit",
+  "start": 0.68,
+  "end": 1.05
+ },
+ {
+  "word": "in",
+  "start": 1.05,
+  "end": 1.17
+ },
+ {
+  "word": "forty-five",
+  "start": 1.17,
+  "end": 1.72
+ },
+ {
+  "word": "days",
+  "start": 1.72,
+  "end": 2.03
+ },
+ {
+  "word": "he",
+  "start": 2.21,
+  "end": 2.29
+ },
+ {
+  "word": "promised",
+  "start": 2.29,
+  "end": 2.83
+ },
+ {
+  "word": "and",
+  "start": 3.09,
+  "end": 3.21
+ },
+ {
+  "word": "the",
+  "start": 3.21,
+  "end": 3.27
+ },
+ {
+  "word": "banks",
+  "start": 3.27,
+  "end": 3.58
+ },
+ {
+  "word": "were",
+  "start": 3.58,
+  "end": 3.67
+ },
+ {
+  "word": "paying",
+  "start": 3.67,
+  "end": 4.01
+ },
+ {
+  "word": "five",
+  "start": 4.01,
+  "end": 4.35
+ },
+ {
+  "word": "percent",
+  "start": 4.35,
+  "end": 4.72
+ },
+ {
+  "word": "a",
+  "start": 4.72,
+  "end": 4.75
+ },
+ {
+  "word": "year",
+  "start": 4.75,
+  "end": 5.1
+ },
+ {
+  "word": "His",
+  "start": 5.55,
+  "end": 5.69
+ },
+ {
+  "word": "name",
+  "start": 5.69,
+  "end": 5.92
+ },
+ {
+  "word": "was",
+  "start": 5.92,
+  "end": 6.06
+ },
+ {
+  "word": "Charles",
+  "start": 6.06,
+  "end": 6.42
+ },
+ {
+  "word": "Ponzi",
+  "start": 6.42,
+  "end": 7.1
+ },
+ {
+  "word": "an",
+  "start": 7.28,
+  "end": 7.38
+ },
+ {
+  "word": "Italian",
+  "start": 7.38,
+  "end": 7.88
+ },
+ {
+  "word": "immigrant",
+  "start": 7.88,
+  "end": 8.3
+ },
+ {
+  "word": "in",
+  "start": 8.3,
+  "end": 8.42
+ },
+ {
+  "word": "Boston",
+  "start": 8.42,
+  "end": 8.88
+ },
+ {
+  "word": "in",
+  "start": 9.05,
+  "end": 9.13
+ },
+ {
+  "word": "the",
+  "start": 9.13,
+  "end": 9.21
+ },
+ {
+  "word": "year",
+  "start": 9.21,
+  "end": 9.4
+ },
+ {
+  "word": "nineteen",
+  "start": 9.4,
+  "end": 9.79
+ },
+ {
+  "word": "twenty",
+  "start": 9.79,
+  "end": 10.19
+ },
+ {
+  "word": "The",
+  "start": 10.65,
+  "end": 10.73
+ },
+ {
+  "word": "trick",
+  "start": 10.73,
+  "end": 11.0
+ },
+ {
+  "word": "was",
+  "start": 11.0,
+  "end": 11.13
+ },
+ {
+  "word": "a",
+  "start": 11.13,
+  "end": 11.18
+ },
+ {
+  "word": "postage",
+  "start": 11.18,
+  "end": 11.69
+ },
+ {
+  "word": "coupon",
+  "start": 11.69,
+  "end": 12.18
+ },
+ {
+  "word": "bought",
+  "start": 12.37,
+  "end": 12.57
+ },
+ {
+  "word": "cheap",
+  "start": 12.57,
+  "end": 12.85
+ },
+ {
+  "word": "in",
+  "start": 12.85,
+  "end": 12.96
+ },
+ {
+  "word": "Italy",
+  "start": 12.96,
+  "end": 13.24
+ },
+ {
+  "word": "and",
+  "start": 13.24,
+  "end": 13.35
+ },
+ {
+  "word": "cashed",
+  "start": 13.35,
+  "end": 13.72
+ },
+ {
+  "word": "in",
+  "start": 13.72,
+  "end": 13.84
+ },
+ {
+  "word": "for",
+  "start": 13.84,
+  "end": 13.97
+ },
+ {
+  "word": "more",
+  "start": 13.97,
+  "end": 14.23
+ },
+ {
+  "word": "in",
+  "start": 14.23,
+  "end": 14.3
+ },
+ {
+  "word": "America",
+  "start": 14.3,
+  "end": 14.8
+ },
+ {
+  "word": "after",
+  "start": 15.02,
+  "end": 15.29
+ },
+ {
+  "word": "the",
+  "start": 15.29,
+  "end": 15.36
+ },
+ {
+  "word": "war",
+  "start": 15.36,
+  "end": 15.63
+ },
+ {
+  "word": "wrecked",
+  "start": 15.63,
+  "end": 15.87
+ },
+ {
+  "word": "the",
+  "start": 15.87,
+  "end": 16.01
+ },
+ {
+  "word": "exchange",
+  "start": 16.01,
+  "end": 16.51
+ },
+ {
+  "word": "rates",
+  "start": 16.51,
+  "end": 16.86
+ },
+ {
+  "word": "One",
+  "start": 17.23,
+  "end": 17.38
+ },
+ {
+  "word": "letter",
+  "start": 17.38,
+  "end": 17.58
+ },
+ {
+  "word": "from",
+  "start": 17.58,
+  "end": 17.77
+ },
+ {
+  "word": "Spain",
+  "start": 17.77,
+  "end": 18.22
+ },
+ {
+  "word": "with",
+  "start": 18.39,
+  "end": 18.52
+ },
+ {
+  "word": "a",
+  "start": 18.52,
+  "end": 18.55
+ },
+ {
+  "word": "single",
+  "start": 18.55,
+  "end": 18.87
+ },
+ {
+  "word": "coupon",
+  "start": 18.87,
+  "end": 19.25
+ },
+ {
+  "word": "inside",
+  "start": 19.25,
+  "end": 19.7
+ },
+ {
+  "word": "showed",
+  "start": 19.87,
+  "end": 20.09
+ },
+ {
+  "word": "him",
+  "start": 20.09,
+  "end": 20.19
+ },
+ {
+  "word": "the",
+  "start": 20.19,
+  "end": 20.25
+ },
+ {
+  "word": "loophole",
+  "start": 20.25,
+  "end": 20.74
+ },
+ {
+  "word": "and",
+  "start": 20.96,
+  "end": 21.08
+ },
+ {
+  "word": "he",
+  "start": 21.08,
+  "end": 21.16
+ },
+ {
+  "word": "built",
+  "start": 21.16,
+  "end": 21.39
+ },
+ {
+  "word": "the",
+  "start": 21.39,
+  "end": 21.46
+ },
+ {
+  "word": "Securities",
+  "start": 21.46,
+  "end": 21.99
+ },
+ {
+  "word": "Exchange",
+  "start": 21.99,
+  "end": 22.45
+ },
+ {
+  "word": "Company",
+  "start": 22.45,
+  "end": 22.9
+ },
+ {
+  "word": "He",
+  "start": 23.32,
+  "end": 23.4
+ },
+ {
+  "word": "promised",
+  "start": 23.4,
+  "end": 23.85
+ },
+ {
+  "word": "fifty",
+  "start": 23.85,
+  "end": 24.11
+ },
+ {
+  "word": "percent",
+  "start": 24.11,
+  "end": 24.47
+ },
+ {
+  "word": "in",
+  "start": 24.47,
+  "end": 24.57
+ },
+ {
+  "word": "forty-five",
+  "start": 24.57,
+  "end": 25.2
+ },
+ {
+  "word": "days",
+  "start": 25.2,
+  "end": 25.52
+ },
+ {
+  "word": "or",
+  "start": 25.7,
+  "end": 25.83
+ },
+ {
+  "word": "double",
+  "start": 25.83,
+  "end": 26.09
+ },
+ {
+  "word": "your",
+  "start": 26.09,
+  "end": 26.19
+ },
+ {
+  "word": "money",
+  "start": 26.19,
+  "end": 26.45
+ },
+ {
+  "word": "in",
+  "start": 26.45,
+  "end": 26.55
+ },
+ {
+  "word": "ninety",
+  "start": 26.55,
+  "end": 26.95
+ },
+ {
+  "word": "and",
+  "start": 27.18,
+  "end": 27.32
+ },
+ {
+  "word": "people",
+  "start": 27.32,
+  "end": 27.64
+ },
+ {
+  "word": "lined",
+  "start": 27.64,
+  "end": 27.88
+ },
+ {
+  "word": "up",
+  "start": 27.88,
+  "end": 27.98
+ },
+ {
+  "word": "for",
+  "start": 27.98,
+  "end": 28.12
+ },
+ {
+  "word": "hours",
+  "start": 28.12,
+  "end": 28.47
+ },
+ {
+  "word": "outside",
+  "start": 28.47,
+  "end": 28.82
+ },
+ {
+  "word": "his",
+  "start": 28.82,
+  "end": 28.97
+ },
+ {
+  "word": "office",
+  "start": 28.97,
+  "end": 29.27
+ },
+ {
+  "word": "on",
+  "start": 29.27,
+  "end": 29.38
+ },
+ {
+  "word": "School",
+  "start": 29.38,
+  "end": 29.65
+ },
+ {
+  "word": "Street",
+  "start": 29.65,
+  "end": 30.04
+ },
+ {
+  "word": "By",
+  "start": 30.55,
+  "end": 30.67
+ },
+ {
+  "word": "that",
+  "start": 30.67,
+  "end": 30.87
+ },
+ {
+  "word": "summer",
+  "start": 30.87,
+  "end": 31.2
+ },
+ {
+  "word": "nearly",
+  "start": 31.38,
+  "end": 31.73
+ },
+ {
+  "word": "a",
+  "start": 31.73,
+  "end": 31.76
+ },
+ {
+  "word": "million",
+  "start": 31.76,
+  "end": 32.13
+ },
+ {
+  "word": "dollars",
+  "start": 32.13,
+  "end": 32.49
+ },
+ {
+  "word": "a",
+  "start": 32.49,
+  "end": 32.52
+ },
+ {
+  "word": "day",
+  "start": 32.52,
+  "end": 32.71
+ },
+ {
+  "word": "was",
+  "start": 32.71,
+  "end": 32.87
+ },
+ {
+  "word": "pouring",
+  "start": 32.87,
+  "end": 33.25
+ },
+ {
+  "word": "in",
+  "start": 33.25,
+  "end": 33.45
+ },
+ {
+  "word": "and",
+  "start": 33.72,
+  "end": 33.83
+ },
+ {
+  "word": "he",
+  "start": 33.83,
+  "end": 33.91
+ },
+ {
+  "word": "paid",
+  "start": 33.91,
+  "end": 34.2
+ },
+ {
+  "word": "the",
+  "start": 34.2,
+  "end": 34.35
+ },
+ {
+  "word": "early",
+  "start": 34.35,
+  "end": 34.62
+ },
+ {
+  "word": "investors",
+  "start": 34.62,
+  "end": 35.18
+ },
+ {
+  "word": "with",
+  "start": 35.18,
+  "end": 35.31
+ },
+ {
+  "word": "the",
+  "start": 35.31,
+  "end": 35.38
+ },
+ {
+  "word": "money",
+  "start": 35.38,
+  "end": 35.68
+ },
+ {
+  "word": "of",
+  "start": 35.68,
+  "end": 35.76
+ },
+ {
+  "word": "the",
+  "start": 35.76,
+  "end": 35.83
+ },
+ {
+  "word": "later",
+  "start": 35.83,
+  "end": 36.13
+ },
+ {
+  "word": "ones",
+  "start": 36.13,
+  "end": 36.47
+ },
+ {
+  "word": "But",
+  "start": 36.85,
+  "end": 36.97
+ },
+ {
+  "word": "the",
+  "start": 36.97,
+  "end": 37.04
+ },
+ {
+  "word": "Boston",
+  "start": 37.04,
+  "end": 37.48
+ },
+ {
+  "word": "Post",
+  "start": 37.48,
+  "end": 37.81
+ },
+ {
+  "word": "asked",
+  "start": 37.81,
+  "end": 38.12
+ },
+ {
+  "word": "a",
+  "start": 38.12,
+  "end": 38.15
+ },
+ {
+  "word": "simple",
+  "start": 38.15,
+  "end": 38.5
+ },
+ {
+  "word": "question",
+  "start": 38.5,
+  "end": 38.98
+ },
+ {
+  "word": "and",
+  "start": 39.17,
+  "end": 39.3
+ },
+ {
+  "word": "the",
+  "start": 39.3,
+  "end": 39.37
+ },
+ {
+  "word": "banker",
+  "start": 39.37,
+  "end": 39.69
+ },
+ {
+  "word": "Clarence",
+  "start": 39.69,
+  "end": 40.12
+ },
+ {
+  "word": "Barron",
+  "start": 40.12,
+  "end": 40.56
+ },
+ {
+  "word": "did",
+  "start": 40.56,
+  "end": 40.7
+ },
+ {
+  "word": "the",
+  "start": 40.7,
+  "end": 40.76
+ },
+ {
+  "word": "sums",
+  "start": 40.76,
+  "end": 41.22
+ },
+ {
+  "word": "the",
+  "start": 41.49,
+  "end": 41.57
+ },
+ {
+  "word": "coupons",
+  "start": 41.57,
+  "end": 42.06
+ },
+ {
+  "word": "he",
+  "start": 42.06,
+  "end": 42.13
+ },
+ {
+  "word": "would",
+  "start": 42.13,
+  "end": 42.26
+ },
+ {
+  "word": "need",
+  "start": 42.26,
+  "end": 42.42
+ },
+ {
+  "word": "did",
+  "start": 42.42,
+  "end": 42.54
+ },
+ {
+  "word": "not",
+  "start": 42.54,
+  "end": 42.72
+ },
+ {
+  "word": "exist",
+  "start": 42.72,
+  "end": 43.19
+ },
+ {
+  "word": "Then",
+  "start": 43.56,
+  "end": 43.73
+ },
+ {
+  "word": "in",
+  "start": 43.9,
+  "end": 44.0
+ },
+ {
+  "word": "August",
+  "start": 44.0,
+  "end": 44.38
+ },
+ {
+  "word": "the",
+  "start": 44.55,
+  "end": 44.62
+ },
+ {
+  "word": "money",
+  "start": 44.62,
+  "end": 44.88
+ },
+ {
+  "word": "ran",
+  "start": 44.88,
+  "end": 45.11
+ },
+ {
+  "word": "out",
+  "start": 45.11,
+  "end": 45.31
+ },
+ {
+  "word": "he",
+  "start": 45.47,
+  "end": 45.56
+ },
+ {
+  "word": "was",
+  "start": 45.56,
+  "end": 45.7
+ },
+ {
+  "word": "charged",
+  "start": 45.7,
+  "end": 46.11
+ },
+ {
+  "word": "with",
+  "start": 46.11,
+  "end": 46.22
+ },
+ {
+  "word": "mail",
+  "start": 46.22,
+  "end": 46.51
+ },
+ {
+  "word": "fraud",
+  "start": 46.51,
+  "end": 46.88
+ },
+ {
+  "word": "and",
+  "start": 47.05,
+  "end": 47.18
+ },
+ {
+  "word": "investors",
+  "start": 47.18,
+  "end": 47.73
+ },
+ {
+  "word": "lost",
+  "start": 47.73,
+  "end": 48.02
+ },
+ {
+  "word": "twenty",
+  "start": 48.02,
+  "end": 48.28
+ },
+ {
+  "word": "million",
+  "start": 48.28,
+  "end": 48.65
+ },
+ {
+  "word": "dollars",
+  "start": 48.65,
+  "end": 49.19
+ },
+ {
+  "word": "He",
+  "start": 49.53,
+  "end": 49.63
+ },
+ {
+  "word": "went",
+  "start": 49.63,
+  "end": 49.8
+ },
+ {
+  "word": "to",
+  "start": 49.8,
+  "end": 49.87
+ },
+ {
+  "word": "prison",
+  "start": 49.87,
+  "end": 50.28
+ },
+ {
+  "word": "was",
+  "start": 50.45,
+  "end": 50.59
+ },
+ {
+  "word": "deported",
+  "start": 50.59,
+  "end": 51.02
+ },
+ {
+  "word": "in",
+  "start": 51.02,
+  "end": 51.11
+ },
+ {
+  "word": "nineteen",
+  "start": 51.11,
+  "end": 51.46
+ },
+ {
+  "word": "thirty-four",
+  "start": 51.46,
+  "end": 52.03
+ },
+ {
+  "word": "and",
+  "start": 52.21,
+  "end": 52.33
+ },
+ {
+  "word": "died",
+  "start": 52.33,
+  "end": 52.63
+ },
+ {
+  "word": "penniless",
+  "start": 52.63,
+  "end": 53.06
+ },
+ {
+  "word": "in",
+  "start": 53.06,
+  "end": 53.16
+ },
+ {
+  "word": "nineteen",
+  "start": 53.16,
+  "end": 53.53
+ },
+ {
+  "word": "forty-nine",
+  "start": 53.53,
+  "end": 54.21
+ },
+ {
+  "word": "Watch",
+  "start": 54.64,
+  "end": 54.97
+ },
+ {
+  "word": "the",
+  "start": 54.97,
+  "end": 55.04
+ },
+ {
+  "word": "full",
+  "start": 55.04,
+  "end": 55.26
+ },
+ {
+  "word": "story",
+  "start": 55.26,
+  "end": 55.68
+ },
+ {
+  "word": "on",
+  "start": 55.68,
+  "end": 55.8
+ },
+ {
+  "word": "the",
+  "start": 55.8,
+  "end": 55.87
+ },
+ {
+  "word": "channel",
+  "start": 55.87,
+  "end": 56.33
+ }
+]

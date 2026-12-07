@@ -1,0 +1,578 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.68,
+  "text": "Fifty percent",
+  "width": 635.8,
+  "slot": 8
+ },
+ {
+  "i": 1,
+  "start": 0.68,
+  "end": 1.72,
+  "text": "profit in forty-five",
+  "width": 893.2,
+  "slot": 8
+ },
+ {
+  "i": 2,
+  "start": 1.72,
+  "end": 2.83,
+  "text": "days he promised",
+  "width": 876.5,
+  "slot": 8
+ },
+ {
+  "i": 3,
+  "start": 3.09,
+  "end": 3.58,
+  "text": "and the banks",
+  "width": 710.7,
+  "slot": 8
+ },
+ {
+  "i": 4,
+  "start": 3.58,
+  "end": 4.35,
+  "text": "were paying five",
+  "width": 824.5,
+  "slot": 8
+ },
+ {
+  "i": 5,
+  "start": 4.35,
+  "end": 5.1,
+  "text": "percent a year",
+  "width": 719.6,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 5.55,
+  "end": 6.06,
+  "text": "His name was",
+  "width": 687.8,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 6.06,
+  "end": 7.38,
+  "text": "Charles Ponzi an",
+  "width": 822.3,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 7.38,
+  "end": 8.3,
+  "text": "Italian immigrant",
+  "width": 889.5,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 8.3,
+  "end": 9.13,
+  "text": "in Boston in",
+  "width": 594.2,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 9.13,
+  "end": 9.79,
+  "text": "the year nineteen",
+  "width": 890.3,
+  "slot": 12
+ },
+ {
+  "i": 11,
+  "start": 9.79,
+  "end": 10.19,
+  "text": "twenty",
+  "width": 354.1,
+  "slot": 7
+ },
+ {
+  "i": 12,
+  "start": 10.65,
+  "end": 11.13,
+  "text": "The trick was",
+  "width": 663.1,
+  "slot": 2
+ },
+ {
+  "i": 13,
+  "start": 11.13,
+  "end": 12.18,
+  "text": "a postage coupon",
+  "width": 883.4,
+  "slot": 12
+ },
+ {
+  "i": 14,
+  "start": 12.37,
+  "end": 12.96,
+  "text": "bought cheap in",
+  "width": 811.4,
+  "slot": 3
+ },
+ {
+  "i": 15,
+  "start": 12.96,
+  "end": 13.72,
+  "text": "Italy and cashed",
+  "width": 821.1,
+  "slot": 3
+ },
+ {
+  "i": 16,
+  "start": 13.72,
+  "end": 14.23,
+  "text": "in for more",
+  "width": 556.8,
+  "slot": 3
+ },
+ {
+  "i": 17,
+  "start": 14.23,
+  "end": 15.29,
+  "text": "in America after",
+  "width": 809.2,
+  "slot": 12
+ },
+ {
+  "i": 18,
+  "start": 15.29,
+  "end": 15.87,
+  "text": "the war wrecked",
+  "width": 835.5,
+  "slot": 12
+ },
+ {
+  "i": 19,
+  "start": 15.87,
+  "end": 16.51,
+  "text": "the exchange",
+  "width": 672.7,
+  "slot": 3
+ },
+ {
+  "i": 20,
+  "start": 16.51,
+  "end": 17.58,
+  "text": "rates One letter",
+  "width": 793.3,
+  "slot": 16
+ },
+ {
+  "i": 21,
+  "start": 17.58,
+  "end": 18.52,
+  "text": "from Spain with",
+  "width": 794.4,
+  "slot": 16
+ },
+ {
+  "i": 22,
+  "start": 18.52,
+  "end": 19.25,
+  "text": "a single coupon",
+  "width": 781.1,
+  "slot": 16
+ },
+ {
+  "i": 23,
+  "start": 19.25,
+  "end": 20.19,
+  "text": "inside showed him",
+  "width": 928.5,
+  "slot": 16
+ },
+ {
+  "i": 24,
+  "start": 20.19,
+  "end": 21.08,
+  "text": "the loophole and",
+  "width": 844.4,
+  "slot": 16
+ },
+ {
+  "i": 25,
+  "start": 21.08,
+  "end": 21.46,
+  "text": "he built the",
+  "width": 578.4,
+  "slot": 6
+ },
+ {
+  "i": 26,
+  "start": 21.46,
+  "end": 21.99,
+  "text": "Securities",
+  "width": 489.9,
+  "slot": 3
+ },
+ {
+  "i": 27,
+  "start": 21.99,
+  "end": 22.45,
+  "text": "Exchange",
+  "width": 477.4,
+  "slot": 3
+ },
+ {
+  "i": 28,
+  "start": 22.45,
+  "end": 22.9,
+  "text": "Company",
+  "width": 470.1,
+  "slot": 3
+ },
+ {
+  "i": 29,
+  "start": 23.32,
+  "end": 24.11,
+  "text": "He promised fifty",
+  "width": 865.2,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 24.11,
+  "end": 24.57,
+  "text": "percent in",
+  "width": 507.6,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.57,
+  "end": 25.83,
+  "text": "forty-five days or",
+  "width": 853.4,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 25.83,
+  "end": 26.19,
+  "text": "double your",
+  "width": 599.7,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 26.19,
+  "end": 26.95,
+  "text": "money in ninety",
+  "width": 809.3,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 27.18,
+  "end": 27.88,
+  "text": "and people lined",
+  "width": 827.7,
+  "slot": 16
+ },
+ {
+  "i": 35,
+  "start": 27.88,
+  "end": 28.47,
+  "text": "up for hours",
+  "width": 615.4,
+  "slot": 6
+ },
+ {
+  "i": 36,
+  "start": 28.47,
+  "end": 29.27,
+  "text": "outside his office",
+  "width": 851.8,
+  "slot": 6
+ },
+ {
+  "i": 37,
+  "start": 29.27,
+  "end": 30.04,
+  "text": "on School Street",
+  "width": 809.6,
+  "slot": 6
+ },
+ {
+  "i": 38,
+  "start": 30.55,
+  "end": 31.2,
+  "text": "By that summer",
+  "width": 805.3,
+  "slot": 18
+ },
+ {
+  "i": 39,
+  "start": 31.38,
+  "end": 32.13,
+  "text": "nearly a million",
+  "width": 778.2,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 32.13,
+  "end": 32.71,
+  "text": "dollars a day",
+  "width": 634.7,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 32.71,
+  "end": 33.45,
+  "text": "was pouring in",
+  "width": 739.7,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 33.72,
+  "end": 34.2,
+  "text": "and he paid",
+  "width": 583.7,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 34.2,
+  "end": 35.18,
+  "text": "the early investors",
+  "width": 934.8,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 35.18,
+  "end": 35.68,
+  "text": "with the money",
+  "width": 785.2,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 35.68,
+  "end": 36.13,
+  "text": "of the later",
+  "width": 559.6,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 36.13,
+  "end": 37.04,
+  "text": "ones But the",
+  "width": 632.9,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 37.04,
+  "end": 38.12,
+  "text": "Boston Post asked",
+  "width": 914.1,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 38.12,
+  "end": 38.98,
+  "text": "a simple question",
+  "width": 883.0,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 39.17,
+  "end": 39.69,
+  "text": "and the banker",
+  "width": 765.5,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 39.69,
+  "end": 40.56,
+  "text": "Clarence Barron",
+  "width": 803.3,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 40.56,
+  "end": 41.22,
+  "text": "did the sums",
+  "width": 640.6,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 41.49,
+  "end": 42.13,
+  "text": "the coupons he",
+  "width": 764.6,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 42.13,
+  "end": 42.54,
+  "text": "would need did",
+  "width": 763.3,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 42.54,
+  "end": 43.73,
+  "text": "not exist Then",
+  "width": 709.9,
+  "slot": 6
+ },
+ {
+  "i": 55,
+  "start": 43.9,
+  "end": 44.62,
+  "text": "in August the",
+  "width": 673.2,
+  "slot": 16
+ },
+ {
+  "i": 56,
+  "start": 44.62,
+  "end": 45.31,
+  "text": "money ran out",
+  "width": 732.3,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 45.47,
+  "end": 46.11,
+  "text": "he was charged",
+  "width": 780.1,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 46.11,
+  "end": 46.88,
+  "text": "with mail fraud",
+  "width": 768.3,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 47.05,
+  "end": 48.02,
+  "text": "and investors lost",
+  "width": 889.2,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 48.02,
+  "end": 48.65,
+  "text": "twenty million",
+  "width": 727.9,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 48.65,
+  "end": 49.8,
+  "text": "dollars He went",
+  "width": 783.1,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 49.8,
+  "end": 50.59,
+  "text": "to prison was",
+  "width": 669.5,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 50.59,
+  "end": 51.11,
+  "text": "deported in",
+  "width": 581.0,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 51.11,
+  "end": 51.46,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 51.46,
+  "end": 52.33,
+  "text": "thirty-four and",
+  "width": 744.7,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 52.33,
+  "end": 53.16,
+  "text": "died penniless in",
+  "width": 837.7,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 53.16,
+  "end": 53.53,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 53.53,
+  "end": 54.21,
+  "text": "forty-nine",
+  "width": 499.5,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 54.64,
+  "end": 55.26,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 55.26,
+  "end": 55.87,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 55.87,
+  "end": 56.33,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
