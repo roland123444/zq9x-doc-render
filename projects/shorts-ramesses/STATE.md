@@ -117,3 +117,12 @@ restart; the repo backup is the durable copy):
   (assets/ASSETS-MANIFEST.json). Hub: Abu Simbel facade.
 - Push: branch `shorts-ramesses` (project + workflows), main (workflows only).
 - Proof render: PENDING. Full render + join: PENDING.
+
+## DELIVERED — 2026-12-07 ~20:40 PST
+- Proof run 47985151199 success; full run 47986703590 success (3 x 579f);
+  join run 47987402868 success.
+- Final: ramesses-short.mp4, 5,500,658 bytes, md5 97694ff0d8258658a4938001872ab78f,
+  1,737 frames, 57.90 s, 1080x1920 30fps, audio mean -16.4 dB / max -1.3 dB,
+  clicks verified by measurement, captions + CTA verified in pixels.
+- Artifact: shorts-ramesses-final (run 47987402868). PROOF-REPORT.md has
+  the full measurements. NOT copied to goal files (home quota-blocked).
