@@ -78,10 +78,20 @@ exclusion list (verified 2026-12-07).
 - Path: projects/shorts-billion-heist/
 - Files pushed: script.txt, voice/voice.wav, voice/words.json,
   voice/line_spans.json, voice/spoken.json, BEAT-NOTES.md, STATE.md
-- Commit: [COMMIT SHA — filled in after push]
-- Blob SHAs: [filled in after push]
-- Voice round-trip: downloaded back from the repo, md5 must match
-  f814c8943497e45b86e727d3ec0621b6 — [PASS/FAIL filled in after push]
+- Commit: 0f954faa96f0304a006ce4f17abe88362a3f8ca2 (on main,
+  parent b4c6fd316422a40f473b32c5787f697c2c7650de)
+- Blob SHAs (all verified against local `git hash-object`):
+  script.txt fe3c7825762a99add8453a47a26d0e480fa29a62;
+  voice/voice.wav d6a23707e4e6197eb790a5ada75d3300874db6d8;
+  voice/words.json eefa58c2e1eed87a35a8d8809fa88f2b8b9a2f1f;
+  voice/line_spans.json 7f4a7084d2cf1fa11bc884033f5c444e7a4945c1;
+  voice/spoken.json c122c3c051845944696de9996e8d1ba60f91c107;
+  BEAT-NOTES.md ac92484b90e688da49e00f0ad448fb3c416e7e8f;
+  STATE.md dac42540f3b5e93595a9d6c6d4ec0729eb2b3e7a (this file's
+  pre-update version; updated copy pushed as a follow-up commit).
+- Voice round-trip: downloaded back from the repo
+  (raw.githubusercontent.com), md5 f814c8943497e45b86e727d3ec0621b6 —
+  MATCHES local. PASS.
 
 ## Open items / flags for the build agent
 1. Photo licences: NO $1 Billion Heist long assets exist. The build
