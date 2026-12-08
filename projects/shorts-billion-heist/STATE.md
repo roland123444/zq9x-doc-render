@@ -108,3 +108,32 @@ exclusion list (verified 2026-12-07).
    4 a.m. Disputed figures ($920m letter; NYT $950m recovery) are in
    BEAT-NOTES.md for the long only.
 5. Year card: ONE — 2003, timed to L2 (~4.3–5.5s, "three" 5.20–5.51s).
+
+## BUILD DONE — 2026-12-08 ~04:35 UTC (#49 of 51, delivered)
+- Engine: board_engine.py adapted from Hatshepsut scaffold; DUR 55.8s =
+  1,674 frames; board 3600×6400; 13 photos + 4 papers = 17 cards; 15 tags;
+  17 ropes (rail y=1320, hub=bank); 14 ovals; ONE KILLED stamp on
+  mosul_house at 48.18s; ONE year card 2003 [4.9, 7.4]; CTA_T=51.8.
+  Audit gates (a)–(t): 0 failures, 0 warnings (run twice).
+- Photos: 13 licence-verified from Wikimedia Commons + Baghdad 1854 map
+  as feathered background (not a card). Manifest:
+  projects/shorts-billion-heist/assets/ASSETS-MANIFEST.json. CC credits
+  for the description: bank (David Stanley, CC BY 2.0), palace
+  (jim.gordon, CC BY 2.0), iraq_map (Masterworld1000, CC BY-SA 4.0),
+  bank_tower (Zahraa Alshammari, CC BY-SA 4.0). Rest PD.
+- Captions: 70 events, max width 935px (limit 940), 0 out-of-range,
+  0 internal gaps >0.4s. SFX bed: 297 clicks, 1 thud, 17 scratches.
+- Engine commit: b35104c7bf9a0a4018da04622a237367c104226f (30 files).
+- Proof: run 47984123072 (9m12s, success) — pixel-proofed, clean.
+- Full: run 47985651412 (chunks 0/1/2, 558 frames each, all success).
+- Join: run 47986381499 (2m25s, success).
+- Delivered file: billion-heist-short.mp4, 4,161,750 B,
+  md5 efa5fe0f0cf58f9d3b89003804d26f26, 1674 frames exact, 1080×1920,
+  30fps, 55.80s, audio mean −16.5 dB / max −0.8 dB, PCM peak 0.879,
+  RMS 0.1496. Artifact: shorts-billion-heist-final (run 47986381499);
+  master artifact shorts-billion-heist-master (CRF-18).
+- Full verification in PROOF-REPORT.md (this dir). Known blemishes:
+  Qusay portrait 113×117 soft; cash-stack 260×180 soft; bank photos
+  contemporary, not 2003; year card covers tower photo at 6.3s (by design).
+- /home writes still EDQUOT-blocked — final NOT copied to goal files;
+  delivery loop handles that. GitHub artifact is the durable copy.

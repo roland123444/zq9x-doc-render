@@ -74,12 +74,19 @@ def backout(x, s=1.7): x = clamp(x) - 1; return 1 + (s+1)*x**3 + s*x**2
 # background (build_bg), not a card — but tags/ropes anchor to it.
 # Layout: hub row y~800 — wef2009 (700w) at (1200,800), murdoch2015 (600w) at
 # (2400,800); two columns x=900 / x=2700, rows A-D y 1900-4300; papers in the
-# middle column x=1800 (P3 3300, P1 4600, P2 4900, P4 5200, P5 5900 — placed
+# middle column x=1800 (P3 4300, P1 4600, P2 4900, P4 5200, P5 5900 — placed
 # LOW on purpose: a middle-column paper visible during a year card must sit
 # below the year-card band (screen y 420-680) at every cluster cy it is seen
 # at; the bands at cy 2300/3100/3900/4700 are world y 1073-1664 / 1873-2464 /
-# 2673-3264 / 3473-4064, so P1/P2 live at 4300/4600, P3 at 3300 (clear of the
-# 2023 band by 43px), P4/P5 below all bands). world_map is the background
+# 2673-3264 / 3473-4064, so all five papers live below the lowest band.
+# P3 was at 3300 (43px clear above the 2023 band) — moved to 4300 after the
+# v01 proof: at 3300 it landed at screen y ~990 on the full-board end card,
+# directly behind CTA sub2 "WATCH THE FULL STORY ON THE CHANNEL" (white
+# typewriter text on the cream paper = unreadable). At 4300 it lands at
+# screen y ~1290 on the end card, clear of the CTA lines (~990) and above
+# the caption band (~1370); it stays below the 2023 year-card band at
+# cy=4700 (106px clear) and never overlaps a Row D photo (x 1500-2100 sits
+# between fox_ticker x 650-1150 and lachlan x 2400-3000). World heights h
 # (build_bg), NOT a card — it is NOT in LAYOUT (the audit's rope-connectivity
 # hub is wef2009, not the map). World heights h are measured from the real
 # image aspect.
@@ -535,7 +542,7 @@ def build():
     # year-card band at every cluster cy (see LAYOUT comment).
     add(make_paper([('THE SUN', 36), ('NEWS OF THE WORLD', 36)], 700, 260), 1800, 4600, 0, 11.56, "make_paper", 700, 260)
     add(make_paper([('FOX BROADCASTING', 36), ('LAUNCHED 1986', 36)], 700, 260), 1800, 4900, 0, 17.79, "make_paper", 700, 260)
-    add(make_paper([('$787.5 MILLION', 36), ('DOMINION SETTLEMENT', 36)], 600, 260), 1800, 3300, 0, 41.13, "make_paper", 600, 260)
+    add(make_paper([('$787.5 MILLION', 36), ('DOMINION SETTLEMENT', 36)], 600, 260), 1800, 4300, 0, 41.13, "make_paper", 600, 260)
     add(make_paper([('MURDOCH FAMILY TRUST', 36), ('FOUR CHILDREN', 36)], 600, 300), 1800, 5200, 0, 47.35, "make_paper", 600, 300)
     add(make_paper([('STEPPED DOWN', 36), ('SEPTEMBER 2023', 36)], 700, 300), 1800, 5900, 0, 46.33, "make_paper", 700, 300)
     # Photos appear at LINE starts (not trigger words) so each punch-in lands

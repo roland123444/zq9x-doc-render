@@ -94,6 +94,22 @@ no credit.
   5. F_SAMPLES 25.0 -> 24.8 and 10.0 -> 10.8 (mid-whip moments are not
      hold frames).
 
+## Proof v01 (run 47985605933, 1,743f, 58.10s, 5.5MB) — 1 defect
+
+- Pixel-verified: hook @1.0s (WEF portrait ~700px wide, red oval, hook tag
+  typing), 1931 year card @6.8s (big bold, over Melbourne photo), map view
+  @27.3s (world map visible, grey on dark board), CLOSED 2011 stamp @37.0s
+  (fully in frame, rightmost red px x=883), SETTLED stamp @46.6s (fully
+  readable), L9 cluster @51.8s (all photos fully in frame, ropes + ovals),
+  camera motion measured (hook hold 1.0->2.0 mean|diff| 6.91, L3 hold 1.68,
+  end card 6.26), B&W (channel spread 2.25-8.12, red in every frame).
+- DEFECT: on the full-board end card (@54.5s and @55.5s) the settlement
+  paper P3 sat directly behind CTA sub2 "WATCH THE FULL STORY ON THE
+  CHANNEL" — white typewriter text on cream paper, "STORY" washed out and
+  "CHANNEL" crossed by the fox_ticker card + CLOSED 2011 stamp. FIX: P3
+  (1800,3300) -> (1800,4300) in board_engine.py + PAPER_CENTRES in the
+  audit; re-audited 0 failures, 0 warnings. Re-prove as proof v02.
+
 ## Render / join
 
 - Proof: one dispatch, full 0–1743 (`render-kaz-shorts-rupert-murdoch.yml`).

@@ -77,7 +77,7 @@ NEED = [("biggest media empire", "wef2009", 0.0),
         ("Lachlan", "lachlan2018", 48.78),
         ("court", "paper:trust", 51.05),
         ("became the news", "murdoch2015", 52.17)]
-PAPER_CENTRES = {"sun": (1800, 4600), "settle": (1800, 3300),
+PAPER_CENTRES = {"sun": (1800, 4600), "settle": (1800, 4300),
                  "trust": (1800, 5200)}# (e)/(g) board-as-board + wide holds: (t, min photos, min papers, label).
 BOARD_CHECKS = [(24.8, 3, 1, "L4 cluster"), (51.8, 3, 1, "L9 cluster"),
                 (54.5, 10, 2, "full board")]
