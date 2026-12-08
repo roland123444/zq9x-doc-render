@@ -1,0 +1,156 @@
+{
+ "bank": {
+  "title": "Central Bank of Iraq (29812385311).jpg",
+  "license": "CC BY 2.0",
+  "artist": "David Stanley from Nanaimo, Canada",
+  "url": "https://commons.wikimedia.org/wiki/File:Central_Bank_of_Iraq_(29812385311).jpg",
+  "bytes": 197429,
+  "orig_size": [
+   1024,
+   768
+  ]
+ },
+ "saddam": {
+  "title": "Saddam Hussein in 1998.png",
+  "license": "Public domain",
+  "artist": "Iraqi News Agency",
+  "url": "https://commons.wikimedia.org/wiki/File:Saddam_Hussein_in_1998.png",
+  "bytes": 189524,
+  "orig_size": [
+   900,
+   1188
+  ]
+ },
+ "qusay": {
+  "title": "Qusayhossein.png",
+  "license": "Public domain",
+  "artist": "Iraqi State Television",
+  "url": "https://commons.wikimedia.org/wiki/File:Qusayhossein.png",
+  "bytes": 4931,
+  "orig_size": [
+   113,
+   117
+  ]
+ },
+ "bill": {
+  "title": "Hundred dollar bill 01.jpg",
+  "license": "Public domain",
+  "artist": "Revisorweb",
+  "url": "https://commons.wikimedia.org/wiki/File:Hundred_dollar_bill_01.jpg",
+  "bytes": 1015166,
+  "orig_size": [
+   3072,
+   2048
+  ]
+ },
+ "cash_stack": {
+  "title": "Stack of money.jpg",
+  "license": "Public domain",
+  "artist": "FBI Buffalo Field Office",
+  "url": "https://commons.wikimedia.org/wiki/File:Stack_of_money.jpg",
+  "bytes": 20063,
+  "orig_size": [
+   260,
+   180
+  ]
+ },
+ "trucks": {
+  "title": "Mercedes-Benz trucks in Iraq.JPG",
+  "license": "Public domain",
+  "artist": "Brandon Quester, U.S. Army",
+  "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_trucks_in_Iraq.JPG",
+  "bytes": 919001,
+  "orig_size": [
+   3330,
+   1770
+  ]
+ },
+ "palace": {
+  "title": "Republican Palace, Baghdad, Iraq.jpg",
+  "license": "CC BY 2.0",
+  "artist": "jim.gordon",
+  "url": "https://commons.wikimedia.org/wiki/File:Republican_Palace,_Baghdad,_Iraq.jpg",
+  "bytes": 507082,
+  "orig_size": [
+   2048,
+   1360
+  ]
+ },
+ "iraq_map": {
+  "title": "Iraq location map.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Masterworld1000",
+  "url": "https://commons.wikimedia.org/wiki/File:Iraq_location_map.jpg",
+  "bytes": 1065089,
+  "orig_size": [
+   5171,
+   5267
+  ]
+ },
+ "bill2": {
+  "title": "U.S. hundred dollar bill, 1999.jpg",
+  "license": "Public domain",
+  "artist": "?",
+  "url": "https://commons.wikimedia.org/wiki/File:U.S._hundred_dollar_bill,_1999.jpg",
+  "bytes": 756432,
+  "orig_size": [
+   7375,
+   3140
+  ]
+ },
+ "palace2": {
+  "title": "Presidential Palace, Baghdad 2003.jpg",
+  "license": "Public domain",
+  "artist": "?",
+  "url": "https://commons.wikimedia.org/wiki/File:Presidential_Palace,_Baghdad_2003.jpg",
+  "bytes": 45312,
+  "orig_size": [
+   500,
+   333
+  ]
+ },
+ "bank_tower": {
+  "title": "Baghdad CBI TOWER Iraq.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Zahraa Alshammari",
+  "url": "https://commons.wikimedia.org/wiki/File:Baghdad_CBI_TOWER_Iraq.jpg",
+  "bytes": 46186,
+  "orig_size": [
+   585,
+   431
+  ]
+ },
+ "mosul_house": {
+  "title": "Uday qusay house.jpg",
+  "license": "Public domain",
+  "artist": "Staff Sgt. William Armstrong, U.S. Army",
+  "url": "https://commons.wikimedia.org/wiki/File:Uday_qusay_house.jpg",
+  "bytes": 67128,
+  "orig_size": [
+   500,
+   328
+  ]
+ },
+ "saddam1987": {
+  "title": "Saddam Hussein 1987.jpg",
+  "license": "Public domain",
+  "artist": "Unknown author",
+  "url": "https://commons.wikimedia.org/wiki/File:Saddam_Hussein_1987.jpg",
+  "bytes": 73059,
+  "orig_size": [
+   640,
+   650
+  ]
+ },
+ "baghdad_map": {
+  "title": "Baghdad-map-1854.jpg",
+  "license": "Public domain",
+  "artist": "F. Jones, W. Collingwood, Indian Navy",
+  "url": "https://commons.wikimedia.org/wiki/File:Baghdad-map-1854.jpg",
+  "bytes": 124659,
+  "orig_size": [
+   638,
+   460
+  ]
+ }
+}
