@@ -1,0 +1,538 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.53,
+  "text": "They tried to",
+  "width": 636.6,
+  "slot": 6
+ },
+ {
+  "i": 1,
+  "start": 0.53,
+  "end": 1.13,
+  "text": "erase her from",
+  "width": 736.1,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.13,
+  "end": 2.0,
+  "text": "history and they",
+  "width": 818.0,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.0,
+  "end": 2.93,
+  "text": "almost succeeded",
+  "width": 892.2,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.31,
+  "end": 3.84,
+  "text": "Her name was",
+  "width": 712.1,
+  "slot": 3
+ },
+ {
+  "i": 5,
+  "start": 3.84,
+  "end": 4.48,
+  "text": "chiseled off the",
+  "width": 768.8,
+  "slot": 3
+ },
+ {
+  "i": 6,
+  "start": 4.48,
+  "end": 5.65,
+  "text": "walls her statues",
+  "width": 850.3,
+  "slot": 3
+ },
+ {
+  "i": 7,
+  "start": 5.65,
+  "end": 6.43,
+  "text": "smashed and",
+  "width": 661.5,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 6.43,
+  "end": 7.43,
+  "text": "Egypt forgot her",
+  "width": 818.7,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 7.96,
+  "end": 8.81,
+  "text": "Hatshepsut was a",
+  "width": 885.0,
+  "slot": 2
+ },
+ {
+  "i": 10,
+  "start": 8.81,
+  "end": 9.43,
+  "text": "pharaoh's",
+  "width": 493.1,
+  "slot": 2
+ },
+ {
+  "i": 11,
+  "start": 9.43,
+  "end": 10.17,
+  "text": "daughter and",
+  "width": 681.7,
+  "slot": 2
+ },
+ {
+  "i": 12,
+  "start": 10.17,
+  "end": 10.8,
+  "text": "when her husband",
+  "width": 932.1,
+  "slot": 2
+ },
+ {
+  "i": 13,
+  "start": 10.8,
+  "end": 11.64,
+  "text": "died in fourteen",
+  "width": 803.4,
+  "slot": 2
+ },
+ {
+  "i": 14,
+  "start": 11.64,
+  "end": 12.24,
+  "text": "seventy-nine",
+  "width": 642.0,
+  "slot": 20
+ },
+ {
+  "i": 15,
+  "start": 12.24,
+  "end": 13.5,
+  "text": "before Christ she",
+  "width": 850.4,
+  "slot": 4
+ },
+ {
+  "i": 16,
+  "start": 13.5,
+  "end": 14.39,
+  "text": "became regent for",
+  "width": 923.5,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 14.39,
+  "end": 15.39,
+  "text": "her baby stepson",
+  "width": 856.9,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 15.73,
+  "end": 16.24,
+  "text": "But a regent",
+  "width": 622.7,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 16.24,
+  "end": 16.88,
+  "text": "was not enough",
+  "width": 800.1,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 17.06,
+  "end": 17.61,
+  "text": "and in seven",
+  "width": 626.1,
+  "slot": 21
+ },
+ {
+  "i": 21,
+  "start": 17.61,
+  "end": 18.27,
+  "text": "years she crowned",
+  "width": 926.4,
+  "slot": 2
+ },
+ {
+  "i": 22,
+  "start": 18.27,
+  "end": 19.3,
+  "text": "herself pharaoh a",
+  "width": 881.4,
+  "slot": 2
+ },
+ {
+  "i": 23,
+  "start": 19.3,
+  "end": 19.73,
+  "text": "king in a",
+  "width": 430.1,
+  "slot": 2
+ },
+ {
+  "i": 24,
+  "start": 19.73,
+  "end": 20.41,
+  "text": "false beard",
+  "width": 553.9,
+  "slot": 2
+ },
+ {
+  "i": 25,
+  "start": 20.88,
+  "end": 21.46,
+  "text": "For twenty-two",
+  "width": 765.4,
+  "slot": 3
+ },
+ {
+  "i": 26,
+  "start": 21.46,
+  "end": 22.15,
+  "text": "years she ruled",
+  "width": 762.0,
+  "slot": 3
+ },
+ {
+  "i": 27,
+  "start": 22.15,
+  "end": 23.05,
+  "text": "in peace building",
+  "width": 854.3,
+  "slot": 20
+ },
+ {
+  "i": 28,
+  "start": 23.05,
+  "end": 23.53,
+  "text": "her terraced",
+  "width": 621.7,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 23.53,
+  "end": 24.19,
+  "text": "temple at Deir",
+  "width": 718.4,
+  "slot": 2
+ },
+ {
+  "i": 30,
+  "start": 24.19,
+  "end": 25.52,
+  "text": "el-Bahari cut into",
+  "width": 865.5,
+  "slot": 2
+ },
+ {
+  "i": 31,
+  "start": 25.52,
+  "end": 25.98,
+  "text": "the cliffs of",
+  "width": 560.3,
+  "slot": 2
+ },
+ {
+  "i": 32,
+  "start": 25.98,
+  "end": 26.69,
+  "text": "the west bank",
+  "width": 709.4,
+  "slot": 2
+ },
+ {
+  "i": 33,
+  "start": 27.15,
+  "end": 27.62,
+  "text": "In the ninth",
+  "width": 595.8,
+  "slot": 22
+ },
+ {
+  "i": 34,
+  "start": 27.62,
+  "end": 27.93,
+  "text": "year of her",
+  "width": 544.6,
+  "slot": 3
+ },
+ {
+  "i": 35,
+  "start": 27.93,
+  "end": 28.59,
+  "text": "reign she sent",
+  "width": 706.4,
+  "slot": 3
+ },
+ {
+  "i": 36,
+  "start": 28.59,
+  "end": 29.43,
+  "text": "five ships down",
+  "width": 770.6,
+  "slot": 3
+ },
+ {
+  "i": 37,
+  "start": 29.43,
+  "end": 29.92,
+  "text": "the Red Sea",
+  "width": 583.2,
+  "slot": 3
+ },
+ {
+  "i": 38,
+  "start": 29.92,
+  "end": 30.76,
+  "text": "to Punt and",
+  "width": 584.3,
+  "slot": 3
+ },
+ {
+  "i": 39,
+  "start": 30.76,
+  "end": 31.37,
+  "text": "they came home",
+  "width": 829.1,
+  "slot": 3
+ },
+ {
+  "i": 40,
+  "start": 31.37,
+  "end": 32.52,
+  "text": "with gold ebony",
+  "width": 803.1,
+  "slot": 3
+ },
+ {
+  "i": 41,
+  "start": 32.69,
+  "end": 33.29,
+  "text": "and thirty-one",
+  "width": 719.6,
+  "slot": 6
+ },
+ {
+  "i": 42,
+  "start": 33.29,
+  "end": 34.2,
+  "text": "living myrrh trees",
+  "width": 895.7,
+  "slot": 6
+ },
+ {
+  "i": 43,
+  "start": 34.58,
+  "end": 35.15,
+  "text": "She died in",
+  "width": 544.3,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 35.15,
+  "end": 35.56,
+  "text": "fourteen",
+  "width": 439.0,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 35.56,
+  "end": 36.39,
+  "text": "fifty-eight before",
+  "width": 853.9,
+  "slot": 9
+ },
+ {
+  "i": 46,
+  "start": 36.39,
+  "end": 37.28,
+  "text": "Christ and the",
+  "width": 708.0,
+  "slot": 9
+ },
+ {
+  "i": 47,
+  "start": 37.28,
+  "end": 38.54,
+  "text": "erasing began and",
+  "width": 925.3,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 38.54,
+  "end": 39.38,
+  "text": "most historians",
+  "width": 782.2,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 39.38,
+  "end": 40.2,
+  "text": "blame her stepson",
+  "width": 926.5,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 40.2,
+  "end": 40.82,
+  "text": "Thutmose the",
+  "width": 695.8,
+  "slot": 16
+ },
+ {
+  "i": 51,
+  "start": 40.82,
+  "end": 41.76,
+  "text": "Third though no",
+  "width": 806.1,
+  "slot": 20
+ },
+ {
+  "i": 52,
+  "start": 41.76,
+  "end": 42.45,
+  "text": "one can prove",
+  "width": 698.8,
+  "slot": 16
+ },
+ {
+  "i": 53,
+  "start": 42.45,
+  "end": 42.59,
+  "text": "it",
+  "width": 73.9,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 43.03,
+  "end": 43.7,
+  "text": "Her statues were",
+  "width": 851.6,
+  "slot": 12
+ },
+ {
+  "i": 55,
+  "start": 43.7,
+  "end": 44.57,
+  "text": "smashed but her",
+  "width": 840.7,
+  "slot": 12
+ },
+ {
+  "i": 56,
+  "start": 44.57,
+  "end": 45.63,
+  "text": "temple still stands",
+  "width": 922.4,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 45.8,
+  "end": 46.26,
+  "text": "and her name",
+  "width": 695.0,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 46.26,
+  "end": 46.79,
+  "text": "is back on",
+  "width": 496.9,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 46.79,
+  "end": 47.81,
+  "text": "the walls The",
+  "width": 659.6,
+  "slot": 18
+ },
+ {
+  "i": 60,
+  "start": 47.81,
+  "end": 48.44,
+  "text": "woman they tried",
+  "width": 888.6,
+  "slot": 18
+ },
+ {
+  "i": 61,
+  "start": 48.44,
+  "end": 49.16,
+  "text": "to delete built",
+  "width": 705.2,
+  "slot": 18
+ },
+ {
+  "i": 62,
+  "start": 49.16,
+  "end": 49.77,
+  "text": "the temple that",
+  "width": 786.7,
+  "slot": 20
+ },
+ {
+  "i": 63,
+  "start": 49.77,
+  "end": 50.67,
+  "text": "outlived them all",
+  "width": 851.1,
+  "slot": 2
+ },
+ {
+  "i": 64,
+  "start": 51.02,
+  "end": 51.66,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 51.66,
+  "end": 52.24,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 52.24,
+  "end": 52.7,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

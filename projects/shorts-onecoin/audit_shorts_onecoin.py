@@ -591,7 +591,7 @@ else: ok("no sepia code path")
 
 # ================= tag-anchor rule (adapted) =================
 for tag in be.TAGS:
-    key, txt, t0, slot, dx = tag
+    key, txt, t0, slot, dx = tag[:5]
     ax, ay = be.PHOTO[key]["c"]
     for cd in CARDS:
         if cd["c"] == be.PHOTO[key]["c"]: continue
@@ -680,6 +680,32 @@ if not bad_t: ok("(t) tag-vs-tag / tag-vs-photo/paper clean at 0.1s across the w
 else:
     for b in bad_t[:20]: fail("(t) " + b)
     if len(bad_t) > 20: print(f"      ... +{len(bad_t)-20} more tag collisions")
+
+# 1b) (t-contain) typed tag TEXT must stay fully in frame for the whole tag
+# lifetime (t0..t0+4.0) at 0.1s — the collision screen above cannot see a
+# tag sliding off the edge mid pull-back glide (proof v1: ONECOIN LAUNCHED
+# read "N LAUNCHED_" at 13.0s). The bar is drawn at the full-text box from
+# t0, text left-aligned at box[0]+10, so check the TYPED text span.
+bad_tc = []
+_tfm = be.tag_font()
+for _tag in be.TAGS:
+    _key, _txt, _t0, _slot, _dx = _tag[:5]
+    _die = be.tag_die(_tag)
+    _t = _t0
+    while _t <= _die + 1e-9:
+        _b = be.tag_screen_box(_tag, _t)
+        if _b is not None:
+            _n = min(len(_txt), int((_t-_t0)*be.TAG_CPS)); _s = _txt[:_n]
+            if _n < len(_txt) or (int(_t*2.5) % 2 == 0 and _t-_t0 < 3): _s += "_"
+            _tw = _tfm.getbbox(_s)[2] if _s else 0
+            _x0, _x1 = _b[0]+10, _b[0]+10+_tw
+            if _x0 < 0 or _x1 > W:
+                bad_tc.append(f"t={_t:.1f} tag {_txt!r} typed {_s!r} spans x {_x0:.0f}..{_x1:.0f}")
+        _t += 0.1
+if not bad_tc: ok("(t-contain) every typed tag text fully in frame for its whole lifetime")
+else:
+    for b in bad_tc[:20]: fail("(t-contain) " + b)
+    if len(bad_tc) > 20: print(f"      ... +{len(bad_tc)-20} more tag-containment violations")
 
 # 2) per-event caption slot assignment
 slots_out = []

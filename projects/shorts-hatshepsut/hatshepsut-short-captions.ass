@@ -1,0 +1,117 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.53,Cap6,,0,0,0,,They tried to
+Dialogue: 0,0:00:00.53,0:00:01.13,Cap1,,0,0,0,,erase her from
+Dialogue: 0,0:00:01.13,0:00:02.00,Cap1,,0,0,0,,history and they
+Dialogue: 0,0:00:02.00,0:00:02.93,Cap1,,0,0,0,,almost succeeded
+Dialogue: 0,0:00:03.31,0:00:03.84,Cap3,,0,0,0,,Her name was
+Dialogue: 0,0:00:03.84,0:00:04.48,Cap3,,0,0,0,,chiseled off the
+Dialogue: 0,0:00:04.48,0:00:05.65,Cap3,,0,0,0,,walls her statues
+Dialogue: 0,0:00:05.65,0:00:06.43,Cap1,,0,0,0,,smashed and
+Dialogue: 0,0:00:06.43,0:00:07.43,Cap1,,0,0,0,,Egypt forgot her
+Dialogue: 0,0:00:07.96,0:00:08.81,Cap2,,0,0,0,,Hatshepsut was a
+Dialogue: 0,0:00:08.81,0:00:09.43,Cap2,,0,0,0,,pharaoh's
+Dialogue: 0,0:00:09.43,0:00:10.17,Cap2,,0,0,0,,daughter and
+Dialogue: 0,0:00:10.17,0:00:10.80,Cap2,,0,0,0,,when her husband
+Dialogue: 0,0:00:10.80,0:00:11.64,Cap2,,0,0,0,,died in fourteen
+Dialogue: 0,0:00:11.64,0:00:12.24,Cap20,,0,0,0,,seventy-nine
+Dialogue: 0,0:00:12.24,0:00:13.50,Cap4,,0,0,0,,before Christ she
+Dialogue: 0,0:00:13.50,0:00:14.39,Cap1,,0,0,0,,became regent for
+Dialogue: 0,0:00:14.39,0:00:15.39,Cap1,,0,0,0,,her baby stepson
+Dialogue: 0,0:00:15.73,0:00:16.24,Cap1,,0,0,0,,But a regent
+Dialogue: 0,0:00:16.24,0:00:16.88,Cap1,,0,0,0,,was not enough
+Dialogue: 0,0:00:17.06,0:00:17.61,Cap21,,0,0,0,,and in seven
+Dialogue: 0,0:00:17.61,0:00:18.27,Cap2,,0,0,0,,years she crowned
+Dialogue: 0,0:00:18.27,0:00:19.30,Cap2,,0,0,0,,herself pharaoh a
+Dialogue: 0,0:00:19.30,0:00:19.73,Cap2,,0,0,0,,king in a
+Dialogue: 0,0:00:19.73,0:00:20.41,Cap2,,0,0,0,,false beard
+Dialogue: 0,0:00:20.88,0:00:21.46,Cap3,,0,0,0,,For twenty-two
+Dialogue: 0,0:00:21.46,0:00:22.15,Cap3,,0,0,0,,years she ruled
+Dialogue: 0,0:00:22.15,0:00:23.05,Cap20,,0,0,0,,in peace building
+Dialogue: 0,0:00:23.05,0:00:23.53,Cap1,,0,0,0,,her terraced
+Dialogue: 0,0:00:23.53,0:00:24.19,Cap2,,0,0,0,,temple at Deir
+Dialogue: 0,0:00:24.19,0:00:25.52,Cap2,,0,0,0,,el-Bahari cut into
+Dialogue: 0,0:00:25.52,0:00:25.98,Cap2,,0,0,0,,the cliffs of
+Dialogue: 0,0:00:25.98,0:00:26.69,Cap2,,0,0,0,,the west bank
+Dialogue: 0,0:00:27.15,0:00:27.62,Cap22,,0,0,0,,In the ninth
+Dialogue: 0,0:00:27.62,0:00:27.93,Cap3,,0,0,0,,year of her
+Dialogue: 0,0:00:27.93,0:00:28.59,Cap3,,0,0,0,,reign she sent
+Dialogue: 0,0:00:28.59,0:00:29.43,Cap3,,0,0,0,,five ships down
+Dialogue: 0,0:00:29.43,0:00:29.92,Cap3,,0,0,0,,the Red Sea
+Dialogue: 0,0:00:29.92,0:00:30.76,Cap3,,0,0,0,,to Punt and
+Dialogue: 0,0:00:30.76,0:00:31.37,Cap3,,0,0,0,,they came home
+Dialogue: 0,0:00:31.37,0:00:32.52,Cap3,,0,0,0,,with gold ebony
+Dialogue: 0,0:00:32.69,0:00:33.29,Cap6,,0,0,0,,and thirty-one
+Dialogue: 0,0:00:33.29,0:00:34.20,Cap6,,0,0,0,,living myrrh trees
+Dialogue: 0,0:00:34.58,0:00:35.15,Cap1,,0,0,0,,She died in
+Dialogue: 0,0:00:35.15,0:00:35.56,Cap1,,0,0,0,,fourteen
+Dialogue: 0,0:00:35.56,0:00:36.39,Cap9,,0,0,0,,fifty-eight before
+Dialogue: 0,0:00:36.39,0:00:37.28,Cap9,,0,0,0,,Christ and the
+Dialogue: 0,0:00:37.28,0:00:38.54,Cap1,,0,0,0,,erasing began and
+Dialogue: 0,0:00:38.54,0:00:39.38,Cap1,,0,0,0,,most historians
+Dialogue: 0,0:00:39.38,0:00:40.20,Cap1,,0,0,0,,blame her stepson
+Dialogue: 0,0:00:40.20,0:00:40.82,Cap16,,0,0,0,,Thutmose the
+Dialogue: 0,0:00:40.82,0:00:41.76,Cap20,,0,0,0,,Third though no
+Dialogue: 0,0:00:41.76,0:00:42.45,Cap16,,0,0,0,,one can prove
+Dialogue: 0,0:00:42.45,0:00:42.59,Cap1,,0,0,0,,it
+Dialogue: 0,0:00:43.03,0:00:43.70,Cap12,,0,0,0,,Her statues were
+Dialogue: 0,0:00:43.70,0:00:44.57,Cap12,,0,0,0,,smashed but her
+Dialogue: 0,0:00:44.57,0:00:45.63,Cap1,,0,0,0,,temple still stands
+Dialogue: 0,0:00:45.80,0:00:46.26,Cap1,,0,0,0,,and her name
+Dialogue: 0,0:00:46.26,0:00:46.79,Cap1,,0,0,0,,is back on
+Dialogue: 0,0:00:46.79,0:00:47.81,Cap18,,0,0,0,,the walls The
+Dialogue: 0,0:00:47.81,0:00:48.44,Cap18,,0,0,0,,woman they tried
+Dialogue: 0,0:00:48.44,0:00:49.16,Cap18,,0,0,0,,to delete built
+Dialogue: 0,0:00:49.16,0:00:49.77,Cap20,,0,0,0,,the temple that
+Dialogue: 0,0:00:49.77,0:00:50.67,Cap2,,0,0,0,,outlived them all
+Dialogue: 0,0:00:51.02,0:00:51.66,Cap1,,0,0,0,,Watch the full
+Dialogue: 0,0:00:51.66,0:00:52.24,Cap1,,0,0,0,,story on the
+Dialogue: 0,0:00:52.24,0:00:52.70,Cap1,,0,0,0,,channel

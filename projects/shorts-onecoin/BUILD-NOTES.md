@@ -76,6 +76,33 @@ reward" is "up to $5 million".
   54.14 (after caption 66 ends) so no caption event straddles the snap.
 - GOTCHA (2) make_captions.py: font path is repo-relative
   (`../../fonts/NotoSans-Bold.ttf`), runs locally, not on GitHub.
+- FIX ROUND 2 (2026-12-07, after proof v1 pixel-verified): gate (t) as
+  specified ("tags must stay fully in frame during pull-backs") was NOT
+  enforced by the audit's (t), which only screens tag-vs-photo/tag
+  COLLISIONS. A typed-text containment check (tagtext.py, now folded into
+  the audit as (t-contain)) found 114 clipped samples across 7 tags:
+  worst ONECOIN LAUNCHED ("N LAUNCHED_" at 13.0s, confirmed in pixels),
+  THREE MILLION INVESTORS, NUMBERS IN A DATABASE, NEVER SEEN AGAIN,
+  LISBON — EMPTY SEAT ("EAT" off-frame at 41.5s, confirmed in pixels),
+  PACKED ARENAS, FOUR BILLION DOLLARS (fading). Root cause: tags lived a
+  fixed t0+4.0s while the camera glided away from the punch after ~1s,
+  and the tag bar is screen-fixed width while its photo slides. Fix:
+  (a) per-tag `die` (6th TAGS element; default t0+4.0) = type_end + 0.7s
+  read + 0.5s fade — FOUR BILLION 2.11, RUJA 6.91, ONECOIN 11.97,
+  PACKED 16.42, THREE MILLION 18.03, NUMBERS 25.62, NEVER 38.23,
+  LISBON 41.07, THE FBI 47.62, TEN MOST WANTED 49.13 (CRYPTOQUEEN
+  default — its tag falls below frame at cluster, invisible, no clip);
+  (b) camera holds the punch until the tag dies, then moves — office
+  hold to 11.97, crowd hold to 18.03, server hold to 25.62 (25.5
+  intermediate glide key dropped), athens hold to 37.73 with L7
+  cluster arriving 38.23 (was 37.53), lisbon hold to 41.07;
+  (c) tag_screen_box CLAMPS a partly-in-frame tag box into the frame
+  (safety net; fully-off-frame stays None); (d) audit gains (t-contain).
+  Audit after fix: 0 failures, 0 warnings (audit7), captions rebuilt
+  (70 events, S1 45 / S3 9 / S2 7 / S6 3 / S5 2 / S12 2 / S8 1 / S16 1).
+- RGB SPLIT at stamp slams is DELIBERATE (engine: shake 0.35s + RGB
+  split 0.2s after each SHAKE_TIME) — the fringing seen at 42.0s in
+  proof v1 is the GUILTY slam effect, not an encode defect.
 - Camera: long glides replaced by hold + 0.1s snaps at 7.38, 15.78, 32.10,
   35.27, 47.25, 50.46, 54.14 (glides swept photos through caption bands and
   crossed red voids). L6 cluster cy 2100 so the S1 caption band falls in the

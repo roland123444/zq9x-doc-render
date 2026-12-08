@@ -212,6 +212,7 @@ K = [
      (9.27, 1800, 2300, 0.44, 0),    # hold (YEAR_CARD 2014 at 9.27)
      (10.04, 900, 2309, 0.88, 0),    # office punch ("launched")
      (10.7, 900, 2309, 0.89, 0),     # office hold
+     (11.97, 900, 2309, 0.89, 0),    # office hold (ONECOIN tag dies 11.97)
      (12.5, 1800, 2100, 0.55, 0),    # glide down (L3 tail, "Bitcoin")
      (13.94, 1800, 2300, 0.44, 0),   # L4 cluster Rows A/B
      (14.63, 2700, 2309, 0.88, 0),   # wembley punch ("packed")
@@ -219,12 +220,13 @@ K = [
      (15.68, 2700, 2309, 0.89, 0),   # wembley hold (snap next)
      (15.78, 900, 4709, 0.88, 0),    # crowd punch ("investors")
      (16.4, 900, 4709, 0.89, 0),     # crowd hold
+     (18.03, 900, 4709, 0.89, 0),    # crowd hold (THREE MILLION tag dies 18.03)
      (18.79, 1800, 3100, 0.44, 0),   # L5 cluster Rows B/C
      (19.17, 1800, 3100, 0.44, 0),   # hold (L5 start)
      (20.89, 900, 3109, 0.88, 0),    # server punch ("blockchain") + NO BLOCKCHAIN stamp
      (21.5, 900, 3109, 0.89, 0),     # server hold
      (23.47, 900, 3109, 0.90, 0),    # server drift (NUMBERS tag)
-     (25.5, 1800, 3100, 0.50, 0),    # glide (L5 tail)
+     (25.62, 900, 3109, 0.90, 0),    # server hold (NUMBERS tag dies 25.62; glide next)
      (27.65, 1800, 2100, 0.44, 0),   # L6 cluster Rows A/B (warrant paper in view)
      (29.10, 1800, 2100, 0.44, 0),   # hold (YEAR_CARD 2017 at 29.10)
      (30.51, 1800, 2100, 0.44, 0),   # hold cluster (S1 sits in the B->C gap)
@@ -235,9 +237,11 @@ K = [
      (35.27, 900, 3909, 0.88, 0),    # athens punch ("Athens")
      (35.9, 900, 3909, 0.89, 0),     # athens hold
      (36.26, 900, 3909, 0.89, 0),    # hold (VANISHED stamp on athens)
-     (37.53, 1800, 4100, 0.44, 0),   # L7 cluster Rows C/D (empty-seat paper in view)
+     (37.73, 900, 3909, 0.89, 0),    # athens hold (NEVER tag dies 38.23; glide next)
+     (38.23, 1800, 4100, 0.44, 0),   # L7 cluster Rows C/D (empty-seat paper in view)
      (39.01, 2700, 3909, 0.88, 0),   # lisbon punch ("Lisbon")
      (39.6, 2700, 3909, 0.89, 0),    # lisbon hold
+     (41.07, 2700, 3909, 0.89, 0),   # lisbon hold (LISBON tag dies 41.07; glide next)
      (41.52, 1800, 4700, 0.44, 0),   # L8 cluster Rows D/E (brother paper in view)
      (42.0, 2700, 5524, 0.85, 0),    # brother paper punch ("brother")
      (42.6, 2700, 5524, 0.86, 0),    # brother hold
@@ -274,17 +278,17 @@ def cam(t):
 # "above" vs tag 6 below1. The Priam's Treasure tag carries the BEAT-NOTES
 # correction (Troy II, 1,000 years too early for Homer's Troy).
 TAGS = [
-        ("ruja", "FOUR BILLION DOLLARS", 0.0, "below1", 0),
-        ("ruja", "RUJA IGNATOVA", 5.12, "below1", 0),
+        ("ruja", "FOUR BILLION DOLLARS", 0.0, "below1", 0, 2.11),
+        ("ruja", "RUJA IGNATOVA", 5.12, "below1", 0, 6.91),
         ("dr_ruja", "THE CRYPTOQUEEN", 7.38, "below1", 0),
-        ("office", "ONECOIN LAUNCHED", 10.04, "below1", 0),
-        ("wembley", "PACKED ARENAS", 14.63, "below1", 0),
-        ("wembley_crowd", "THREE MILLION INVESTORS", 15.78, "below1", 0),
-        ("server", "NUMBERS IN A DATABASE", 23.47, "below1", 0),
-        ("athens", "NEVER SEEN AGAIN", 36.26, "below1", 0),
-        ("lisbon", "LISBON \u2014 EMPTY SEAT", 39.01, "below1", 0),
-        ("fbi_hq", "THE FBI", 46.10, "below1", 0),
-        ("fbi_poster", "TEN MOST WANTED", 47.25, "below1", 0),
+        ("office", "ONECOIN LAUNCHED", 10.04, "below1", 0, 11.97),
+        ("wembley", "PACKED ARENAS", 14.63, "below1", 0, 16.42),
+        ("wembley_crowd", "THREE MILLION INVESTORS", 15.78, "below1", 0, 18.03),
+        ("server", "NUMBERS IN A DATABASE", 23.47, "below1", 0, 25.62),
+        ("athens", "NEVER SEEN AGAIN", 36.26, "below1", 0, 38.23),
+        ("lisbon", "LISBON \u2014 EMPTY SEAT", 39.01, "below1", 0, 41.07),
+        ("fbi_hq", "THE FBI", 46.10, "below1", 0, 47.62),
+        ("fbi_poster", "TEN MOST WANTED", 47.25, "below1", 0, 49.13),
        ]
 TAG_FONT_PX = 38
 TAG_CPS = 22  # typing speed, chars/s
@@ -400,14 +404,19 @@ def tag_font():
         _TAG_FONT = font(MONO, TAG_FONT_PX)
     return _TAG_FONT
 
+def tag_die(tag):
+    """When a tag fades out (fade 0.5s before die). Default t0+4.0;
+    a tag MUST die before the camera glides away from its punch."""
+    return tag[5] if len(tag) > 5 else tag[2]+4.0
+
 def tag_screen_box(tag, t):
     """Screen box of a tag's black bar at time t, or None if not typing /
     faded / off-frame. The box is computed from the CURRENT camera, so the
     audit and the draw path agree exactly."""
-    key, txt, t0, slot, dx = tag
+    key, txt, t0, slot, dx = tag[:5]
     if t < t0:
         return None
-    life = 1 - ss((t-t0-3.5)/.5)
+    life = 1 - ss((t-(tag_die(tag)-0.5))/.5)
     if life <= 0:
         return None
     C = cam(t); z = C[2]
@@ -428,7 +437,15 @@ def tag_screen_box(tag, t):
     box = (qx-10, ty-4, qx+tw+10, ty+44)
     if box[2] < 0 or box[0] > W or box[3] < 0 or box[1] > H:
         return None
-    return box
+    # CLAMP (gate t): a tag mid pull-back glide must stay fully readable in
+    # frame — the bar is screen-fixed width while its photo slides, so an
+    # unclamped tag slides off the edge (proof v1: ONECOIN LAUNCHED read
+    # "N LAUNCHED_" at 13.0s, LISBON — EMPTY SEAT lost "EAT" at 41.5s).
+    # Clamp only when the box partly overlaps the frame (fully-off-frame
+    # stays None, so a tag whose photo is elsewhere stays invisible).
+    bw, bh = box[2]-box[0], box[3]-box[1]
+    x0 = min(max(box[0], 0), W-bw); y0 = min(max(box[1], 0), H-bh)
+    return (x0, y0, x0+bw, y0+bh)
 
 def draw_overlays(img, t, C):
     pil = Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(pil, "RGBA")
@@ -445,9 +462,9 @@ def draw_overlays(img, t, C):
         for p in (a, b): d.ellipse([p[0]-7, p[1]-7, p[0]+7, p[1]+7], fill=RED+(255,))
     fm = tag_font()
     for tag in TAGS:
-        key, txt, t0, slot, dx = tag
+        key, txt, t0, slot, dx = tag[:5]
         if t < t0: continue
-        life = 1 - ss((t-t0-3.5)/.5)
+        life = 1 - ss((t-(tag_die(tag)-0.5))/.5)
         if life <= 0: continue
         box = tag_screen_box(tag, t)
         if box is None: continue

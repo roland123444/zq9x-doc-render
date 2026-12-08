@@ -173,7 +173,7 @@
   "end": 18.31,
   "text": "than four billion",
   "width": 811.8,
-  "slot": 3
+  "slot": 1
  },
  {
   "i": 22,
@@ -181,7 +181,7 @@
   "end": 19.3,
   "text": "dollars But",
   "width": 544.0,
-  "slot": 2
+  "slot": 16
  },
  {
   "i": 23,
@@ -253,7 +253,7 @@
   "end": 25.57,
   "text": "database and the",
   "width": 869.6,
-  "slot": 2
+  "slot": 1
  },
  {
   "i": 32,
@@ -261,7 +261,7 @@
   "end": 26.28,
   "text": "price was set",
   "width": 649.6,
-  "slot": 2
+  "slot": 1
  },
  {
   "i": 33,
@@ -365,7 +365,7 @@
   "end": 37.17,
   "text": "never seen again",
   "width": 850.1,
-  "slot": 14
+  "slot": 3
  },
  {
   "i": 46,
@@ -373,7 +373,7 @@
   "end": 37.93,
   "text": "She was due",
   "width": 615.7,
-  "slot": 1
+  "slot": 3
  },
  {
   "i": 47,
@@ -381,7 +381,7 @@
   "end": 38.35,
   "text": "to speak to",
   "width": 557.1,
-  "slot": 1
+  "slot": 8
  },
  {
   "i": 48,
@@ -405,7 +405,7 @@
   "end": 40.74,
   "text": "and her seat",
   "width": 624.2,
-  "slot": 1
+  "slot": 3
  },
  {
   "i": 51,
@@ -413,7 +413,7 @@
   "end": 42.0,
   "text": "stayed empty Her",
   "width": 886.7,
-  "slot": 1
+  "slot": 12
  },
  {
   "i": 52,

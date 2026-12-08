@@ -69,8 +69,8 @@ Dialogue: 0,0:00:14.51,0:00:15.47,Cap1,,0,0,0,,in packed arenas
 Dialogue: 0,0:00:15.66,0:00:16.29,Cap1,,0,0,0,,and investors
 Dialogue: 0,0:00:16.29,0:00:16.90,Cap1,,0,0,0,,around the world
 Dialogue: 0,0:00:16.90,0:00:17.54,Cap1,,0,0,0,,poured in more
-Dialogue: 0,0:00:17.54,0:00:18.31,Cap3,,0,0,0,,than four billion
-Dialogue: 0,0:00:18.31,0:00:19.30,Cap2,,0,0,0,,dollars But
+Dialogue: 0,0:00:17.54,0:00:18.31,Cap1,,0,0,0,,than four billion
+Dialogue: 0,0:00:18.31,0:00:19.30,Cap16,,0,0,0,,dollars But
 Dialogue: 0,0:00:19.30,0:00:20.12,Cap2,,0,0,0,,prosecutors say
 Dialogue: 0,0:00:20.12,0:00:20.58,Cap1,,0,0,0,,there was no
 Dialogue: 0,0:00:20.58,0:00:21.43,Cap1,,0,0,0,,real blockchain
@@ -79,8 +79,8 @@ Dialogue: 0,0:00:22.32,0:00:23.13,Cap1,,0,0,0,,coins were little
 Dialogue: 0,0:00:23.13,0:00:23.47,Cap1,,0,0,0,,more than
 Dialogue: 0,0:00:23.47,0:00:24.03,Cap1,,0,0,0,,numbers in a
 Dialogue: 0,0:00:24.03,0:00:24.40,Cap1,,0,0,0,,company
-Dialogue: 0,0:00:24.40,0:00:25.57,Cap2,,0,0,0,,database and the
-Dialogue: 0,0:00:25.57,0:00:26.28,Cap2,,0,0,0,,price was set
+Dialogue: 0,0:00:24.40,0:00:25.57,Cap1,,0,0,0,,database and the
+Dialogue: 0,0:00:25.57,0:00:26.28,Cap1,,0,0,0,,price was set
 Dialogue: 0,0:00:26.28,0:00:27.07,Cap1,,0,0,0,,by the company
 Dialogue: 0,0:00:27.65,0:00:28.59,Cap1,,0,0,0,,In October two
 Dialogue: 0,0:00:28.59,0:00:29.10,Cap1,,0,0,0,,thousand and
@@ -93,13 +93,13 @@ Dialogue: 0,0:00:32.81,0:00:33.74,Cap2,,0,0,0,,closed in she
 Dialogue: 0,0:00:33.74,0:00:34.46,Cap5,,0,0,0,,boarded a flight
 Dialogue: 0,0:00:34.46,0:00:35.27,Cap5,,0,0,0,,from Sofia to
 Dialogue: 0,0:00:35.27,0:00:36.26,Cap3,,0,0,0,,Athens and was
-Dialogue: 0,0:00:36.26,0:00:37.17,Cap14,,0,0,0,,never seen again
-Dialogue: 0,0:00:37.53,0:00:37.93,Cap1,,0,0,0,,She was due
-Dialogue: 0,0:00:37.93,0:00:38.35,Cap1,,0,0,0,,to speak to
+Dialogue: 0,0:00:36.26,0:00:37.17,Cap3,,0,0,0,,never seen again
+Dialogue: 0,0:00:37.53,0:00:37.93,Cap3,,0,0,0,,She was due
+Dialogue: 0,0:00:37.93,0:00:38.35,Cap8,,0,0,0,,to speak to
 Dialogue: 0,0:00:38.35,0:00:39.39,Cap12,,0,0,0,,investors in Lisbon
 Dialogue: 0,0:00:39.39,0:00:40.07,Cap3,,0,0,0,,that same day
-Dialogue: 0,0:00:40.25,0:00:40.74,Cap1,,0,0,0,,and her seat
-Dialogue: 0,0:00:40.74,0:00:42.00,Cap1,,0,0,0,,stayed empty Her
+Dialogue: 0,0:00:40.25,0:00:40.74,Cap3,,0,0,0,,and her seat
+Dialogue: 0,0:00:40.74,0:00:42.00,Cap12,,0,0,0,,stayed empty Her
 Dialogue: 0,0:00:42.00,0:00:42.58,Cap1,,0,0,0,,brother pleaded
 Dialogue: 0,0:00:42.58,0:00:43.47,Cap1,,0,0,0,,guilty to fraud
 Dialogue: 0,0:00:43.63,0:00:44.36,Cap1,,0,0,0,,her co-founder

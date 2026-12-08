@@ -54,7 +54,7 @@ def add(s, at, g):
 # --- typewriter clicks: one per character at 22 cps from each tag's t0 ---
 type_cues = []
 n_clicks = 0
-for _key, txt, t0, _slot, _dx in be.TAGS:
+for _key, txt, t0, _slot, _dx in (t[:5] for t in be.TAGS):
     k = len(txt)
     type_cues.append([round(t0, 2), k])
     for j in range(k):
