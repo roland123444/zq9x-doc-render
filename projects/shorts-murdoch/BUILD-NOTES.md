@@ -120,6 +120,21 @@ sha256 3055885ef6414a0104c0783f4f4bb2ee5d8e3de47887a318c33f211a50b94219)
   overlap; all photos fully in frame, ropes + ovals + both stamps visible.
 - PROOF CLEAN — 0 defects. Full render dispatched next.
 
+## Full render + join (2026-12-08)
+
+- Full render run 47989498930: chunks 0/1/2 all success (581f each).
+- Join run 47990155192: success. `rupert-murdoch-short.mp4`, sha256
+  fa09760cb1ae021270ab9c10086eb60bcc2c25d70c73336aa34adb441fce825c,
+  5,649,167 B, 1080x1920, 30fps, 1,743f exact, 58.10s.
+- Audio measured: mean −16.3 dB, max −1.1 dB (loudnorm −15). SFX bed
+  confirmed in the delivered mix by correlation (residual vs bed 0.8456).
+- Final pixel checks (captions burned): "thirty-one in" @6.0s,
+  "of a murdered" @35.0s, "owned the news" @53.0s, "Watch the full" @54.5s;
+  CTA subtitle fully readable end to end @54.5s; "BECAME THE NEWS_" tag
+  fully contained @53.0s during the pull-back. PROOF-REPORT.md in this dir.
+- DELIVERED. Artifact: `shorts-rupert-murdoch-final` (join run
+  47990155192); master: `shorts-rupert-murdoch-master`.
+
 ## Render / join
 
 - Proof: one dispatch, full 0–1743 (`render-kaz-shorts-rupert-murdoch.yml`).

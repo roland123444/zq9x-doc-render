@@ -83,6 +83,11 @@ KNOWN DEVIATIONS (named, not hidden):
    camera cannot leave the diamonds punch until it dies (t2).
  - The ring snap lands at 25.5 — tag 5 ("72 PIECES", t0=21.5) lives
    until 25.5. The ring punch lands on "ring" (26.34).
+ - The prison snap lands at 48.05, not 48.57 — the NEVER FOUND stamp
+   slams at 47.8 and the old 47.0-48.57 glide dragged the paper (and the
+   stamp) half off-frame at the slam moment (proof frame 48.0). The
+   camera now holds the L8 cluster through 48.0 so the stamp lands in
+   full frame, then snaps to the prison punch.
  - HOLD + 0.05s SNAP RULE (audit round 1): a slow cross-column glide
    while a tag is alive drags the tag off-frame mid-life (t2) and can
    cross the empty middle gap with no photo on screen (b)/(l). Every
@@ -325,7 +330,8 @@ K = [
      (44.5, 2700, 3990, 0.91, 0),    # lloyds drift
      (45.45, 1800, 4300, 0.44, 0),   # snap back to L8 cluster ("reward")
      (47.0, 1800, 4320, 0.44, 0),    # L8 cluster drift
-     (48.57, 900, 4800, 0.90, 0),    # snap to prison punch (L9)
+     (48.0, 1800, 4320, 0.44, 0),    # L8 cluster hold (NEVER FOUND stamp slams at 47.8 in full frame)
+     (48.05, 900, 4800, 0.90, 0),   # 0.05s snap to prison punch (stamp settled; prison card 97% opaque)
      (51.55, 900, 4800, 0.90, 0),    # prison punch ("prison")
      (52.2, 900, 4800, 0.91, 0),     # prison hold
      (53.5, 900, 4790, 0.91, 0),     # prison drift
