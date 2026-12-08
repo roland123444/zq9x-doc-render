@@ -65,14 +65,30 @@ short of the 51-short run (Lincoln pilot + 50).
 ## Backup (repo, the Nero way)
 - Prep files pushed via GitHub REST API (`gh api`: blobs → tree with
   base_tree → commit → ref) to `projects/shorts-machu-picchu/` in
-  roland123444/zq9x-doc-render — see commit + blob SHAs in the
-  coordinator report (this STATE.md copy in /tmp predates the push;
-  the pushed copy is identical except this section, which is filled
-  in after the push returns the commit SHA).
-- Workspace copy: attempted at
-  ~/workspace/long-form-videos/doc-shorts/machu-picchu-s1/ — see the
-  coordinator report for whether it landed (home writes fail with
-  EDQUOT at the time of this prep).
+  roland123444/zq9x-doc-render.
+  Commit b4c6fd316422a40f473b32c5787f697c2c7650de (parent
+  7e709a8b52ebbf0294c46a4b75619761005e176b), 2026-12-07 ~16:22 PST.
+  Blob SHAs (each verified against local hash-object before the push;
+  voice round-tripped back from the repo, md5 matched):
+  script.txt e1a7beea618df7975aba945a493de4e488485289;
+  voice/voice.wav fee7dec0b09fc7de23054c2da8dffa47e6f2cccf;
+  voice/words.json dfa68668cecffb20cd89d5943ee6a88f7d567b0f;
+  voice/line_spans.json d41d4ebf1e262367a6e9f305090caa21b48d8136;
+  voice/spoken.json 0ed431abb99047215412779934f1e21a81c1d500;
+  BEAT-NOTES.md 6e1098db1b87354dd37039e18e4213898790d397;
+  STATE.md 8c3e12d4afcb73941b57230e249e1db625608e09 (this file's
+  pre-update version; this updated STATE.md is pushed as a follow-up
+  commit, see below).
+  NOTE: the first ref update failed with "Update is not a fast
+  forward" — another agent pushed to main between the HEAD read and
+  the update. Retried from the fresh HEAD; no files were lost.
+- Workspace copy: FAILED — `mkdir
+  ~/workspace/long-form-videos/doc-shorts/machu-picchu-s1/` returned
+  "Disk quota exceeded" (EDQUOT), 2026-12-07 ~16:21 PST. NOTHING
+  landed in ~/workspace. The prep exists ONLY in /tmp/prep-machu
+  (non-durable) and in the repo at projects/shorts-machu-picchu/
+  (durable). Do NOT delete /tmp/prep-machu until the build agent has
+  pulled the prep from the repo.
 
 ## Open items / flags for the build agent + coordinator
 1. NO Machu Picchu long exists. The short's CTA ("the full story is
