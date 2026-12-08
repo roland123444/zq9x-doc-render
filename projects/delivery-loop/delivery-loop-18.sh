@@ -48,7 +48,7 @@ download_artifact(){
   local run="$1" art="$2" dest="$3"
   mkdir -p "$dest"
   log "  downloading $art (run $run) via gh run download"
-  if timeout 900 gh run download "$run" -n "$art" -D "$dest" >>"$LOG" 2>&1; then
+  if timeout 900 gh run download "$run" -R "$REPO" -n "$art" -D "$dest" >>"$LOG" 2>&1; then
     return 0
   fi
   log "  gh run download failed/timed out; trying curl fallback via artifacts API"
