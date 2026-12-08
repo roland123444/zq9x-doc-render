@@ -3,7 +3,7 @@ name: Join Kaz film + captions (Rupert Murdoch short)
 # Join for the Rupert Murdoch SHORT (vertical 9:16, #48). Takes the 3 board chunk
 # artifacts from a render-kaz-shorts-rupert-murdoch-full run, concats them (dropping
 # any stray audio with -an), muxes the voice + SFX bed (amix, duration=longest,
-# then loudnorm -15) and burns rupert-murdoch-short-captions.ass, CRF-30.
+# then loudnorm -15) and burns murdoch-short-captions.ass, CRF-30.
 # No vintage inserts, no splice — the shorts are board-only.
 #
 # Frame budget: 1,743 frames = 58.1 s at 30 fps (56.06 s narration + tail).
@@ -72,8 +72,8 @@ jobs:
 
       - name: Burn captions + mux voice and SFX bed (CRF-30 final)
         run: |
-          ffmpeg -y -i board-master.mp4 -i projects/shorts-rupert-murdoch/voice/voice.wav -i projects/shorts-rupert-murdoch/voice/sfx_bed.wav \
-            -vf "ass=projects/shorts-rupert-murdoch/rupert-murdoch-short-captions.ass" \
+          ffmpeg -y -i board-master.mp4 -i projects/shorts-murdoch/voice/voice.wav -i projects/shorts-murdoch/voice/sfx_bed.wav \
+            -vf "ass=projects/shorts-murdoch/murdoch-short-captions.ass" \
             -filter_complex "[1:a][2:a]amix=inputs=2:duration=longest,loudnorm=I=-15:TP=-1.5:LRA=11[aout]" \
             -map 0:v:0 -map "[aout]" \
             -c:v libx264 -preset veryfast -crf 30 -pix_fmt yuv420p -c:a aac -b:a 192k \

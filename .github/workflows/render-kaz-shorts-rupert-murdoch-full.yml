@@ -29,7 +29,7 @@ jobs:
       matrix:
         chunk: ${{ fromJSON(inputs.chunks) }}
     env:
-      DOC_PROJECT: ${{ github.workspace }}/projects/shorts-rupert-murdoch
+      DOC_PROJECT: ${{ github.workspace }}/projects/shorts-murdoch
       SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
     steps:
       - uses: actions/checkout@v4
@@ -55,7 +55,7 @@ jobs:
 
       - name: Render board chunk ${{ matrix.chunk }}
         run: |
-          cd projects/shorts-rupert-murdoch
+          cd projects/shorts-murdoch
           START=$(( ${{ matrix.chunk }} * 581 ))
           END=$(( ( ${{ matrix.chunk }} + 1 ) * 581 ))
           if [ "$END" -gt 1743 ]; then END=1743; fi
@@ -65,7 +65,7 @@ jobs:
 
       - name: Verify chunk ${{ matrix.chunk }}
         run: |
-          cd projects/shorts-rupert-murdoch
+          cd projects/shorts-murdoch
           START=$(( ${{ matrix.chunk }} * 581 ))
           END=$(( ( ${{ matrix.chunk }} + 1 ) * 581 ))
           if [ "$END" -gt 1743 ]; then END=1743; fi
@@ -79,6 +79,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: shorts-rupert-murdoch-part-${{ matrix.chunk }}
-          path: projects/shorts-rupert-murdoch/part-${{ matrix.chunk }}.mp4
+          path: projects/shorts-murdoch/part-${{ matrix.chunk }}.mp4
           if-no-files-found: error
           retention-days: 30
