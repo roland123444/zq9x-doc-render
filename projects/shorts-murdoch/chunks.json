@@ -1,0 +1,618 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.67,
+  "text": "One man built",
+  "width": 714.1,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.67,
+  "end": 1.38,
+  "text": "the biggest media",
+  "width": 904.3,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.38,
+  "end": 2.34,
+  "text": "empire on earth",
+  "width": 807.2,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.56,
+  "end": 3.32,
+  "text": "and one scandal",
+  "width": 809.5,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.32,
+  "end": 3.99,
+  "text": "nearly brought it",
+  "width": 850.6,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.99,
+  "end": 4.36,
+  "text": "down",
+  "width": 274.5,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.89,
+  "end": 5.54,
+  "text": "Born in nineteen",
+  "width": 836.7,
+  "slot": 12
+ },
+ {
+  "i": 7,
+  "start": 5.54,
+  "end": 6.45,
+  "text": "thirty-one in",
+  "width": 626.4,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 6.45,
+  "end": 6.88,
+  "text": "Melbourne",
+  "width": 545.0,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 7.06,
+  "end": 8.25,
+  "text": "Australia Rupert",
+  "width": 821.9,
+  "slot": 2
+ },
+ {
+  "i": 10,
+  "start": 8.25,
+  "end": 9.18,
+  "text": "Murdoch inherited",
+  "width": 934.4,
+  "slot": 2
+ },
+ {
+  "i": 11,
+  "start": 9.18,
+  "end": 9.83,
+  "text": "an Adelaide",
+  "width": 587.3,
+  "slot": 2
+ },
+ {
+  "i": 12,
+  "start": 9.83,
+  "end": 10.51,
+  "text": "newspaper at",
+  "width": 679.4,
+  "slot": 2
+ },
+ {
+  "i": 13,
+  "start": 10.51,
+  "end": 11.02,
+  "text": "twenty-one",
+  "width": 573.0,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 11.56,
+  "end": 12.01,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 12.01,
+  "end": 13.02,
+  "text": "sixty-nine he",
+  "width": 642.3,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 13.02,
+  "end": 13.71,
+  "text": "bought The Sun",
+  "width": 784.5,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 13.71,
+  "end": 14.21,
+  "text": "and the News",
+  "width": 683.3,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 14.21,
+  "end": 14.73,
+  "text": "of the World",
+  "width": 616.6,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 15.01,
+  "end": 15.52,
+  "text": "and turned them",
+  "width": 850.4,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.52,
+  "end": 15.76,
+  "text": "into the",
+  "width": 395.7,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 15.76,
+  "end": 16.44,
+  "text": "best-selling",
+  "width": 577.0,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.44,
+  "end": 17.45,
+  "text": "papers in Britain",
+  "width": 832.5,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.79,
+  "end": 18.25,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 18.25,
+  "end": 19.03,
+  "text": "eighty-five he",
+  "width": 687.1,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.03,
+  "end": 19.4,
+  "text": "became an",
+  "width": 543.6,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.4,
+  "end": 20.22,
+  "text": "American citizen",
+  "width": 835.1,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 20.22,
+  "end": 20.55,
+  "text": "and bought",
+  "width": 578.7,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 20.55,
+  "end": 21.2,
+  "text": "Twentieth Century",
+  "width": 934.3,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 21.2,
+  "end": 22.22,
+  "text": "Fox and a",
+  "width": 474.4,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 22.22,
+  "end": 22.94,
+  "text": "year later he",
+  "width": 637.4,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 22.94,
+  "end": 23.7,
+  "text": "launched the Fox",
+  "width": 854.6,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 23.7,
+  "end": 24.49,
+  "text": "network and in",
+  "width": 760.7,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 24.49,
+  "end": 24.8,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 24.8,
+  "end": 25.61,
+  "text": "ninety-six he",
+  "width": 642.3,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 25.61,
+  "end": 26.28,
+  "text": "launched Fox",
+  "width": 660.4,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 26.28,
+  "end": 26.63,
+  "text": "News",
+  "width": 273.7,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 27.09,
+  "end": 27.62,
+  "text": "His empire",
+  "width": 536.3,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 27.62,
+  "end": 28.17,
+  "text": "spanned three",
+  "width": 723.9,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 28.17,
+  "end": 29.1,
+  "text": "continents and no",
+  "width": 905.5,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 29.1,
+  "end": 29.59,
+  "text": "one person",
+  "width": 557.8,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 29.59,
+  "end": 30.03,
+  "text": "reached more",
+  "width": 691.0,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 30.03,
+  "end": 30.94,
+  "text": "people every day",
+  "width": 845.2,
+  "slot": 2
+ },
+ {
+  "i": 43,
+  "start": 31.39,
+  "end": 32.01,
+  "text": "Then in two",
+  "width": 587.5,
+  "slot": 12
+ },
+ {
+  "i": 44,
+  "start": 32.01,
+  "end": 32.5,
+  "text": "thousand and",
+  "width": 691.2,
+  "slot": 12
+ },
+ {
+  "i": 45,
+  "start": 32.5,
+  "end": 33.41,
+  "text": "eleven the News",
+  "width": 822.3,
+  "slot": 2
+ },
+ {
+  "i": 46,
+  "start": 33.41,
+  "end": 33.83,
+  "text": "of the World",
+  "width": 616.6,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 33.83,
+  "end": 34.2,
+  "text": "was caught",
+  "width": 571.6,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 34.2,
+  "end": 34.88,
+  "text": "hacking the phone",
+  "width": 934.9,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 34.88,
+  "end": 35.36,
+  "text": "of a murdered",
+  "width": 708.5,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 35.36,
+  "end": 36.29,
+  "text": "schoolgirl and",
+  "width": 706.2,
+  "slot": 2
+ },
+ {
+  "i": 51,
+  "start": 36.29,
+  "end": 37.01,
+  "text": "Murdoch shut the",
+  "width": 890.4,
+  "slot": 2
+ },
+ {
+  "i": 52,
+  "start": 37.01,
+  "end": 37.63,
+  "text": "paper down in",
+  "width": 714.2,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 37.63,
+  "end": 38.68,
+  "text": "days In two",
+  "width": 577.8,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 38.68,
+  "end": 39.17,
+  "text": "thousand and",
+  "width": 691.2,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 39.17,
+  "end": 40.26,
+  "text": "twenty-three Fox",
+  "width": 855.6,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 40.26,
+  "end": 41.13,
+  "text": "News paid seven",
+  "width": 831.7,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 41.13,
+  "end": 41.58,
+  "text": "hundred and",
+  "width": 641.6,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 41.58,
+  "end": 42.39,
+  "text": "eighty-seven point",
+  "width": 930.4,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 42.39,
+  "end": 43.38,
+  "text": "five million dollars",
+  "width": 926.7,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 43.38,
+  "end": 43.86,
+  "text": "to settle the",
+  "width": 610.7,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 43.86,
+  "end": 44.74,
+  "text": "Dominion lawsuit",
+  "width": 880.2,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 45.02,
+  "end": 45.73,
+  "text": "and months later",
+  "width": 864.8,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 45.92,
+  "end": 46.64,
+  "text": "Murdoch stepped",
+  "width": 872.9,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 46.64,
+  "end": 47.72,
+  "text": "down He handed",
+  "width": 839.6,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 47.72,
+  "end": 48.44,
+  "text": "the empire to",
+  "width": 679.1,
+  "slot": 14
+ },
+ {
+  "i": 66,
+  "start": 48.44,
+  "end": 49.31,
+  "text": "his son Lachlan",
+  "width": 765.8,
+  "slot": 14
+ },
+ {
+  "i": 67,
+  "start": 49.49,
+  "end": 50.23,
+  "text": "but his children",
+  "width": 779.9,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 50.23,
+  "end": 50.74,
+  "text": "went to court",
+  "width": 678.9,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 50.74,
+  "end": 51.05,
+  "text": "over the",
+  "width": 415.5,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 51.05,
+  "end": 51.69,
+  "text": "inheritance",
+  "width": 576.9,
+  "slot": 8
+ },
+ {
+  "i": 71,
+  "start": 52.09,
+  "end": 52.57,
+  "text": "The man who",
+  "width": 672.2,
+  "slot": 6
+ },
+ {
+  "i": 72,
+  "start": 52.57,
+  "end": 53.16,
+  "text": "owned the news",
+  "width": 811.9,
+  "slot": 2
+ },
+ {
+  "i": 73,
+  "start": 53.16,
+  "end": 54.05,
+  "text": "became the news",
+  "width": 869.8,
+  "slot": 2
+ },
+ {
+  "i": 74,
+  "start": 54.38,
+  "end": 54.99,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 75,
+  "start": 54.99,
+  "end": 55.6,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 76,
+  "start": 55.6,
+  "end": 56.06,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
