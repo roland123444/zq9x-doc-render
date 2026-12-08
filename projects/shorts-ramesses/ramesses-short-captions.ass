@@ -1,0 +1,117 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.78,Cap1,,0,0,0,,He ruled Egypt
+Dialogue: 0,0:00:00.78,0:00:01.93,Cap1,,0,0,0,,for sixty-six years
+Dialogue: 0,0:00:02.18,0:00:02.63,Cap1,,0,0,0,,longer than
+Dialogue: 0,0:00:02.63,0:00:03.08,Cap1,,0,0,0,,almost any
+Dialogue: 0,0:00:03.08,0:00:03.78,Cap1,,0,0,0,,pharaoh and
+Dialogue: 0,0:00:03.78,0:00:04.53,Cap1,,0,0,0,,carved his name
+Dialogue: 0,0:00:04.53,0:00:05.09,Cap1,,0,0,0,,in stone
+Dialogue: 0,0:00:05.58,0:00:06.31,Cap1,,0,0,0,,Ramesses the
+Dialogue: 0,0:00:06.31,0:00:06.98,Cap1,,0,0,0,,Second took the
+Dialogue: 0,0:00:06.98,0:00:07.73,Cap1,,0,0,0,,throne in twelve
+Dialogue: 0,0:00:07.73,0:00:08.82,Cap1,,0,0,0,,seventy-nine BC
+Dialogue: 0,0:00:09.08,0:00:09.63,Cap1,,0,0,0,,barely out of
+Dialogue: 0,0:00:09.63,0:00:10.30,Cap1,,0,0,0,,his teens
+Dialogue: 0,0:00:10.75,0:00:11.15,Cap18,,0,0,0,,In twelve
+Dialogue: 0,0:00:11.15,0:00:12.17,Cap1,,0,0,0,,seventy-four BC
+Dialogue: 0,0:00:12.17,0:00:12.92,Cap1,,0,0,0,,he marched north
+Dialogue: 0,0:00:12.92,0:00:14.18,Cap1,,0,0,0,,to Kadesh where
+Dialogue: 0,0:00:14.18,0:00:15.24,Cap1,,0,0,0,,the Hittites waited
+Dialogue: 0,0:00:15.48,0:00:16.18,Cap1,,0,0,0,,and the largest
+Dialogue: 0,0:00:16.18,0:00:17.01,Cap1,,0,0,0,,chariot battle of
+Dialogue: 0,0:00:17.01,0:00:17.71,Cap1,,0,0,0,,the ancient world
+Dialogue: 0,0:00:17.71,0:00:18.64,Cap1,,0,0,0,,began His
+Dialogue: 0,0:00:18.64,0:00:19.37,Cap1,,0,0,0,,carvings call it
+Dialogue: 0,0:00:19.37,0:00:20.18,Cap1,,0,0,0,,a great victory
+Dialogue: 0,0:00:20.41,0:00:21.13,Cap1,,0,0,0,,the Hittites say
+Dialogue: 0,0:00:21.13,0:00:21.86,Cap1,,0,0,0,,they won and
+Dialogue: 0,0:00:21.86,0:00:22.73,Cap1,,0,0,0,,historians today
+Dialogue: 0,0:00:22.73,0:00:23.06,Cap1,,0,0,0,,call it a
+Dialogue: 0,0:00:23.06,0:00:24.25,Cap1,,0,0,0,,stalemate a battle
+Dialogue: 0,0:00:24.25,0:00:25.00,Cap1,,0,0,0,,neither side could
+Dialogue: 0,0:00:25.00,0:00:25.46,Cap1,,0,0,0,,finish
+Dialogue: 0,0:00:25.97,0:00:26.34,Cap1,,0,0,0,,In twelve
+Dialogue: 0,0:00:26.34,0:00:27.45,Cap1,,0,0,0,,fifty-eight BC the
+Dialogue: 0,0:00:27.45,0:00:28.13,Cap1,,0,0,0,,two empires
+Dialogue: 0,0:00:28.13,0:00:28.67,Cap1,,0,0,0,,signed the first
+Dialogue: 0,0:00:28.67,0:00:29.30,Cap1,,0,0,0,,peace treaty in
+Dialogue: 0,0:00:29.30,0:00:30.22,Cap1,,0,0,0,,recorded history
+Dialogue: 0,0:00:30.39,0:00:31.06,Cap1,,0,0,0,,and a copy
+Dialogue: 0,0:00:31.06,0:00:31.53,Cap1,,0,0,0,,hangs at the
+Dialogue: 0,0:00:31.53,0:00:32.49,Cap1,,0,0,0,,United Nations
+Dialogue: 0,0:00:32.97,0:00:33.40,Cap1,,0,0,0,,Then he built
+Dialogue: 0,0:00:33.40,0:00:33.98,Cap1,,0,0,0,,the temples of
+Dialogue: 0,0:00:33.98,0:00:35.31,Cap6,,0,0,0,,Abu Simbel four
+Dialogue: 0,0:00:35.31,0:00:36.26,Cap6,,0,0,0,,statues of himself
+Dialogue: 0,0:00:36.26,0:00:37.25,Cap6,,0,0,0,,twenty metres tall
+Dialogue: 0,0:00:37.44,0:00:38.10,Cap6,,0,0,0,,and his temple
+Dialogue: 0,0:00:38.27,0:00:39.01,Cap3,,0,0,0,,the Ramesseum
+Dialogue: 0,0:00:39.38,0:00:40.07,Cap6,,0,0,0,,He fathered more
+Dialogue: 0,0:00:40.07,0:00:40.52,Cap6,,0,0,0,,than a hundred
+Dialogue: 0,0:00:40.52,0:00:41.65,Cap6,,0,0,0,,children outlived
+Dialogue: 0,0:00:41.65,0:00:42.21,Cap6,,0,0,0,,most of them
+Dialogue: 0,0:00:42.38,0:00:43.00,Cap20,,0,0,0,,and died in
+Dialogue: 0,0:00:43.00,0:00:44.18,Cap1,,0,0,0,,twelve thirteen BC
+Dialogue: 0,0:00:44.35,0:00:45.15,Cap1,,0,0,0,,in his nineties
+Dialogue: 0,0:00:45.60,0:00:46.31,Cap2,,0,0,0,,His mummy lies
+Dialogue: 0,0:00:46.31,0:00:47.22,Cap2,,0,0,0,,in Cairo and
+Dialogue: 0,0:00:47.22,0:00:47.64,Cap2,,0,0,0,,in nineteen
+Dialogue: 0,0:00:47.64,0:00:48.31,Cap2,,0,0,0,,sixty-eight the
+Dialogue: 0,0:00:48.31,0:00:49.28,Cap16,,0,0,0,,world moved Abu
+Dialogue: 0,0:00:49.28,0:00:50.26,Cap12,,0,0,0,,Simbel stone by
+Dialogue: 0,0:00:50.26,0:00:51.04,Cap12,,0,0,0,,stone to save
+Dialogue: 0,0:00:51.04,0:00:51.36,Cap1,,0,0,0,,it from the
+Dialogue: 0,0:00:51.36,0:00:52.64,Cap12,,0,0,0,,Nile The greatest
+Dialogue: 0,0:00:52.64,0:00:53.08,Cap3,,0,0,0,,builder in
+Dialogue: 0,0:00:53.08,0:00:54.03,Cap5,,0,0,0,,Egyptian history
+Dialogue: 0,0:00:54.40,0:00:55.17,Cap1,,0,0,0,,Watch the story
+Dialogue: 0,0:00:55.17,0:00:55.85,Cap1,,0,0,0,,on the channel

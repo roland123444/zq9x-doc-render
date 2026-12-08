@@ -1,0 +1,538 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.78,
+  "text": "He ruled Egypt",
+  "width": 734.5,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.78,
+  "end": 1.93,
+  "text": "for sixty-six years",
+  "width": 878.0,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 2.18,
+  "end": 2.63,
+  "text": "longer than",
+  "width": 587.1,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.63,
+  "end": 3.08,
+  "text": "almost any",
+  "width": 553.1,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.08,
+  "end": 3.78,
+  "text": "pharaoh and",
+  "width": 636.2,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.78,
+  "end": 4.53,
+  "text": "carved his name",
+  "width": 817.8,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.53,
+  "end": 5.09,
+  "text": "in stone",
+  "width": 402.0,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.58,
+  "end": 6.31,
+  "text": "Ramesses the",
+  "width": 686.1,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 6.31,
+  "end": 6.98,
+  "text": "Second took the",
+  "width": 805.9,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.98,
+  "end": 7.73,
+  "text": "throne in twelve",
+  "width": 822.0,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.73,
+  "end": 8.82,
+  "text": "seventy-nine BC",
+  "width": 798.9,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 9.08,
+  "end": 9.63,
+  "text": "barely out of",
+  "width": 637.2,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 9.63,
+  "end": 10.3,
+  "text": "his teens",
+  "width": 448.9,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 10.75,
+  "end": 11.15,
+  "text": "In twelve",
+  "width": 465.2,
+  "slot": 18
+ },
+ {
+  "i": 14,
+  "start": 11.15,
+  "end": 12.17,
+  "text": "seventy-four BC",
+  "width": 789.6,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 12.17,
+  "end": 12.92,
+  "text": "he marched north",
+  "width": 900.4,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.92,
+  "end": 14.18,
+  "text": "to Kadesh where",
+  "width": 834.8,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 14.18,
+  "end": 15.24,
+  "text": "the Hittites waited",
+  "width": 939.0,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 15.48,
+  "end": 16.18,
+  "text": "and the largest",
+  "width": 760.4,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 16.18,
+  "end": 17.01,
+  "text": "chariot battle of",
+  "width": 811.5,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 17.01,
+  "end": 17.71,
+  "text": "the ancient world",
+  "width": 883.1,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 17.71,
+  "end": 18.64,
+  "text": "began His",
+  "width": 494.5,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 18.64,
+  "end": 19.37,
+  "text": "carvings call it",
+  "width": 722.0,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 19.37,
+  "end": 20.18,
+  "text": "a great victory",
+  "width": 728.5,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 20.41,
+  "end": 21.13,
+  "text": "the Hittites say",
+  "width": 763.7,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 21.13,
+  "end": 21.86,
+  "text": "they won and",
+  "width": 677.7,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 21.86,
+  "end": 22.73,
+  "text": "historians today",
+  "width": 814.9,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 22.73,
+  "end": 23.06,
+  "text": "call it a",
+  "width": 359.1,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 23.06,
+  "end": 24.25,
+  "text": "stalemate a battle",
+  "width": 916.7,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 24.25,
+  "end": 25.0,
+  "text": "neither side could",
+  "width": 896.3,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 25.0,
+  "end": 25.46,
+  "text": "finish",
+  "width": 280.8,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 25.97,
+  "end": 26.34,
+  "text": "In twelve",
+  "width": 465.2,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 26.34,
+  "end": 27.45,
+  "text": "fifty-eight BC the",
+  "width": 853.5,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 27.45,
+  "end": 28.13,
+  "text": "two empires",
+  "width": 620.2,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 28.13,
+  "end": 28.67,
+  "text": "signed the first",
+  "width": 759.5,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 28.67,
+  "end": 29.3,
+  "text": "peace treaty in",
+  "width": 748.1,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 29.3,
+  "end": 30.22,
+  "text": "recorded history",
+  "width": 824.4,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 30.39,
+  "end": 31.06,
+  "text": "and a copy",
+  "width": 533.3,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 31.06,
+  "end": 31.53,
+  "text": "hangs at the",
+  "width": 628.8,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 31.53,
+  "end": 32.49,
+  "text": "United Nations",
+  "width": 756.5,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 32.97,
+  "end": 33.4,
+  "text": "Then he built",
+  "width": 658.6,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 33.4,
+  "end": 33.98,
+  "text": "the temples of",
+  "width": 724.1,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 33.98,
+  "end": 35.31,
+  "text": "Abu Simbel four",
+  "width": 798.4,
+  "slot": 6
+ },
+ {
+  "i": 43,
+  "start": 35.31,
+  "end": 36.26,
+  "text": "statues of himself",
+  "width": 896.4,
+  "slot": 6
+ },
+ {
+  "i": 44,
+  "start": 36.26,
+  "end": 37.25,
+  "text": "twenty metres tall",
+  "width": 923.8,
+  "slot": 6
+ },
+ {
+  "i": 45,
+  "start": 37.44,
+  "end": 38.1,
+  "text": "and his temple",
+  "width": 740.9,
+  "slot": 6
+ },
+ {
+  "i": 46,
+  "start": 38.27,
+  "end": 39.01,
+  "text": "the Ramesseum",
+  "width": 800.3,
+  "slot": 3
+ },
+ {
+  "i": 47,
+  "start": 39.38,
+  "end": 40.07,
+  "text": "He fathered more",
+  "width": 883.3,
+  "slot": 6
+ },
+ {
+  "i": 48,
+  "start": 40.07,
+  "end": 40.52,
+  "text": "than a hundred",
+  "width": 773.8,
+  "slot": 6
+ },
+ {
+  "i": 49,
+  "start": 40.52,
+  "end": 41.65,
+  "text": "children outlived",
+  "width": 846.9,
+  "slot": 6
+ },
+ {
+  "i": 50,
+  "start": 41.65,
+  "end": 42.21,
+  "text": "most of them",
+  "width": 672.2,
+  "slot": 6
+ },
+ {
+  "i": 51,
+  "start": 42.38,
+  "end": 43.0,
+  "text": "and died in",
+  "width": 553.8,
+  "slot": 20
+ },
+ {
+  "i": 52,
+  "start": 43.0,
+  "end": 44.18,
+  "text": "twelve thirteen BC",
+  "width": 929.8,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 44.35,
+  "end": 45.15,
+  "text": "in his nineties",
+  "width": 697.8,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 45.6,
+  "end": 46.31,
+  "text": "His mummy lies",
+  "width": 795.7,
+  "slot": 2
+ },
+ {
+  "i": 55,
+  "start": 46.31,
+  "end": 47.22,
+  "text": "in Cairo and",
+  "width": 597.5,
+  "slot": 2
+ },
+ {
+  "i": 56,
+  "start": 47.22,
+  "end": 47.64,
+  "text": "in nineteen",
+  "width": 570.5,
+  "slot": 2
+ },
+ {
+  "i": 57,
+  "start": 47.64,
+  "end": 48.31,
+  "text": "sixty-eight the",
+  "width": 726.7,
+  "slot": 2
+ },
+ {
+  "i": 58,
+  "start": 48.31,
+  "end": 49.28,
+  "text": "world moved Abu",
+  "width": 874.1,
+  "slot": 16
+ },
+ {
+  "i": 59,
+  "start": 49.28,
+  "end": 50.26,
+  "text": "Simbel stone by",
+  "width": 786.7,
+  "slot": 12
+ },
+ {
+  "i": 60,
+  "start": 50.26,
+  "end": 51.04,
+  "text": "stone to save",
+  "width": 663.2,
+  "slot": 12
+ },
+ {
+  "i": 61,
+  "start": 51.04,
+  "end": 51.36,
+  "text": "it from the",
+  "width": 536.3,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 51.36,
+  "end": 52.64,
+  "text": "Nile The greatest",
+  "width": 857.9,
+  "slot": 12
+ },
+ {
+  "i": 63,
+  "start": 52.64,
+  "end": 53.08,
+  "text": "builder in",
+  "width": 480.0,
+  "slot": 3
+ },
+ {
+  "i": 64,
+  "start": 53.08,
+  "end": 54.03,
+  "text": "Egyptian history",
+  "width": 819.0,
+  "slot": 5
+ },
+ {
+  "i": 65,
+  "start": 54.4,
+  "end": 55.17,
+  "text": "Watch the story",
+  "width": 793.2,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 55.17,
+  "end": 55.85,
+  "text": "on the channel",
+  "width": 746.3,
+  "slot": 1
+ }
+]

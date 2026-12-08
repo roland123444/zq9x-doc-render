@@ -103,3 +103,17 @@ restart; the repo backup is the durable copy):
 5. Join + caption burn + encode on GitHub only (join+burn job), verify
    the delivered file in specs + audio + hook/CTA frames in pixels
    before reporting it clean.
+
+---
+
+## BUILD — 2026-12-07 ~20:0x PST (build agent)
+- Audit gates (a)–(t): **0 failures, 0 warnings** (audit_shorts_ramesses.py,
+  run after slots.json was written by the (t) pass; two consecutive runs —
+  first writes slots.json, second re-checks (f) with the assigned slots).
+- Captions rebuilt from final slots: 67 events, max width 939 px.
+- SFX bed: 301 clicks, 0 thuds, 17 scratches, 57.90 s, peak 0.446.
+- Workflows adapted for Ramesses: proof (0–1737), full (3 x 579), join.
+- Photos: 14 unique + Egypt map, all Commons licence-verified
+  (assets/ASSETS-MANIFEST.json). Hub: Abu Simbel facade.
+- Push: branch `shorts-ramesses` (project + workflows), main (workflows only).
+- Proof render: PENDING. Full render + join: PENDING.
