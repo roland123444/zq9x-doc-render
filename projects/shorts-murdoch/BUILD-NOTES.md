@@ -110,6 +110,16 @@ no credit.
   (1800,3300) -> (1800,4300) in board_engine.py + PAPER_CENTRES in the
   audit; re-audited 0 failures, 0 warnings. Re-prove as proof v02.
 
+## Proof v02 (run 47987434401, 1,743f, 58.10s, 5,502,005 B,
+sha256 3055885ef6414a0104c0783f4f4bb2ee5d8e3de47887a318c33f211a50b94219)
+
+- CTA FIXED, verified in pixels @54.5s: "WATCH THE FULL STORY ON THE
+  CHANNEL" reads fully on clean dark board, both lines; title + sub1 clean.
+  P3 now sits at screen y~1250-1330 on the end card, clear of the CTA.
+- L9 cluster @51.8s re-checked: P3 readable at screen y~880-960, no photo
+  overlap; all photos fully in frame, ropes + ovals + both stamps visible.
+- PROOF CLEAN — 0 defects. Full render dispatched next.
+
 ## Render / join
 
 - Proof: one dispatch, full 0–1743 (`render-kaz-shorts-rupert-murdoch.yml`).

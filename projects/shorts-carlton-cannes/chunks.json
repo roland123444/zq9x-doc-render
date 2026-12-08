@@ -1,0 +1,586 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.61,
+  "text": "A hundred and",
+  "width": 736.6,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.61,
+  "end": 1.44,
+  "text": "thirty-six million",
+  "width": 829.3,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.44,
+  "end": 1.92,
+  "text": "dollars in",
+  "width": 463.9,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 1.92,
+  "end": 3.17,
+  "text": "diamonds stolen",
+  "width": 829.3,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.17,
+  "end": 4.14,
+  "text": "in broad daylight",
+  "width": 854.5,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 4.14,
+  "end": 4.97,
+  "text": "from the Carlton",
+  "width": 833.5,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.97,
+  "end": 5.76,
+  "text": "in Cannes in",
+  "width": 608.7,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.76,
+  "end": 6.32,
+  "text": "about a minute",
+  "width": 769.7,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 6.88,
+  "end": 7.15,
+  "text": "It was the",
+  "width": 498.2,
+  "slot": 2
+ },
+ {
+  "i": 9,
+  "start": 7.15,
+  "end": 7.65,
+  "text": "twenty-eighth of",
+  "width": 840.6,
+  "slot": 2
+ },
+ {
+  "i": 10,
+  "start": 7.65,
+  "end": 8.52,
+  "text": "July twenty",
+  "width": 566.3,
+  "slot": 2
+ },
+ {
+  "i": 11,
+  "start": 8.52,
+  "end": 9.39,
+  "text": "thirteen and the",
+  "width": 821.9,
+  "slot": 2
+ },
+ {
+  "i": 12,
+  "start": 9.39,
+  "end": 10.28,
+  "text": "hotel was showing",
+  "width": 928.7,
+  "slot": 2
+ },
+ {
+  "i": 13,
+  "start": 10.28,
+  "end": 10.96,
+  "text": "the diamonds of",
+  "width": 813.8,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 10.96,
+  "end": 11.59,
+  "text": "Lev Leviev",
+  "width": 511.5,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 12.07,
+  "end": 13.11,
+  "text": "One man wearing",
+  "width": 890.7,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 13.11,
+  "end": 13.59,
+  "text": "a cap and",
+  "width": 476.9,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 13.59,
+  "end": 14.16,
+  "text": "a scarf over",
+  "width": 579.3,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 14.16,
+  "end": 15.09,
+  "text": "his face slipped",
+  "width": 767.2,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 15.09,
+  "end": 15.5,
+  "text": "in through the",
+  "width": 725.5,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.5,
+  "end": 16.24,
+  "text": "French doors",
+  "width": 648.4,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 16.44,
+  "end": 17.47,
+  "text": "handgun in hand",
+  "width": 853.1,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 17.82,
+  "end": 18.39,
+  "text": "The guards were",
+  "width": 827.7,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 18.39,
+  "end": 19.26,
+  "text": "unarmed and in",
+  "width": 795.4,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 19.26,
+  "end": 19.88,
+  "text": "about sixty",
+  "width": 559.0,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.88,
+  "end": 20.46,
+  "text": "seconds he had",
+  "width": 767.0,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 20.46,
+  "end": 21.36,
+  "text": "filled a briefcase",
+  "width": 822.6,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 21.36,
+  "end": 22.03,
+  "text": "with seventy-two",
+  "width": 863.1,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 22.03,
+  "end": 22.58,
+  "text": "pieces",
+  "width": 313.1,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 23.04,
+  "end": 23.6,
+  "text": "Thirty-four were",
+  "width": 816.9,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 23.6,
+  "end": 24.24,
+  "text": "exceptional",
+  "width": 579.1,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 24.42,
+  "end": 24.88,
+  "text": "including a",
+  "width": 553.0,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.88,
+  "end": 25.89,
+  "text": "fifty-five carat",
+  "width": 710.7,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 25.89,
+  "end": 27.05,
+  "text": "diamond ring and",
+  "width": 889.6,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 27.05,
+  "end": 27.55,
+  "text": "then he walked",
+  "width": 771.6,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 27.55,
+  "end": 27.75,
+  "text": "out of a",
+  "width": 384.0,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 27.75,
+  "end": 28.48,
+  "text": "side door and",
+  "width": 676.5,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 28.48,
+  "end": 28.99,
+  "text": "vanished",
+  "width": 451.3,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 29.47,
+  "end": 30.15,
+  "text": "No shot was",
+  "width": 611.6,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 30.15,
+  "end": 30.99,
+  "text": "fired and no",
+  "width": 604.0,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 30.99,
+  "end": 31.63,
+  "text": "one was hurt",
+  "width": 654.6,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 31.92,
+  "end": 32.41,
+  "text": "and at first",
+  "width": 552.9,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 32.41,
+  "end": 32.98,
+  "text": "the police put",
+  "width": 689.3,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 32.98,
+  "end": 33.45,
+  "text": "the haul at",
+  "width": 546.3,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 33.45,
+  "end": 34.35,
+  "text": "fifty-three million",
+  "width": 884.9,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 34.35,
+  "end": 35.45,
+  "text": "dollars But the",
+  "width": 738.2,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 35.45,
+  "end": 36.22,
+  "text": "organisers had",
+  "width": 745.5,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 36.22,
+  "end": 36.84,
+  "text": "missed a second",
+  "width": 814.0,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 36.84,
+  "end": 37.5,
+  "text": "room and the",
+  "width": 675.0,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 37.5,
+  "end": 38.23,
+  "text": "true total was",
+  "width": 700.9,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 38.23,
+  "end": 38.82,
+  "text": "a hundred and",
+  "width": 728.0,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 38.82,
+  "end": 39.38,
+  "text": "three million",
+  "width": 644.5,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 39.38,
+  "end": 40.51,
+  "text": "euros the biggest",
+  "width": 872.6,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 40.51,
+  "end": 41.13,
+  "text": "jewel theft in",
+  "width": 661.3,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 41.13,
+  "end": 42.42,
+  "text": "France Ten days",
+  "width": 792.9,
+  "slot": 12
+ },
+ {
+  "i": 55,
+  "start": 42.42,
+  "end": 43.29,
+  "text": "later the insurers",
+  "width": 868.2,
+  "slot": 2
+ },
+ {
+  "i": 56,
+  "start": 43.29,
+  "end": 43.98,
+  "text": "offered a million",
+  "width": 824.4,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 43.98,
+  "end": 44.58,
+  "text": "euros for the",
+  "width": 646.0,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 44.58,
+  "end": 45.5,
+  "text": "jewels but the",
+  "width": 705.1,
+  "slot": 17
+ },
+ {
+  "i": 59,
+  "start": 45.5,
+  "end": 46.24,
+  "text": "reward was never",
+  "width": 885.1,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 46.24,
+  "end": 46.97,
+  "text": "claimed and the",
+  "width": 803.0,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 46.97,
+  "end": 47.55,
+  "text": "diamonds were",
+  "width": 766.2,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 47.55,
+  "end": 48.83,
+  "text": "never found Some",
+  "width": 905.8,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 48.83,
+  "end": 49.5,
+  "text": "blamed the Pink",
+  "width": 816.0,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 49.5,
+  "end": 50.33,
+  "text": "Panthers whose",
+  "width": 800.2,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 50.33,
+  "end": 51.11,
+  "text": "man had escaped",
+  "width": 872.0,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 51.11,
+  "end": 51.55,
+  "text": "from a Swiss",
+  "width": 625.2,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 51.55,
+  "end": 52.63,
+  "text": "prison before but",
+  "width": 866.4,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 52.63,
+  "end": 53.42,
+  "text": "nobody has ever",
+  "width": 819.3,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 53.42,
+  "end": 54.14,
+  "text": "been charged",
+  "width": 680.8,
+  "slot": 14
+ },
+ {
+  "i": 70,
+  "start": 54.51,
+  "end": 55.14,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 55.14,
+  "end": 55.75,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 55.75,
+  "end": 56.19,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
