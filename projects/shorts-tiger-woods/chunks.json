@@ -1,0 +1,586 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.7,
+  "text": "Tiger Woods won",
+  "width": 852.9,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.7,
+  "end": 1.41,
+  "text": "the Masters by",
+  "width": 740.4,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.41,
+  "end": 2.19,
+  "text": "twelve shots at",
+  "width": 760.8,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.19,
+  "end": 3.11,
+  "text": "twenty-one the",
+  "width": 767.2,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.11,
+  "end": 3.91,
+  "text": "biggest margin in",
+  "width": 883.3,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 3.91,
+  "end": 4.98,
+  "text": "Masters history in",
+  "width": 903.8,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.98,
+  "end": 5.32,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.32,
+  "end": 6.26,
+  "text": "ninety-seven and",
+  "width": 857.4,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 6.26,
+  "end": 6.93,
+  "text": "golf changed",
+  "width": 649.3,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.93,
+  "end": 7.4,
+  "text": "forever",
+  "width": 362.5,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.85,
+  "end": 8.77,
+  "text": "A child prodigy",
+  "width": 745.0,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 8.77,
+  "end": 9.44,
+  "text": "from Cypress",
+  "width": 654.0,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 9.62,
+  "end": 10.64,
+  "text": "California on",
+  "width": 641.3,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 10.64,
+  "end": 11.56,
+  "text": "television at two",
+  "width": 832.0,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 11.75,
+  "end": 12.09,
+  "text": "he turned",
+  "width": 493.4,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 12.09,
+  "end": 12.73,
+  "text": "professional in",
+  "width": 737.0,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.73,
+  "end": 13.08,
+  "text": "nineteen",
+  "width": 448.3,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 13.08,
+  "end": 13.74,
+  "text": "ninety-six",
+  "width": 491.5,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 14.21,
+  "end": 14.73,
+  "text": "Over the next",
+  "width": 685.2,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.73,
+  "end": 15.25,
+  "text": "decade he",
+  "width": 507.4,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.25,
+  "end": 16.16,
+  "text": "dominated golf",
+  "width": 766.2,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 16.16,
+  "end": 16.66,
+  "text": "like no one",
+  "width": 548.4,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 16.66,
+  "end": 17.21,
+  "text": "before him",
+  "width": 545.9,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.45,
+  "end": 18.08,
+  "text": "winning fourteen",
+  "width": 872.0,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 18.08,
+  "end": 19.0,
+  "text": "majors by two",
+  "width": 707.2,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.0,
+  "end": 19.54,
+  "text": "thousand and",
+  "width": 691.2,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.54,
+  "end": 20.46,
+  "text": "eight In two",
+  "width": 609.5,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 20.46,
+  "end": 21.29,
+  "text": "thousand and one",
+  "width": 903.9,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 21.29,
+  "end": 21.92,
+  "text": "he held all",
+  "width": 516.8,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 21.92,
+  "end": 22.72,
+  "text": "four majors at",
+  "width": 713.7,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 22.72,
+  "end": 23.76,
+  "text": "once the Tiger",
+  "width": 714.5,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 23.76,
+  "end": 24.76,
+  "text": "Slam a feat",
+  "width": 558.2,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 24.76,
+  "end": 25.52,
+  "text": "never achieved",
+  "width": 754.6,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 25.52,
+  "end": 26.04,
+  "text": "before",
+  "width": 325.5,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 26.52,
+  "end": 27.0,
+  "text": "Then in two",
+  "width": 587.5,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 27.0,
+  "end": 27.81,
+  "text": "thousand and nine",
+  "width": 938.2,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 27.99,
+  "end": 28.81,
+  "text": "scandal destroyed",
+  "width": 905.5,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 28.81,
+  "end": 29.46,
+  "text": "his marriage and",
+  "width": 850.0,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 29.46,
+  "end": 30.29,
+  "text": "his image and",
+  "width": 698.8,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 30.29,
+  "end": 31.07,
+  "text": "sponsors walked",
+  "width": 834.2,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 31.07,
+  "end": 31.47,
+  "text": "away",
+  "width": 263.3,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 31.97,
+  "end": 32.75,
+  "text": "Injuries followed",
+  "width": 841.0,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 32.93,
+  "end": 33.48,
+  "text": "four back",
+  "width": 474.8,
+  "slot": 1
+ },
+ {
+  "i": 43,
+  "start": 33.48,
+  "end": 34.41,
+  "text": "surgeries and by",
+  "width": 826.5,
+  "slot": 1
+ },
+ {
+  "i": 44,
+  "start": 34.41,
+  "end": 35.16,
+  "text": "two thousand and",
+  "width": 908.1,
+  "slot": 1
+ },
+ {
+  "i": 45,
+  "start": 35.16,
+  "end": 35.91,
+  "text": "seventeen he",
+  "width": 666.6,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 35.91,
+  "end": 36.8,
+  "text": "could barely walk",
+  "width": 876.9,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 37.17,
+  "end": 37.66,
+  "text": "But in April",
+  "width": 563.2,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 37.66,
+  "end": 38.44,
+  "text": "two thousand and",
+  "width": 908.1,
+  "slot": 12
+ },
+ {
+  "i": 49,
+  "start": 38.44,
+  "end": 39.56,
+  "text": "nineteen eleven",
+  "width": 802.7,
+  "slot": 8
+ },
+ {
+  "i": 50,
+  "start": 39.56,
+  "end": 40.14,
+  "text": "years after his",
+  "width": 716.4,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 40.14,
+  "end": 41.19,
+  "text": "last major he",
+  "width": 657.2,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 41.19,
+  "end": 41.84,
+  "text": "won the Masters",
+  "width": 835.4,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 41.84,
+  "end": 42.86,
+  "text": "again and Augusta",
+  "width": 938.9,
+  "slot": 3
+ },
+ {
+  "i": 54,
+  "start": 42.86,
+  "end": 43.27,
+  "text": "roared",
+  "width": 331.5,
+  "slot": 3
+ },
+ {
+  "i": 55,
+  "start": 43.73,
+  "end": 44.49,
+  "text": "Then in February",
+  "width": 847.7,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 44.49,
+  "end": 45.16,
+  "text": "two thousand and",
+  "width": 908.1,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 45.16,
+  "end": 46.18,
+  "text": "twenty-one a car",
+  "width": 842.6,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 46.18,
+  "end": 46.87,
+  "text": "crash shattered",
+  "width": 784.1,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 46.87,
+  "end": 47.56,
+  "text": "his right leg",
+  "width": 599.1,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 47.83,
+  "end": 48.21,
+  "text": "yet he fought",
+  "width": 674.9,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 48.21,
+  "end": 48.76,
+  "text": "his way back",
+  "width": 637.9,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 48.76,
+  "end": 49.6,
+  "text": "to walking and",
+  "width": 744.7,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 49.6,
+  "end": 50.11,
+  "text": "to golf",
+  "width": 325.7,
+  "slot": 14
+ },
+ {
+  "i": 64,
+  "start": 50.55,
+  "end": 51.37,
+  "text": "Fifteen majors",
+  "width": 723.5,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 51.56,
+  "end": 52.2,
+  "text": "eighty-two tour",
+  "width": 784.4,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 52.2,
+  "end": 53.17,
+  "text": "wins the greatest",
+  "width": 873.5,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 53.17,
+  "end": 53.57,
+  "text": "comeback the",
+  "width": 701.9,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 53.57,
+  "end": 54.3,
+  "text": "sport has ever",
+  "width": 710.0,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 54.3,
+  "end": 54.66,
+  "text": "seen",
+  "width": 233.6,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 55.08,
+  "end": 55.66,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 71,
+  "start": 55.66,
+  "end": 56.27,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 72,
+  "start": 56.27,
+  "end": 56.72,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
