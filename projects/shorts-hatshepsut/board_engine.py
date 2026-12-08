@@ -284,7 +284,7 @@ K = [
      (37.28, 2700, 6309, 0.88, 0),   # defaced_horus punch ("erasing") — 0.05s snap
      (38.0, 2700, 6309, 0.89, 0),    # horus hold (ERASED stamp 37.28)
      (39.33, 2700, 6309, 0.89, 0),    # horus hold (snap next)
-     (40.15, 2700, 6309, 0.89, 0),    # horus hold (snap next)
+     (40.15, 2700, 6290, 0.90, 0),    # horus drift (was frozen 39.33-40.15; slow push)
      (40.20, 900, 4023, 0.88, 0),    # thutmose punch ("Thutmose") — 0.05s snap
      (40.9, 900, 4023, 0.89, 0),     # thutmose hold
      (42.0, 900, 4014, 0.90, 0),     # thutmose drift ("no one can prove it")
@@ -293,13 +293,13 @@ K = [
      (42.98, 1800, 4700, 0.43, 0),   # cluster hold (snap next)
      (43.03, 900, 5559, 0.88, 0),    # statue_seated punch ("statues") — 0.05s snap
      (43.8, 900, 5559, 0.89, 0),     # seated hold
-     (44.52, 900, 5559, 0.89, 0),    # seated hold (snap next)
+     (44.52, 900, 5540, 0.90, 0),    # seated drift (was frozen 43.8-44.52; slow push)
      (44.57, 900, 6309, 0.88, 0),    # temple_pano punch ("temple") — 0.05s snap
      (45.2, 900, 6309, 0.89, 0),     # pano hold
      (46.0, 900, 6300, 0.90, 0),     # pano drift ("her name is back on the walls")
      (47.68, 900, 6300, 0.90, 0),    # pano hold (snap next)
      (47.73, 1800, 4700, 0.43, 0),   # L9 cluster Rows C-F - 0.05s snap
-     (49.16, 1800, 4700, 0.43, 0),   # L9 cluster hold (snap next)
+     (49.16, 1800, 4670, 0.435, 0),   # L9 cluster drift (was frozen 47.73-49.16; slow push)
      (49.21, 1200, 1250, 0.85, 0),   # temple punch ("temple") — 0.05s snap
      (49.9, 1200, 1250, 0.86, 0),    # temple hold
      (50.65, 1200, 1250, 0.86, 0),   # temple hold (snap next; CTA_T 50.7)
