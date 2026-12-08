@@ -1,0 +1,977 @@
+[
+ {
+  "word": "Everyone",
+  "start": 0.0,
+  "end": 0.37
+ },
+ {
+  "word": "knows",
+  "start": 0.37,
+  "end": 0.66
+ },
+ {
+  "word": "Nero",
+  "start": 0.66,
+  "end": 1.06
+ },
+ {
+  "word": "fiddled",
+  "start": 1.06,
+  "end": 1.43
+ },
+ {
+  "word": "while",
+  "start": 1.43,
+  "end": 1.57
+ },
+ {
+  "word": "Rome",
+  "start": 1.57,
+  "end": 1.9
+ },
+ {
+  "word": "burned",
+  "start": 1.9,
+  "end": 2.25
+ },
+ {
+  "word": "and",
+  "start": 2.44,
+  "end": 2.58
+ },
+ {
+  "word": "it",
+  "start": 2.58,
+  "end": 2.65
+ },
+ {
+  "word": "never",
+  "start": 2.65,
+  "end": 2.89
+ },
+ {
+  "word": "happened",
+  "start": 2.89,
+  "end": 3.32
+ },
+ {
+  "word": "because",
+  "start": 3.53,
+  "end": 3.76
+ },
+ {
+  "word": "the",
+  "start": 3.76,
+  "end": 3.83
+ },
+ {
+  "word": "fiddle",
+  "start": 3.83,
+  "end": 4.11
+ },
+ {
+  "word": "had",
+  "start": 4.11,
+  "end": 4.22
+ },
+ {
+  "word": "not",
+  "start": 4.22,
+  "end": 4.42
+ },
+ {
+  "word": "been",
+  "start": 4.42,
+  "end": 4.53
+ },
+ {
+  "word": "invented",
+  "start": 4.53,
+  "end": 4.98
+ },
+ {
+  "word": "yet",
+  "start": 4.98,
+  "end": 5.27
+ },
+ {
+  "word": "In",
+  "start": 5.79,
+  "end": 5.88
+ },
+ {
+  "word": "the",
+  "start": 5.88,
+  "end": 5.96
+ },
+ {
+  "word": "year",
+  "start": 5.96,
+  "end": 6.14
+ },
+ {
+  "word": "sixty-four",
+  "start": 6.14,
+  "end": 6.8
+ },
+ {
+  "word": "a",
+  "start": 6.96,
+  "end": 6.99
+ },
+ {
+  "word": "fire",
+  "start": 6.99,
+  "end": 7.4
+ },
+ {
+  "word": "started",
+  "start": 7.4,
+  "end": 7.74
+ },
+ {
+  "word": "by",
+  "start": 7.74,
+  "end": 7.84
+ },
+ {
+  "word": "the",
+  "start": 7.84,
+  "end": 7.92
+ },
+ {
+  "word": "Circus",
+  "start": 7.92,
+  "end": 8.27
+ },
+ {
+  "word": "Maximus",
+  "start": 8.27,
+  "end": 8.97
+ },
+ {
+  "word": "and",
+  "start": 9.18,
+  "end": 9.31
+ },
+ {
+  "word": "for",
+  "start": 9.31,
+  "end": 9.42
+ },
+ {
+  "word": "six",
+  "start": 9.42,
+  "end": 9.68
+ },
+ {
+  "word": "days",
+  "start": 9.68,
+  "end": 10.02
+ },
+ {
+  "word": "it",
+  "start": 10.02,
+  "end": 10.15
+ },
+ {
+  "word": "ate",
+  "start": 10.15,
+  "end": 10.33
+ },
+ {
+  "word": "Rome",
+  "start": 10.33,
+  "end": 10.74
+ },
+ {
+  "word": "destroying",
+  "start": 10.94,
+  "end": 11.45
+ },
+ {
+  "word": "three",
+  "start": 11.45,
+  "end": 11.68
+ },
+ {
+  "word": "of",
+  "start": 11.68,
+  "end": 11.75
+ },
+ {
+  "word": "its",
+  "start": 11.75,
+  "end": 11.88
+ },
+ {
+  "word": "fourteen",
+  "start": 11.88,
+  "end": 12.31
+ },
+ {
+  "word": "districts",
+  "start": 12.31,
+  "end": 12.75
+ },
+ {
+  "word": "and",
+  "start": 12.75,
+  "end": 12.88
+ },
+ {
+  "word": "damaging",
+  "start": 12.88,
+  "end": 13.37
+ },
+ {
+  "word": "seven",
+  "start": 13.37,
+  "end": 13.78
+ },
+ {
+  "word": "Nero",
+  "start": 14.3,
+  "end": 14.71
+ },
+ {
+  "word": "was",
+  "start": 14.71,
+  "end": 14.94
+ },
+ {
+  "word": "thirty-five",
+  "start": 14.94,
+  "end": 15.44
+ },
+ {
+  "word": "miles",
+  "start": 15.44,
+  "end": 15.77
+ },
+ {
+  "word": "away",
+  "start": 15.77,
+  "end": 16.02
+ },
+ {
+  "word": "at",
+  "start": 16.02,
+  "end": 16.12
+ },
+ {
+  "word": "Antium",
+  "start": 16.12,
+  "end": 16.74
+ },
+ {
+  "word": "and",
+  "start": 16.94,
+  "end": 17.06
+ },
+ {
+  "word": "he",
+  "start": 17.06,
+  "end": 17.14
+ },
+ {
+  "word": "came",
+  "start": 17.14,
+  "end": 17.42
+ },
+ {
+  "word": "back",
+  "start": 17.42,
+  "end": 17.67
+ },
+ {
+  "word": "and",
+  "start": 17.67,
+  "end": 17.76
+ },
+ {
+  "word": "opened",
+  "start": 17.76,
+  "end": 18.05
+ },
+ {
+  "word": "his",
+  "start": 18.05,
+  "end": 18.2
+ },
+ {
+  "word": "gardens",
+  "start": 18.2,
+  "end": 18.62
+ },
+ {
+  "word": "to",
+  "start": 18.62,
+  "end": 18.72
+ },
+ {
+  "word": "the",
+  "start": 18.72,
+  "end": 18.8
+ },
+ {
+  "word": "homeless",
+  "start": 18.8,
+  "end": 19.31
+ },
+ {
+  "word": "The",
+  "start": 19.68,
+  "end": 19.76
+ },
+ {
+  "word": "writers",
+  "start": 19.76,
+  "end": 20.18
+ },
+ {
+  "word": "say",
+  "start": 20.18,
+  "end": 20.34
+ },
+ {
+  "word": "he",
+  "start": 20.34,
+  "end": 20.45
+ },
+ {
+  "word": "sang",
+  "start": 20.45,
+  "end": 20.73
+ },
+ {
+  "word": "of",
+  "start": 20.73,
+  "end": 20.81
+ },
+ {
+  "word": "Troy's",
+  "start": 20.81,
+  "end": 21.37
+ },
+ {
+  "word": "fall",
+  "start": 21.37,
+  "end": 21.65
+ },
+ {
+  "word": "while",
+  "start": 21.65,
+  "end": 21.8
+ },
+ {
+  "word": "the",
+  "start": 21.8,
+  "end": 21.87
+ },
+ {
+  "word": "city",
+  "start": 21.87,
+  "end": 22.12
+ },
+ {
+  "word": "burned",
+  "start": 22.12,
+  "end": 22.52
+ },
+ {
+  "word": "but",
+  "start": 22.89,
+  "end": 23.01
+ },
+ {
+  "word": "Tacitus",
+  "start": 23.01,
+  "end": 23.52
+ },
+ {
+  "word": "calls",
+  "start": 23.52,
+  "end": 23.84
+ },
+ {
+  "word": "it",
+  "start": 23.84,
+  "end": 23.9
+ },
+ {
+  "word": "only",
+  "start": 23.9,
+  "end": 24.19
+ },
+ {
+  "word": "a",
+  "start": 24.19,
+  "end": 24.23
+ },
+ {
+  "word": "rumour",
+  "start": 24.23,
+  "end": 24.69
+ },
+ {
+  "word": "Then",
+  "start": 25.05,
+  "end": 25.16
+ },
+ {
+  "word": "he",
+  "start": 25.16,
+  "end": 25.25
+ },
+ {
+  "word": "did",
+  "start": 25.25,
+  "end": 25.43
+ },
+ {
+  "word": "something",
+  "start": 25.43,
+  "end": 25.77
+ },
+ {
+  "word": "worse",
+  "start": 25.77,
+  "end": 26.07
+ },
+ {
+  "word": "because",
+  "start": 26.25,
+  "end": 26.48
+ },
+ {
+  "word": "to",
+  "start": 26.48,
+  "end": 26.58
+ },
+ {
+  "word": "clear",
+  "start": 26.58,
+  "end": 26.86
+ },
+ {
+  "word": "his",
+  "start": 26.86,
+  "end": 27.01
+ },
+ {
+  "word": "own",
+  "start": 27.01,
+  "end": 27.21
+ },
+ {
+  "word": "name",
+  "start": 27.21,
+  "end": 27.48
+ },
+ {
+  "word": "he",
+  "start": 27.64,
+  "end": 27.77
+ },
+ {
+  "word": "blamed",
+  "start": 27.77,
+  "end": 28.1
+ },
+ {
+  "word": "the",
+  "start": 28.1,
+  "end": 28.17
+ },
+ {
+  "word": "Christians",
+  "start": 28.17,
+  "end": 28.65
+ },
+ {
+  "word": "of",
+  "start": 28.65,
+  "end": 28.77
+ },
+ {
+  "word": "Rome",
+  "start": 28.77,
+  "end": 29.11
+ },
+ {
+  "word": "and",
+  "start": 29.38,
+  "end": 29.53
+ },
+ {
+  "word": "Tacitus",
+  "start": 29.53,
+  "end": 30.07
+ },
+ {
+  "word": "says",
+  "start": 30.07,
+  "end": 30.27
+ },
+ {
+  "word": "they",
+  "start": 30.27,
+  "end": 30.36
+ },
+ {
+  "word": "were",
+  "start": 30.36,
+  "end": 30.48
+ },
+ {
+  "word": "torn",
+  "start": 30.48,
+  "end": 30.75
+ },
+ {
+  "word": "by",
+  "start": 30.75,
+  "end": 30.9
+ },
+ {
+  "word": "dogs",
+  "start": 30.9,
+  "end": 31.42
+ },
+ {
+  "word": "and",
+  "start": 31.42,
+  "end": 31.56
+ },
+ {
+  "word": "burned",
+  "start": 31.56,
+  "end": 31.83
+ },
+ {
+  "word": "to",
+  "start": 31.83,
+  "end": 31.93
+ },
+ {
+  "word": "light",
+  "start": 31.93,
+  "end": 32.2
+ },
+ {
+  "word": "his",
+  "start": 32.2,
+  "end": 32.35
+ },
+ {
+  "word": "gardens",
+  "start": 32.35,
+  "end": 32.9
+ },
+ {
+  "word": "On",
+  "start": 33.39,
+  "end": 33.53
+ },
+ {
+  "word": "the",
+  "start": 33.53,
+  "end": 33.6
+ },
+ {
+  "word": "burned",
+  "start": 33.6,
+  "end": 33.9
+ },
+ {
+  "word": "land",
+  "start": 33.9,
+  "end": 34.13
+ },
+ {
+  "word": "he",
+  "start": 34.13,
+  "end": 34.23
+ },
+ {
+  "word": "built",
+  "start": 34.23,
+  "end": 34.49
+ },
+ {
+  "word": "his",
+  "start": 34.49,
+  "end": 34.62
+ },
+ {
+  "word": "golden",
+  "start": 34.62,
+  "end": 35.03
+ },
+ {
+  "word": "palace",
+  "start": 35.03,
+  "end": 35.44
+ },
+ {
+  "word": "the",
+  "start": 35.62,
+  "end": 35.7
+ },
+ {
+  "word": "Domus",
+  "start": 35.7,
+  "end": 36.16
+ },
+ {
+  "word": "Aurea",
+  "start": 36.16,
+  "end": 36.53
+ },
+ {
+  "word": "He",
+  "start": 36.93,
+  "end": 37.02
+ },
+ {
+  "word": "had",
+  "start": 37.02,
+  "end": 37.12
+ },
+ {
+  "word": "already",
+  "start": 37.12,
+  "end": 37.4
+ },
+ {
+  "word": "killed",
+  "start": 37.4,
+  "end": 37.69
+ },
+ {
+  "word": "his",
+  "start": 37.69,
+  "end": 37.84
+ },
+ {
+  "word": "mother",
+  "start": 37.84,
+  "end": 38.14
+ },
+ {
+  "word": "Agrippina",
+  "start": 38.14,
+  "end": 38.85
+ },
+ {
+  "word": "in",
+  "start": 38.85,
+  "end": 38.94
+ },
+ {
+  "word": "the",
+  "start": 38.94,
+  "end": 39.01
+ },
+ {
+  "word": "year",
+  "start": 39.01,
+  "end": 39.18
+ },
+ {
+  "word": "fifty-nine",
+  "start": 39.18,
+  "end": 39.83
+ },
+ {
+  "word": "and",
+  "start": 40.0,
+  "end": 40.13
+ },
+ {
+  "word": "his",
+  "start": 40.13,
+  "end": 40.26
+ },
+ {
+  "word": "wife",
+  "start": 40.26,
+  "end": 40.54
+ },
+ {
+  "word": "Octavia",
+  "start": 40.54,
+  "end": 41.44
+ },
+ {
+  "word": "in",
+  "start": 41.44,
+  "end": 41.54
+ },
+ {
+  "word": "the",
+  "start": 41.54,
+  "end": 41.61
+ },
+ {
+  "word": "year",
+  "start": 41.61,
+  "end": 41.82
+ },
+ {
+  "word": "sixty-two",
+  "start": 41.82,
+  "end": 42.43
+ },
+ {
+  "word": "In",
+  "start": 42.92,
+  "end": 43.01
+ },
+ {
+  "word": "the",
+  "start": 43.01,
+  "end": 43.09
+ },
+ {
+  "word": "year",
+  "start": 43.09,
+  "end": 43.27
+ },
+ {
+  "word": "sixty-eight",
+  "start": 43.27,
+  "end": 43.86
+ },
+ {
+  "word": "the",
+  "start": 44.05,
+  "end": 44.12
+ },
+ {
+  "word": "Senate",
+  "start": 44.12,
+  "end": 44.38
+ },
+ {
+  "word": "declared",
+  "start": 44.38,
+  "end": 44.76
+ },
+ {
+  "word": "him",
+  "start": 44.76,
+  "end": 44.86
+ },
+ {
+  "word": "a",
+  "start": 44.86,
+  "end": 44.9
+ },
+ {
+  "word": "public",
+  "start": 44.9,
+  "end": 45.3
+ },
+ {
+  "word": "enemy",
+  "start": 45.3,
+  "end": 45.63
+ },
+ {
+  "word": "and",
+  "start": 45.84,
+  "end": 45.98
+ },
+ {
+  "word": "Nero",
+  "start": 45.98,
+  "end": 46.35
+ },
+ {
+  "word": "took",
+  "start": 46.35,
+  "end": 46.54
+ },
+ {
+  "word": "his",
+  "start": 46.54,
+  "end": 46.69
+ },
+ {
+  "word": "own",
+  "start": 46.69,
+  "end": 46.85
+ },
+ {
+  "word": "life",
+  "start": 46.85,
+  "end": 47.1
+ },
+ {
+  "word": "and",
+  "start": 47.29,
+  "end": 47.38
+ },
+ {
+  "word": "Suetonius",
+  "start": 47.38,
+  "end": 48.21
+ },
+ {
+  "word": "says",
+  "start": 48.21,
+  "end": 48.39
+ },
+ {
+  "word": "his",
+  "start": 48.39,
+  "end": 48.53
+ },
+ {
+  "word": "last",
+  "start": 48.53,
+  "end": 48.83
+ },
+ {
+  "word": "words",
+  "start": 48.83,
+  "end": 49.16
+ },
+ {
+  "word": "were",
+  "start": 49.16,
+  "end": 49.38
+ },
+ {
+  "word": "what",
+  "start": 49.57,
+  "end": 49.72
+ },
+ {
+  "word": "an",
+  "start": 49.72,
+  "end": 49.8
+ },
+ {
+  "word": "artist",
+  "start": 49.8,
+  "end": 50.16
+ },
+ {
+  "word": "dies",
+  "start": 50.16,
+  "end": 50.48
+ },
+ {
+  "word": "in",
+  "start": 50.48,
+  "end": 50.57
+ },
+ {
+  "word": "me",
+  "start": 50.57,
+  "end": 50.81
+ },
+ {
+  "word": "The",
+  "start": 51.15,
+  "end": 51.22
+ },
+ {
+  "word": "fiddle",
+  "start": 51.22,
+  "end": 51.43
+ },
+ {
+  "word": "was",
+  "start": 51.43,
+  "end": 51.6
+ },
+ {
+  "word": "a",
+  "start": 51.6,
+  "end": 51.63
+ },
+ {
+  "word": "lie",
+  "start": 51.63,
+  "end": 51.97
+ },
+ {
+  "word": "but",
+  "start": 52.16,
+  "end": 52.3
+ },
+ {
+  "word": "the",
+  "start": 52.3,
+  "end": 52.37
+ },
+ {
+  "word": "fire",
+  "start": 52.37,
+  "end": 52.83
+ },
+ {
+  "word": "and",
+  "start": 52.83,
+  "end": 52.92
+ },
+ {
+  "word": "the",
+  "start": 52.92,
+  "end": 52.98
+ },
+ {
+  "word": "blame",
+  "start": 52.98,
+  "end": 53.35
+ },
+ {
+  "word": "were",
+  "start": 53.35,
+  "end": 53.45
+ },
+ {
+  "word": "real",
+  "start": 53.45,
+  "end": 53.87
+ },
+ {
+  "word": "Watch",
+  "start": 54.22,
+  "end": 54.52
+ },
+ {
+  "word": "the",
+  "start": 54.52,
+  "end": 54.59
+ },
+ {
+  "word": "full",
+  "start": 54.59,
+  "end": 54.8
+ },
+ {
+  "word": "story",
+  "start": 54.8,
+  "end": 55.17
+ },
+ {
+  "word": "on",
+  "start": 55.17,
+  "end": 55.29
+ },
+ {
+  "word": "the",
+  "start": 55.29,
+  "end": 55.36
+ },
+ {
+  "word": "channel",
+  "start": 55.36,
+  "end": 55.83
+ }
+]

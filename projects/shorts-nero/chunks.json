@@ -1,0 +1,570 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.66,
+  "text": "Everyone knows",
+  "width": 809.9,
+  "slot": 1
+ },
+ {
+  "i": 1,
+  "start": 0.66,
+  "end": 1.57,
+  "text": "Nero fiddled while",
+  "width": 917.8,
+  "slot": 1
+ },
+ {
+  "i": 2,
+  "start": 1.57,
+  "end": 2.58,
+  "text": "Rome burned and",
+  "width": 889.1,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.58,
+  "end": 3.32,
+  "text": "it never happened",
+  "width": 910.0,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 3.53,
+  "end": 4.11,
+  "text": "because the fiddle",
+  "width": 914.3,
+  "slot": 1
+ },
+ {
+  "i": 5,
+  "start": 4.11,
+  "end": 4.53,
+  "text": "had not been",
+  "width": 659.6,
+  "slot": 1
+ },
+ {
+  "i": 6,
+  "start": 4.53,
+  "end": 5.27,
+  "text": "invented yet",
+  "width": 629.1,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 5.79,
+  "end": 6.14,
+  "text": "In the year",
+  "width": 546.6,
+  "slot": 16
+ },
+ {
+  "i": 8,
+  "start": 6.14,
+  "end": 7.4,
+  "text": "sixty-four a fire",
+  "width": 766.3,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 7.4,
+  "end": 7.92,
+  "text": "started by the",
+  "width": 703.1,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 7.92,
+  "end": 8.97,
+  "text": "Circus Maximus",
+  "width": 787.0,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 9.18,
+  "end": 9.68,
+  "text": "and for six",
+  "width": 525.4,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 9.68,
+  "end": 10.33,
+  "text": "days it ate",
+  "width": 519.1,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 10.33,
+  "end": 11.45,
+  "text": "Rome destroying",
+  "width": 846.4,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 11.45,
+  "end": 11.88,
+  "text": "three of its",
+  "width": 546.9,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 11.88,
+  "end": 12.75,
+  "text": "fourteen districts",
+  "width": 872.3,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 12.75,
+  "end": 13.37,
+  "text": "and damaging",
+  "width": 720.5,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 13.37,
+  "end": 13.78,
+  "text": "seven",
+  "width": 288.5,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 14.3,
+  "end": 14.94,
+  "text": "Nero was",
+  "width": 467.4,
+  "slot": 1
+ },
+ {
+  "i": 19,
+  "start": 14.94,
+  "end": 15.77,
+  "text": "thirty-five miles",
+  "width": 796.7,
+  "slot": 1
+ },
+ {
+  "i": 20,
+  "start": 15.77,
+  "end": 16.74,
+  "text": "away at Antium",
+  "width": 791.6,
+  "slot": 1
+ },
+ {
+  "i": 21,
+  "start": 16.94,
+  "end": 17.42,
+  "text": "and he came",
+  "width": 635.3,
+  "slot": 1
+ },
+ {
+  "i": 22,
+  "start": 17.42,
+  "end": 18.05,
+  "text": "back and opened",
+  "width": 850.9,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 18.05,
+  "end": 18.72,
+  "text": "his gardens to",
+  "width": 708.1,
+  "slot": 1
+ },
+ {
+  "i": 24,
+  "start": 18.72,
+  "end": 19.76,
+  "text": "the homeless The",
+  "width": 876.8,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.76,
+  "end": 20.45,
+  "text": "writers say he",
+  "width": 702.9,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 20.45,
+  "end": 21.37,
+  "text": "sang of Troy's",
+  "width": 682.1,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 21.37,
+  "end": 21.87,
+  "text": "fall while the",
+  "width": 651.7,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 21.87,
+  "end": 23.01,
+  "text": "city burned but",
+  "width": 769.1,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 23.01,
+  "end": 23.9,
+  "text": "Tacitus calls it",
+  "width": 699.5,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 23.9,
+  "end": 24.69,
+  "text": "only a rumour",
+  "width": 709.8,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 25.05,
+  "end": 25.43,
+  "text": "Then he did",
+  "width": 582.3,
+  "slot": 1
+ },
+ {
+  "i": 32,
+  "start": 25.43,
+  "end": 26.07,
+  "text": "something worse",
+  "width": 865.2,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 26.25,
+  "end": 26.86,
+  "text": "because to clear",
+  "width": 812.8,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 26.86,
+  "end": 27.48,
+  "text": "his own name",
+  "width": 692.5,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 27.64,
+  "end": 28.17,
+  "text": "he blamed the",
+  "width": 719.8,
+  "slot": 1
+ },
+ {
+  "i": 36,
+  "start": 28.17,
+  "end": 28.77,
+  "text": "Christians of",
+  "width": 631.3,
+  "slot": 1
+ },
+ {
+  "i": 37,
+  "start": 28.77,
+  "end": 30.07,
+  "text": "Rome and Tacitus",
+  "width": 877.6,
+  "slot": 1
+ },
+ {
+  "i": 38,
+  "start": 30.07,
+  "end": 30.48,
+  "text": "says they were",
+  "width": 739.0,
+  "slot": 1
+ },
+ {
+  "i": 39,
+  "start": 30.48,
+  "end": 31.42,
+  "text": "torn by dogs",
+  "width": 624.8,
+  "slot": 1
+ },
+ {
+  "i": 40,
+  "start": 31.42,
+  "end": 31.93,
+  "text": "and burned to",
+  "width": 709.2,
+  "slot": 1
+ },
+ {
+  "i": 41,
+  "start": 31.93,
+  "end": 32.9,
+  "text": "light his gardens",
+  "width": 836.2,
+  "slot": 1
+ },
+ {
+  "i": 42,
+  "start": 33.39,
+  "end": 33.9,
+  "text": "On the burned",
+  "width": 728.0,
+  "slot": 3
+ },
+ {
+  "i": 43,
+  "start": 33.9,
+  "end": 34.49,
+  "text": "land he built",
+  "width": 630.1,
+  "slot": 3
+ },
+ {
+  "i": 44,
+  "start": 34.49,
+  "end": 35.44,
+  "text": "his golden palace",
+  "width": 866.8,
+  "slot": 3
+ },
+ {
+  "i": 45,
+  "start": 35.62,
+  "end": 36.53,
+  "text": "the Domus Aurea",
+  "width": 867.3,
+  "slot": 1
+ },
+ {
+  "i": 46,
+  "start": 36.93,
+  "end": 37.4,
+  "text": "He had already",
+  "width": 751.0,
+  "slot": 18
+ },
+ {
+  "i": 47,
+  "start": 37.4,
+  "end": 38.14,
+  "text": "killed his mother",
+  "width": 847.5,
+  "slot": 18
+ },
+ {
+  "i": 48,
+  "start": 38.14,
+  "end": 39.01,
+  "text": "Agrippina in the",
+  "width": 807.8,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 39.01,
+  "end": 40.13,
+  "text": "year fifty-nine and",
+  "width": 924.6,
+  "slot": 6
+ },
+ {
+  "i": 50,
+  "start": 40.13,
+  "end": 41.44,
+  "text": "his wife Octavia",
+  "width": 794.4,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 41.44,
+  "end": 41.82,
+  "text": "in the year",
+  "width": 538.2,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 41.82,
+  "end": 42.43,
+  "text": "sixty-two",
+  "width": 461.4,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 42.92,
+  "end": 43.27,
+  "text": "In the year",
+  "width": 546.6,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 43.27,
+  "end": 44.12,
+  "text": "sixty-eight the",
+  "width": 726.7,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 44.12,
+  "end": 44.76,
+  "text": "Senate declared",
+  "width": 799.3,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 44.76,
+  "end": 45.3,
+  "text": "him a public",
+  "width": 611.5,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 45.3,
+  "end": 46.35,
+  "text": "enemy and Nero",
+  "width": 826.1,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 46.35,
+  "end": 46.85,
+  "text": "took his own",
+  "width": 638.3,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 46.85,
+  "end": 48.21,
+  "text": "life and Suetonius",
+  "width": 897.0,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 48.21,
+  "end": 48.83,
+  "text": "says his last",
+  "width": 598.6,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 48.83,
+  "end": 49.72,
+  "text": "words were what",
+  "width": 858.2,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 49.72,
+  "end": 50.48,
+  "text": "an artist dies",
+  "width": 653.5,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 50.48,
+  "end": 51.22,
+  "text": "in me The",
+  "width": 488.2,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 51.22,
+  "end": 51.63,
+  "text": "fiddle was a",
+  "width": 593.5,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 51.63,
+  "end": 52.37,
+  "text": "lie but the",
+  "width": 512.7,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 52.37,
+  "end": 52.98,
+  "text": "fire and the",
+  "width": 581.3,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 52.98,
+  "end": 53.87,
+  "text": "blame were real",
+  "width": 804.1,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 54.22,
+  "end": 54.8,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 54.8,
+  "end": 55.36,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 2
+ },
+ {
+  "i": 70,
+  "start": 55.36,
+  "end": 55.83,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]
