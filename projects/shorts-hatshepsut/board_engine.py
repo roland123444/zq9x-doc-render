@@ -290,7 +290,7 @@ K = [
      (42.0, 900, 4014, 0.90, 0),     # thutmose drift ("no one can prove it")
      (42.40, 900, 4014, 0.90, 0),    # thutmose hold (snap next)
      (42.45, 1800, 4700, 0.43, 0),   # L7-tail cluster (caption 53 rides y0=100) - 0.05s snap
-     (42.98, 1800, 4700, 0.43, 0),   # cluster hold (snap next)
+     (43.02, 1800, 4700, 0.43, 0),   # cluster hold (snap next; 0.01s snap so no frame lands mid-snap)
      (43.03, 900, 5559, 0.88, 0),    # statue_seated punch ("statues") — 0.05s snap
      (43.8, 900, 5559, 0.89, 0),     # seated hold
      (44.52, 900, 5540, 0.90, 0),    # seated drift (was frozen 43.8-44.52; slow push)
@@ -339,7 +339,7 @@ TAGS = [
         ("thutmose_statue", "BLAMED \u2014 NOT PROVEN", 40.20, "above", 100),
         ("statue_seated", "SMASHED, NOT ERASED", 43.13, "below1", 0),
         ("temple_pano", "HER TEMPLE STILL STANDS", 44.57, "below1", 150),
-        ("temple_exterior", "THE TEMPLE OUTLIVED THEM", 49.24, "below1", -75),
+        ("temple_exterior", "THE TEMPLE OUTLIVED THEM", 49.24, "below1", -50),
        ]
 TAG_FONT_PX = 38
 TAG_CPS = 22  # typing speed, chars/s
