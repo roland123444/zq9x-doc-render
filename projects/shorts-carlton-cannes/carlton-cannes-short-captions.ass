@@ -1,0 +1,123 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.61,Cap1,,0,0,0,,A hundred and
+Dialogue: 0,0:00:00.61,0:00:01.44,Cap1,,0,0,0,,thirty-six million
+Dialogue: 0,0:00:01.44,0:00:01.92,Cap1,,0,0,0,,dollars in
+Dialogue: 0,0:00:01.92,0:00:03.17,Cap1,,0,0,0,,diamonds stolen
+Dialogue: 0,0:00:03.17,0:00:04.14,Cap1,,0,0,0,,in broad daylight
+Dialogue: 0,0:00:04.14,0:00:04.97,Cap1,,0,0,0,,from the Carlton
+Dialogue: 0,0:00:04.97,0:00:05.76,Cap1,,0,0,0,,in Cannes in
+Dialogue: 0,0:00:05.76,0:00:06.32,Cap1,,0,0,0,,about a minute
+Dialogue: 0,0:00:06.88,0:00:07.15,Cap2,,0,0,0,,It was the
+Dialogue: 0,0:00:07.15,0:00:07.65,Cap2,,0,0,0,,twenty-eighth of
+Dialogue: 0,0:00:07.65,0:00:08.52,Cap2,,0,0,0,,July twenty
+Dialogue: 0,0:00:08.52,0:00:09.39,Cap2,,0,0,0,,thirteen and the
+Dialogue: 0,0:00:09.39,0:00:10.28,Cap2,,0,0,0,,hotel was showing
+Dialogue: 0,0:00:10.28,0:00:10.96,Cap1,,0,0,0,,the diamonds of
+Dialogue: 0,0:00:10.96,0:00:11.59,Cap1,,0,0,0,,Lev Leviev
+Dialogue: 0,0:00:12.07,0:00:13.11,Cap1,,0,0,0,,One man wearing
+Dialogue: 0,0:00:13.11,0:00:13.59,Cap1,,0,0,0,,a cap and
+Dialogue: 0,0:00:13.59,0:00:14.16,Cap1,,0,0,0,,a scarf over
+Dialogue: 0,0:00:14.16,0:00:15.09,Cap1,,0,0,0,,his face slipped
+Dialogue: 0,0:00:15.09,0:00:15.50,Cap1,,0,0,0,,in through the
+Dialogue: 0,0:00:15.50,0:00:16.24,Cap1,,0,0,0,,French doors
+Dialogue: 0,0:00:16.44,0:00:17.47,Cap1,,0,0,0,,handgun in hand
+Dialogue: 0,0:00:17.82,0:00:18.39,Cap1,,0,0,0,,The guards were
+Dialogue: 0,0:00:18.39,0:00:19.26,Cap1,,0,0,0,,unarmed and in
+Dialogue: 0,0:00:19.26,0:00:19.88,Cap1,,0,0,0,,about sixty
+Dialogue: 0,0:00:19.88,0:00:20.46,Cap1,,0,0,0,,seconds he had
+Dialogue: 0,0:00:20.46,0:00:21.36,Cap1,,0,0,0,,filled a briefcase
+Dialogue: 0,0:00:21.36,0:00:22.03,Cap1,,0,0,0,,with seventy-two
+Dialogue: 0,0:00:22.03,0:00:22.58,Cap1,,0,0,0,,pieces
+Dialogue: 0,0:00:23.04,0:00:23.60,Cap1,,0,0,0,,Thirty-four were
+Dialogue: 0,0:00:23.60,0:00:24.24,Cap1,,0,0,0,,exceptional
+Dialogue: 0,0:00:24.42,0:00:24.88,Cap1,,0,0,0,,including a
+Dialogue: 0,0:00:24.88,0:00:25.89,Cap1,,0,0,0,,fifty-five carat
+Dialogue: 0,0:00:25.89,0:00:27.05,Cap1,,0,0,0,,diamond ring and
+Dialogue: 0,0:00:27.05,0:00:27.55,Cap1,,0,0,0,,then he walked
+Dialogue: 0,0:00:27.55,0:00:27.75,Cap1,,0,0,0,,out of a
+Dialogue: 0,0:00:27.75,0:00:28.48,Cap1,,0,0,0,,side door and
+Dialogue: 0,0:00:28.48,0:00:28.99,Cap1,,0,0,0,,vanished
+Dialogue: 0,0:00:29.47,0:00:30.15,Cap1,,0,0,0,,No shot was
+Dialogue: 0,0:00:30.15,0:00:30.99,Cap1,,0,0,0,,fired and no
+Dialogue: 0,0:00:30.99,0:00:31.63,Cap1,,0,0,0,,one was hurt
+Dialogue: 0,0:00:31.92,0:00:32.41,Cap1,,0,0,0,,and at first
+Dialogue: 0,0:00:32.41,0:00:32.98,Cap1,,0,0,0,,the police put
+Dialogue: 0,0:00:32.98,0:00:33.45,Cap1,,0,0,0,,the haul at
+Dialogue: 0,0:00:33.45,0:00:34.35,Cap1,,0,0,0,,fifty-three million
+Dialogue: 0,0:00:34.35,0:00:35.45,Cap1,,0,0,0,,dollars But the
+Dialogue: 0,0:00:35.45,0:00:36.22,Cap1,,0,0,0,,organisers had
+Dialogue: 0,0:00:36.22,0:00:36.84,Cap1,,0,0,0,,missed a second
+Dialogue: 0,0:00:36.84,0:00:37.50,Cap1,,0,0,0,,room and the
+Dialogue: 0,0:00:37.50,0:00:38.23,Cap1,,0,0,0,,true total was
+Dialogue: 0,0:00:38.23,0:00:38.82,Cap1,,0,0,0,,a hundred and
+Dialogue: 0,0:00:38.82,0:00:39.38,Cap1,,0,0,0,,three million
+Dialogue: 0,0:00:39.38,0:00:40.51,Cap1,,0,0,0,,euros the biggest
+Dialogue: 0,0:00:40.51,0:00:41.13,Cap1,,0,0,0,,jewel theft in
+Dialogue: 0,0:00:41.13,0:00:42.42,Cap12,,0,0,0,,France Ten days
+Dialogue: 0,0:00:42.42,0:00:43.29,Cap2,,0,0,0,,later the insurers
+Dialogue: 0,0:00:43.29,0:00:43.98,Cap1,,0,0,0,,offered a million
+Dialogue: 0,0:00:43.98,0:00:44.58,Cap1,,0,0,0,,euros for the
+Dialogue: 0,0:00:44.58,0:00:45.50,Cap17,,0,0,0,,jewels but the
+Dialogue: 0,0:00:45.50,0:00:46.24,Cap1,,0,0,0,,reward was never
+Dialogue: 0,0:00:46.24,0:00:46.97,Cap1,,0,0,0,,claimed and the
+Dialogue: 0,0:00:46.97,0:00:47.55,Cap1,,0,0,0,,diamonds were
+Dialogue: 0,0:00:47.55,0:00:48.83,Cap1,,0,0,0,,never found Some
+Dialogue: 0,0:00:48.83,0:00:49.50,Cap1,,0,0,0,,blamed the Pink
+Dialogue: 0,0:00:49.50,0:00:50.33,Cap1,,0,0,0,,Panthers whose
+Dialogue: 0,0:00:50.33,0:00:51.11,Cap1,,0,0,0,,man had escaped
+Dialogue: 0,0:00:51.11,0:00:51.55,Cap1,,0,0,0,,from a Swiss
+Dialogue: 0,0:00:51.55,0:00:52.63,Cap1,,0,0,0,,prison before but
+Dialogue: 0,0:00:52.63,0:00:53.42,Cap1,,0,0,0,,nobody has ever
+Dialogue: 0,0:00:53.42,0:00:54.14,Cap14,,0,0,0,,been charged
+Dialogue: 0,0:00:54.51,0:00:55.14,Cap1,,0,0,0,,Watch the full
+Dialogue: 0,0:00:55.14,0:00:55.75,Cap1,,0,0,0,,story on the
+Dialogue: 0,0:00:55.75,0:00:56.19,Cap1,,0,0,0,,channel
