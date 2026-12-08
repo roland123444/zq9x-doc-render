@@ -1,0 +1,927 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "word": "man",
+  "start": 0.18,
+  "end": 0.47
+ },
+ {
+  "word": "built",
+  "start": 0.47,
+  "end": 0.67
+ },
+ {
+  "word": "the",
+  "start": 0.67,
+  "end": 0.75
+ },
+ {
+  "word": "biggest",
+  "start": 0.75,
+  "end": 1.12
+ },
+ {
+  "word": "media",
+  "start": 1.12,
+  "end": 1.38
+ },
+ {
+  "word": "empire",
+  "start": 1.38,
+  "end": 1.84
+ },
+ {
+  "word": "on",
+  "start": 1.84,
+  "end": 1.98
+ },
+ {
+  "word": "earth",
+  "start": 1.98,
+  "end": 2.34
+ },
+ {
+  "word": "and",
+  "start": 2.56,
+  "end": 2.68
+ },
+ {
+  "word": "one",
+  "start": 2.68,
+  "end": 2.89
+ },
+ {
+  "word": "scandal",
+  "start": 2.89,
+  "end": 3.32
+ },
+ {
+  "word": "nearly",
+  "start": 3.32,
+  "end": 3.63
+ },
+ {
+  "word": "brought",
+  "start": 3.63,
+  "end": 3.9
+ },
+ {
+  "word": "it",
+  "start": 3.9,
+  "end": 3.99
+ },
+ {
+  "word": "down",
+  "start": 3.99,
+  "end": 4.36
+ },
+ {
+  "word": "Born",
+  "start": 4.89,
+  "end": 5.1
+ },
+ {
+  "word": "in",
+  "start": 5.1,
+  "end": 5.18
+ },
+ {
+  "word": "nineteen",
+  "start": 5.18,
+  "end": 5.54
+ },
+ {
+  "word": "thirty-one",
+  "start": 5.54,
+  "end": 6.13
+ },
+ {
+  "word": "in",
+  "start": 6.3,
+  "end": 6.45
+ },
+ {
+  "word": "Melbourne",
+  "start": 6.45,
+  "end": 6.88
+ },
+ {
+  "word": "Australia",
+  "start": 7.06,
+  "end": 7.74
+ },
+ {
+  "word": "Rupert",
+  "start": 7.96,
+  "end": 8.25
+ },
+ {
+  "word": "Murdoch",
+  "start": 8.25,
+  "end": 8.68
+ },
+ {
+  "word": "inherited",
+  "start": 8.68,
+  "end": 9.18
+ },
+ {
+  "word": "an",
+  "start": 9.18,
+  "end": 9.28
+ },
+ {
+  "word": "Adelaide",
+  "start": 9.28,
+  "end": 9.83
+ },
+ {
+  "word": "newspaper",
+  "start": 9.83,
+  "end": 10.41
+ },
+ {
+  "word": "at",
+  "start": 10.41,
+  "end": 10.51
+ },
+ {
+  "word": "twenty-one",
+  "start": 10.51,
+  "end": 11.02
+ },
+ {
+  "word": "In",
+  "start": 11.56,
+  "end": 11.65
+ },
+ {
+  "word": "nineteen",
+  "start": 11.65,
+  "end": 12.01
+ },
+ {
+  "word": "sixty-nine",
+  "start": 12.01,
+  "end": 12.71
+ },
+ {
+  "word": "he",
+  "start": 12.88,
+  "end": 13.02
+ },
+ {
+  "word": "bought",
+  "start": 13.02,
+  "end": 13.25
+ },
+ {
+  "word": "The",
+  "start": 13.25,
+  "end": 13.33
+ },
+ {
+  "word": "Sun",
+  "start": 13.33,
+  "end": 13.71
+ },
+ {
+  "word": "and",
+  "start": 13.71,
+  "end": 13.83
+ },
+ {
+  "word": "the",
+  "start": 13.83,
+  "end": 13.89
+ },
+ {
+  "word": "News",
+  "start": 13.89,
+  "end": 14.21
+ },
+ {
+  "word": "of",
+  "start": 14.21,
+  "end": 14.29
+ },
+ {
+  "word": "the",
+  "start": 14.29,
+  "end": 14.36
+ },
+ {
+  "word": "World",
+  "start": 14.36,
+  "end": 14.73
+ },
+ {
+  "word": "and",
+  "start": 15.01,
+  "end": 15.15
+ },
+ {
+  "word": "turned",
+  "start": 15.15,
+  "end": 15.39
+ },
+ {
+  "word": "them",
+  "start": 15.39,
+  "end": 15.52
+ },
+ {
+  "word": "into",
+  "start": 15.52,
+  "end": 15.67
+ },
+ {
+  "word": "the",
+  "start": 15.67,
+  "end": 15.76
+ },
+ {
+  "word": "best-selling",
+  "start": 15.76,
+  "end": 16.44
+ },
+ {
+  "word": "papers",
+  "start": 16.44,
+  "end": 16.92
+ },
+ {
+  "word": "in",
+  "start": 16.92,
+  "end": 17.05
+ },
+ {
+  "word": "Britain",
+  "start": 17.05,
+  "end": 17.45
+ },
+ {
+  "word": "In",
+  "start": 17.79,
+  "end": 17.89
+ },
+ {
+  "word": "nineteen",
+  "start": 17.89,
+  "end": 18.25
+ },
+ {
+  "word": "eighty-five",
+  "start": 18.25,
+  "end": 18.75
+ },
+ {
+  "word": "he",
+  "start": 18.92,
+  "end": 19.03
+ },
+ {
+  "word": "became",
+  "start": 19.03,
+  "end": 19.34
+ },
+ {
+  "word": "an",
+  "start": 19.34,
+  "end": 19.4
+ },
+ {
+  "word": "American",
+  "start": 19.4,
+  "end": 19.83
+ },
+ {
+  "word": "citizen",
+  "start": 19.83,
+  "end": 20.22
+ },
+ {
+  "word": "and",
+  "start": 20.22,
+  "end": 20.35
+ },
+ {
+  "word": "bought",
+  "start": 20.35,
+  "end": 20.55
+ },
+ {
+  "word": "Twentieth",
+  "start": 20.55,
+  "end": 20.9
+ },
+ {
+  "word": "Century",
+  "start": 20.9,
+  "end": 21.2
+ },
+ {
+  "word": "Fox",
+  "start": 21.2,
+  "end": 21.74
+ },
+ {
+  "word": "and",
+  "start": 22.07,
+  "end": 22.19
+ },
+ {
+  "word": "a",
+  "start": 22.19,
+  "end": 22.22
+ },
+ {
+  "word": "year",
+  "start": 22.22,
+  "end": 22.34
+ },
+ {
+  "word": "later",
+  "start": 22.34,
+  "end": 22.66
+ },
+ {
+  "word": "he",
+  "start": 22.83,
+  "end": 22.94
+ },
+ {
+  "word": "launched",
+  "start": 22.94,
+  "end": 23.24
+ },
+ {
+  "word": "the",
+  "start": 23.24,
+  "end": 23.3
+ },
+ {
+  "word": "Fox",
+  "start": 23.3,
+  "end": 23.7
+ },
+ {
+  "word": "network",
+  "start": 23.7,
+  "end": 24.12
+ },
+ {
+  "word": "and",
+  "start": 24.29,
+  "end": 24.4
+ },
+ {
+  "word": "in",
+  "start": 24.4,
+  "end": 24.49
+ },
+ {
+  "word": "nineteen",
+  "start": 24.49,
+  "end": 24.8
+ },
+ {
+  "word": "ninety-six",
+  "start": 24.8,
+  "end": 25.37
+ },
+ {
+  "word": "he",
+  "start": 25.53,
+  "end": 25.61
+ },
+ {
+  "word": "launched",
+  "start": 25.61,
+  "end": 25.95
+ },
+ {
+  "word": "Fox",
+  "start": 25.95,
+  "end": 26.28
+ },
+ {
+  "word": "News",
+  "start": 26.28,
+  "end": 26.63
+ },
+ {
+  "word": "His",
+  "start": 27.09,
+  "end": 27.24
+ },
+ {
+  "word": "empire",
+  "start": 27.24,
+  "end": 27.62
+ },
+ {
+  "word": "spanned",
+  "start": 27.62,
+  "end": 27.98
+ },
+ {
+  "word": "three",
+  "start": 27.98,
+  "end": 28.17
+ },
+ {
+  "word": "continents",
+  "start": 28.17,
+  "end": 28.66
+ },
+ {
+  "word": "and",
+  "start": 28.85,
+  "end": 28.96
+ },
+ {
+  "word": "no",
+  "start": 28.96,
+  "end": 29.1
+ },
+ {
+  "word": "one",
+  "start": 29.1,
+  "end": 29.26
+ },
+ {
+  "word": "person",
+  "start": 29.26,
+  "end": 29.59
+ },
+ {
+  "word": "reached",
+  "start": 29.59,
+  "end": 29.85
+ },
+ {
+  "word": "more",
+  "start": 29.85,
+  "end": 30.03
+ },
+ {
+  "word": "people",
+  "start": 30.03,
+  "end": 30.41
+ },
+ {
+  "word": "every",
+  "start": 30.41,
+  "end": 30.65
+ },
+ {
+  "word": "day",
+  "start": 30.65,
+  "end": 30.94
+ },
+ {
+  "word": "Then",
+  "start": 31.39,
+  "end": 31.56
+ },
+ {
+  "word": "in",
+  "start": 31.73,
+  "end": 31.84
+ },
+ {
+  "word": "two",
+  "start": 31.84,
+  "end": 32.01
+ },
+ {
+  "word": "thousand",
+  "start": 32.01,
+  "end": 32.4
+ },
+ {
+  "word": "and",
+  "start": 32.4,
+  "end": 32.5
+ },
+ {
+  "word": "eleven",
+  "start": 32.5,
+  "end": 32.87
+ },
+ {
+  "word": "the",
+  "start": 33.04,
+  "end": 33.12
+ },
+ {
+  "word": "News",
+  "start": 33.12,
+  "end": 33.41
+ },
+ {
+  "word": "of",
+  "start": 33.41,
+  "end": 33.48
+ },
+ {
+  "word": "the",
+  "start": 33.48,
+  "end": 33.54
+ },
+ {
+  "word": "World",
+  "start": 33.54,
+  "end": 33.83
+ },
+ {
+  "word": "was",
+  "start": 33.83,
+  "end": 33.95
+ },
+ {
+  "word": "caught",
+  "start": 33.95,
+  "end": 34.2
+ },
+ {
+  "word": "hacking",
+  "start": 34.2,
+  "end": 34.54
+ },
+ {
+  "word": "the",
+  "start": 34.54,
+  "end": 34.6
+ },
+ {
+  "word": "phone",
+  "start": 34.6,
+  "end": 34.88
+ },
+ {
+  "word": "of",
+  "start": 34.88,
+  "end": 34.96
+ },
+ {
+  "word": "a",
+  "start": 34.96,
+  "end": 35.0
+ },
+ {
+  "word": "murdered",
+  "start": 35.0,
+  "end": 35.36
+ },
+ {
+  "word": "schoolgirl",
+  "start": 35.36,
+  "end": 35.98
+ },
+ {
+  "word": "and",
+  "start": 36.17,
+  "end": 36.29
+ },
+ {
+  "word": "Murdoch",
+  "start": 36.29,
+  "end": 36.69
+ },
+ {
+  "word": "shut",
+  "start": 36.69,
+  "end": 36.93
+ },
+ {
+  "word": "the",
+  "start": 36.93,
+  "end": 37.01
+ },
+ {
+  "word": "paper",
+  "start": 37.01,
+  "end": 37.28
+ },
+ {
+  "word": "down",
+  "start": 37.28,
+  "end": 37.53
+ },
+ {
+  "word": "in",
+  "start": 37.53,
+  "end": 37.63
+ },
+ {
+  "word": "days",
+  "start": 37.63,
+  "end": 38.05
+ },
+ {
+  "word": "In",
+  "start": 38.42,
+  "end": 38.52
+ },
+ {
+  "word": "two",
+  "start": 38.52,
+  "end": 38.68
+ },
+ {
+  "word": "thousand",
+  "start": 38.68,
+  "end": 39.07
+ },
+ {
+  "word": "and",
+  "start": 39.07,
+  "end": 39.17
+ },
+ {
+  "word": "twenty-three",
+  "start": 39.17,
+  "end": 39.69
+ },
+ {
+  "word": "Fox",
+  "start": 39.86,
+  "end": 40.26
+ },
+ {
+  "word": "News",
+  "start": 40.26,
+  "end": 40.54
+ },
+ {
+  "word": "paid",
+  "start": 40.54,
+  "end": 40.77
+ },
+ {
+  "word": "seven",
+  "start": 40.77,
+  "end": 41.13
+ },
+ {
+  "word": "hundred",
+  "start": 41.13,
+  "end": 41.45
+ },
+ {
+  "word": "and",
+  "start": 41.45,
+  "end": 41.58
+ },
+ {
+  "word": "eighty-seven",
+  "start": 41.58,
+  "end": 42.11
+ },
+ {
+  "word": "point",
+  "start": 42.11,
+  "end": 42.39
+ },
+ {
+  "word": "five",
+  "start": 42.39,
+  "end": 42.63
+ },
+ {
+  "word": "million",
+  "start": 42.63,
+  "end": 42.96
+ },
+ {
+  "word": "dollars",
+  "start": 42.96,
+  "end": 43.38
+ },
+ {
+  "word": "to",
+  "start": 43.38,
+  "end": 43.49
+ },
+ {
+  "word": "settle",
+  "start": 43.49,
+  "end": 43.79
+ },
+ {
+  "word": "the",
+  "start": 43.79,
+  "end": 43.86
+ },
+ {
+  "word": "Dominion",
+  "start": 43.86,
+  "end": 44.23
+ },
+ {
+  "word": "lawsuit",
+  "start": 44.23,
+  "end": 44.74
+ },
+ {
+  "word": "and",
+  "start": 45.02,
+  "end": 45.14
+ },
+ {
+  "word": "months",
+  "start": 45.14,
+  "end": 45.44
+ },
+ {
+  "word": "later",
+  "start": 45.44,
+  "end": 45.73
+ },
+ {
+  "word": "Murdoch",
+  "start": 45.92,
+  "end": 46.33
+ },
+ {
+  "word": "stepped",
+  "start": 46.33,
+  "end": 46.64
+ },
+ {
+  "word": "down",
+  "start": 46.64,
+  "end": 46.97
+ },
+ {
+  "word": "He",
+  "start": 47.35,
+  "end": 47.45
+ },
+ {
+  "word": "handed",
+  "start": 47.45,
+  "end": 47.72
+ },
+ {
+  "word": "the",
+  "start": 47.72,
+  "end": 47.84
+ },
+ {
+  "word": "empire",
+  "start": 47.84,
+  "end": 48.31
+ },
+ {
+  "word": "to",
+  "start": 48.31,
+  "end": 48.44
+ },
+ {
+  "word": "his",
+  "start": 48.44,
+  "end": 48.55
+ },
+ {
+  "word": "son",
+  "start": 48.55,
+  "end": 48.78
+ },
+ {
+  "word": "Lachlan",
+  "start": 48.78,
+  "end": 49.31
+ },
+ {
+  "word": "but",
+  "start": 49.49,
+  "end": 49.62
+ },
+ {
+  "word": "his",
+  "start": 49.62,
+  "end": 49.77
+ },
+ {
+  "word": "children",
+  "start": 49.77,
+  "end": 50.23
+ },
+ {
+  "word": "went",
+  "start": 50.23,
+  "end": 50.37
+ },
+ {
+  "word": "to",
+  "start": 50.37,
+  "end": 50.43
+ },
+ {
+  "word": "court",
+  "start": 50.43,
+  "end": 50.74
+ },
+ {
+  "word": "over",
+  "start": 50.74,
+  "end": 50.91
+ },
+ {
+  "word": "the",
+  "start": 50.91,
+  "end": 51.05
+ },
+ {
+  "word": "inheritance",
+  "start": 51.05,
+  "end": 51.69
+ },
+ {
+  "word": "The",
+  "start": 52.09,
+  "end": 52.17
+ },
+ {
+  "word": "man",
+  "start": 52.17,
+  "end": 52.41
+ },
+ {
+  "word": "who",
+  "start": 52.41,
+  "end": 52.57
+ },
+ {
+  "word": "owned",
+  "start": 52.57,
+  "end": 52.77
+ },
+ {
+  "word": "the",
+  "start": 52.77,
+  "end": 52.83
+ },
+ {
+  "word": "news",
+  "start": 52.83,
+  "end": 53.16
+ },
+ {
+  "word": "became",
+  "start": 53.16,
+  "end": 53.54
+ },
+ {
+  "word": "the",
+  "start": 53.54,
+  "end": 53.61
+ },
+ {
+  "word": "news",
+  "start": 53.61,
+  "end": 54.05
+ },
+ {
+  "word": "Watch",
+  "start": 54.38,
+  "end": 54.7
+ },
+ {
+  "word": "the",
+  "start": 54.7,
+  "end": 54.78
+ },
+ {
+  "word": "full",
+  "start": 54.78,
+  "end": 54.99
+ },
+ {
+  "word": "story",
+  "start": 54.99,
+  "end": 55.42
+ },
+ {
+  "word": "on",
+  "start": 55.42,
+  "end": 55.53
+ },
+ {
+  "word": "the",
+  "start": 55.53,
+  "end": 55.6
+ },
+ {
+  "word": "channel",
+  "start": 55.6,
+  "end": 56.06
+ }
+]
