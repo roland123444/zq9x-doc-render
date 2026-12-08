@@ -83,7 +83,7 @@ jobs:
       - name: Verify final
         run: |
           ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -show_entries format=duration,size -of default=nw=1 tiger-woods-short.mp4
-          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 troy-short.mp4)
+          FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 tiger-woods-short.mp4)
           echo "final frames: $FRAMES (expected 1761)"
           test "$FRAMES" = "1761"
           SIZE=$(stat -c%s tiger-woods-short.mp4)
