@@ -1,0 +1,610 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.37,
+  "text": "He bought the",
+  "width": 719.1,
+  "slot": 5
+ },
+ {
+  "i": 1,
+  "start": 0.37,
+  "end": 1.11,
+  "text": "house of Dior",
+  "width": 666.5,
+  "slot": 12
+ },
+ {
+  "i": 2,
+  "start": 1.11,
+  "end": 1.88,
+  "text": "for one franc",
+  "width": 644.3,
+  "slot": 1
+ },
+ {
+  "i": 3,
+  "start": 2.14,
+  "end": 2.56,
+  "text": "and that one",
+  "width": 641.0,
+  "slot": 1
+ },
+ {
+  "i": 4,
+  "start": 2.56,
+  "end": 3.13,
+  "text": "franc made him",
+  "width": 787.0,
+  "slot": 2
+ },
+ {
+  "i": 5,
+  "start": 3.13,
+  "end": 3.81,
+  "text": "the richest man",
+  "width": 789.7,
+  "slot": 10
+ },
+ {
+  "i": 6,
+  "start": 3.81,
+  "end": 4.27,
+  "text": "on earth",
+  "width": 427.6,
+  "slot": 1
+ },
+ {
+  "i": 7,
+  "start": 4.8,
+  "end": 5.4,
+  "text": "Born in nineteen",
+  "width": 836.7,
+  "slot": 1
+ },
+ {
+  "i": 8,
+  "start": 5.4,
+  "end": 6.05,
+  "text": "forty-nine in",
+  "width": 621.7,
+  "slot": 1
+ },
+ {
+  "i": 9,
+  "start": 6.05,
+  "end": 6.93,
+  "text": "Roubaix the son",
+  "width": 803.1,
+  "slot": 1
+ },
+ {
+  "i": 10,
+  "start": 6.93,
+  "end": 7.47,
+  "text": "of a builder",
+  "width": 570.8,
+  "slot": 1
+ },
+ {
+  "i": 11,
+  "start": 7.67,
+  "end": 8.24,
+  "text": "he started out",
+  "width": 712.5,
+  "slot": 1
+ },
+ {
+  "i": 12,
+  "start": 8.24,
+  "end": 9.07,
+  "text": "building houses",
+  "width": 790.6,
+  "slot": 1
+ },
+ {
+  "i": 13,
+  "start": 9.25,
+  "end": 9.72,
+  "text": "not selling",
+  "width": 526.3,
+  "slot": 1
+ },
+ {
+  "i": 14,
+  "start": 9.72,
+  "end": 10.38,
+  "text": "handbags",
+  "width": 491.8,
+  "slot": 1
+ },
+ {
+  "i": 15,
+  "start": 10.85,
+  "end": 11.3,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 1
+ },
+ {
+  "i": 16,
+  "start": 11.3,
+  "end": 12.05,
+  "text": "eighty-four the",
+  "width": 757.0,
+  "slot": 1
+ },
+ {
+  "i": 17,
+  "start": 12.05,
+  "end": 12.98,
+  "text": "bankrupt textile",
+  "width": 817.0,
+  "slot": 1
+ },
+ {
+  "i": 18,
+  "start": 12.98,
+  "end": 13.96,
+  "text": "empire Boussac",
+  "width": 785.6,
+  "slot": 6
+ },
+ {
+  "i": 19,
+  "start": 13.96,
+  "end": 14.35,
+  "text": "was up for",
+  "width": 522.7,
+  "slot": 2
+ },
+ {
+  "i": 20,
+  "start": 14.35,
+  "end": 15.36,
+  "text": "sale and Arnault",
+  "width": 821.2,
+  "slot": 6
+ },
+ {
+  "i": 21,
+  "start": 15.36,
+  "end": 16.23,
+  "text": "won it keeping",
+  "width": 742.1,
+  "slot": 3
+ },
+ {
+  "i": 22,
+  "start": 16.23,
+  "end": 17.17,
+  "text": "only Dior and",
+  "width": 668.2,
+  "slot": 1
+ },
+ {
+  "i": 23,
+  "start": 17.17,
+  "end": 17.78,
+  "text": "cutting nine",
+  "width": 610.4,
+  "slot": 2
+ },
+ {
+  "i": 24,
+  "start": 17.78,
+  "end": 18.66,
+  "text": "thousand jobs",
+  "width": 707.2,
+  "slot": 1
+ },
+ {
+  "i": 25,
+  "start": 19.03,
+  "end": 19.6,
+  "text": "The press called",
+  "width": 795.1,
+  "slot": 1
+ },
+ {
+  "i": 26,
+  "start": 19.6,
+  "end": 20.02,
+  "text": "him the wolf",
+  "width": 631.3,
+  "slot": 1
+ },
+ {
+  "i": 27,
+  "start": 20.02,
+  "end": 20.95,
+  "text": "in cashmere and",
+  "width": 824.6,
+  "slot": 1
+ },
+ {
+  "i": 28,
+  "start": 20.95,
+  "end": 21.55,
+  "text": "the terminator",
+  "width": 747.6,
+  "slot": 1
+ },
+ {
+  "i": 29,
+  "start": 21.73,
+  "end": 22.05,
+  "text": "and he did",
+  "width": 523.3,
+  "slot": 1
+ },
+ {
+  "i": 30,
+  "start": 22.05,
+  "end": 22.69,
+  "text": "not argue",
+  "width": 489.9,
+  "slot": 1
+ },
+ {
+  "i": 31,
+  "start": 23.14,
+  "end": 23.58,
+  "text": "In nineteen",
+  "width": 578.9,
+  "slot": 3
+ },
+ {
+  "i": 32,
+  "start": 23.58,
+  "end": 24.52,
+  "text": "eighty-seven Louis",
+  "width": 929.9,
+  "slot": 1
+ },
+ {
+  "i": 33,
+  "start": 24.52,
+  "end": 25.28,
+  "text": "Vuitton and Moet",
+  "width": 874.7,
+  "slot": 1
+ },
+ {
+  "i": 34,
+  "start": 25.28,
+  "end": 26.02,
+  "text": "Hennessy merged",
+  "width": 895.8,
+  "slot": 1
+ },
+ {
+  "i": 35,
+  "start": 26.02,
+  "end": 27.19,
+  "text": "to form LVMH",
+  "width": 691.8,
+  "slot": 8
+ },
+ {
+  "i": 36,
+  "start": 27.39,
+  "end": 27.99,
+  "text": "and in nineteen",
+  "width": 785.9,
+  "slot": 6
+ },
+ {
+  "i": 37,
+  "start": 27.99,
+  "end": 28.43,
+  "text": "eighty-nine",
+  "width": 572.1,
+  "slot": 3
+ },
+ {
+  "i": 38,
+  "start": 28.64,
+  "end": 29.05,
+  "text": "Arnault",
+  "width": 380.1,
+  "slot": 3
+ },
+ {
+  "i": 39,
+  "start": 29.05,
+  "end": 29.5,
+  "text": "outmaneuvered",
+  "width": 801.9,
+  "slot": 3
+ },
+ {
+  "i": 40,
+  "start": 29.5,
+  "end": 30.16,
+  "text": "their bosses and",
+  "width": 818.9,
+  "slot": 3
+ },
+ {
+  "i": 41,
+  "start": 30.16,
+  "end": 30.83,
+  "text": "took control",
+  "width": 613.5,
+  "slot": 3
+ },
+ {
+  "i": 42,
+  "start": 31.32,
+  "end": 31.65,
+  "text": "Then he went",
+  "width": 679.0,
+  "slot": 3
+ },
+ {
+  "i": 43,
+  "start": 31.65,
+  "end": 32.14,
+  "text": "shopping for",
+  "width": 635.4,
+  "slot": 3
+ },
+ {
+  "i": 44,
+  "start": 32.14,
+  "end": 33.18,
+  "text": "decades adding",
+  "width": 778.8,
+  "slot": 3
+ },
+ {
+  "i": 45,
+  "start": 33.18,
+  "end": 34.45,
+  "text": "Sephora Bulgari",
+  "width": 797.9,
+  "slot": 3
+ },
+ {
+  "i": 46,
+  "start": 34.63,
+  "end": 35.18,
+  "text": "and Tiffany",
+  "width": 564.2,
+  "slot": 1
+ },
+ {
+  "i": 47,
+  "start": 35.44,
+  "end": 35.98,
+  "text": "bought in twenty",
+  "width": 865.6,
+  "slot": 1
+ },
+ {
+  "i": 48,
+  "start": 35.98,
+  "end": 36.64,
+  "text": "twenty-one for",
+  "width": 745.0,
+  "slot": 1
+ },
+ {
+  "i": 49,
+  "start": 36.64,
+  "end": 37.51,
+  "text": "fifteen point eight",
+  "width": 914.0,
+  "slot": 1
+ },
+ {
+  "i": 50,
+  "start": 37.51,
+  "end": 38.35,
+  "text": "billion dollars",
+  "width": 680.6,
+  "slot": 1
+ },
+ {
+  "i": 51,
+  "start": 38.73,
+  "end": 39.08,
+  "text": "In twenty",
+  "width": 484.7,
+  "slot": 1
+ },
+ {
+  "i": 52,
+  "start": 39.08,
+  "end": 39.58,
+  "text": "twenty-three",
+  "width": 657.0,
+  "slot": 1
+ },
+ {
+  "i": 53,
+  "start": 39.75,
+  "end": 40.55,
+  "text": "Forbes named him",
+  "width": 927.4,
+  "slot": 1
+ },
+ {
+  "i": 54,
+  "start": 40.55,
+  "end": 41.3,
+  "text": "the richest person",
+  "width": 910.5,
+  "slot": 1
+ },
+ {
+  "i": 55,
+  "start": 41.3,
+  "end": 41.83,
+  "text": "in the world",
+  "width": 603.1,
+  "slot": 1
+ },
+ {
+  "i": 56,
+  "start": 42.13,
+  "end": 42.59,
+  "text": "and in twenty",
+  "width": 691.7,
+  "slot": 1
+ },
+ {
+  "i": 57,
+  "start": 42.59,
+  "end": 43.49,
+  "text": "twenty-four his",
+  "width": 769.9,
+  "slot": 1
+ },
+ {
+  "i": 58,
+  "start": 43.49,
+  "end": 44.17,
+  "text": "fortune reached",
+  "width": 808.3,
+  "slot": 1
+ },
+ {
+  "i": 59,
+  "start": 44.17,
+  "end": 44.83,
+  "text": "two hundred and",
+  "width": 858.5,
+  "slot": 1
+ },
+ {
+  "i": 60,
+  "start": 44.83,
+  "end": 45.61,
+  "text": "thirty-three billion",
+  "width": 927.1,
+  "slot": 1
+ },
+ {
+  "i": 61,
+  "start": 45.61,
+  "end": 46.14,
+  "text": "dollars",
+  "width": 341.7,
+  "slot": 1
+ },
+ {
+  "i": 62,
+  "start": 46.56,
+  "end": 47.42,
+  "text": "Today all five",
+  "width": 652.0,
+  "slot": 1
+ },
+ {
+  "i": 63,
+  "start": 47.42,
+  "end": 48.04,
+  "text": "of his children",
+  "width": 708.1,
+  "slot": 1
+ },
+ {
+  "i": 64,
+  "start": 48.04,
+  "end": 48.64,
+  "text": "run parts of",
+  "width": 591.6,
+  "slot": 1
+ },
+ {
+  "i": 65,
+  "start": 48.64,
+  "end": 49.23,
+  "text": "the empire",
+  "width": 547.8,
+  "slot": 1
+ },
+ {
+  "i": 66,
+  "start": 49.41,
+  "end": 50.38,
+  "text": "Delphine at Dior",
+  "width": 815.5,
+  "slot": 1
+ },
+ {
+  "i": 67,
+  "start": 50.56,
+  "end": 50.9,
+  "text": "and he has",
+  "width": 542.0,
+  "slot": 1
+ },
+ {
+  "i": 68,
+  "start": 50.9,
+  "end": 51.38,
+  "text": "named no",
+  "width": 500.3,
+  "slot": 1
+ },
+ {
+  "i": 69,
+  "start": 51.38,
+  "end": 52.04,
+  "text": "successor",
+  "width": 484.0,
+  "slot": 1
+ },
+ {
+  "i": 70,
+  "start": 52.44,
+  "end": 53.06,
+  "text": "One franc bought",
+  "width": 879.3,
+  "slot": 2
+ },
+ {
+  "i": 71,
+  "start": 53.06,
+  "end": 54.06,
+  "text": "Dior and Dior",
+  "width": 665.0,
+  "slot": 2
+ },
+ {
+  "i": 72,
+  "start": 54.06,
+  "end": 54.89,
+  "text": "bought an empire",
+  "width": 895.0,
+  "slot": 2
+ },
+ {
+  "i": 73,
+  "start": 55.27,
+  "end": 55.85,
+  "text": "Watch the full",
+  "width": 701.2,
+  "slot": 1
+ },
+ {
+  "i": 74,
+  "start": 55.85,
+  "end": 56.44,
+  "text": "story on the",
+  "width": 605.1,
+  "slot": 1
+ },
+ {
+  "i": 75,
+  "start": 56.44,
+  "end": 56.9,
+  "text": "channel",
+  "width": 398.5,
+  "slot": 1
+ }
+]

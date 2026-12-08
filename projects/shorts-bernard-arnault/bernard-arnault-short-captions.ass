@@ -1,0 +1,126 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap1,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,460,1
+Style: Cap2,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,700,1
+Style: Cap3,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,950,1
+Style: Cap4,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1200,1
+Style: Cap5,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1450,1
+Style: Cap6,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1700,1
+Style: Cap7,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,510,1
+Style: Cap8,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,410,1
+Style: Cap9,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,560,1
+Style: Cap10,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,360,1
+Style: Cap11,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,610,1
+Style: Cap12,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,310,1
+Style: Cap13,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,660,1
+Style: Cap14,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,260,1
+Style: Cap15,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,710,1
+Style: Cap16,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,210,1
+Style: Cap17,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,760,1
+Style: Cap18,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,160,1
+Style: Cap19,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,810,1
+Style: Cap20,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,110,1
+Style: Cap21,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,860,1
+Style: Cap22,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,910,1
+Style: Cap23,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,960,1
+Style: Cap24,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1010,1
+Style: Cap25,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1060,1
+Style: Cap26,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1110,1
+Style: Cap27,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1160,1
+Style: Cap28,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1210,1
+Style: Cap29,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1260,1
+Style: Cap30,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1310,1
+Style: Cap31,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1360,1
+Style: Cap32,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1410,1
+Style: Cap33,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1460,1
+Style: Cap34,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1510,1
+Style: Cap35,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1560,1
+Style: Cap36,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1610,1
+Style: Cap37,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1660,1
+Style: Cap38,Noto Sans,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,100,100,1710,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.37,Cap5,,0,0,0,,He bought the
+Dialogue: 0,0:00:00.37,0:00:01.11,Cap12,,0,0,0,,house of Dior
+Dialogue: 0,0:00:01.11,0:00:01.88,Cap1,,0,0,0,,for one franc
+Dialogue: 0,0:00:02.14,0:00:02.56,Cap1,,0,0,0,,and that one
+Dialogue: 0,0:00:02.56,0:00:03.13,Cap2,,0,0,0,,franc made him
+Dialogue: 0,0:00:03.13,0:00:03.81,Cap10,,0,0,0,,the richest man
+Dialogue: 0,0:00:03.81,0:00:04.27,Cap1,,0,0,0,,on earth
+Dialogue: 0,0:00:04.80,0:00:05.40,Cap1,,0,0,0,,Born in nineteen
+Dialogue: 0,0:00:05.40,0:00:06.05,Cap1,,0,0,0,,forty-nine in
+Dialogue: 0,0:00:06.05,0:00:06.93,Cap1,,0,0,0,,Roubaix the son
+Dialogue: 0,0:00:06.93,0:00:07.47,Cap1,,0,0,0,,of a builder
+Dialogue: 0,0:00:07.67,0:00:08.24,Cap1,,0,0,0,,he started out
+Dialogue: 0,0:00:08.24,0:00:09.07,Cap1,,0,0,0,,building houses
+Dialogue: 0,0:00:09.25,0:00:09.72,Cap1,,0,0,0,,not selling
+Dialogue: 0,0:00:09.72,0:00:10.38,Cap1,,0,0,0,,handbags
+Dialogue: 0,0:00:10.85,0:00:11.30,Cap1,,0,0,0,,In nineteen
+Dialogue: 0,0:00:11.30,0:00:12.05,Cap1,,0,0,0,,eighty-four the
+Dialogue: 0,0:00:12.05,0:00:12.98,Cap1,,0,0,0,,bankrupt textile
+Dialogue: 0,0:00:12.98,0:00:13.96,Cap6,,0,0,0,,empire Boussac
+Dialogue: 0,0:00:13.96,0:00:14.35,Cap2,,0,0,0,,was up for
+Dialogue: 0,0:00:14.35,0:00:15.36,Cap6,,0,0,0,,sale and Arnault
+Dialogue: 0,0:00:15.36,0:00:16.23,Cap3,,0,0,0,,won it keeping
+Dialogue: 0,0:00:16.23,0:00:17.17,Cap1,,0,0,0,,only Dior and
+Dialogue: 0,0:00:17.17,0:00:17.78,Cap2,,0,0,0,,cutting nine
+Dialogue: 0,0:00:17.78,0:00:18.66,Cap1,,0,0,0,,thousand jobs
+Dialogue: 0,0:00:19.03,0:00:19.60,Cap1,,0,0,0,,The press called
+Dialogue: 0,0:00:19.60,0:00:20.02,Cap1,,0,0,0,,him the wolf
+Dialogue: 0,0:00:20.02,0:00:20.95,Cap1,,0,0,0,,in cashmere and
+Dialogue: 0,0:00:20.95,0:00:21.55,Cap1,,0,0,0,,the terminator
+Dialogue: 0,0:00:21.73,0:00:22.05,Cap1,,0,0,0,,and he did
+Dialogue: 0,0:00:22.05,0:00:22.69,Cap1,,0,0,0,,not argue
+Dialogue: 0,0:00:23.14,0:00:23.58,Cap3,,0,0,0,,In nineteen
+Dialogue: 0,0:00:23.58,0:00:24.52,Cap1,,0,0,0,,eighty-seven Louis
+Dialogue: 0,0:00:24.52,0:00:25.28,Cap1,,0,0,0,,Vuitton and Moet
+Dialogue: 0,0:00:25.28,0:00:26.02,Cap1,,0,0,0,,Hennessy merged
+Dialogue: 0,0:00:26.02,0:00:27.19,Cap8,,0,0,0,,to form LVMH
+Dialogue: 0,0:00:27.39,0:00:27.99,Cap6,,0,0,0,,and in nineteen
+Dialogue: 0,0:00:27.99,0:00:28.43,Cap3,,0,0,0,,eighty-nine
+Dialogue: 0,0:00:28.64,0:00:29.05,Cap3,,0,0,0,,Arnault
+Dialogue: 0,0:00:29.05,0:00:29.50,Cap3,,0,0,0,,outmaneuvered
+Dialogue: 0,0:00:29.50,0:00:30.16,Cap3,,0,0,0,,their bosses and
+Dialogue: 0,0:00:30.16,0:00:30.83,Cap3,,0,0,0,,took control
+Dialogue: 0,0:00:31.32,0:00:31.65,Cap3,,0,0,0,,Then he went
+Dialogue: 0,0:00:31.65,0:00:32.14,Cap3,,0,0,0,,shopping for
+Dialogue: 0,0:00:32.14,0:00:33.18,Cap3,,0,0,0,,decades adding
+Dialogue: 0,0:00:33.18,0:00:34.45,Cap3,,0,0,0,,Sephora Bulgari
+Dialogue: 0,0:00:34.63,0:00:35.18,Cap1,,0,0,0,,and Tiffany
+Dialogue: 0,0:00:35.44,0:00:35.98,Cap1,,0,0,0,,bought in twenty
+Dialogue: 0,0:00:35.98,0:00:36.64,Cap1,,0,0,0,,twenty-one for
+Dialogue: 0,0:00:36.64,0:00:37.51,Cap1,,0,0,0,,fifteen point eight
+Dialogue: 0,0:00:37.51,0:00:38.35,Cap1,,0,0,0,,billion dollars
+Dialogue: 0,0:00:38.73,0:00:39.08,Cap1,,0,0,0,,In twenty
+Dialogue: 0,0:00:39.08,0:00:39.58,Cap1,,0,0,0,,twenty-three
+Dialogue: 0,0:00:39.75,0:00:40.55,Cap1,,0,0,0,,Forbes named him
+Dialogue: 0,0:00:40.55,0:00:41.30,Cap1,,0,0,0,,the richest person
+Dialogue: 0,0:00:41.30,0:00:41.83,Cap1,,0,0,0,,in the world
+Dialogue: 0,0:00:42.13,0:00:42.59,Cap1,,0,0,0,,and in twenty
+Dialogue: 0,0:00:42.59,0:00:43.49,Cap1,,0,0,0,,twenty-four his
+Dialogue: 0,0:00:43.49,0:00:44.17,Cap1,,0,0,0,,fortune reached
+Dialogue: 0,0:00:44.17,0:00:44.83,Cap1,,0,0,0,,two hundred and
+Dialogue: 0,0:00:44.83,0:00:45.61,Cap1,,0,0,0,,thirty-three billion
+Dialogue: 0,0:00:45.61,0:00:46.14,Cap1,,0,0,0,,dollars
+Dialogue: 0,0:00:46.56,0:00:47.42,Cap1,,0,0,0,,Today all five
+Dialogue: 0,0:00:47.42,0:00:48.04,Cap1,,0,0,0,,of his children
+Dialogue: 0,0:00:48.04,0:00:48.64,Cap1,,0,0,0,,run parts of
+Dialogue: 0,0:00:48.64,0:00:49.23,Cap1,,0,0,0,,the empire
+Dialogue: 0,0:00:49.41,0:00:50.38,Cap1,,0,0,0,,Delphine at Dior
+Dialogue: 0,0:00:50.56,0:00:50.90,Cap1,,0,0,0,,and he has
+Dialogue: 0,0:00:50.90,0:00:51.38,Cap1,,0,0,0,,named no
+Dialogue: 0,0:00:51.38,0:00:52.04,Cap1,,0,0,0,,successor
+Dialogue: 0,0:00:52.44,0:00:53.06,Cap2,,0,0,0,,One franc bought
+Dialogue: 0,0:00:53.06,0:00:54.06,Cap2,,0,0,0,,Dior and Dior
+Dialogue: 0,0:00:54.06,0:00:54.89,Cap2,,0,0,0,,bought an empire
+Dialogue: 0,0:00:55.27,0:00:55.85,Cap1,,0,0,0,,Watch the full
+Dialogue: 0,0:00:55.85,0:00:56.44,Cap1,,0,0,0,,story on the
+Dialogue: 0,0:00:56.44,0:00:56.90,Cap1,,0,0,0,,channel
