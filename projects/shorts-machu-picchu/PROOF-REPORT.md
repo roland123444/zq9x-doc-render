@@ -40,12 +40,58 @@ words.json md5 1e9b317cfb8cbbf08c2cbbbd3e3779be; spoken.json md5
 - Full per-file credits: `assets/CREDITS.json`. Description credits CC
   photos only (PD/CC0 get no credit).
 
-## Proof render (GitHub)
+## Proof render (GitHub) — PASS
 
 - Proof workflow: `render-kaz-shorts-machu-picchu.yml`, full film 0–1650.
-- (to be filled after the proof run: run id, artifact, frame checks)
+- Run 47984894877, success. Artifact `shorts-machu-picchu-proof`
+  (6,295,569 B): proof_v01.mp4, 1,650 frames, 1080x1920, 30 fps, 55.0 s,
+  audio mean −16.0 dB / max −1.1 dB.
+- Frames checked in pixels: hook @1.0 (citadel + red oval + tag typing
+  "A STONE CITY IN THE CL_"); year cards 1450 @7.8, 1911 @29.2,
+  1983 @41.0/@42.0 (WORLD HERITAGE stamp fully in frame at its hold,
+  overlapping the 1983 card, both readable); red annotation @47.5
+  (WORLD HERITAGE stamp + oval + rope); CTA @51.5/53.5/54.5 (title +
+  both subs fully readable end to end); tag "WALK ITS TERRACES" fully
+  in frame and clear of papers at pull-back @53.5; full board @54.5
+  (all 12 photos + 5 papers + ropes). Camera visibly moving throughout
+  (zoom progression 51.5 → 53.5 → 54.5). No captions in the proof
+  (burned at join only) — verified on the final below.
 
-## Final render (GitHub)
+## Final render (GitHub) — CLEAN
 
-- (to be filled after the full + join runs: run ids, artifact, md5, size,
-  frames, duration, audio volumedetect, caption/CTA pixel checks)
+- Full render: `render-kaz-shorts-machu-picchu-full.yml`, run
+  47986303412, success (3 chunks x 550 frames).
+- Join: `join-kaz-shorts-machu-picchu.yml`, run 47986990399, success.
+  Artifacts: `shorts-machu-picchu-final` (6,364,763 B) +
+  `shorts-machu-picchu-master` (548,471,715 B, CRF-18, no captions).
+- Final file: machu-picchu-short.mp4, 6,420,596 bytes,
+  md5 5e8276e599fcee808ae5b3e52a9a61b9, 1,650 frames, 1080x1920,
+  30 fps, 55.000 s. Audio by measurement: mean −16.5 dB, max −1.2 dB
+  (voice + SFX bed, loudnorm −15 target — real audio, not silence).
+  Size < 100 MB.
+- Captions checked in pixels on the final: @1.0 "waited five", @12.5
+  "the walls fit", @30.0 "Bingham followed", @48.0 "Today only a",
+  @51.5 "full story is" — all big white bold, fully readable,
+  bottom-centre, no collisions with tags/papers/CTA text.
+- CTA on the final: title "MACHU PICCHU" + sub1 "ROYAL ESTATE · 1450 ·
+  WORLD HERITAGE" + sub2 "WATCH THE FULL STORY ON THE CHANNEL" fully
+  readable end to end at 51.5 and through the pull-back at 53.5;
+  tag "WALK ITS TERRACES" fully in frame at pull-back, clear of papers.
+- Known minor items (not defects): at cluster framings some paper cards
+  sit partly off-frame at the edges (audit gates photos only); the
+  WORLD HERITAGE stamp is clipped at the right edge in mid-glide frames
+  (fully in frame at its hold @42.0); the P5 paper is partly off-frame
+  left at 47.5 (mid-glide).
+
+## Build / push record
+
+- Branch `shorts-machu-picchu` @ fc7ac9c65fdc0da6eafc6157d6323e33a87cf69e
+  (30 build files merged over the 3 prep files; both API trees verified
+  byte-identical against local plumbing trees). Main
+  @ 384bfb40a9b7c0fc2db403fb7ee2031455f66066 (workflows registered).
+- Push notes: the blob-less clone's `mktree` needs `--missing`
+  (existing blobs absent); `ls-tree` needs a trailing slash to list a
+  tree's contents; the API tree call MERGES over an existing dir, so the
+  local verification tree must merge too (prep files survive).
+- NOTE: the short's CTA points at a long that has NOT been made — the
+  coordinator must confirm which long it links to before posting.
