@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
-      DOC_PROJECT: ${{ github.workspace }}/projects/shorts-rupert-murdoch
+      DOC_PROJECT: ${{ github.workspace }}/projects/shorts-murdoch
       SUNOFF_FONTS: ${{ github.workspace }}/.doc-cache/fonts
     steps:
       - uses: actions/checkout@v4
@@ -53,7 +53,7 @@ jobs:
 
       - name: Check project assets
         run: |
-          cd projects/shorts-rupert-murdoch
+          cd projects/shorts-murdoch
           ls -la assets/
           ls -la voice/
           test -f assets/murdoch_wef2009.jpg
@@ -64,13 +64,13 @@ jobs:
 
       - name: Render board proof
         run: |
-          cd projects/shorts-rupert-murdoch
+          cd projects/shorts-murdoch
           python board_engine.py full ${{ inputs.start_frame }} ${{ inputs.end_frame }} proof_board.mp4
           ls -la proof_board.mp4
 
       - name: Mux voice + loudnorm -15
         run: |
-          cd projects/shorts-rupert-murdoch
+          cd projects/shorts-murdoch
           # No adelay in the shorts (no warning/disclaimer cards). For a
           # mid-film proof the voice is sought to start_frame/30.
           START_S=$(( ${{ inputs.start_frame }} / 30 ))
@@ -88,7 +88,7 @@ jobs:
 
       - name: Verify proof
         run: |
-          cd projects/shorts-rupert-murdoch
+          cd projects/shorts-murdoch
           ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 proof_v01.mp4
           FRAMES=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 proof_v01.mp4)
           EXPECTED=$(( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} ))
@@ -100,6 +100,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: shorts-rupert-murdoch-proof
-          path: projects/shorts-rupert-murdoch/proof_v01.mp4
+          path: projects/shorts-murdoch/proof_v01.mp4
           if-no-files-found: error
           retention-days: 30
